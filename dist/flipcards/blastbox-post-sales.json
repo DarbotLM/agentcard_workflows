@@ -1,0 +1,49 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "blastbox-post-sales",
+  "title": "BlastBox Post Sales Service",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Retail",
+    "image": {
+      "url": "screenshots/blastbox-omega.png",
+      "alt": "Microsoft Gallery workflow preview for BlastBox Post Sales Service"
+    }
+  },
+  "schema": {
+    "summary": "Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.",
+    "steps": [
+      "Email arrives",
+      "Classify issue",
+      "Review order or policy",
+      "Route exceptions to human review"
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "This is the Post Sales Service workflow in Store Operations. The sample uses mock data.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-03T11:37:15.736Z",
+      "previewTitle": "BlastBox Post Sales Service",
+      "visibleNodes": 21,
+      "sha256": "edf3a2c4669606bd29010c2ce694e5771e29a7e40bdb79c1131c7e2b70cc8627"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "rfp-response-manager",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/",
+    "header": "RFP Response Manager",
+    "count": 8,
+    "capturedAt": "2026-12-03T11:37:15.602Z"
+  },
+  {
+    "slug": "sales-lead-qualifier",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/",
+    "header": "Sales Lead Qualifier - Original",
+    "count": 4,
+    "capturedAt": "2026-12-03T11:37:15.601Z"
+  },
+  {
+    "slug": "hr-new-hire-welcome-packet",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/",
+    "header": "HR New Hire Welcome Packet",
+    "count": 7,
+    "capturedAt": "2026-12-03T11:37:15.600Z"
+  },
+  {
+    "slug": "inbound-request-triage",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/",
+    "header": "Inbound Request Triage Routing",
+    "count": 4,
+    "capturedAt": "2026-12-03T11:37:15.602Z"
+  },
+  {
+    "slug": "sharepoint-list-update-notifier",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/",
+    "header": "SharePoint List Notifier Trigger",
+    "count": 2,
+    "capturedAt": "2026-12-03T11:37:15.533Z"
+  },
+  {
+    "slug": "outlook-triggered-workflow-agent",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/",
+    "header": "Team Knowledge Inbox Assistant",
+    "count": 4,
+    "capturedAt": "2026-12-03T11:37:15.601Z"
+  },
+  {
+    "slug": "ai-model-lifecycle-notify-agent-owners",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/",
+    "header": "AI model lifecycle - notify agent owners",
+    "count": 44,
+    "capturedAt": "2026-12-03T11:37:15.737Z"
+  },
+  {
+    "slug": "blastbox-omega",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/",
+    "header": "BlastBox Post Sales Service",
+    "count": 21,
+    "capturedAt": "2026-12-03T11:37:15.736Z"
+  }
+]

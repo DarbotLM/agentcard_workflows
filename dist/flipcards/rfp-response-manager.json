@@ -5,7 +5,11 @@
   "title": "RFP Response Manager",
   "design": {
     "theme": "terminal-grid",
-    "category": "Sales"
+    "category": "Sales",
+    "image": {
+      "url": "screenshots/rfp-response-manager.png",
+      "alt": "Microsoft Gallery workflow preview for RFP Response Manager"
+    }
   },
   "schema": {
     "summary": "Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.",
@@ -32,8 +36,14 @@
   "metadata": {
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/",
-    "evidenceType": "source-derived-diagram",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
     "limitations": "The gallery says approval safeguards are in agent instructions, not explicit condition branches.",
-    "executed": false
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-03T11:37:15.602Z",
+      "previewTitle": "RFP Response Manager",
+      "visibleNodes": 8,
+      "sha256": "705b84184e1d833a7a8e0998401a560eed4bbf79583569325b9a6ae4c446301a"
+    }
   }
 }

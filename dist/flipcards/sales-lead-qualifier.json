@@ -5,15 +5,18 @@
   "title": "Sales Lead Qualifier",
   "design": {
     "theme": "terminal-grid",
-    "category": "Sales"
+    "category": "Sales",
+    "image": {
+      "url": "screenshots/sales-lead-qualifier.png",
+      "alt": "Microsoft Gallery workflow preview for Sales Lead Qualifier - Original"
+    }
   },
   "schema": {
-    "summary": "Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.",
+    "summary": "Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.",
     "steps": [
       "Shared inbox",
-      "Qualify lead",
-      "Log to Dataverse",
-      "Alert on hot lead"
+      "Classify lead",
+      "Log to Excel"
     ]
   },
   "workflow": {
@@ -32,8 +35,14 @@
   "metadata": {
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/",
-    "evidenceType": "source-derived-diagram",
-    "limitations": "The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant.",
-    "executed": false
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-03T11:37:15.601Z",
+      "previewTitle": "Sales Lead Qualifier - Original",
+      "visibleNodes": 4,
+      "sha256": "72473ce2b665a046353c01541d982db80128791a9dfef80900cce8e9d22d0aa3"
+    }
   }
 }

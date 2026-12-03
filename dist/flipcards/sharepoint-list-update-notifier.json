@@ -5,7 +5,11 @@
   "title": "SharePoint List Change Notifier",
   "design": {
     "theme": "terminal-grid",
-    "category": "Operations"
+    "category": "Operations",
+    "image": {
+      "url": "screenshots/sharepoint-list-update-notifier.png",
+      "alt": "Microsoft Gallery workflow preview for SharePoint List Notifier Trigger"
+    }
   },
   "schema": {
     "summary": "After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.",
@@ -32,8 +36,14 @@
   "metadata": {
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/",
-    "evidenceType": "source-derived-diagram",
-    "limitations": "The source packages an agent and workflow together. Microsoft lists environment-specific connections.",
-    "executed": false
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-03T11:37:15.533Z",
+      "previewTitle": "SharePoint List Notifier Trigger",
+      "visibleNodes": 2,
+      "sha256": "51fc6d06214b357a20c8aa7665a5cb4c7d9376a03876e459af7ccdc65e313d6c"
+    }
   }
 }

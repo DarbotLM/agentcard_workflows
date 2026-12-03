@@ -5,7 +5,11 @@
   "title": "Team Knowledge Inbox Assistant",
   "design": {
     "theme": "terminal-grid",
-    "category": "Service"
+    "category": "Service",
+    "image": {
+      "url": "screenshots/outlook-triggered-workflow-agent.png",
+      "alt": "Microsoft Gallery workflow preview for Team Knowledge Inbox Assistant"
+    }
   },
   "schema": {
     "summary": "Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.",
@@ -32,8 +36,14 @@
   "metadata": {
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/",
-    "evidenceType": "source-derived-diagram",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
     "limitations": "The sample auto-replies. Validate sourcing and no-reply cases before enabling it.",
-    "executed": false
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-03T11:37:15.601Z",
+      "previewTitle": "Team Knowledge Inbox Assistant",
+      "visibleNodes": 4,
+      "sha256": "64aaf9145bf6413e3be6df0d4f71f1048dfd6dcfc5e1b703e47ee98f5393d75e"
+    }
   }
 }

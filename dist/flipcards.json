@@ -60,7 +60,11 @@
     "title": "RFP Response Manager",
     "design": {
       "theme": "terminal-grid",
-      "category": "Sales"
+      "category": "Sales",
+      "image": {
+        "url": "screenshots/rfp-response-manager.png",
+        "alt": "Microsoft Gallery workflow preview for RFP Response Manager"
+      }
     },
     "schema": {
       "summary": "Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.",
@@ -87,9 +91,15 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/",
-      "evidenceType": "source-derived-diagram",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
       "limitations": "The gallery says approval safeguards are in agent instructions, not explicit condition branches.",
-      "executed": false
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.602Z",
+        "previewTitle": "RFP Response Manager",
+        "visibleNodes": 8,
+        "sha256": "705b84184e1d833a7a8e0998401a560eed4bbf79583569325b9a6ae4c446301a"
+      }
     }
   },
   {
@@ -99,15 +109,18 @@
     "title": "Sales Lead Qualifier",
     "design": {
       "theme": "terminal-grid",
-      "category": "Sales"
+      "category": "Sales",
+      "image": {
+        "url": "screenshots/sales-lead-qualifier.png",
+        "alt": "Microsoft Gallery workflow preview for Sales Lead Qualifier - Original"
+      }
     },
     "schema": {
-      "summary": "Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.",
+      "summary": "Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.",
       "steps": [
         "Shared inbox",
-        "Qualify lead",
-        "Log to Dataverse",
-        "Alert on hot lead"
+        "Classify lead",
+        "Log to Excel"
       ]
     },
     "workflow": {
@@ -126,9 +139,15 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/",
-      "evidenceType": "source-derived-diagram",
-      "limitations": "The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant.",
-      "executed": false
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.601Z",
+        "previewTitle": "Sales Lead Qualifier - Original",
+        "visibleNodes": 4,
+        "sha256": "72473ce2b665a046353c01541d982db80128791a9dfef80900cce8e9d22d0aa3"
+      }
     }
   },
   {
@@ -138,7 +157,11 @@
     "title": "New Hire Welcome Packet",
     "design": {
       "theme": "terminal-grid",
-      "category": "HR"
+      "category": "HR",
+      "image": {
+        "url": "screenshots/hr-new-hire-welcome-packet.png",
+        "alt": "Microsoft Gallery workflow preview for HR New Hire Welcome Packet"
+      }
     },
     "schema": {
       "summary": "Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.",
@@ -164,9 +187,15 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/",
-      "evidenceType": "source-derived-diagram",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
       "limitations": "The team bios are AI-generated and confidence-scored; they are not independently verified.",
-      "executed": false
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.600Z",
+        "previewTitle": "HR New Hire Welcome Packet",
+        "visibleNodes": 7,
+        "sha256": "88a76793651943f997d1e010e7c6f0756fa646a7d6324e3e0b066bacb0ac3d31"
+      }
     }
   },
   {
@@ -176,7 +205,11 @@
     "title": "Inbound Request Triage",
     "design": {
       "theme": "terminal-grid",
-      "category": "Operations"
+      "category": "Operations",
+      "image": {
+        "url": "screenshots/inbound-request-triage.png",
+        "alt": "Microsoft Gallery workflow preview for Inbound Request Triage Routing"
+      }
     },
     "schema": {
       "summary": "Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.",
@@ -202,9 +235,15 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/",
-      "evidenceType": "source-derived-diagram",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
       "limitations": "Verify team-address selection before allowing unattended sends.",
-      "executed": false
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.602Z",
+        "previewTitle": "Inbound Request Triage Routing",
+        "visibleNodes": 4,
+        "sha256": "580d4ca4f77c4d15294ddad6790edb5ea04f57b5fba3100748e1378b52d8ff67"
+      }
     }
   },
   {
@@ -214,7 +253,11 @@
     "title": "SharePoint List Change Notifier",
     "design": {
       "theme": "terminal-grid",
-      "category": "Operations"
+      "category": "Operations",
+      "image": {
+        "url": "screenshots/sharepoint-list-update-notifier.png",
+        "alt": "Microsoft Gallery workflow preview for SharePoint List Notifier Trigger"
+      }
     },
     "schema": {
       "summary": "After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.",
@@ -241,9 +284,15 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/",
-      "evidenceType": "source-derived-diagram",
-      "limitations": "The source packages an agent and workflow together. Microsoft lists environment-specific connections.",
-      "executed": false
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.533Z",
+        "previewTitle": "SharePoint List Notifier Trigger",
+        "visibleNodes": 2,
+        "sha256": "51fc6d06214b357a20c8aa7665a5cb4c7d9376a03876e459af7ccdc65e313d6c"
+      }
     }
   },
   {
@@ -253,7 +302,11 @@
     "title": "Team Knowledge Inbox Assistant",
     "design": {
       "theme": "terminal-grid",
-      "category": "Service"
+      "category": "Service",
+      "image": {
+        "url": "screenshots/outlook-triggered-workflow-agent.png",
+        "alt": "Microsoft Gallery workflow preview for Team Knowledge Inbox Assistant"
+      }
     },
     "schema": {
       "summary": "Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.",
@@ -280,9 +333,15 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/",
-      "evidenceType": "source-derived-diagram",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
       "limitations": "The sample auto-replies. Validate sourcing and no-reply cases before enabling it.",
-      "executed": false
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.601Z",
+        "previewTitle": "Team Knowledge Inbox Assistant",
+        "visibleNodes": 4,
+        "sha256": "64aaf9145bf6413e3be6df0d4f71f1048dfd6dcfc5e1b703e47ee98f5393d75e"
+      }
     }
   },
   {
@@ -292,7 +351,11 @@
     "title": "AI Model Lifecycle Notices",
     "design": {
       "theme": "terminal-grid",
-      "category": "Governance"
+      "category": "Governance",
+      "image": {
+        "url": "screenshots/ai-model-lifecycle-notify-agent-owners.png",
+        "alt": "Microsoft Gallery workflow preview for AI model lifecycle - notify agent owners"
+      }
     },
     "schema": {
       "summary": "Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.",
@@ -319,27 +382,37 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/",
-      "evidenceType": "source-derived-diagram",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
       "limitations": "This sample sends notices but does not change agents. Model matches can be wrong and should be checked.",
-      "executed": false
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.737Z",
+        "previewTitle": "AI model lifecycle - notify agent owners",
+        "visibleNodes": 44,
+        "sha256": "1b6ed2cd9820c069e350cddd761f6cbab5b93d109f9b2748fb8d9c62177afecd"
+      }
     }
   },
   {
     "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
     "version": "0.1",
-    "id": "blastbox-inventory",
-    "title": "BlastBox Weekly Inventory Health",
+    "id": "blastbox-post-sales",
+    "title": "BlastBox Post Sales Service",
     "design": {
       "theme": "terminal-grid",
-      "category": "Retail"
+      "category": "Retail",
+      "image": {
+        "url": "screenshots/blastbox-omega.png",
+        "alt": "Microsoft Gallery workflow preview for BlastBox Post Sales Service"
+      }
     },
     "schema": {
-      "summary": "Reviews inventory and pricing, asks a manager to review proposed discounts, then emails the weekly pricing update.",
+      "summary": "Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.",
       "steps": [
-        "Manual start",
-        "Review inventory and policy",
-        "Manager review",
-        "Email pricing update"
+        "Email arrives",
+        "Classify issue",
+        "Review order or policy",
+        "Route exceptions to human review"
       ]
     },
     "workflow": {
@@ -358,9 +431,15 @@
     "metadata": {
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/",
-      "evidenceType": "source-derived-diagram",
-      "limitations": "This is the inventory workflow in the Store Operations package, not its post-sales workflow.",
-      "executed": false
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "This is the Post Sales Service workflow in Store Operations. The sample uses mock data.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-03T11:37:15.736Z",
+        "previewTitle": "BlastBox Post Sales Service",
+        "visibleNodes": 21,
+        "sha256": "edf3a2c4669606bd29010c2ce694e5771e29a7e40bdb79c1131c7e2b70cc8627"
+      }
     }
   }
 ]

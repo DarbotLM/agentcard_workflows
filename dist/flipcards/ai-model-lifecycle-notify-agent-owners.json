@@ -5,7 +5,11 @@
   "title": "AI Model Lifecycle Notices",
   "design": {
     "theme": "terminal-grid",
-    "category": "Governance"
+    "category": "Governance",
+    "image": {
+      "url": "screenshots/ai-model-lifecycle-notify-agent-owners.png",
+      "alt": "Microsoft Gallery workflow preview for AI model lifecycle - notify agent owners"
+    }
   },
   "schema": {
     "summary": "Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.",
@@ -32,8 +36,14 @@
   "metadata": {
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/",
-    "evidenceType": "source-derived-diagram",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
     "limitations": "This sample sends notices but does not change agents. Model matches can be wrong and should be checked.",
-    "executed": false
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-03T11:37:15.737Z",
+      "previewTitle": "AI model lifecycle - notify agent owners",
+      "visibleNodes": 44,
+      "sha256": "1b6ed2cd9820c069e350cddd761f6cbab5b93d109f9b2748fb8d9c62177afecd"
+    }
   }
 }

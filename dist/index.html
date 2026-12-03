@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">One original designer screenshot, eight Microsoft-shared workflow examples. Flip any card to inspect its manifest, or follow the source to Microsoft’s own preview.</p><div class="toolbar"><span>09 CARDS</span><a href="flipcards.json" download>Download all manifests</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">One original designer screenshot plus eight screenshots of Microsoft’s public workflow previews. Flip any card to inspect its manifest, or follow the source to Microsoft’s own preview.</p><div class="toolbar"><span>09 CARDS</span><a href="flipcards.json" download>Download all manifests</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
 <section class="gallery" aria-label="Workflow cards"><article class="card featured" id="designer" aria-labelledby="designer-title">
 <div class="bar"><span>ORIGINAL SCREENSHOT</span><button type="button" aria-pressed="false" aria-controls="designer-front designer-back" aria-label="Flip Copilot Studio Workflow Designer to inspect its manifest">Flip to schema</button></div>
 <h2 id="designer-title">Copilot Studio Workflow Designer</h2>
@@ -69,7 +69,7 @@
 <article class="card" id="rfp-response-manager" aria-labelledby="rfp-response-manager-title">
 <div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="rfp-response-manager-front rfp-response-manager-back" aria-label="Flip RFP Response Manager to inspect its manifest">Flip to schema</button></div>
 <h2 id="rfp-response-manager-title">RFP Response Manager</h2>
-<div class="face front" id="rfp-response-manager-front"><p>Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>SharePoint RFP</li><li><span>02</span>Draft proposal</li><li><span>03</span>Human approval</li><li><span>04</span>File approved copy</li></ol><p class="note">The gallery says approval safeguards are in agent instructions, not explicit condition branches.</p><nav aria-label="Sources for RFP Response Manager"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="rfp-response-manager-front"><p>Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.</p><a class="shot" href="screenshots/rfp-response-manager.png"><img loading="lazy" src="screenshots/rfp-response-manager.png" alt="Microsoft Gallery workflow preview for RFP Response Manager"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>SharePoint RFP</li><li><span>02</span>Draft proposal</li><li><span>03</span>Human approval</li><li><span>04</span>File approved copy</li></ol><p class="note">The gallery says approval safeguards are in agent instructions, not explicit condition branches.</p><nav aria-label="Sources for RFP Response Manager"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="rfp-response-manager-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/rfp-response-manager.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for RFP Response Manager">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -77,7 +77,11 @@
   &quot;title&quot;: &quot;RFP Response Manager&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Sales&quot;
+    &quot;category&quot;: &quot;Sales&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/rfp-response-manager.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for RFP Response Manager&quot;
+    }
   },
   &quot;schema&quot;: {
     &quot;summary&quot;: &quot;Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.&quot;,
@@ -104,16 +108,22 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
     &quot;limitations&quot;: &quot;The gallery says approval safeguards are in agent instructions, not explicit condition branches.&quot;,
-    &quot;executed&quot;: false
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.602Z&quot;,
+      &quot;previewTitle&quot;: &quot;RFP Response Manager&quot;,
+      &quot;visibleNodes&quot;: 8,
+      &quot;sha256&quot;: &quot;705b84184e1d833a7a8e0998401a560eed4bbf79583569325b9a6ae4c446301a&quot;
+    }
   }
 }</pre></div>
 </article>
 <article class="card" id="sales-lead-qualifier" aria-labelledby="sales-lead-qualifier-title">
 <div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="sales-lead-qualifier-front sales-lead-qualifier-back" aria-label="Flip Sales Lead Qualifier to inspect its manifest">Flip to schema</button></div>
 <h2 id="sales-lead-qualifier-title">Sales Lead Qualifier</h2>
-<div class="face front" id="sales-lead-qualifier-front"><p>Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Qualify lead</li><li><span>03</span>Log to Dataverse</li><li><span>04</span>Alert on hot lead</li></ol><p class="note">The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant.</p><nav aria-label="Sources for Sales Lead Qualifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="sales-lead-qualifier-front"><p>Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.</p><a class="shot" href="screenshots/sales-lead-qualifier.png"><img loading="lazy" src="screenshots/sales-lead-qualifier.png" alt="Microsoft Gallery workflow preview for Sales Lead Qualifier - Original"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Classify lead</li><li><span>03</span>Log to Excel</li></ol><p class="note">This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant.</p><nav aria-label="Sources for Sales Lead Qualifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="sales-lead-qualifier-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sales-lead-qualifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Sales Lead Qualifier">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -121,15 +131,18 @@
   &quot;title&quot;: &quot;Sales Lead Qualifier&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Sales&quot;
+    &quot;category&quot;: &quot;Sales&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/sales-lead-qualifier.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for Sales Lead Qualifier - Original&quot;
+    }
   },
   &quot;schema&quot;: {
-    &quot;summary&quot;: &quot;Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.&quot;,
+    &quot;summary&quot;: &quot;Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.&quot;,
     &quot;steps&quot;: [
       &quot;Shared inbox&quot;,
-      &quot;Qualify lead&quot;,
-      &quot;Log to Dataverse&quot;,
-      &quot;Alert on hot lead&quot;
+      &quot;Classify lead&quot;,
+      &quot;Log to Excel&quot;
     ]
   },
   &quot;workflow&quot;: {
@@ -148,16 +161,22 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
-    &quot;limitations&quot;: &quot;The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant.&quot;,
-    &quot;executed&quot;: false
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.601Z&quot;,
+      &quot;previewTitle&quot;: &quot;Sales Lead Qualifier - Original&quot;,
+      &quot;visibleNodes&quot;: 4,
+      &quot;sha256&quot;: &quot;72473ce2b665a046353c01541d982db80128791a9dfef80900cce8e9d22d0aa3&quot;
+    }
   }
 }</pre></div>
 </article>
 <article class="card" id="hr-new-hire-welcome-packet" aria-labelledby="hr-new-hire-welcome-packet-title">
 <div class="bar"><span>WORKFLOW / HR</span><button type="button" aria-pressed="false" aria-controls="hr-new-hire-welcome-packet-front hr-new-hire-welcome-packet-back" aria-label="Flip New Hire Welcome Packet to inspect its manifest">Flip to schema</button></div>
 <h2 id="hr-new-hire-welcome-packet-title">New Hire Welcome Packet</h2>
-<div class="face front" id="hr-new-hire-welcome-packet-front"><p>Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>New hire added</li><li><span>02</span>Build packet and team intro in parallel</li><li><span>03</span>Send two emails</li></ol><p class="note">The team bios are AI-generated and confidence-scored; they are not independently verified.</p><nav aria-label="Sources for New Hire Welcome Packet"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="hr-new-hire-welcome-packet-front"><p>Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.</p><a class="shot" href="screenshots/hr-new-hire-welcome-packet.png"><img loading="lazy" src="screenshots/hr-new-hire-welcome-packet.png" alt="Microsoft Gallery workflow preview for HR New Hire Welcome Packet"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>New hire added</li><li><span>02</span>Build packet and team intro in parallel</li><li><span>03</span>Send two emails</li></ol><p class="note">The team bios are AI-generated and confidence-scored; they are not independently verified.</p><nav aria-label="Sources for New Hire Welcome Packet"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="hr-new-hire-welcome-packet-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/hr-new-hire-welcome-packet.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for New Hire Welcome Packet">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -165,7 +184,11 @@
   &quot;title&quot;: &quot;New Hire Welcome Packet&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;HR&quot;
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/hr-new-hire-welcome-packet.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for HR New Hire Welcome Packet&quot;
+    }
   },
   &quot;schema&quot;: {
     &quot;summary&quot;: &quot;Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.&quot;,
@@ -191,16 +214,22 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
     &quot;limitations&quot;: &quot;The team bios are AI-generated and confidence-scored; they are not independently verified.&quot;,
-    &quot;executed&quot;: false
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.600Z&quot;,
+      &quot;previewTitle&quot;: &quot;HR New Hire Welcome Packet&quot;,
+      &quot;visibleNodes&quot;: 7,
+      &quot;sha256&quot;: &quot;88a76793651943f997d1e010e7c6f0756fa646a7d6324e3e0b066bacb0ac3d31&quot;
+    }
   }
 }</pre></div>
 </article>
 <article class="card" id="inbound-request-triage" aria-labelledby="inbound-request-triage-title">
 <div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="inbound-request-triage-front inbound-request-triage-back" aria-label="Flip Inbound Request Triage to inspect its manifest">Flip to schema</button></div>
 <h2 id="inbound-request-triage-title">Inbound Request Triage</h2>
-<div class="face front" id="inbound-request-triage-front"><p>Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared mailbox</li><li><span>02</span>Classify request</li><li><span>03</span>Acknowledge and route summary</li></ol><p class="note">Verify team-address selection before allowing unattended sends.</p><nav aria-label="Sources for Inbound Request Triage"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="inbound-request-triage-front"><p>Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.</p><a class="shot" href="screenshots/inbound-request-triage.png"><img loading="lazy" src="screenshots/inbound-request-triage.png" alt="Microsoft Gallery workflow preview for Inbound Request Triage Routing"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared mailbox</li><li><span>02</span>Classify request</li><li><span>03</span>Acknowledge and route summary</li></ol><p class="note">Verify team-address selection before allowing unattended sends.</p><nav aria-label="Sources for Inbound Request Triage"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="inbound-request-triage-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/inbound-request-triage.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Inbound Request Triage">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -208,7 +237,11 @@
   &quot;title&quot;: &quot;Inbound Request Triage&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Operations&quot;
+    &quot;category&quot;: &quot;Operations&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/inbound-request-triage.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for Inbound Request Triage Routing&quot;
+    }
   },
   &quot;schema&quot;: {
     &quot;summary&quot;: &quot;Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.&quot;,
@@ -234,16 +267,22 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
     &quot;limitations&quot;: &quot;Verify team-address selection before allowing unattended sends.&quot;,
-    &quot;executed&quot;: false
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.602Z&quot;,
+      &quot;previewTitle&quot;: &quot;Inbound Request Triage Routing&quot;,
+      &quot;visibleNodes&quot;: 4,
+      &quot;sha256&quot;: &quot;580d4ca4f77c4d15294ddad6790edb5ea04f57b5fba3100748e1378b52d8ff67&quot;
+    }
   }
 }</pre></div>
 </article>
 <article class="card" id="sharepoint-list-update-notifier" aria-labelledby="sharepoint-list-update-notifier-title">
 <div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="sharepoint-list-update-notifier-front sharepoint-list-update-notifier-back" aria-label="Flip SharePoint List Change Notifier to inspect its manifest">Flip to schema</button></div>
 <h2 id="sharepoint-list-update-notifier-title">SharePoint List Change Notifier</h2>
-<div class="face front" id="sharepoint-list-update-notifier-front"><p>After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>List item changes</li><li><span>02</span>Get item</li><li><span>03</span>Resolve user</li><li><span>04</span>Notify in Teams and email</li></ol><p class="note">The source packages an agent and workflow together. Microsoft lists environment-specific connections.</p><nav aria-label="Sources for SharePoint List Change Notifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="sharepoint-list-update-notifier-front"><p>After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.</p><a class="shot" href="screenshots/sharepoint-list-update-notifier.png"><img loading="lazy" src="screenshots/sharepoint-list-update-notifier.png" alt="Microsoft Gallery workflow preview for SharePoint List Notifier Trigger"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>List item changes</li><li><span>02</span>Get item</li><li><span>03</span>Resolve user</li><li><span>04</span>Notify in Teams and email</li></ol><p class="note">The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here.</p><nav aria-label="Sources for SharePoint List Change Notifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="sharepoint-list-update-notifier-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sharepoint-list-update-notifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for SharePoint List Change Notifier">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -251,7 +290,11 @@
   &quot;title&quot;: &quot;SharePoint List Change Notifier&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Operations&quot;
+    &quot;category&quot;: &quot;Operations&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/sharepoint-list-update-notifier.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for SharePoint List Notifier Trigger&quot;
+    }
   },
   &quot;schema&quot;: {
     &quot;summary&quot;: &quot;After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.&quot;,
@@ -278,16 +321,22 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
-    &quot;limitations&quot;: &quot;The source packages an agent and workflow together. Microsoft lists environment-specific connections.&quot;,
-    &quot;executed&quot;: false
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.533Z&quot;,
+      &quot;previewTitle&quot;: &quot;SharePoint List Notifier Trigger&quot;,
+      &quot;visibleNodes&quot;: 2,
+      &quot;sha256&quot;: &quot;51fc6d06214b357a20c8aa7665a5cb4c7d9376a03876e459af7ccdc65e313d6c&quot;
+    }
   }
 }</pre></div>
 </article>
 <article class="card" id="outlook-triggered-workflow-agent" aria-labelledby="outlook-triggered-workflow-agent-title">
 <div class="bar"><span>WORKFLOW / SERVICE</span><button type="button" aria-pressed="false" aria-controls="outlook-triggered-workflow-agent-front outlook-triggered-workflow-agent-back" aria-label="Flip Team Knowledge Inbox Assistant to inspect its manifest">Flip to schema</button></div>
 <h2 id="outlook-triggered-workflow-agent-title">Team Knowledge Inbox Assistant</h2>
-<div class="face front" id="outlook-triggered-workflow-agent-front"><p>Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Check for question</li><li><span>03</span>Research sources</li><li><span>04</span>Reply if needed</li></ol><p class="note">The sample auto-replies. Validate sourcing and no-reply cases before enabling it.</p><nav aria-label="Sources for Team Knowledge Inbox Assistant"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="outlook-triggered-workflow-agent-front"><p>Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.</p><a class="shot" href="screenshots/outlook-triggered-workflow-agent.png"><img loading="lazy" src="screenshots/outlook-triggered-workflow-agent.png" alt="Microsoft Gallery workflow preview for Team Knowledge Inbox Assistant"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Check for question</li><li><span>03</span>Research sources</li><li><span>04</span>Reply if needed</li></ol><p class="note">The sample auto-replies. Validate sourcing and no-reply cases before enabling it.</p><nav aria-label="Sources for Team Knowledge Inbox Assistant"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="outlook-triggered-workflow-agent-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/outlook-triggered-workflow-agent.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Team Knowledge Inbox Assistant">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -295,7 +344,11 @@
   &quot;title&quot;: &quot;Team Knowledge Inbox Assistant&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Service&quot;
+    &quot;category&quot;: &quot;Service&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/outlook-triggered-workflow-agent.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for Team Knowledge Inbox Assistant&quot;
+    }
   },
   &quot;schema&quot;: {
     &quot;summary&quot;: &quot;Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.&quot;,
@@ -322,16 +375,22 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
     &quot;limitations&quot;: &quot;The sample auto-replies. Validate sourcing and no-reply cases before enabling it.&quot;,
-    &quot;executed&quot;: false
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.601Z&quot;,
+      &quot;previewTitle&quot;: &quot;Team Knowledge Inbox Assistant&quot;,
+      &quot;visibleNodes&quot;: 4,
+      &quot;sha256&quot;: &quot;64aaf9145bf6413e3be6df0d4f71f1048dfd6dcfc5e1b703e47ee98f5393d75e&quot;
+    }
   }
 }</pre></div>
 </article>
 <article class="card" id="ai-model-lifecycle-notify-agent-owners" aria-labelledby="ai-model-lifecycle-notify-agent-owners-title">
 <div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="ai-model-lifecycle-notify-agent-owners-front ai-model-lifecycle-notify-agent-owners-back" aria-label="Flip AI Model Lifecycle Notices to inspect its manifest">Flip to schema</button></div>
 <h2 id="ai-model-lifecycle-notify-agent-owners-title">AI Model Lifecycle Notices</h2>
-<div class="face front" id="ai-model-lifecycle-notify-agent-owners-front"><p>Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Daily schedule</li><li><span>02</span>Read and deduplicate notices</li><li><span>03</span>Match agent inventory</li><li><span>04</span>Notify owners</li></ol><p class="note">This sample sends notices but does not change agents. Model matches can be wrong and should be checked.</p><nav aria-label="Sources for AI Model Lifecycle Notices"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="ai-model-lifecycle-notify-agent-owners-front"><p>Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.</p><a class="shot" href="screenshots/ai-model-lifecycle-notify-agent-owners.png"><img loading="lazy" src="screenshots/ai-model-lifecycle-notify-agent-owners.png" alt="Microsoft Gallery workflow preview for AI model lifecycle - notify agent owners"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Daily schedule</li><li><span>02</span>Read and deduplicate notices</li><li><span>03</span>Match agent inventory</li><li><span>04</span>Notify owners</li></ol><p class="note">This sample sends notices but does not change agents. Model matches can be wrong and should be checked.</p><nav aria-label="Sources for AI Model Lifecycle Notices"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="ai-model-lifecycle-notify-agent-owners-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ai-model-lifecycle-notify-agent-owners.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for AI Model Lifecycle Notices">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -339,7 +398,11 @@
   &quot;title&quot;: &quot;AI Model Lifecycle Notices&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Governance&quot;
+    &quot;category&quot;: &quot;Governance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/ai-model-lifecycle-notify-agent-owners.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for AI model lifecycle - notify agent owners&quot;
+    }
   },
   &quot;schema&quot;: {
     &quot;summary&quot;: &quot;Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.&quot;,
@@ -366,32 +429,42 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
     &quot;limitations&quot;: &quot;This sample sends notices but does not change agents. Model matches can be wrong and should be checked.&quot;,
-    &quot;executed&quot;: false
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.737Z&quot;,
+      &quot;previewTitle&quot;: &quot;AI model lifecycle - notify agent owners&quot;,
+      &quot;visibleNodes&quot;: 44,
+      &quot;sha256&quot;: &quot;1b6ed2cd9820c069e350cddd761f6cbab5b93d109f9b2748fb8d9c62177afecd&quot;
+    }
   }
 }</pre></div>
 </article>
-<article class="card" id="blastbox-inventory" aria-labelledby="blastbox-inventory-title">
-<div class="bar"><span>WORKFLOW / RETAIL</span><button type="button" aria-pressed="false" aria-controls="blastbox-inventory-front blastbox-inventory-back" aria-label="Flip BlastBox Weekly Inventory Health to inspect its manifest">Flip to schema</button></div>
-<h2 id="blastbox-inventory-title">BlastBox Weekly Inventory Health</h2>
-<div class="face front" id="blastbox-inventory-front"><p>Reviews inventory and pricing, asks a manager to review proposed discounts, then emails the weekly pricing update.</p><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Manual start</li><li><span>02</span>Review inventory and policy</li><li><span>03</span>Manager review</li><li><span>04</span>Email pricing update</li></ol><p class="note">This is the inventory workflow in the Store Operations package, not its post-sales workflow.</p><nav aria-label="Sources for BlastBox Weekly Inventory Health"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="blastbox-inventory-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/blastbox-inventory.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for BlastBox Weekly Inventory Health">{
+<article class="card" id="blastbox-post-sales" aria-labelledby="blastbox-post-sales-title">
+<div class="bar"><span>WORKFLOW / RETAIL</span><button type="button" aria-pressed="false" aria-controls="blastbox-post-sales-front blastbox-post-sales-back" aria-label="Flip BlastBox Post Sales Service to inspect its manifest">Flip to schema</button></div>
+<h2 id="blastbox-post-sales-title">BlastBox Post Sales Service</h2>
+<div class="face front" id="blastbox-post-sales-front"><p>Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.</p><a class="shot" href="screenshots/blastbox-omega.png"><img loading="lazy" src="screenshots/blastbox-omega.png" alt="Microsoft Gallery workflow preview for BlastBox Post Sales Service"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Email arrives</li><li><span>02</span>Classify issue</li><li><span>03</span>Review order or policy</li><li><span>04</span>Route exceptions to human review</li></ol><p class="note">This is the Post Sales Service workflow in Store Operations. The sample uses mock data.</p><nav aria-label="Sources for BlastBox Post Sales Service"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/">Microsoft Gallery preview</a></nav></div>
+<div class="face back" id="blastbox-post-sales-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/blastbox-post-sales.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for BlastBox Post Sales Service">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
-  &quot;id&quot;: &quot;blastbox-inventory&quot;,
-  &quot;title&quot;: &quot;BlastBox Weekly Inventory Health&quot;,
+  &quot;id&quot;: &quot;blastbox-post-sales&quot;,
+  &quot;title&quot;: &quot;BlastBox Post Sales Service&quot;,
   &quot;design&quot;: {
     &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Retail&quot;
+    &quot;category&quot;: &quot;Retail&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/blastbox-omega.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for BlastBox Post Sales Service&quot;
+    }
   },
   &quot;schema&quot;: {
-    &quot;summary&quot;: &quot;Reviews inventory and pricing, asks a manager to review proposed discounts, then emails the weekly pricing update.&quot;,
+    &quot;summary&quot;: &quot;Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.&quot;,
     &quot;steps&quot;: [
-      &quot;Manual start&quot;,
-      &quot;Review inventory and policy&quot;,
-      &quot;Manager review&quot;,
-      &quot;Email pricing update&quot;
+      &quot;Email arrives&quot;,
+      &quot;Classify issue&quot;,
+      &quot;Review order or policy&quot;,
+      &quot;Route exceptions to human review&quot;
     ]
   },
   &quot;workflow&quot;: {
@@ -410,12 +483,18 @@
   &quot;metadata&quot;: {
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/&quot;,
-    &quot;evidenceType&quot;: &quot;source-derived-diagram&quot;,
-    &quot;limitations&quot;: &quot;This is the inventory workflow in the Store Operations package, not its post-sales workflow.&quot;,
-    &quot;executed&quot;: false
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;This is the Post Sales Service workflow in Store Operations. The sample uses mock data.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T11:37:15.736Z&quot;,
+      &quot;previewTitle&quot;: &quot;BlastBox Post Sales Service&quot;,
+      &quot;visibleNodes&quot;: 21,
+      &quot;sha256&quot;: &quot;edf3a2c4669606bd29010c2ce694e5771e29a7e40bdb79c1131c7e2b70cc8627&quot;
+    }
   }
 }</pre></div>
 </article></section>
-<footer>Example diagrams summarize public sources. No workflows were imported or run.</footer>
+<footer>The eight Gallery captures show Microsoft’s public previews, not the live Copilot Studio editor. No workflows were imported or run.</footer>
 </main></body>
 </html>

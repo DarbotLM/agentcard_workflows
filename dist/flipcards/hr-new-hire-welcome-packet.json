@@ -5,7 +5,11 @@
   "title": "New Hire Welcome Packet",
   "design": {
     "theme": "terminal-grid",
-    "category": "HR"
+    "category": "HR",
+    "image": {
+      "url": "screenshots/hr-new-hire-welcome-packet.png",
+      "alt": "Microsoft Gallery workflow preview for HR New Hire Welcome Packet"
+    }
   },
   "schema": {
     "summary": "Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.",
@@ -31,8 +35,14 @@
   "metadata": {
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/",
-    "evidenceType": "source-derived-diagram",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
     "limitations": "The team bios are AI-generated and confidence-scored; they are not independently verified.",
-    "executed": false
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-03T11:37:15.600Z",
+      "previewTitle": "HR New Hire Welcome Packet",
+      "visibleNodes": 7,
+      "sha256": "88a76793651943f997d1e010e7c6f0756fa646a7d6324e3e0b066bacb0ac3d31"
+    }
   }
 }

@@ -26,15 +26,14 @@
     "sales-lead-qualifier",
     "Sales",
     "Sales Lead Qualifier",
-    "Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.",
+    "Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.",
     [
       "Shared inbox",
-      "Qualify lead",
-      "Log to Dataverse",
-      "Alert on hot lead"
+      "Classify lead",
+      "Log to Excel"
     ],
     "sales-lead-qualifier",
-    "The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant."
+    "This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant."
   ],
   [
     "hr-new-hire-welcome-packet",
@@ -74,7 +73,7 @@
       "Notify in Teams and email"
     ],
     "sharepoint-list-update-notifier",
-    "The source packages an agent and workflow together. Microsoft lists environment-specific connections."
+    "The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here."
   ],
   [
     "outlook-triggered-workflow-agent",
@@ -105,17 +104,17 @@
     "This sample sends notices but does not change agents. Model matches can be wrong and should be checked."
   ],
   [
-    "blastbox-inventory",
+    "blastbox-post-sales",
     "Retail",
-    "BlastBox Weekly Inventory Health",
-    "Reviews inventory and pricing, asks a manager to review proposed discounts, then emails the weekly pricing update.",
+    "BlastBox Post Sales Service",
+    "Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.",
     [
-      "Manual start",
-      "Review inventory and policy",
-      "Manager review",
-      "Email pricing update"
+      "Email arrives",
+      "Classify issue",
+      "Review order or policy",
+      "Route exceptions to human review"
     ],
     "blastbox-omega",
-    "This is the inventory workflow in the Store Operations package, not its post-sales workflow."
+    "This is the Post Sales Service workflow in Store Operations. The sample uses mock data."
   ]
 ]
