@@ -116,5 +116,118 @@
     ],
     "blastbox-omega",
     "This is the Post Sales Service workflow in Store Operations. The sample uses mock data."
+  ],
+  [
+    "invoice-processing-original",
+    "finance",
+    "Invoice Processing · Excel",
+    "Process invoice attachments from email and write the extracted fields to an Excel ledger.",
+    [
+      "Watch for a new invoice email.",
+      "Loop through the attachments one at a time.",
+      "Extract invoice number, date, amount and customer.",
+      "Log available fields to Excel; create the workbook and table if missing, and skip records with no extracted fields."
+    ],
+    "invoice-processing-original",
+    "Microsoft Gallery sample. The screenshot shows the design, not an email run or a written Excel row."
+  ],
+  [
+    "invoice-processing-revised",
+    "finance",
+    "Invoice Processing · Dataverse",
+    "Add invoice matching and a status-aware Dataverse ledger to the attachment pipeline.",
+    [
+      "Watch the shared mailbox and loop through attachments.",
+      "Extract the invoice fields and query existing Dataverse rows by invoice number.",
+      "Prepare a ledger row and evaluate ShouldLog.",
+      "Write Complete or Partial records. Keep duplicate records linked to the prior row when a match is found."
+    ],
+    "invoice-processing-revised",
+    "Alternate export rendered locally. The sample notes that attachment binding needs configuration. Duplicate matching is not rejection, and no rows were written here."
+  ],
+  [
+    "accountant-document-intake",
+    "finance",
+    "Accounting Document Extraction",
+    "Turn incoming SharePoint documents into accounting extraction records for later review.",
+    [
+      "Trigger on a new SharePoint file; stop for folders and temporary Office files.",
+      "Exclude previously generated outputs and get source file content.",
+      "Extract amounts, status and anomalies from the source document.",
+      "Create the Dataverse extraction row, retaining Partial results for review."
+    ],
+    "accountant-document-intake",
+    "The companion Q&A agent is separate. No SharePoint files were opened or Dataverse records created."
+  ],
+  [
+    "meeting-coordinator",
+    "collaboration",
+    "Meeting Coordinator · Ranked Slots",
+    "Collect ranked availability rather than picking the first slot that fits.",
+    [
+      "Trigger on a To Do task; stop if it is unrelated to scheduling.",
+      "Identify attendees, inspect Outlook availability, and propose candidate slots.",
+      "Send Teams Adaptive Cards; store the recipients’ ranked votes in Dataverse.",
+      "Score candidate slots with required-attendee weighting and create the Teams meeting if a slot is selected.",
+      "Follow the abort path when no slot can be chosen."
+    ],
+    "meeting-coordinator",
+    "Community submission hosted by Microsoft. No invites were sent; validate timeout and abort behavior before adopting the sample."
+  ],
+  [
+    "agent-coe-decision",
+    "governance",
+    "Agent CoE · Decision Notice",
+    "Notify a requester after a governance decision while avoiding duplicate or ambiguous sends.",
+    [
+      "Watch Dataverse for a request decision change.",
+      "Verify the decision is current, has not been notified, and has an unambiguous delivery state.",
+      "Validate requester and the configured notification template.",
+      "Mark sending, send the Outlook decision message, and record the outcome.",
+      "Route uncertain prior delivery for review rather than blindly sending again."
+    ],
+    "agent-coe-decision",
+    "The sample ships with flows turned off. Its author warns that resaving in the designer can strip safeguards. No message was sent."
+  ],
+  [
+    "agent-coe-inventory",
+    "governance",
+    "Agent CoE · Daily Inventory",
+    "Refresh a Dataverse inventory of Copilot Studio and Agent Builder agents.",
+    [
+      "Start on recurrence and initialize refresh state.",
+      "Read and validate each Power Platform inventory page; upsert agents into Dataverse.",
+      "For approved environments, optionally retrieve secured authoring instructions and generate a short summary.",
+      "Reconcile stale inventory only after the full retrieval completes."
+    ],
+    "agent-coe-inventory",
+    "Alternate export rendered locally; dense overview. The sample ships off. No tenant inventory was read or changed."
+  ],
+  [
+    "transcript-capture-hook",
+    "observability",
+    "Transcript Capture · Before Ticket",
+    "Add available conversation context to a ticket tool call before that tool executes.",
+    [
+      "Use a Pre tool use hook scoped to Log ticket.",
+      "Wait briefly for telemetry ingestion and query Application Insights through Azure Monitor Logs.",
+      "Add the available transcript and conversation ID without replacing unrelated tool arguments.",
+      "Return the updated arguments to the agent."
+    ],
+    "transcript-capture-hook",
+    "Gallery demo targets Microsoft 365 Copilot, not Teams. Telemetry snapshots can be incomplete; the sample’s ticket tool is simulated. No transcript or ticket was created."
+  ],
+  [
+    "hooks-lab-weather-pretool",
+    "guardrails",
+    "Hooks Lab · Weather Pre Tool",
+    "Inspect a proposed tool call and either adjust it or block it before connector execution.",
+    [
+      "Receive the proposed weather call through the Pre tool use hook.",
+      "Select the requested demo: rewrite the unit to Celsius or block the call.",
+      "Return the hook response before the MSN Weather tool executes. Leave baseline calls unchanged."
+    ],
+    "hooks-lab-weather-pretool",
+    "Demo for tool-call controls, not production policy. The connector was not run."
   ]
 ]

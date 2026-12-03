@@ -1,0 +1,70 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "invoice-processing-revised",
+  "title": "Invoice Processing · Dataverse",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "finance",
+    "image": {
+      "url": "screenshots/invoice-processing-revised.png",
+      "alt": "Official export · locally rendered in Microsoft’s Gallery viewer: Invoice Processing - Revised"
+    }
+  },
+  "schema": {
+    "summary": "Add invoice matching and a status-aware Dataverse ledger to the attachment pipeline.",
+    "steps": [
+      "Watch the shared mailbox and loop through attachments.",
+      "Extract the invoice fields and query existing Dataverse rows by invoice number.",
+      "Prepare a ledger row and evaluate ShouldLog.",
+      "Write Complete or Partial records. Keep duplicate records linked to the prior row when a match is found."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/"
+        }
+      },
+      {
+        "id": "export",
+        "type": "openUrl",
+        "data": {
+          "label": "Inspect official export graph",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json"
+        }
+      },
+      {
+        "id": "raw-export",
+        "type": "openUrl",
+        "data": {
+          "label": "View source workflow export",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/",
+    "evidenceType": "official-export-local-render",
+    "limitations": "Alternate export rendered locally. The sample notes that attachment binding needs configuration. Duplicate matching is not rejection, and no rows were written here.",
+    "executed": false,
+    "sampleAuthor": "Isha Gautam, Jasmita Lamba, and Pulkit Bhagat",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:36.602Z",
+      "previewTitle": "Invoice Processing - Revised",
+      "visibleNodes": 8,
+      "sha256": "e7ff8c4e617054c802ca8dbba9772852937c076c29a831ae303c7e58b5c4e8ab",
+      "captureMode": "official-export-local-render",
+      "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json",
+      "graphSha256": "e81e5fc2f98c23d64d324226d03d2d4fc2e8ae86dee0479054e86e1011e7a9bb",
+      "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json"
+    }
+  }
+}

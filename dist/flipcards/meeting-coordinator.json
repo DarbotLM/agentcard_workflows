@@ -1,0 +1,52 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "meeting-coordinator",
+  "title": "Meeting Coordinator · Ranked Slots",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "collaboration",
+    "image": {
+      "url": "screenshots/meeting-coordinator.png",
+      "alt": "Microsoft Gallery preview capture: Meeting Coordinator"
+    }
+  },
+  "schema": {
+    "summary": "Collect ranked availability rather than picking the first slot that fits.",
+    "steps": [
+      "Trigger on a To Do task; stop if it is unrelated to scheduling.",
+      "Identify attendees, inspect Outlook availability, and propose candidate slots.",
+      "Send Teams Adaptive Cards; store the recipients’ ranked votes in Dataverse.",
+      "Score candidate slots with required-attendee weighting and create the Teams meeting if a slot is selected.",
+      "Follow the abort path when no slot can be chosen."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "Community submission hosted by Microsoft. No invites were sent; validate timeout and abort behavior before adopting the sample.",
+    "executed": false,
+    "sampleAuthor": "Adriana Trujillo",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:36.595Z",
+      "previewTitle": "Meeting Coordinator",
+      "visibleNodes": 19,
+      "sha256": "30bec48b4dab17e436c4f4b250eecea38fe9d3ef84dfec7edd15742251c02a13",
+      "captureMode": "public-gallery-panel"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "transcript-capture-hook",
+  "title": "Transcript Capture · Before Ticket",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "observability",
+    "image": {
+      "url": "screenshots/transcript-capture-hook.png",
+      "alt": "Microsoft Gallery preview capture: Capture transcript before ticket"
+    }
+  },
+  "schema": {
+    "summary": "Add available conversation context to a ticket tool call before that tool executes.",
+    "steps": [
+      "Use a Pre tool use hook scoped to Log ticket.",
+      "Wait briefly for telemetry ingestion and query Application Insights through Azure Monitor Logs.",
+      "Add the available transcript and conversation ID without replacing unrelated tool arguments.",
+      "Return the updated arguments to the agent."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "Gallery demo targets Microsoft 365 Copilot, not Teams. Telemetry snapshots can be incomplete; the sample’s ticket tool is simulated. No transcript or ticket was created.",
+    "executed": false,
+    "sampleAuthor": "Petros Feleskouras",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:37.557Z",
+      "previewTitle": "Capture transcript before ticket",
+      "visibleNodes": 4,
+      "sha256": "d6f6e5d7613b3a8f91f48d182bbcfed84d5058270ffcddbd6d96fd306b5f7a70",
+      "captureMode": "public-gallery-panel"
+    }
+  }
+}

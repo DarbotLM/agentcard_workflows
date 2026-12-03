@@ -1,0 +1,52 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "agent-coe-decision",
+  "title": "Agent CoE · Decision Notice",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "governance",
+    "image": {
+      "url": "screenshots/agent-coe-decision.png",
+      "alt": "Microsoft Gallery preview capture: CAT - Notify Requester of CoE Decision"
+    }
+  },
+  "schema": {
+    "summary": "Notify a requester after a governance decision while avoiding duplicate or ambiguous sends.",
+    "steps": [
+      "Watch Dataverse for a request decision change.",
+      "Verify the decision is current, has not been notified, and has an unambiguous delivery state.",
+      "Validate requester and the configured notification template.",
+      "Mark sending, send the Outlook decision message, and record the outcome.",
+      "Route uncertain prior delivery for review rather than blindly sending again."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "The sample ships with flows turned off. Its author warns that resaving in the designer can strip safeguards. No message was sent.",
+    "executed": false,
+    "sampleAuthor": "Sandra Boucenna",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:37.765Z",
+      "previewTitle": "CAT - Notify Requester of CoE Decision",
+      "visibleNodes": 34,
+      "sha256": "271787fcb7907ff61fbf828f5f03fab89afb954db743e4dcaea0d6b7b96a4eaa",
+      "captureMode": "public-gallery-panel"
+    }
+  }
+}

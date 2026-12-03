@@ -54,5 +54,91 @@
     "header": "BlastBox Post Sales Service",
     "count": 21,
     "capturedAt": "2026-12-03T11:37:15.736Z"
+  },
+  {
+    "slug": "invoice-processing-original",
+    "sourceSlug": "invoice-processing",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/",
+    "header": "Invoice Processing - Original",
+    "count": 5,
+    "capturedAt": "2026-12-03T18:37:36.596Z",
+    "captureMode": "public-gallery-panel",
+    "sampleAuthor": "Isha Gautam, Jasmita Lamba, and Pulkit Bhagat"
+  },
+  {
+    "slug": "invoice-processing-revised",
+    "sourceSlug": "invoice-processing",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/",
+    "header": "Invoice Processing - Revised",
+    "count": 8,
+    "capturedAt": "2026-12-03T18:37:36.602Z",
+    "captureMode": "official-export-local-render",
+    "sampleAuthor": "Isha Gautam, Jasmita Lamba, and Pulkit Bhagat",
+    "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json",
+    "graphSha256": "e81e5fc2f98c23d64d324226d03d2d4fc2e8ae86dee0479054e86e1011e7a9bb",
+    "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json"
+  },
+  {
+    "slug": "accountant-document-intake",
+    "sourceSlug": "accountant-document-intake",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/",
+    "header": "Document Extraction",
+    "count": 8,
+    "capturedAt": "2026-12-03T18:37:36.587Z",
+    "captureMode": "public-gallery-panel",
+    "sampleAuthor": "Adriana Trujillo"
+  },
+  {
+    "slug": "meeting-coordinator",
+    "sourceSlug": "meeting-coordinator",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/",
+    "header": "Meeting Coordinator",
+    "count": 19,
+    "capturedAt": "2026-12-03T18:37:36.595Z",
+    "captureMode": "public-gallery-panel",
+    "sampleAuthor": "Adriana Trujillo"
+  },
+  {
+    "slug": "agent-coe-decision",
+    "sourceSlug": "agent-coe-front-door",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/",
+    "header": "CAT - Notify Requester of CoE Decision",
+    "count": 34,
+    "capturedAt": "2026-12-03T18:37:37.765Z",
+    "captureMode": "public-gallery-panel",
+    "sampleAuthor": "Sandra Boucenna"
+  },
+  {
+    "slug": "agent-coe-inventory",
+    "sourceSlug": "agent-coe-front-door",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/",
+    "header": "CAT - Refresh Power Platform Agent Inventory Daily",
+    "count": 69,
+    "capturedAt": "2026-12-03T18:37:37.806Z",
+    "captureMode": "official-export-local-render",
+    "sampleAuthor": "Sandra Boucenna",
+    "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json",
+    "graphSha256": "d8a9351fea3eaebe9da22f474da99a8b2a8e8b83c01435702af986d275a85d0a",
+    "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json"
+  },
+  {
+    "slug": "transcript-capture-hook",
+    "sourceSlug": "transcript-capture-hook",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/",
+    "header": "Capture transcript before ticket",
+    "count": 4,
+    "capturedAt": "2026-12-03T18:37:37.557Z",
+    "captureMode": "public-gallery-panel",
+    "sampleAuthor": "Petros Feleskouras"
+  },
+  {
+    "slug": "hooks-lab-weather-pretool",
+    "sourceSlug": "hooks-lab",
+    "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/",
+    "header": "Hooks Lab - Weather pre tool",
+    "count": 3,
+    "capturedAt": "2026-12-03T18:37:37.557Z",
+    "captureMode": "public-gallery-panel",
+    "sampleAuthor": "adilei"
   }
 ]

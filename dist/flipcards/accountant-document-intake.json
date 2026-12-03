@@ -1,0 +1,51 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "accountant-document-intake",
+  "title": "Accounting Document Extraction",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "finance",
+    "image": {
+      "url": "screenshots/accountant-document-intake.png",
+      "alt": "Microsoft Gallery preview capture: Document Extraction"
+    }
+  },
+  "schema": {
+    "summary": "Turn incoming SharePoint documents into accounting extraction records for later review.",
+    "steps": [
+      "Trigger on a new SharePoint file; stop for folders and temporary Office files.",
+      "Exclude previously generated outputs and get source file content.",
+      "Extract amounts, status and anomalies from the source document.",
+      "Create the Dataverse extraction row, retaining Partial results for review."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "The companion Q&A agent is separate. No SharePoint files were opened or Dataverse records created.",
+    "executed": false,
+    "sampleAuthor": "Adriana Trujillo",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:36.587Z",
+      "previewTitle": "Document Extraction",
+      "visibleNodes": 8,
+      "sha256": "0b2871529fdf0e64f2252e5196ba652a0e7beaa38c49e96df8723e0ff41ee981",
+      "captureMode": "public-gallery-panel"
+    }
+  }
+}

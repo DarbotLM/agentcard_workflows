@@ -63,7 +63,7 @@
       "category": "Sales",
       "image": {
         "url": "screenshots/rfp-response-manager.png",
-        "alt": "Microsoft Gallery workflow preview for RFP Response Manager"
+        "alt": "Microsoft Gallery preview capture: RFP Response Manager"
       }
     },
     "schema": {
@@ -112,7 +112,7 @@
       "category": "Sales",
       "image": {
         "url": "screenshots/sales-lead-qualifier.png",
-        "alt": "Microsoft Gallery workflow preview for Sales Lead Qualifier - Original"
+        "alt": "Microsoft Gallery preview capture: Sales Lead Qualifier - Original"
       }
     },
     "schema": {
@@ -160,7 +160,7 @@
       "category": "HR",
       "image": {
         "url": "screenshots/hr-new-hire-welcome-packet.png",
-        "alt": "Microsoft Gallery workflow preview for HR New Hire Welcome Packet"
+        "alt": "Microsoft Gallery preview capture: HR New Hire Welcome Packet"
       }
     },
     "schema": {
@@ -208,7 +208,7 @@
       "category": "Operations",
       "image": {
         "url": "screenshots/inbound-request-triage.png",
-        "alt": "Microsoft Gallery workflow preview for Inbound Request Triage Routing"
+        "alt": "Microsoft Gallery preview capture: Inbound Request Triage Routing"
       }
     },
     "schema": {
@@ -256,7 +256,7 @@
       "category": "Operations",
       "image": {
         "url": "screenshots/sharepoint-list-update-notifier.png",
-        "alt": "Microsoft Gallery workflow preview for SharePoint List Notifier Trigger"
+        "alt": "Microsoft Gallery preview capture: SharePoint List Notifier Trigger"
       }
     },
     "schema": {
@@ -305,7 +305,7 @@
       "category": "Service",
       "image": {
         "url": "screenshots/outlook-triggered-workflow-agent.png",
-        "alt": "Microsoft Gallery workflow preview for Team Knowledge Inbox Assistant"
+        "alt": "Microsoft Gallery preview capture: Team Knowledge Inbox Assistant"
       }
     },
     "schema": {
@@ -354,7 +354,7 @@
       "category": "Governance",
       "image": {
         "url": "screenshots/ai-model-lifecycle-notify-agent-owners.png",
-        "alt": "Microsoft Gallery workflow preview for AI model lifecycle - notify agent owners"
+        "alt": "Microsoft Gallery preview capture: AI model lifecycle - notify agent owners"
       }
     },
     "schema": {
@@ -403,7 +403,7 @@
       "category": "Retail",
       "image": {
         "url": "screenshots/blastbox-omega.png",
-        "alt": "Microsoft Gallery workflow preview for BlastBox Post Sales Service"
+        "alt": "Microsoft Gallery preview capture: BlastBox Post Sales Service"
       }
     },
     "schema": {
@@ -439,6 +439,453 @@
         "previewTitle": "BlastBox Post Sales Service",
         "visibleNodes": 21,
         "sha256": "edf3a2c4669606bd29010c2ce694e5771e29a7e40bdb79c1131c7e2b70cc8627"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "invoice-processing-original",
+    "title": "Invoice Processing · Excel",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "finance",
+      "image": {
+        "url": "screenshots/invoice-processing-original.png",
+        "alt": "Microsoft Gallery preview capture: Invoice Processing - Original"
+      }
+    },
+    "schema": {
+      "summary": "Process invoice attachments from email and write the extracted fields to an Excel ledger.",
+      "steps": [
+        "Watch for a new invoice email.",
+        "Loop through the attachments one at a time.",
+        "Extract invoice number, date, amount and customer.",
+        "Log available fields to Excel; create the workbook and table if missing, and skip records with no extracted fields."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "Microsoft Gallery sample. The screenshot shows the design, not an email run or a written Excel row.",
+      "executed": false,
+      "sampleAuthor": "Isha Gautam, Jasmita Lamba, and Pulkit Bhagat",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:36.596Z",
+        "previewTitle": "Invoice Processing - Original",
+        "visibleNodes": 5,
+        "sha256": "99fa2d500221aa1594c922ae2b31ec5aa05a8083b7ce4d63f2c9a90f5fcbf598",
+        "captureMode": "public-gallery-panel"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "invoice-processing-revised",
+    "title": "Invoice Processing · Dataverse",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "finance",
+      "image": {
+        "url": "screenshots/invoice-processing-revised.png",
+        "alt": "Official export · locally rendered in Microsoft’s Gallery viewer: Invoice Processing - Revised"
+      }
+    },
+    "schema": {
+      "summary": "Add invoice matching and a status-aware Dataverse ledger to the attachment pipeline.",
+      "steps": [
+        "Watch the shared mailbox and loop through attachments.",
+        "Extract the invoice fields and query existing Dataverse rows by invoice number.",
+        "Prepare a ledger row and evaluate ShouldLog.",
+        "Write Complete or Partial records. Keep duplicate records linked to the prior row when a match is found."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/"
+          }
+        },
+        {
+          "id": "export",
+          "type": "openUrl",
+          "data": {
+            "label": "Inspect official export graph",
+            "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json"
+          }
+        },
+        {
+          "id": "raw-export",
+          "type": "openUrl",
+          "data": {
+            "label": "View source workflow export",
+            "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/",
+      "evidenceType": "official-export-local-render",
+      "limitations": "Alternate export rendered locally. The sample notes that attachment binding needs configuration. Duplicate matching is not rejection, and no rows were written here.",
+      "executed": false,
+      "sampleAuthor": "Isha Gautam, Jasmita Lamba, and Pulkit Bhagat",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:36.602Z",
+        "previewTitle": "Invoice Processing - Revised",
+        "visibleNodes": 8,
+        "sha256": "e7ff8c4e617054c802ca8dbba9772852937c076c29a831ae303c7e58b5c4e8ab",
+        "captureMode": "official-export-local-render",
+        "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json",
+        "graphSha256": "e81e5fc2f98c23d64d324226d03d2d4fc2e8ae86dee0479054e86e1011e7a9bb",
+        "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "accountant-document-intake",
+    "title": "Accounting Document Extraction",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "finance",
+      "image": {
+        "url": "screenshots/accountant-document-intake.png",
+        "alt": "Microsoft Gallery preview capture: Document Extraction"
+      }
+    },
+    "schema": {
+      "summary": "Turn incoming SharePoint documents into accounting extraction records for later review.",
+      "steps": [
+        "Trigger on a new SharePoint file; stop for folders and temporary Office files.",
+        "Exclude previously generated outputs and get source file content.",
+        "Extract amounts, status and anomalies from the source document.",
+        "Create the Dataverse extraction row, retaining Partial results for review."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "The companion Q&A agent is separate. No SharePoint files were opened or Dataverse records created.",
+      "executed": false,
+      "sampleAuthor": "Adriana Trujillo",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:36.587Z",
+        "previewTitle": "Document Extraction",
+        "visibleNodes": 8,
+        "sha256": "0b2871529fdf0e64f2252e5196ba652a0e7beaa38c49e96df8723e0ff41ee981",
+        "captureMode": "public-gallery-panel"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "meeting-coordinator",
+    "title": "Meeting Coordinator · Ranked Slots",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "collaboration",
+      "image": {
+        "url": "screenshots/meeting-coordinator.png",
+        "alt": "Microsoft Gallery preview capture: Meeting Coordinator"
+      }
+    },
+    "schema": {
+      "summary": "Collect ranked availability rather than picking the first slot that fits.",
+      "steps": [
+        "Trigger on a To Do task; stop if it is unrelated to scheduling.",
+        "Identify attendees, inspect Outlook availability, and propose candidate slots.",
+        "Send Teams Adaptive Cards; store the recipients’ ranked votes in Dataverse.",
+        "Score candidate slots with required-attendee weighting and create the Teams meeting if a slot is selected.",
+        "Follow the abort path when no slot can be chosen."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "Community submission hosted by Microsoft. No invites were sent; validate timeout and abort behavior before adopting the sample.",
+      "executed": false,
+      "sampleAuthor": "Adriana Trujillo",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:36.595Z",
+        "previewTitle": "Meeting Coordinator",
+        "visibleNodes": 19,
+        "sha256": "30bec48b4dab17e436c4f4b250eecea38fe9d3ef84dfec7edd15742251c02a13",
+        "captureMode": "public-gallery-panel"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "agent-coe-decision",
+    "title": "Agent CoE · Decision Notice",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "governance",
+      "image": {
+        "url": "screenshots/agent-coe-decision.png",
+        "alt": "Microsoft Gallery preview capture: CAT - Notify Requester of CoE Decision"
+      }
+    },
+    "schema": {
+      "summary": "Notify a requester after a governance decision while avoiding duplicate or ambiguous sends.",
+      "steps": [
+        "Watch Dataverse for a request decision change.",
+        "Verify the decision is current, has not been notified, and has an unambiguous delivery state.",
+        "Validate requester and the configured notification template.",
+        "Mark sending, send the Outlook decision message, and record the outcome.",
+        "Route uncertain prior delivery for review rather than blindly sending again."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "The sample ships with flows turned off. Its author warns that resaving in the designer can strip safeguards. No message was sent.",
+      "executed": false,
+      "sampleAuthor": "Sandra Boucenna",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:37.765Z",
+        "previewTitle": "CAT - Notify Requester of CoE Decision",
+        "visibleNodes": 34,
+        "sha256": "271787fcb7907ff61fbf828f5f03fab89afb954db743e4dcaea0d6b7b96a4eaa",
+        "captureMode": "public-gallery-panel"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "agent-coe-inventory",
+    "title": "Agent CoE · Daily Inventory",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "governance",
+      "image": {
+        "url": "screenshots/agent-coe-inventory.png",
+        "alt": "Official export · locally rendered in Microsoft’s Gallery viewer: CAT - Refresh Power Platform Agent Inventory Daily"
+      }
+    },
+    "schema": {
+      "summary": "Refresh a Dataverse inventory of Copilot Studio and Agent Builder agents.",
+      "steps": [
+        "Start on recurrence and initialize refresh state.",
+        "Read and validate each Power Platform inventory page; upsert agents into Dataverse.",
+        "For approved environments, optionally retrieve secured authoring instructions and generate a short summary.",
+        "Reconcile stale inventory only after the full retrieval completes."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/"
+          }
+        },
+        {
+          "id": "export",
+          "type": "openUrl",
+          "data": {
+            "label": "Inspect official export graph",
+            "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json"
+          }
+        },
+        {
+          "id": "raw-export",
+          "type": "openUrl",
+          "data": {
+            "label": "View source workflow export",
+            "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/",
+      "evidenceType": "official-export-local-render",
+      "limitations": "Alternate export rendered locally; dense overview. The sample ships off. No tenant inventory was read or changed.",
+      "executed": false,
+      "sampleAuthor": "Sandra Boucenna",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:37.806Z",
+        "previewTitle": "CAT - Refresh Power Platform Agent Inventory Daily",
+        "visibleNodes": 69,
+        "sha256": "51739df2ebb43b18a764a3d7400618bf484c6a0120b9691508610ee665f0d255",
+        "captureMode": "official-export-local-render",
+        "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json",
+        "graphSha256": "d8a9351fea3eaebe9da22f474da99a8b2a8e8b83c01435702af986d275a85d0a",
+        "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "transcript-capture-hook",
+    "title": "Transcript Capture · Before Ticket",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "observability",
+      "image": {
+        "url": "screenshots/transcript-capture-hook.png",
+        "alt": "Microsoft Gallery preview capture: Capture transcript before ticket"
+      }
+    },
+    "schema": {
+      "summary": "Add available conversation context to a ticket tool call before that tool executes.",
+      "steps": [
+        "Use a Pre tool use hook scoped to Log ticket.",
+        "Wait briefly for telemetry ingestion and query Application Insights through Azure Monitor Logs.",
+        "Add the available transcript and conversation ID without replacing unrelated tool arguments.",
+        "Return the updated arguments to the agent."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "Gallery demo targets Microsoft 365 Copilot, not Teams. Telemetry snapshots can be incomplete; the sample’s ticket tool is simulated. No transcript or ticket was created.",
+      "executed": false,
+      "sampleAuthor": "Petros Feleskouras",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:37.557Z",
+        "previewTitle": "Capture transcript before ticket",
+        "visibleNodes": 4,
+        "sha256": "d6f6e5d7613b3a8f91f48d182bbcfed84d5058270ffcddbd6d96fd306b5f7a70",
+        "captureMode": "public-gallery-panel"
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "hooks-lab-weather-pretool",
+    "title": "Hooks Lab · Weather Pre Tool",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "guardrails",
+      "image": {
+        "url": "screenshots/hooks-lab-weather-pretool.png",
+        "alt": "Microsoft Gallery preview capture: Hooks Lab - Weather pre tool"
+      }
+    },
+    "schema": {
+      "summary": "Inspect a proposed tool call and either adjust it or block it before connector execution.",
+      "steps": [
+        "Receive the proposed weather call through the Pre tool use hook.",
+        "Select the requested demo: rewrite the unit to Celsius or block the call.",
+        "Return the hook response before the MSN Weather tool executes. Leave baseline calls unchanged."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/",
+      "evidenceType": "microsoft-gallery-preview-screenshot",
+      "limitations": "Demo for tool-call controls, not production policy. The connector was not run.",
+      "executed": false,
+      "sampleAuthor": "adilei",
+      "capture": {
+        "capturedAt": "2026-12-03T18:37:37.557Z",
+        "previewTitle": "Hooks Lab - Weather pre tool",
+        "visibleNodes": 3,
+        "sha256": "705c4de45fa72b11f28577390705ec8ce5ecbcb832c0cc32d09c9aa67ea24cd6",
+        "captureMode": "public-gallery-panel"
       }
     }
   }

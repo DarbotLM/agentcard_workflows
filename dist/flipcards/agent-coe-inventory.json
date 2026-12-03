@@ -1,0 +1,70 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "agent-coe-inventory",
+  "title": "Agent CoE · Daily Inventory",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "governance",
+    "image": {
+      "url": "screenshots/agent-coe-inventory.png",
+      "alt": "Official export · locally rendered in Microsoft’s Gallery viewer: CAT - Refresh Power Platform Agent Inventory Daily"
+    }
+  },
+  "schema": {
+    "summary": "Refresh a Dataverse inventory of Copilot Studio and Agent Builder agents.",
+    "steps": [
+      "Start on recurrence and initialize refresh state.",
+      "Read and validate each Power Platform inventory page; upsert agents into Dataverse.",
+      "For approved environments, optionally retrieve secured authoring instructions and generate a short summary.",
+      "Reconcile stale inventory only after the full retrieval completes."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/"
+        }
+      },
+      {
+        "id": "export",
+        "type": "openUrl",
+        "data": {
+          "label": "Inspect official export graph",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json"
+        }
+      },
+      {
+        "id": "raw-export",
+        "type": "openUrl",
+        "data": {
+          "label": "View source workflow export",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/",
+    "evidenceType": "official-export-local-render",
+    "limitations": "Alternate export rendered locally; dense overview. The sample ships off. No tenant inventory was read or changed.",
+    "executed": false,
+    "sampleAuthor": "Sandra Boucenna",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:37.806Z",
+      "previewTitle": "CAT - Refresh Power Platform Agent Inventory Daily",
+      "visibleNodes": 69,
+      "sha256": "51739df2ebb43b18a764a3d7400618bf484c6a0120b9691508610ee665f0d255",
+      "captureMode": "official-export-local-render",
+      "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json",
+      "graphSha256": "d8a9351fea3eaebe9da22f474da99a8b2a8e8b83c01435702af986d275a85d0a",
+      "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json"
+    }
+  }
+}

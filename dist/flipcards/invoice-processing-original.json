@@ -1,0 +1,51 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "invoice-processing-original",
+  "title": "Invoice Processing · Excel",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "finance",
+    "image": {
+      "url": "screenshots/invoice-processing-original.png",
+      "alt": "Microsoft Gallery preview capture: Invoice Processing - Original"
+    }
+  },
+  "schema": {
+    "summary": "Process invoice attachments from email and write the extracted fields to an Excel ledger.",
+    "steps": [
+      "Watch for a new invoice email.",
+      "Loop through the attachments one at a time.",
+      "Extract invoice number, date, amount and customer.",
+      "Log available fields to Excel; create the workbook and table if missing, and skip records with no extracted fields."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "Microsoft Gallery sample. The screenshot shows the design, not an email run or a written Excel row.",
+    "executed": false,
+    "sampleAuthor": "Isha Gautam, Jasmita Lamba, and Pulkit Bhagat",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:36.596Z",
+      "previewTitle": "Invoice Processing - Original",
+      "visibleNodes": 5,
+      "sha256": "99fa2d500221aa1594c922ae2b31ec5aa05a8083b7ce4d63f2c9a90f5fcbf598",
+      "captureMode": "public-gallery-panel"
+    }
+  }
+}

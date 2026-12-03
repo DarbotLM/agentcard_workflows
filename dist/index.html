@@ -2,12 +2,499 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Copilot Studio Workflows · Flipcard Gallery</title>
-<meta name="description" content="Nine Copilot Studio workflow reference cards with inspectable FlipCard manifests.">
+<meta name="description" content="Seventeen Copilot Studio workflow reference cards with inspectable FlipCard manifests.">
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">One original designer screenshot plus eight screenshots of Microsoft’s public workflow previews. Flip any card to inspect its manifest, or follow the source to Microsoft’s own preview.</p><div class="toolbar"><span>09 CARDS</span><a href="flipcards.json" download>Download all manifests</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
-<section class="gallery" aria-label="Workflow cards"><article class="card featured" id="designer" aria-labelledby="designer-title">
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">17 workflow reference cards, from invoice intake to agent governance. Open a capture, read the steps, or flip the card to inspect its manifest.</p><div class="toolbar"><span>17 CARDS</span><a href="#batch-02">Jump to the latest eight</a><a href="workflows-02.zip" download>Download latest eight</a><a href="flipcards.json" download>Download all manifests</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<section id="batch-02" aria-labelledby="batch-02-title"><h2 class="batch-title" id="batch-02-title">Latest eight · 10–17</h2><p class="batch-note">Six public Gallery panels and two alternate exports rendered locally in Microsoft’s Gallery viewer.</p><div class="gallery"><article class="card" id="invoice-processing-original" data-batch="02" aria-labelledby="invoice-processing-original-title">
+<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="invoice-processing-original-front invoice-processing-original-back" aria-label="Flip Invoice Processing · Excel to inspect its manifest">Flip to schema</button></div>
+<h2 id="invoice-processing-original-title">Invoice Processing · Excel</h2>
+<div class="face front" id="invoice-processing-original-front"><p>Process invoice attachments from email and write the extracted fields to an Excel ledger.</p><a class="shot" href="screenshots/invoice-processing-original.png"><img loading="lazy" src="screenshots/invoice-processing-original.png" alt="Microsoft Gallery preview capture: Invoice Processing - Original"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Watch for a new invoice email.</li><li><span>02</span>Loop through the attachments one at a time.</li><li><span>03</span>Extract invoice number, date, amount and customer.</li><li><span>04</span>Log available fields to Excel; create the workbook and table if missing, and skip records with no extracted fields.</li></ol><p class="note">Microsoft Gallery sample. The screenshot shows the design, not an email run or a written Excel row.</p><nav aria-label="Sources for Invoice Processing · Excel"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/">Microsoft Gallery preview</a></nav></div>
+<div class="face back" id="invoice-processing-original-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/invoice-processing-original.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice Processing · Excel">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;invoice-processing-original&quot;,
+  &quot;title&quot;: &quot;Invoice Processing · Excel&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;finance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/invoice-processing-original.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Invoice Processing - Original&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Process invoice attachments from email and write the extracted fields to an Excel ledger.&quot;,
+    &quot;steps&quot;: [
+      &quot;Watch for a new invoice email.&quot;,
+      &quot;Loop through the attachments one at a time.&quot;,
+      &quot;Extract invoice number, date, amount and customer.&quot;,
+      &quot;Log available fields to Excel; create the workbook and table if missing, and skip records with no extracted fields.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;Microsoft Gallery sample. The screenshot shows the design, not an email run or a written Excel row.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;Isha Gautam, Jasmita Lamba, and Pulkit Bhagat&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:36.596Z&quot;,
+      &quot;previewTitle&quot;: &quot;Invoice Processing - Original&quot;,
+      &quot;visibleNodes&quot;: 5,
+      &quot;sha256&quot;: &quot;99fa2d500221aa1594c922ae2b31ec5aa05a8083b7ce4d63f2c9a90f5fcbf598&quot;,
+      &quot;captureMode&quot;: &quot;public-gallery-panel&quot;
+    }
+  }
+}</pre></div>
+</article>
+<article class="card" id="invoice-processing-revised" data-batch="02" aria-labelledby="invoice-processing-revised-title">
+<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="invoice-processing-revised-front invoice-processing-revised-back" aria-label="Flip Invoice Processing · Dataverse to inspect its manifest">Flip to schema</button></div>
+<h2 id="invoice-processing-revised-title">Invoice Processing · Dataverse</h2>
+<div class="face front" id="invoice-processing-revised-front"><p>Add invoice matching and a status-aware Dataverse ledger to the attachment pipeline.</p><a class="shot" href="screenshots/invoice-processing-revised.png"><img loading="lazy" src="screenshots/invoice-processing-revised.png" alt="Official export · locally rendered in Microsoft’s Gallery viewer: Invoice Processing - Revised"></a><small>Official export · locally rendered in Microsoft’s Gallery viewer · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Watch the shared mailbox and loop through attachments.</li><li><span>02</span>Extract the invoice fields and query existing Dataverse rows by invoice number.</li><li><span>03</span>Prepare a ledger row and evaluate ShouldLog.</li><li><span>04</span>Write Complete or Partial records. Keep duplicate records linked to the prior row when a match is found.</li></ol><p class="note">Alternate export rendered locally. The sample notes that attachment binding needs configuration. Duplicate matching is not rejection, and no rows were written here.</p><nav aria-label="Sources for Invoice Processing · Dataverse"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/">Microsoft Gallery preview</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json">Inspect official export graph</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json">View source workflow export</a></nav></div>
+<div class="face back" id="invoice-processing-revised-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/invoice-processing-revised.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice Processing · Dataverse">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;invoice-processing-revised&quot;,
+  &quot;title&quot;: &quot;Invoice Processing · Dataverse&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;finance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/invoice-processing-revised.png&quot;,
+      &quot;alt&quot;: &quot;Official export · locally rendered in Microsoft’s Gallery viewer: Invoice Processing - Revised&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Add invoice matching and a status-aware Dataverse ledger to the attachment pipeline.&quot;,
+    &quot;steps&quot;: [
+      &quot;Watch the shared mailbox and loop through attachments.&quot;,
+      &quot;Extract the invoice fields and query existing Dataverse rows by invoice number.&quot;,
+      &quot;Prepare a ledger row and evaluate ShouldLog.&quot;,
+      &quot;Write Complete or Partial records. Keep duplicate records linked to the prior row when a match is found.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;export&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Inspect official export graph&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;raw-export&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;View source workflow export&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/&quot;,
+    &quot;evidenceType&quot;: &quot;official-export-local-render&quot;,
+    &quot;limitations&quot;: &quot;Alternate export rendered locally. The sample notes that attachment binding needs configuration. Duplicate matching is not rejection, and no rows were written here.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;Isha Gautam, Jasmita Lamba, and Pulkit Bhagat&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:36.602Z&quot;,
+      &quot;previewTitle&quot;: &quot;Invoice Processing - Revised&quot;,
+      &quot;visibleNodes&quot;: 8,
+      &quot;sha256&quot;: &quot;e7ff8c4e617054c802ca8dbba9772852937c076c29a831ae303c7e58b5c4e8ab&quot;,
+      &quot;captureMode&quot;: &quot;official-export-local-render&quot;,
+      &quot;graphSource&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json&quot;,
+      &quot;graphSha256&quot;: &quot;e81e5fc2f98c23d64d324226d03d2d4fc2e8ae86dee0479054e86e1011e7a9bb&quot;,
+      &quot;exportFile&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json&quot;
+    }
+  }
+}</pre></div>
+</article>
+<article class="card" id="accountant-document-intake" data-batch="02" aria-labelledby="accountant-document-intake-title">
+<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="accountant-document-intake-front accountant-document-intake-back" aria-label="Flip Accounting Document Extraction to inspect its manifest">Flip to schema</button></div>
+<h2 id="accountant-document-intake-title">Accounting Document Extraction</h2>
+<div class="face front" id="accountant-document-intake-front"><p>Turn incoming SharePoint documents into accounting extraction records for later review.</p><a class="shot" href="screenshots/accountant-document-intake.png"><img loading="lazy" src="screenshots/accountant-document-intake.png" alt="Microsoft Gallery preview capture: Document Extraction"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a new SharePoint file; stop for folders and temporary Office files.</li><li><span>02</span>Exclude previously generated outputs and get source file content.</li><li><span>03</span>Extract amounts, status and anomalies from the source document.</li><li><span>04</span>Create the Dataverse extraction row, retaining Partial results for review.</li></ol><p class="note">The companion Q&amp;A agent is separate. No SharePoint files were opened or Dataverse records created.</p><nav aria-label="Sources for Accounting Document Extraction"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/">Microsoft Gallery preview</a></nav></div>
+<div class="face back" id="accountant-document-intake-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/accountant-document-intake.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Accounting Document Extraction">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;accountant-document-intake&quot;,
+  &quot;title&quot;: &quot;Accounting Document Extraction&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;finance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/accountant-document-intake.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Document Extraction&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Turn incoming SharePoint documents into accounting extraction records for later review.&quot;,
+    &quot;steps&quot;: [
+      &quot;Trigger on a new SharePoint file; stop for folders and temporary Office files.&quot;,
+      &quot;Exclude previously generated outputs and get source file content.&quot;,
+      &quot;Extract amounts, status and anomalies from the source document.&quot;,
+      &quot;Create the Dataverse extraction row, retaining Partial results for review.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;The companion Q&amp;A agent is separate. No SharePoint files were opened or Dataverse records created.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;Adriana Trujillo&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:36.587Z&quot;,
+      &quot;previewTitle&quot;: &quot;Document Extraction&quot;,
+      &quot;visibleNodes&quot;: 8,
+      &quot;sha256&quot;: &quot;0b2871529fdf0e64f2252e5196ba652a0e7beaa38c49e96df8723e0ff41ee981&quot;,
+      &quot;captureMode&quot;: &quot;public-gallery-panel&quot;
+    }
+  }
+}</pre></div>
+</article>
+<article class="card" id="meeting-coordinator" data-batch="02" aria-labelledby="meeting-coordinator-title">
+<div class="bar"><span>WORKFLOW / COLLABORATION</span><button type="button" aria-pressed="false" aria-controls="meeting-coordinator-front meeting-coordinator-back" aria-label="Flip Meeting Coordinator · Ranked Slots to inspect its manifest">Flip to schema</button></div>
+<h2 id="meeting-coordinator-title">Meeting Coordinator · Ranked Slots</h2>
+<div class="face front" id="meeting-coordinator-front"><p>Collect ranked availability rather than picking the first slot that fits.</p><a class="shot" href="screenshots/meeting-coordinator.png"><img loading="lazy" src="screenshots/meeting-coordinator.png" alt="Microsoft Gallery preview capture: Meeting Coordinator"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a To Do task; stop if it is unrelated to scheduling.</li><li><span>02</span>Identify attendees, inspect Outlook availability, and propose candidate slots.</li><li><span>03</span>Send Teams Adaptive Cards; store the recipients’ ranked votes in Dataverse.</li><li><span>04</span>Score candidate slots with required-attendee weighting and create the Teams meeting if a slot is selected.</li><li><span>05</span>Follow the abort path when no slot can be chosen.</li></ol><p class="note">Community submission hosted by Microsoft. No invites were sent; validate timeout and abort behavior before adopting the sample.</p><nav aria-label="Sources for Meeting Coordinator · Ranked Slots"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/">Microsoft Gallery preview</a></nav></div>
+<div class="face back" id="meeting-coordinator-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/meeting-coordinator.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Meeting Coordinator · Ranked Slots">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;meeting-coordinator&quot;,
+  &quot;title&quot;: &quot;Meeting Coordinator · Ranked Slots&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;collaboration&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/meeting-coordinator.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Meeting Coordinator&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Collect ranked availability rather than picking the first slot that fits.&quot;,
+    &quot;steps&quot;: [
+      &quot;Trigger on a To Do task; stop if it is unrelated to scheduling.&quot;,
+      &quot;Identify attendees, inspect Outlook availability, and propose candidate slots.&quot;,
+      &quot;Send Teams Adaptive Cards; store the recipients’ ranked votes in Dataverse.&quot;,
+      &quot;Score candidate slots with required-attendee weighting and create the Teams meeting if a slot is selected.&quot;,
+      &quot;Follow the abort path when no slot can be chosen.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;Community submission hosted by Microsoft. No invites were sent; validate timeout and abort behavior before adopting the sample.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;Adriana Trujillo&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:36.595Z&quot;,
+      &quot;previewTitle&quot;: &quot;Meeting Coordinator&quot;,
+      &quot;visibleNodes&quot;: 19,
+      &quot;sha256&quot;: &quot;30bec48b4dab17e436c4f4b250eecea38fe9d3ef84dfec7edd15742251c02a13&quot;,
+      &quot;captureMode&quot;: &quot;public-gallery-panel&quot;
+    }
+  }
+}</pre></div>
+</article>
+<article class="card" id="agent-coe-decision" data-batch="02" aria-labelledby="agent-coe-decision-title">
+<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-coe-decision-front agent-coe-decision-back" aria-label="Flip Agent CoE · Decision Notice to inspect its manifest">Flip to schema</button></div>
+<h2 id="agent-coe-decision-title">Agent CoE · Decision Notice</h2>
+<div class="face front" id="agent-coe-decision-front"><p>Notify a requester after a governance decision while avoiding duplicate or ambiguous sends.</p><a class="shot" href="screenshots/agent-coe-decision.png"><img loading="lazy" src="screenshots/agent-coe-decision.png" alt="Microsoft Gallery preview capture: CAT - Notify Requester of CoE Decision"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Watch Dataverse for a request decision change.</li><li><span>02</span>Verify the decision is current, has not been notified, and has an unambiguous delivery state.</li><li><span>03</span>Validate requester and the configured notification template.</li><li><span>04</span>Mark sending, send the Outlook decision message, and record the outcome.</li><li><span>05</span>Route uncertain prior delivery for review rather than blindly sending again.</li></ol><p class="note">The sample ships with flows turned off. Its author warns that resaving in the designer can strip safeguards. No message was sent.</p><nav aria-label="Sources for Agent CoE · Decision Notice"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/">Microsoft Gallery preview</a></nav></div>
+<div class="face back" id="agent-coe-decision-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-coe-decision.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent CoE · Decision Notice">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;agent-coe-decision&quot;,
+  &quot;title&quot;: &quot;Agent CoE · Decision Notice&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;governance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/agent-coe-decision.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: CAT - Notify Requester of CoE Decision&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Notify a requester after a governance decision while avoiding duplicate or ambiguous sends.&quot;,
+    &quot;steps&quot;: [
+      &quot;Watch Dataverse for a request decision change.&quot;,
+      &quot;Verify the decision is current, has not been notified, and has an unambiguous delivery state.&quot;,
+      &quot;Validate requester and the configured notification template.&quot;,
+      &quot;Mark sending, send the Outlook decision message, and record the outcome.&quot;,
+      &quot;Route uncertain prior delivery for review rather than blindly sending again.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;The sample ships with flows turned off. Its author warns that resaving in the designer can strip safeguards. No message was sent.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;Sandra Boucenna&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:37.765Z&quot;,
+      &quot;previewTitle&quot;: &quot;CAT - Notify Requester of CoE Decision&quot;,
+      &quot;visibleNodes&quot;: 34,
+      &quot;sha256&quot;: &quot;271787fcb7907ff61fbf828f5f03fab89afb954db743e4dcaea0d6b7b96a4eaa&quot;,
+      &quot;captureMode&quot;: &quot;public-gallery-panel&quot;
+    }
+  }
+}</pre></div>
+</article>
+<article class="card" id="agent-coe-inventory" data-batch="02" aria-labelledby="agent-coe-inventory-title">
+<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-coe-inventory-front agent-coe-inventory-back" aria-label="Flip Agent CoE · Daily Inventory to inspect its manifest">Flip to schema</button></div>
+<h2 id="agent-coe-inventory-title">Agent CoE · Daily Inventory</h2>
+<div class="face front" id="agent-coe-inventory-front"><p>Refresh a Dataverse inventory of Copilot Studio and Agent Builder agents.</p><a class="shot" href="screenshots/agent-coe-inventory.png"><img loading="lazy" src="screenshots/agent-coe-inventory.png" alt="Official export · locally rendered in Microsoft’s Gallery viewer: CAT - Refresh Power Platform Agent Inventory Daily"></a><small>Official export · locally rendered in Microsoft’s Gallery viewer · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Start on recurrence and initialize refresh state.</li><li><span>02</span>Read and validate each Power Platform inventory page; upsert agents into Dataverse.</li><li><span>03</span>For approved environments, optionally retrieve secured authoring instructions and generate a short summary.</li><li><span>04</span>Reconcile stale inventory only after the full retrieval completes.</li></ol><p class="note">Alternate export rendered locally; dense overview. The sample ships off. No tenant inventory was read or changed.</p><nav aria-label="Sources for Agent CoE · Daily Inventory"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/">Microsoft Gallery preview</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json">Inspect official export graph</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json">View source workflow export</a></nav></div>
+<div class="face back" id="agent-coe-inventory-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-coe-inventory.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent CoE · Daily Inventory">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;agent-coe-inventory&quot;,
+  &quot;title&quot;: &quot;Agent CoE · Daily Inventory&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;governance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/agent-coe-inventory.png&quot;,
+      &quot;alt&quot;: &quot;Official export · locally rendered in Microsoft’s Gallery viewer: CAT - Refresh Power Platform Agent Inventory Daily&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Refresh a Dataverse inventory of Copilot Studio and Agent Builder agents.&quot;,
+    &quot;steps&quot;: [
+      &quot;Start on recurrence and initialize refresh state.&quot;,
+      &quot;Read and validate each Power Platform inventory page; upsert agents into Dataverse.&quot;,
+      &quot;For approved environments, optionally retrieve secured authoring instructions and generate a short summary.&quot;,
+      &quot;Reconcile stale inventory only after the full retrieval completes.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;export&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Inspect official export graph&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;raw-export&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;View source workflow export&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/&quot;,
+    &quot;evidenceType&quot;: &quot;official-export-local-render&quot;,
+    &quot;limitations&quot;: &quot;Alternate export rendered locally; dense overview. The sample ships off. No tenant inventory was read or changed.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;Sandra Boucenna&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:37.806Z&quot;,
+      &quot;previewTitle&quot;: &quot;CAT - Refresh Power Platform Agent Inventory Daily&quot;,
+      &quot;visibleNodes&quot;: 69,
+      &quot;sha256&quot;: &quot;51739df2ebb43b18a764a3d7400618bf484c6a0120b9691508610ee665f0d255&quot;,
+      &quot;captureMode&quot;: &quot;official-export-local-render&quot;,
+      &quot;graphSource&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json&quot;,
+      &quot;graphSha256&quot;: &quot;d8a9351fea3eaebe9da22f474da99a8b2a8e8b83c01435702af986d275a85d0a&quot;,
+      &quot;exportFile&quot;: &quot;https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json&quot;
+    }
+  }
+}</pre></div>
+</article>
+<article class="card" id="transcript-capture-hook" data-batch="02" aria-labelledby="transcript-capture-hook-title">
+<div class="bar"><span>WORKFLOW / OBSERVABILITY</span><button type="button" aria-pressed="false" aria-controls="transcript-capture-hook-front transcript-capture-hook-back" aria-label="Flip Transcript Capture · Before Ticket to inspect its manifest">Flip to schema</button></div>
+<h2 id="transcript-capture-hook-title">Transcript Capture · Before Ticket</h2>
+<div class="face front" id="transcript-capture-hook-front"><p>Add available conversation context to a ticket tool call before that tool executes.</p><a class="shot" href="screenshots/transcript-capture-hook.png"><img loading="lazy" src="screenshots/transcript-capture-hook.png" alt="Microsoft Gallery preview capture: Capture transcript before ticket"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Use a Pre tool use hook scoped to Log ticket.</li><li><span>02</span>Wait briefly for telemetry ingestion and query Application Insights through Azure Monitor Logs.</li><li><span>03</span>Add the available transcript and conversation ID without replacing unrelated tool arguments.</li><li><span>04</span>Return the updated arguments to the agent.</li></ol><p class="note">Gallery demo targets Microsoft 365 Copilot, not Teams. Telemetry snapshots can be incomplete; the sample’s ticket tool is simulated. No transcript or ticket was created.</p><nav aria-label="Sources for Transcript Capture · Before Ticket"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/">Microsoft Gallery preview</a></nav></div>
+<div class="face back" id="transcript-capture-hook-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/transcript-capture-hook.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Transcript Capture · Before Ticket">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;transcript-capture-hook&quot;,
+  &quot;title&quot;: &quot;Transcript Capture · Before Ticket&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;observability&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/transcript-capture-hook.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Capture transcript before ticket&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Add available conversation context to a ticket tool call before that tool executes.&quot;,
+    &quot;steps&quot;: [
+      &quot;Use a Pre tool use hook scoped to Log ticket.&quot;,
+      &quot;Wait briefly for telemetry ingestion and query Application Insights through Azure Monitor Logs.&quot;,
+      &quot;Add the available transcript and conversation ID without replacing unrelated tool arguments.&quot;,
+      &quot;Return the updated arguments to the agent.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;Gallery demo targets Microsoft 365 Copilot, not Teams. Telemetry snapshots can be incomplete; the sample’s ticket tool is simulated. No transcript or ticket was created.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;Petros Feleskouras&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:37.557Z&quot;,
+      &quot;previewTitle&quot;: &quot;Capture transcript before ticket&quot;,
+      &quot;visibleNodes&quot;: 4,
+      &quot;sha256&quot;: &quot;d6f6e5d7613b3a8f91f48d182bbcfed84d5058270ffcddbd6d96fd306b5f7a70&quot;,
+      &quot;captureMode&quot;: &quot;public-gallery-panel&quot;
+    }
+  }
+}</pre></div>
+</article>
+<article class="card" id="hooks-lab-weather-pretool" data-batch="02" aria-labelledby="hooks-lab-weather-pretool-title">
+<div class="bar"><span>WORKFLOW / GUARDRAILS</span><button type="button" aria-pressed="false" aria-controls="hooks-lab-weather-pretool-front hooks-lab-weather-pretool-back" aria-label="Flip Hooks Lab · Weather Pre Tool to inspect its manifest">Flip to schema</button></div>
+<h2 id="hooks-lab-weather-pretool-title">Hooks Lab · Weather Pre Tool</h2>
+<div class="face front" id="hooks-lab-weather-pretool-front"><p>Inspect a proposed tool call and either adjust it or block it before connector execution.</p><a class="shot" href="screenshots/hooks-lab-weather-pretool.png"><img loading="lazy" src="screenshots/hooks-lab-weather-pretool.png" alt="Microsoft Gallery preview capture: Hooks Lab - Weather pre tool"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Receive the proposed weather call through the Pre tool use hook.</li><li><span>02</span>Select the requested demo: rewrite the unit to Celsius or block the call.</li><li><span>03</span>Return the hook response before the MSN Weather tool executes. Leave baseline calls unchanged.</li></ol><p class="note">Demo for tool-call controls, not production policy. The connector was not run.</p><nav aria-label="Sources for Hooks Lab · Weather Pre Tool"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/">Microsoft Gallery preview</a></nav></div>
+<div class="face back" id="hooks-lab-weather-pretool-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/hooks-lab-weather-pretool.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Hooks Lab · Weather Pre Tool">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;hooks-lab-weather-pretool&quot;,
+  &quot;title&quot;: &quot;Hooks Lab · Weather Pre Tool&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;guardrails&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/hooks-lab-weather-pretool.png&quot;,
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Hooks Lab - Weather pre tool&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Inspect a proposed tool call and either adjust it or block it before connector execution.&quot;,
+    &quot;steps&quot;: [
+      &quot;Receive the proposed weather call through the Pre tool use hook.&quot;,
+      &quot;Select the requested demo: rewrite the unit to Celsius or block the call.&quot;,
+      &quot;Return the hook response before the MSN Weather tool executes. Leave baseline calls unchanged.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Gallery preview&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/&quot;,
+    &quot;evidenceType&quot;: &quot;microsoft-gallery-preview-screenshot&quot;,
+    &quot;limitations&quot;: &quot;Demo for tool-call controls, not production policy. The connector was not run.&quot;,
+    &quot;executed&quot;: false,
+    &quot;sampleAuthor&quot;: &quot;adilei&quot;,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-03T18:37:37.557Z&quot;,
+      &quot;previewTitle&quot;: &quot;Hooks Lab - Weather pre tool&quot;,
+      &quot;visibleNodes&quot;: 3,
+      &quot;sha256&quot;: &quot;705c4de45fa72b11f28577390705ec8ce5ecbcb832c0cc32d09c9aa67ea24cd6&quot;,
+      &quot;captureMode&quot;: &quot;public-gallery-panel&quot;
+    }
+  }
+}</pre></div>
+</article></div></section>
+<section aria-labelledby="batch-01-title"><h2 class="batch-title" id="batch-01-title">Original collection · 01–09</h2><div class="gallery"><article class="card featured" id="designer" aria-labelledby="designer-title">
 <div class="bar"><span>ORIGINAL SCREENSHOT</span><button type="button" aria-pressed="false" aria-controls="designer-front designer-back" aria-label="Flip Copilot Studio Workflow Designer to inspect its manifest">Flip to schema</button></div>
 <h2 id="designer-title">Copilot Studio Workflow Designer</h2>
 <div class="face front" id="designer-front"><p>The original screenshot from Microsoft Learn. Open it full-size to inspect the trigger and action layout.</p><a class="shot" href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png"><img src="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png" alt="Copilot Studio designer with a trigger and several connected actions"></a><small>Original screenshot © Microsoft · open full size</small><p class="note">Designer screenshot only. It does not show a completed run.</p><nav aria-label="Sources for Copilot Studio Workflow Designer"><a class="source" href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer">Microsoft Learn</a><a class="source" href="https://www.youtube.com/watch?v=k4V44dn_TQo&amp;t=359s">Watch Microsoft’s demo · 5:59</a><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/">Open Invoice Processing sample</a><a href="adaptive-card.json" download>Download Adaptive Card JSON</a></nav></div>
@@ -69,7 +556,7 @@
 <article class="card" id="rfp-response-manager" aria-labelledby="rfp-response-manager-title">
 <div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="rfp-response-manager-front rfp-response-manager-back" aria-label="Flip RFP Response Manager to inspect its manifest">Flip to schema</button></div>
 <h2 id="rfp-response-manager-title">RFP Response Manager</h2>
-<div class="face front" id="rfp-response-manager-front"><p>Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.</p><a class="shot" href="screenshots/rfp-response-manager.png"><img loading="lazy" src="screenshots/rfp-response-manager.png" alt="Microsoft Gallery workflow preview for RFP Response Manager"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>SharePoint RFP</li><li><span>02</span>Draft proposal</li><li><span>03</span>Human approval</li><li><span>04</span>File approved copy</li></ol><p class="note">The gallery says approval safeguards are in agent instructions, not explicit condition branches.</p><nav aria-label="Sources for RFP Response Manager"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="rfp-response-manager-front"><p>Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.</p><a class="shot" href="screenshots/rfp-response-manager.png"><img loading="lazy" src="screenshots/rfp-response-manager.png" alt="Microsoft Gallery preview capture: RFP Response Manager"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>SharePoint RFP</li><li><span>02</span>Draft proposal</li><li><span>03</span>Human approval</li><li><span>04</span>File approved copy</li></ol><p class="note">The gallery says approval safeguards are in agent instructions, not explicit condition branches.</p><nav aria-label="Sources for RFP Response Manager"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="rfp-response-manager-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/rfp-response-manager.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for RFP Response Manager">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -80,7 +567,7 @@
     &quot;category&quot;: &quot;Sales&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/rfp-response-manager.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for RFP Response Manager&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: RFP Response Manager&quot;
     }
   },
   &quot;schema&quot;: {
@@ -123,7 +610,7 @@
 <article class="card" id="sales-lead-qualifier" aria-labelledby="sales-lead-qualifier-title">
 <div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="sales-lead-qualifier-front sales-lead-qualifier-back" aria-label="Flip Sales Lead Qualifier to inspect its manifest">Flip to schema</button></div>
 <h2 id="sales-lead-qualifier-title">Sales Lead Qualifier</h2>
-<div class="face front" id="sales-lead-qualifier-front"><p>Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.</p><a class="shot" href="screenshots/sales-lead-qualifier.png"><img loading="lazy" src="screenshots/sales-lead-qualifier.png" alt="Microsoft Gallery workflow preview for Sales Lead Qualifier - Original"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Classify lead</li><li><span>03</span>Log to Excel</li></ol><p class="note">This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant.</p><nav aria-label="Sources for Sales Lead Qualifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="sales-lead-qualifier-front"><p>Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.</p><a class="shot" href="screenshots/sales-lead-qualifier.png"><img loading="lazy" src="screenshots/sales-lead-qualifier.png" alt="Microsoft Gallery preview capture: Sales Lead Qualifier - Original"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Classify lead</li><li><span>03</span>Log to Excel</li></ol><p class="note">This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant.</p><nav aria-label="Sources for Sales Lead Qualifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="sales-lead-qualifier-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sales-lead-qualifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Sales Lead Qualifier">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -134,7 +621,7 @@
     &quot;category&quot;: &quot;Sales&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/sales-lead-qualifier.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for Sales Lead Qualifier - Original&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Sales Lead Qualifier - Original&quot;
     }
   },
   &quot;schema&quot;: {
@@ -176,7 +663,7 @@
 <article class="card" id="hr-new-hire-welcome-packet" aria-labelledby="hr-new-hire-welcome-packet-title">
 <div class="bar"><span>WORKFLOW / HR</span><button type="button" aria-pressed="false" aria-controls="hr-new-hire-welcome-packet-front hr-new-hire-welcome-packet-back" aria-label="Flip New Hire Welcome Packet to inspect its manifest">Flip to schema</button></div>
 <h2 id="hr-new-hire-welcome-packet-title">New Hire Welcome Packet</h2>
-<div class="face front" id="hr-new-hire-welcome-packet-front"><p>Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.</p><a class="shot" href="screenshots/hr-new-hire-welcome-packet.png"><img loading="lazy" src="screenshots/hr-new-hire-welcome-packet.png" alt="Microsoft Gallery workflow preview for HR New Hire Welcome Packet"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>New hire added</li><li><span>02</span>Build packet and team intro in parallel</li><li><span>03</span>Send two emails</li></ol><p class="note">The team bios are AI-generated and confidence-scored; they are not independently verified.</p><nav aria-label="Sources for New Hire Welcome Packet"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="hr-new-hire-welcome-packet-front"><p>Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.</p><a class="shot" href="screenshots/hr-new-hire-welcome-packet.png"><img loading="lazy" src="screenshots/hr-new-hire-welcome-packet.png" alt="Microsoft Gallery preview capture: HR New Hire Welcome Packet"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>New hire added</li><li><span>02</span>Build packet and team intro in parallel</li><li><span>03</span>Send two emails</li></ol><p class="note">The team bios are AI-generated and confidence-scored; they are not independently verified.</p><nav aria-label="Sources for New Hire Welcome Packet"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="hr-new-hire-welcome-packet-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/hr-new-hire-welcome-packet.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for New Hire Welcome Packet">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -187,7 +674,7 @@
     &quot;category&quot;: &quot;HR&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/hr-new-hire-welcome-packet.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for HR New Hire Welcome Packet&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: HR New Hire Welcome Packet&quot;
     }
   },
   &quot;schema&quot;: {
@@ -229,7 +716,7 @@
 <article class="card" id="inbound-request-triage" aria-labelledby="inbound-request-triage-title">
 <div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="inbound-request-triage-front inbound-request-triage-back" aria-label="Flip Inbound Request Triage to inspect its manifest">Flip to schema</button></div>
 <h2 id="inbound-request-triage-title">Inbound Request Triage</h2>
-<div class="face front" id="inbound-request-triage-front"><p>Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.</p><a class="shot" href="screenshots/inbound-request-triage.png"><img loading="lazy" src="screenshots/inbound-request-triage.png" alt="Microsoft Gallery workflow preview for Inbound Request Triage Routing"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared mailbox</li><li><span>02</span>Classify request</li><li><span>03</span>Acknowledge and route summary</li></ol><p class="note">Verify team-address selection before allowing unattended sends.</p><nav aria-label="Sources for Inbound Request Triage"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="inbound-request-triage-front"><p>Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.</p><a class="shot" href="screenshots/inbound-request-triage.png"><img loading="lazy" src="screenshots/inbound-request-triage.png" alt="Microsoft Gallery preview capture: Inbound Request Triage Routing"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared mailbox</li><li><span>02</span>Classify request</li><li><span>03</span>Acknowledge and route summary</li></ol><p class="note">Verify team-address selection before allowing unattended sends.</p><nav aria-label="Sources for Inbound Request Triage"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="inbound-request-triage-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/inbound-request-triage.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Inbound Request Triage">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -240,7 +727,7 @@
     &quot;category&quot;: &quot;Operations&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/inbound-request-triage.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for Inbound Request Triage Routing&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Inbound Request Triage Routing&quot;
     }
   },
   &quot;schema&quot;: {
@@ -282,7 +769,7 @@
 <article class="card" id="sharepoint-list-update-notifier" aria-labelledby="sharepoint-list-update-notifier-title">
 <div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="sharepoint-list-update-notifier-front sharepoint-list-update-notifier-back" aria-label="Flip SharePoint List Change Notifier to inspect its manifest">Flip to schema</button></div>
 <h2 id="sharepoint-list-update-notifier-title">SharePoint List Change Notifier</h2>
-<div class="face front" id="sharepoint-list-update-notifier-front"><p>After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.</p><a class="shot" href="screenshots/sharepoint-list-update-notifier.png"><img loading="lazy" src="screenshots/sharepoint-list-update-notifier.png" alt="Microsoft Gallery workflow preview for SharePoint List Notifier Trigger"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>List item changes</li><li><span>02</span>Get item</li><li><span>03</span>Resolve user</li><li><span>04</span>Notify in Teams and email</li></ol><p class="note">The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here.</p><nav aria-label="Sources for SharePoint List Change Notifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="sharepoint-list-update-notifier-front"><p>After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.</p><a class="shot" href="screenshots/sharepoint-list-update-notifier.png"><img loading="lazy" src="screenshots/sharepoint-list-update-notifier.png" alt="Microsoft Gallery preview capture: SharePoint List Notifier Trigger"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>List item changes</li><li><span>02</span>Get item</li><li><span>03</span>Resolve user</li><li><span>04</span>Notify in Teams and email</li></ol><p class="note">The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here.</p><nav aria-label="Sources for SharePoint List Change Notifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="sharepoint-list-update-notifier-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sharepoint-list-update-notifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for SharePoint List Change Notifier">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -293,7 +780,7 @@
     &quot;category&quot;: &quot;Operations&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/sharepoint-list-update-notifier.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for SharePoint List Notifier Trigger&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: SharePoint List Notifier Trigger&quot;
     }
   },
   &quot;schema&quot;: {
@@ -336,7 +823,7 @@
 <article class="card" id="outlook-triggered-workflow-agent" aria-labelledby="outlook-triggered-workflow-agent-title">
 <div class="bar"><span>WORKFLOW / SERVICE</span><button type="button" aria-pressed="false" aria-controls="outlook-triggered-workflow-agent-front outlook-triggered-workflow-agent-back" aria-label="Flip Team Knowledge Inbox Assistant to inspect its manifest">Flip to schema</button></div>
 <h2 id="outlook-triggered-workflow-agent-title">Team Knowledge Inbox Assistant</h2>
-<div class="face front" id="outlook-triggered-workflow-agent-front"><p>Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.</p><a class="shot" href="screenshots/outlook-triggered-workflow-agent.png"><img loading="lazy" src="screenshots/outlook-triggered-workflow-agent.png" alt="Microsoft Gallery workflow preview for Team Knowledge Inbox Assistant"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Check for question</li><li><span>03</span>Research sources</li><li><span>04</span>Reply if needed</li></ol><p class="note">The sample auto-replies. Validate sourcing and no-reply cases before enabling it.</p><nav aria-label="Sources for Team Knowledge Inbox Assistant"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="outlook-triggered-workflow-agent-front"><p>Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.</p><a class="shot" href="screenshots/outlook-triggered-workflow-agent.png"><img loading="lazy" src="screenshots/outlook-triggered-workflow-agent.png" alt="Microsoft Gallery preview capture: Team Knowledge Inbox Assistant"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Check for question</li><li><span>03</span>Research sources</li><li><span>04</span>Reply if needed</li></ol><p class="note">The sample auto-replies. Validate sourcing and no-reply cases before enabling it.</p><nav aria-label="Sources for Team Knowledge Inbox Assistant"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="outlook-triggered-workflow-agent-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/outlook-triggered-workflow-agent.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Team Knowledge Inbox Assistant">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -347,7 +834,7 @@
     &quot;category&quot;: &quot;Service&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/outlook-triggered-workflow-agent.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for Team Knowledge Inbox Assistant&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: Team Knowledge Inbox Assistant&quot;
     }
   },
   &quot;schema&quot;: {
@@ -390,7 +877,7 @@
 <article class="card" id="ai-model-lifecycle-notify-agent-owners" aria-labelledby="ai-model-lifecycle-notify-agent-owners-title">
 <div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="ai-model-lifecycle-notify-agent-owners-front ai-model-lifecycle-notify-agent-owners-back" aria-label="Flip AI Model Lifecycle Notices to inspect its manifest">Flip to schema</button></div>
 <h2 id="ai-model-lifecycle-notify-agent-owners-title">AI Model Lifecycle Notices</h2>
-<div class="face front" id="ai-model-lifecycle-notify-agent-owners-front"><p>Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.</p><a class="shot" href="screenshots/ai-model-lifecycle-notify-agent-owners.png"><img loading="lazy" src="screenshots/ai-model-lifecycle-notify-agent-owners.png" alt="Microsoft Gallery workflow preview for AI model lifecycle - notify agent owners"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Daily schedule</li><li><span>02</span>Read and deduplicate notices</li><li><span>03</span>Match agent inventory</li><li><span>04</span>Notify owners</li></ol><p class="note">This sample sends notices but does not change agents. Model matches can be wrong and should be checked.</p><nav aria-label="Sources for AI Model Lifecycle Notices"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="ai-model-lifecycle-notify-agent-owners-front"><p>Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.</p><a class="shot" href="screenshots/ai-model-lifecycle-notify-agent-owners.png"><img loading="lazy" src="screenshots/ai-model-lifecycle-notify-agent-owners.png" alt="Microsoft Gallery preview capture: AI model lifecycle - notify agent owners"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Daily schedule</li><li><span>02</span>Read and deduplicate notices</li><li><span>03</span>Match agent inventory</li><li><span>04</span>Notify owners</li></ol><p class="note">This sample sends notices but does not change agents. Model matches can be wrong and should be checked.</p><nav aria-label="Sources for AI Model Lifecycle Notices"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="ai-model-lifecycle-notify-agent-owners-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ai-model-lifecycle-notify-agent-owners.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for AI Model Lifecycle Notices">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -401,7 +888,7 @@
     &quot;category&quot;: &quot;Governance&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/ai-model-lifecycle-notify-agent-owners.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for AI model lifecycle - notify agent owners&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: AI model lifecycle - notify agent owners&quot;
     }
   },
   &quot;schema&quot;: {
@@ -444,7 +931,7 @@
 <article class="card" id="blastbox-post-sales" aria-labelledby="blastbox-post-sales-title">
 <div class="bar"><span>WORKFLOW / RETAIL</span><button type="button" aria-pressed="false" aria-controls="blastbox-post-sales-front blastbox-post-sales-back" aria-label="Flip BlastBox Post Sales Service to inspect its manifest">Flip to schema</button></div>
 <h2 id="blastbox-post-sales-title">BlastBox Post Sales Service</h2>
-<div class="face front" id="blastbox-post-sales-front"><p>Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.</p><a class="shot" href="screenshots/blastbox-omega.png"><img loading="lazy" src="screenshots/blastbox-omega.png" alt="Microsoft Gallery workflow preview for BlastBox Post Sales Service"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Email arrives</li><li><span>02</span>Classify issue</li><li><span>03</span>Review order or policy</li><li><span>04</span>Route exceptions to human review</li></ol><p class="note">This is the Post Sales Service workflow in Store Operations. The sample uses mock data.</p><nav aria-label="Sources for BlastBox Post Sales Service"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/">Microsoft Gallery preview</a></nav></div>
+<div class="face front" id="blastbox-post-sales-front"><p>Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.</p><a class="shot" href="screenshots/blastbox-omega.png"><img loading="lazy" src="screenshots/blastbox-omega.png" alt="Microsoft Gallery preview capture: BlastBox Post Sales Service"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Email arrives</li><li><span>02</span>Classify issue</li><li><span>03</span>Review order or policy</li><li><span>04</span>Route exceptions to human review</li></ol><p class="note">This is the Post Sales Service workflow in Store Operations. The sample uses mock data.</p><nav aria-label="Sources for BlastBox Post Sales Service"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/">Microsoft Gallery preview</a></nav></div>
 <div class="face back" id="blastbox-post-sales-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/blastbox-post-sales.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for BlastBox Post Sales Service">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
@@ -455,7 +942,7 @@
     &quot;category&quot;: &quot;Retail&quot;,
     &quot;image&quot;: {
       &quot;url&quot;: &quot;screenshots/blastbox-omega.png&quot;,
-      &quot;alt&quot;: &quot;Microsoft Gallery workflow preview for BlastBox Post Sales Service&quot;
+      &quot;alt&quot;: &quot;Microsoft Gallery preview capture: BlastBox Post Sales Service&quot;
     }
   },
   &quot;schema&quot;: {
@@ -494,7 +981,7 @@
     }
   }
 }</pre></div>
-</article></section>
-<footer>The eight Gallery captures show Microsoft’s public previews, not the live Copilot Studio editor. No workflows were imported or run.</footer>
+</article></div></section>
+<footer>Gallery and alternate captures show workflow designs, not the live Copilot Studio editor. No workflows were imported or run.</footer>
 </main></body>
 </html>

@@ -1,4 +1,4 @@
-import json
+import hashlib, json, zipfile
 from pathlib import Path
 from html.parser import HTMLParser
 from jsonschema import Draft7Validator, FormatChecker
@@ -9,6 +9,7 @@ class Page(HTMLParser):
         self.ids = set()
         self.controls = []
         self.local = set()
+        self.anchors = set()
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if "id" in a:
@@ -17,14 +18,15 @@ class Page(HTMLParser):
         self.controls.extend(a.get("aria-controls", "").split())
         for name in ("src", "href"):
             if name in a and not a[name].startswith("https://"):
-                self.local.add(a[name])
+                (self.anchors if a[name].startswith("#") else self.local).add(a[name])
 
 root=Path("dist")
 cards=json.loads((root/"flipcards.json").read_text())
 validator=Draft7Validator(json.loads(Path("tests/flipcard-v0.1.schema.json").read_text()),format_checker=FormatChecker())
 page=Page()
 page.feed((root/"index.html").read_text())
-assert len(cards)==9 and len(page.controls)==18
+assert len(cards)==17 and len(page.controls)==34
+assert all(a[1:] in page.ids for a in page.anchors)
 assert all(id in page.ids for id in page.controls)
 assert all((root/p).is_file() for p in page.local)
 for card in cards:
@@ -32,4 +34,17 @@ for card in cards:
     assert card["id"] in page.ids
     assert card == json.loads((root/"flipcards"/(card["id"]+".json")).read_text())
     assert not card["metadata"]["executed"]
-print("9 valid manifests; 9 cards; all local links and flip targets resolve.")
+    capture=card["metadata"].get("capture")
+    if capture:
+        bytez=(root/card["design"]["image"]["url"]).read_bytes()
+        assert bytez[:8]==bytes.fromhex("89504e470d0a1a0a")
+        assert hashlib.sha256(bytez).hexdigest()==capture["sha256"]
+assert len([c for c in cards[9:] if c["metadata"]["evidenceType"]=="official-export-local-render"])==2
+assert len([c for c in cards[9:] if c["metadata"]["evidenceType"]=="microsoft-gallery-preview-screenshot"])==6
+with zipfile.ZipFile(root/"workflows-02.zip") as z:
+    assert len(z.namelist())==18 and z.testzip() is None
+    assert json.loads(z.read("flipcards.json"))==cards[9:]
+    for c in cards[9:]:
+        img=c["design"]["image"]["url"]
+        assert z.read(img)==(root/img).read_bytes()
+print("17 valid manifests and cards; local links, image hashes, alternate evidence labels and eight-workflow ZIP verified.")

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "hooks-lab-weather-pretool",
+  "title": "Hooks Lab · Weather Pre Tool",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "guardrails",
+    "image": {
+      "url": "screenshots/hooks-lab-weather-pretool.png",
+      "alt": "Microsoft Gallery preview capture: Hooks Lab - Weather pre tool"
+    }
+  },
+  "schema": {
+    "summary": "Inspect a proposed tool call and either adjust it or block it before connector execution.",
+    "steps": [
+      "Receive the proposed weather call through the Pre tool use hook.",
+      "Select the requested demo: rewrite the unit to Celsius or block the call.",
+      "Return the hook response before the MSN Weather tool executes. Leave baseline calls unchanged."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/",
+    "evidenceType": "microsoft-gallery-preview-screenshot",
+    "limitations": "Demo for tool-call controls, not production policy. The connector was not run.",
+    "executed": false,
+    "sampleAuthor": "adilei",
+    "capture": {
+      "capturedAt": "2026-12-03T18:37:37.557Z",
+      "previewTitle": "Hooks Lab - Weather pre tool",
+      "visibleNodes": 3,
+      "sha256": "705c4de45fa72b11f28577390705ec8ce5ecbcb832c0cc32d09c9aa67ea24cd6",
+      "captureMode": "public-gallery-panel"
+    }
+  }
+}
