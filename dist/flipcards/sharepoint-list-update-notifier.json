@@ -1,0 +1,39 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "sharepoint-list-update-notifier",
+  "title": "SharePoint List Change Notifier",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Operations"
+  },
+  "schema": {
+    "summary": "After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.",
+    "steps": [
+      "List item changes",
+      "Get item",
+      "Resolve user",
+      "Notify in Teams and email"
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/",
+    "evidenceType": "source-derived-diagram",
+    "limitations": "The source packages an agent and workflow together. Microsoft lists environment-specific connections.",
+    "executed": false
+  }
+}

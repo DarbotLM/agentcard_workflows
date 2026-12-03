@@ -1,0 +1,39 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "sales-lead-qualifier",
+  "title": "Sales Lead Qualifier",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Sales"
+  },
+  "schema": {
+    "summary": "Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.",
+    "steps": [
+      "Shared inbox",
+      "Qualify lead",
+      "Log to Dataverse",
+      "Alert on hot lead"
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/",
+    "evidenceType": "source-derived-diagram",
+    "limitations": "The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant.",
+    "executed": false
+  }
+}

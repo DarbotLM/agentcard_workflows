@@ -1,0 +1,121 @@
+[
+  [
+    "designer",
+    "Reference",
+    "Copilot Studio Workflow Designer",
+    "The original screenshot from Microsoft Learn. Open it full-size to inspect the trigger and action layout.",
+    [],
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer",
+    "Designer screenshot only. It does not show a completed run."
+  ],
+  [
+    "rfp-response-manager",
+    "Sales",
+    "RFP Response Manager",
+    "Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.",
+    [
+      "SharePoint RFP",
+      "Draft proposal",
+      "Human approval",
+      "File approved copy"
+    ],
+    "rfp-response-manager",
+    "The gallery says approval safeguards are in agent instructions, not explicit condition branches."
+  ],
+  [
+    "sales-lead-qualifier",
+    "Sales",
+    "Sales Lead Qualifier",
+    "Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.",
+    [
+      "Shared inbox",
+      "Qualify lead",
+      "Log to Dataverse",
+      "Alert on hot lead"
+    ],
+    "sales-lead-qualifier",
+    "The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant."
+  ],
+  [
+    "hr-new-hire-welcome-packet",
+    "HR",
+    "New Hire Welcome Packet",
+    "Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.",
+    [
+      "New hire added",
+      "Build packet and team intro in parallel",
+      "Send two emails"
+    ],
+    "hr-new-hire-welcome-packet",
+    "The team bios are AI-generated and confidence-scored; they are not independently verified."
+  ],
+  [
+    "inbound-request-triage",
+    "Operations",
+    "Inbound Request Triage",
+    "Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.",
+    [
+      "Shared mailbox",
+      "Classify request",
+      "Acknowledge and route summary"
+    ],
+    "inbound-request-triage",
+    "Verify team-address selection before allowing unattended sends."
+  ],
+  [
+    "sharepoint-list-update-notifier",
+    "Operations",
+    "SharePoint List Change Notifier",
+    "After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.",
+    [
+      "List item changes",
+      "Get item",
+      "Resolve user",
+      "Notify in Teams and email"
+    ],
+    "sharepoint-list-update-notifier",
+    "The source packages an agent and workflow together. Microsoft lists environment-specific connections."
+  ],
+  [
+    "outlook-triggered-workflow-agent",
+    "Service",
+    "Team Knowledge Inbox Assistant",
+    "Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.",
+    [
+      "Shared inbox",
+      "Check for question",
+      "Research sources",
+      "Reply if needed"
+    ],
+    "outlook-triggered-workflow-agent",
+    "The sample auto-replies. Validate sourcing and no-reply cases before enabling it."
+  ],
+  [
+    "ai-model-lifecycle-notify-agent-owners",
+    "Governance",
+    "AI Model Lifecycle Notices",
+    "Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.",
+    [
+      "Daily schedule",
+      "Read and deduplicate notices",
+      "Match agent inventory",
+      "Notify owners"
+    ],
+    "ai-model-lifecycle-notify-agent-owners",
+    "This sample sends notices but does not change agents. Model matches can be wrong and should be checked."
+  ],
+  [
+    "blastbox-inventory",
+    "Retail",
+    "BlastBox Weekly Inventory Health",
+    "Reviews inventory and pricing, asks a manager to review proposed discounts, then emails the weekly pricing update.",
+    [
+      "Manual start",
+      "Review inventory and policy",
+      "Manager review",
+      "Email pricing update"
+    ],
+    "blastbox-omega",
+    "This is the inventory workflow in the Store Operations package, not its post-sales workflow."
+  ]
+]

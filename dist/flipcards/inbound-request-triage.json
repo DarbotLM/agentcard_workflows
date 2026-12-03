@@ -1,0 +1,38 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "inbound-request-triage",
+  "title": "Inbound Request Triage",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Operations"
+  },
+  "schema": {
+    "summary": "Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.",
+    "steps": [
+      "Shared mailbox",
+      "Classify request",
+      "Acknowledge and route summary"
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/",
+    "evidenceType": "source-derived-diagram",
+    "limitations": "Verify team-address selection before allowing unattended sends.",
+    "executed": false
+  }
+}

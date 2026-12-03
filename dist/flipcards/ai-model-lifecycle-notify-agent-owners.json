@@ -1,0 +1,39 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "ai-model-lifecycle-notify-agent-owners",
+  "title": "AI Model Lifecycle Notices",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Governance"
+  },
+  "schema": {
+    "summary": "Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.",
+    "steps": [
+      "Daily schedule",
+      "Read and deduplicate notices",
+      "Match agent inventory",
+      "Notify owners"
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/",
+    "evidenceType": "source-derived-diagram",
+    "limitations": "This sample sends notices but does not change agents. Model matches can be wrong and should be checked.",
+    "executed": false
+  }
+}

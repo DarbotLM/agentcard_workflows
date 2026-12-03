@@ -1,0 +1,54 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "designer",
+  "title": "Copilot Studio Workflow Designer",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Reference",
+    "image": {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png",
+      "alt": "Copilot Studio workflow designer showing a published workflow"
+    }
+  },
+  "schema": {
+    "summary": "The original screenshot from Microsoft Learn. Open it full-size to inspect the trigger and action layout.",
+    "steps": []
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer"
+        }
+      },
+      {
+        "id": "demo",
+        "type": "openUrl",
+        "data": {
+          "label": "Watch Microsoft’s demo · 5:59",
+          "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
+        }
+      },
+      {
+        "id": "sample",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Invoice Processing sample",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer",
+    "evidenceType": "official-screenshot",
+    "limitations": "Designer screenshot only. It does not show a completed run.",
+    "executed": false
+  }
+}

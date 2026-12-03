@@ -1,0 +1,39 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "outlook-triggered-workflow-agent",
+  "title": "Team Knowledge Inbox Assistant",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Service"
+  },
+  "schema": {
+    "summary": "Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.",
+    "steps": [
+      "Shared inbox",
+      "Check for question",
+      "Research sources",
+      "Reply if needed"
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/",
+    "evidenceType": "source-derived-diagram",
+    "limitations": "The sample auto-replies. Validate sourcing and no-reply cases before enabling it.",
+    "executed": false
+  }
+}

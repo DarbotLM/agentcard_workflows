@@ -1,0 +1,366 @@
+[
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "designer",
+    "title": "Copilot Studio Workflow Designer",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Reference",
+      "image": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png",
+        "alt": "Copilot Studio workflow designer showing a published workflow"
+      }
+    },
+    "schema": {
+      "summary": "The original screenshot from Microsoft Learn. Open it full-size to inspect the trigger and action layout.",
+      "steps": []
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer"
+          }
+        },
+        {
+          "id": "demo",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch Microsoft’s demo · 5:59",
+            "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
+          }
+        },
+        {
+          "id": "sample",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Invoice Processing sample",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer",
+      "evidenceType": "official-screenshot",
+      "limitations": "Designer screenshot only. It does not show a completed run.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "rfp-response-manager",
+    "title": "RFP Response Manager",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Sales"
+    },
+    "schema": {
+      "summary": "Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.",
+      "steps": [
+        "SharePoint RFP",
+        "Draft proposal",
+        "Human approval",
+        "File approved copy"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "The gallery says approval safeguards are in agent instructions, not explicit condition branches.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "sales-lead-qualifier",
+    "title": "Sales Lead Qualifier",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Sales"
+    },
+    "schema": {
+      "summary": "Qualifies leads by budget, authority, need, and timing. The Dataverse variant logs the lead and alerts sales on qualifying hot leads.",
+      "steps": [
+        "Shared inbox",
+        "Qualify lead",
+        "Log to Dataverse",
+        "Alert on hot lead"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "The sample has separate Excel and Dataverse variants. This diagram shows the Dataverse variant.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "hr-new-hire-welcome-packet",
+    "title": "New Hire Welcome Packet",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "HR"
+    },
+    "schema": {
+      "summary": "Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.",
+      "steps": [
+        "New hire added",
+        "Build packet and team intro in parallel",
+        "Send two emails"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "The team bios are AI-generated and confidence-scored; they are not independently verified.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "inbound-request-triage",
+    "title": "Inbound Request Triage",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Operations"
+    },
+    "schema": {
+      "summary": "Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.",
+      "steps": [
+        "Shared mailbox",
+        "Classify request",
+        "Acknowledge and route summary"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "Verify team-address selection before allowing unattended sends.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "sharepoint-list-update-notifier",
+    "title": "SharePoint List Change Notifier",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Operations"
+    },
+    "schema": {
+      "summary": "After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.",
+      "steps": [
+        "List item changes",
+        "Get item",
+        "Resolve user",
+        "Notify in Teams and email"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "The source packages an agent and workflow together. Microsoft lists environment-specific connections.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "outlook-triggered-workflow-agent",
+    "title": "Team Knowledge Inbox Assistant",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Service"
+    },
+    "schema": {
+      "summary": "Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.",
+      "steps": [
+        "Shared inbox",
+        "Check for question",
+        "Research sources",
+        "Reply if needed"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "The sample auto-replies. Validate sourcing and no-reply cases before enabling it.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "ai-model-lifecycle-notify-agent-owners",
+    "title": "AI Model Lifecycle Notices",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Governance"
+    },
+    "schema": {
+      "summary": "Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.",
+      "steps": [
+        "Daily schedule",
+        "Read and deduplicate notices",
+        "Match agent inventory",
+        "Notify owners"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "This sample sends notices but does not change agents. Model matches can be wrong and should be checked.",
+      "executed": false
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "blastbox-inventory",
+    "title": "BlastBox Weekly Inventory Health",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Retail"
+    },
+    "schema": {
+      "summary": "Reviews inventory and pricing, asks a manager to review proposed discounts, then emails the weekly pricing update.",
+      "steps": [
+        "Manual start",
+        "Review inventory and policy",
+        "Manager review",
+        "Email pricing update"
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Gallery preview",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/",
+      "evidenceType": "source-derived-diagram",
+      "limitations": "This is the inventory workflow in the Store Operations package, not its post-sales workflow.",
+      "executed": false
+    }
+  }
+]

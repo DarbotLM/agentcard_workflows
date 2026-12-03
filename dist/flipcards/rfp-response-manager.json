@@ -1,0 +1,39 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "rfp-response-manager",
+  "title": "RFP Response Manager",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Sales"
+  },
+  "schema": {
+    "summary": "Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.",
+    "steps": [
+      "SharePoint RFP",
+      "Draft proposal",
+      "Human approval",
+      "File approved copy"
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Gallery preview",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/",
+    "evidenceType": "source-derived-diagram",
+    "limitations": "The gallery says approval safeguards are in agent instructions, not explicit condition branches.",
+    "executed": false
+  }
+}
