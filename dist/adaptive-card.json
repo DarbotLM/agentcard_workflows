@@ -1,0 +1,45 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.3",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Copilot Studio Workflow",
+      "size": "Large",
+      "weight": "Bolder",
+      "wrap": true
+    },
+    {
+      "type": "Image",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png",
+      "altText": "Published workflow design canvas in Copilot Studio",
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png"
+      }
+    },
+    {
+      "type": "TextBlock",
+      "text": "Screenshot: Microsoft Learn. The video and gallery sample are separate examples.",
+      "wrap": true
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.OpenUrl",
+      "title": "Watch Microsoft’s demo",
+      "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
+    },
+    {
+      "type": "Action.OpenUrl",
+      "title": "Explore the shared sample",
+      "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/"
+    },
+    {
+      "type": "Action.OpenUrl",
+      "title": "Read the source",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer"
+    }
+  ]
+}
