@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its manifest, ratings, and comments.</p><div class="toolbar"><span>29 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its manifest, ratings, and comments.</p><div class="toolbar"><span>32 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
 <section id="ignite-and-recent" aria-labelledby="release-title"><h2 class="batch-title" id="release-title">Ignite and recent Microsoft examples</h2><p class="batch-note">Video preview frames, official screenshots, lab runs, and sample designs are labeled separately. Use the timestamped source to see video detail.</p><div class="gallery"><article class="card" id="ignite-2026-helpdesk" data-origin="video" aria-labelledby="ignite-2026-helpdesk-title">
 <div class="bar"><span>IGNITE 2026 · BRK258</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-helpdesk-front ignite-2026-helpdesk-back" aria-label="Flip Ignite help-desk email triage for schema and feedback">Flip card</button></div>
@@ -194,6 +194,112 @@
 <form class="comment-form">
 <label for="ignite-2026-financial-insights-comment">Add a comment</label>
 <textarea id="ignite-2026-financial-insights-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="ignite-brk265-people-desk" data-origin="video" aria-labelledby="ignite-brk265-people-desk-title">
+<div class="bar"><span>HR</span><button type="button" aria-pressed="false" aria-controls="ignite-brk265-people-desk-front ignite-brk265-people-desk-back" aria-label="Flip People Desk: shared mailbox triage for schema and feedback">Flip card</button></div>
+<h2 id="ignite-brk265-people-desk-title">People Desk: shared mailbox triage</h2>
+<div class="face front" id="ignite-brk265-people-desk-front"><p>Classify incoming People Desk mail and route each category through a different branch.</p><a class="shot" href="screenshots/ignite-brk265-people-desk-build.png"><img loading="lazy" src="screenshots/ignite-brk265-people-desk-build.png" alt="Build canvas with connected classification branches · 17:40"></a><small>Microsoft video preview frame · Build canvas with connected classification branches · 17:40</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/ignite-brk265-people-desk-build.png">Build canvas with connected classification branches · 17:40</a> · <a href="screenshots/ignite-brk265-people-desk-build.png" download>Save PNG</a></li><li><a href="screenshots/ignite-brk265-people-desk-activity.png">Activity canvas with highlighted route · 20:20</a> · <a href="screenshots/ignite-brk265-people-desk-activity.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a new email in the shared People Desk mailbox.</li><li><span>02</span>Classify new-hire confirmations, benefits questions, sensitive matters, and vendor pitches.</li><li><span>03</span>On the new-hire branch, extract hiring details, call the onboarding agent, and update Excel tracking.</li><li><span>04</span>Use the Activity view to inspect the path taken by a demo run.</li></ol><p class="note">Original 320 × 180 storyboard frames from the Microsoft Events recording. Both show workflow paths; some node labels are too small to read at this size. Use the linked recording for detail. This is a demo, not a tenant test or an export.</p><nav aria-label="Sources for People Desk: shared mailbox triage"><a class="source" href="https://www.youtube.com/watch?v=EysVZqlGoUw&amp;t=1060s">Watch source</a><a class="source" href="https://www.youtube.com/watch?v=EysVZqlGoUw&amp;t=1220s">Watch Activity route · 20:20</a><a class="source" href="https://ignite.microsoft.com/en-US/sessions/1787856613341001ExL3-1791588120437001CBBg">Microsoft Ignite session</a></nav></div>
+<div class="face back" id="ignite-brk265-people-desk-back" hidden>
+<div class="rating" role="group" aria-label="Rate People Desk: shared mailbox triage">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="People Desk: shared mailbox triage card details">
+<button type="button" id="ignite-brk265-people-desk-schema-tab" role="tab" aria-selected="true" aria-controls="ignite-brk265-people-desk-schema-panel">Schema</button>
+<button type="button" id="ignite-brk265-people-desk-comments-tab" role="tab" aria-selected="false" aria-controls="ignite-brk265-people-desk-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="ignite-brk265-people-desk-schema-panel" role="tabpanel" aria-labelledby="ignite-brk265-people-desk-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-brk265-people-desk.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for People Desk: shared mailbox triage">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;ignite-brk265-people-desk&quot;,
+  &quot;title&quot;: &quot;People Desk: shared mailbox triage&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/ignite-brk265-people-desk-build.png&quot;,
+      &quot;alt&quot;: &quot;Build canvas with connected classification branches · 17:40&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Classify incoming People Desk mail and route each category through a different branch.&quot;,
+    &quot;steps&quot;: [
+      &quot;Trigger on a new email in the shared People Desk mailbox.&quot;,
+      &quot;Classify new-hire confirmations, benefits questions, sensitive matters, and vendor pitches.&quot;,
+      &quot;On the new-hire branch, extract hiring details, call the onboarding agent, and update Excel tracking.&quot;,
+      &quot;Use the Activity view to inspect the path taken by a demo run.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Watch source&quot;,
+          &quot;url&quot;: &quot;https://www.youtube.com/watch?v=EysVZqlGoUw&amp;t=1060s&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Watch Activity route · 20:20&quot;,
+          &quot;url&quot;: &quot;https://www.youtube.com/watch?v=EysVZqlGoUw&amp;t=1220s&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-3&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Ignite session&quot;,
+          &quot;url&quot;: &quot;https://ignite.microsoft.com/en-US/sessions/1787856613341001ExL3-1791588120437001CBBg&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://www.youtube.com/watch?v=EysVZqlGoUw&amp;t=1060s&quot;,
+    &quot;evidenceType&quot;: &quot;video-preview&quot;,
+    &quot;limitations&quot;: &quot;Original 320 × 180 storyboard frames from the Microsoft Events recording. Both show workflow paths; some node labels are too small to read at this size. Use the linked recording for detail. This is a demo, not a tenant test or an export.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-04T01:31:43Z&quot;,
+      &quot;sha256&quot;: &quot;c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/ignite-brk265-people-desk-build.png&quot;,
+          &quot;label&quot;: &quot;Build canvas with connected classification branches · 17:40&quot;,
+          &quot;source&quot;: &quot;https://www.youtube.com/watch?v=EysVZqlGoUw&amp;t=1060s&quot;,
+          &quot;sha256&quot;: &quot;c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/ignite-brk265-people-desk-activity.png&quot;,
+          &quot;label&quot;: &quot;Activity canvas with highlighted route · 20:20&quot;,
+          &quot;source&quot;: &quot;https://www.youtube.com/watch?v=EysVZqlGoUw&amp;t=1220s&quot;,
+          &quot;sha256&quot;: &quot;03c8b9b8266b52637bb1cf5a0c4e0618d2ac025771807aedbb1f33416f7a9a43&quot;
+        }
+      ]
+    },
+    &quot;session&quot;: &quot;Ignite BRK265&quot;
+  }
+}</pre></div>
+<div class="tab-panel" id="ignite-brk265-people-desk-comments-panel" role="tabpanel" aria-labelledby="ignite-brk265-people-desk-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="ignite-brk265-people-desk-comment">Add a comment</label>
+<textarea id="ignite-brk265-people-desk-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
 <button type="submit">Save comment</button>
 </form>
 <output class="comment-status" aria-live="polite"></output>
@@ -1052,6 +1158,199 @@
 <form class="comment-form">
 <label for="presentation-deck-generator-comment">Add a comment</label>
 <textarea id="presentation-deck-generator-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="ignite-prel36-device-request" data-origin="lab" aria-labelledby="ignite-prel36-device-request-title">
+<div class="bar"><span>IT OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="ignite-prel36-device-request-front ignite-prel36-device-request-back" aria-label="Flip Contoso IT Concierge: device request for schema and feedback">Flip card</button></div>
+<h2 id="ignite-prel36-device-request-title">Contoso IT Concierge: device request</h2>
+<div class="face front" id="ignite-prel36-device-request-front"><p>Let an agent look up a device in SharePoint and email a manager for review.</p><a class="shot" href="screenshots/academy-07-confirm-the-device-request-workflow-is-published.png"><img loading="lazy" src="screenshots/academy-07-confirm-the-device-request-workflow-is-published.png" alt="Published canvas: agent trigger, SharePoint lookup, Outlook send"></a><small>Microsoft training screenshot · Published canvas: agent trigger, SharePoint lookup, Outlook send</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/academy-07-confirm-the-device-request-workflow-is-published.png">Published canvas: agent trigger, SharePoint lookup, Outlook send</a> · <a href="screenshots/academy-07-confirm-the-device-request-workflow-is-published.png" download>Save PNG</a></li><li><a href="screenshots/academy-07-configure-the-workflow-text-output.png">Connected draft nodes and the ModelValue output</a> · <a href="screenshots/academy-07-configure-the-workflow-text-output.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>The calling agent passes the device and request details.</li><li><span>02</span>Get the selected device from the SharePoint inventory.</li><li><span>03</span>Send a device-request email to the manager via Outlook.</li><li><span>04</span>Return the device model to the calling agent as ModelValue.</li></ol><p class="note">Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.</p><nav aria-label="Sources for Contoso IT Concierge: device request"><a class="source" href="https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md">Open Microsoft source</a><a class="source" href="https://microsoft.github.io/agent-academy/recruit-nextgen/07-automate-with-workflows/">Agent Academy walkthrough</a></nav></div>
+<div class="face back" id="ignite-prel36-device-request-back" hidden>
+<div class="rating" role="group" aria-label="Rate Contoso IT Concierge: device request">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Contoso IT Concierge: device request card details">
+<button type="button" id="ignite-prel36-device-request-schema-tab" role="tab" aria-selected="true" aria-controls="ignite-prel36-device-request-schema-panel">Schema</button>
+<button type="button" id="ignite-prel36-device-request-comments-tab" role="tab" aria-selected="false" aria-controls="ignite-prel36-device-request-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="ignite-prel36-device-request-schema-panel" role="tabpanel" aria-labelledby="ignite-prel36-device-request-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-prel36-device-request.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Contoso IT Concierge: device request">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;ignite-prel36-device-request&quot;,
+  &quot;title&quot;: &quot;Contoso IT Concierge: device request&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;IT operations&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/academy-07-confirm-the-device-request-workflow-is-published.png&quot;,
+      &quot;alt&quot;: &quot;Published canvas: agent trigger, SharePoint lookup, Outlook send&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Let an agent look up a device in SharePoint and email a manager for review.&quot;,
+    &quot;steps&quot;: [
+      &quot;The calling agent passes the device and request details.&quot;,
+      &quot;Get the selected device from the SharePoint inventory.&quot;,
+      &quot;Send a device-request email to the manager via Outlook.&quot;,
+      &quot;Return the device model to the calling agent as ModelValue.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Agent Academy walkthrough&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/agent-academy/recruit-nextgen/07-automate-with-workflows/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-04T01:30:25Z&quot;,
+      &quot;sha256&quot;: &quot;0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/academy-07-confirm-the-device-request-workflow-is-published.png&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-confirm-the-device-request-workflow-is-published.png&quot;,
+          &quot;label&quot;: &quot;Published canvas: agent trigger, SharePoint lookup, Outlook send&quot;,
+          &quot;sha256&quot;: &quot;0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/academy-07-configure-the-workflow-text-output.png&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-configure-the-workflow-text-output.png&quot;,
+          &quot;label&quot;: &quot;Connected draft nodes and the ModelValue output&quot;,
+          &quot;sha256&quot;: &quot;800105f99c72cc341c2dbb9d25113bfdf0dccb05174b57db53786487c21fff4b&quot;
+        }
+      ]
+    },
+    &quot;session&quot;: &quot;Ignite PREL36&quot;
+  }
+}</pre></div>
+<div class="tab-panel" id="ignite-prel36-device-request-comments-panel" role="tabpanel" aria-labelledby="ignite-prel36-device-request-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="ignite-prel36-device-request-comment">Add a comment</label>
+<textarea id="ignite-prel36-device-request-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="academy-autonomous-resume-intake" data-origin="lab" aria-labelledby="academy-autonomous-resume-intake-title">
+<div class="bar"><span>HR</span><button type="button" aria-pressed="false" aria-controls="academy-autonomous-resume-intake-front academy-autonomous-resume-intake-back" aria-label="Flip Autonomous resume intake: human review for schema and feedback">Flip card</button></div>
+<h2 id="academy-autonomous-resume-intake-title">Autonomous resume intake: human review</h2>
+<div class="face front" id="academy-autonomous-resume-intake-front"><p>Stop junk and auto-replies, and ask a reviewer before filing an unclear email as an application.</p><a class="shot" href="screenshots/academy-m09-9-2-4-branch-structure.png"><img loading="lazy" src="screenshots/academy-m09-9-2-4-branch-structure.png" alt="Designer: email classification, human review, and stop branches"></a><small>Microsoft training run capture · Designer: email classification, human review, and stop branches</small><details><summary>Open or save captures (3)</summary><ul><li><a href="screenshots/academy-m09-9-2-4-branch-structure.png">Designer: email classification, human review, and stop branches</a> · <a href="screenshots/academy-m09-9-2-4-branch-structure.png" download>Save PNG</a></li><li><a href="screenshots/academy-m09-9-3-2-review-no-run-succeeded.png">Activity: No stops without filing</a> · <a href="screenshots/academy-m09-9-3-2-review-no-run-succeeded.png" download>Save PNG</a></li><li><a href="screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png">Activity: Yes reaches PDF detection and Dataverse filing</a> · <a href="screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Classify the incoming email as Application, OutOfOffice, Junk, or Other.</li><li><span>02</span>Stop auto-replies and junk. Send Other to human review before treating it as an application.</li><li><span>03</span>On No, end as not an application. On Yes, rejoin the application processing path.</li><li><span>04</span>Detect PDF attachments, file the resume in Dataverse, and attach it to the record.</li></ol><p class="note">Microsoft training runs show both reviewer decisions. The Yes capture shows filing and attachment in Dataverse; it does not show subsequent matching or Teams notification. No workflow ran in your tenant.</p><nav aria-label="Sources for Autonomous resume intake: human review"><a class="source" href="https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/">Open Microsoft source</a></nav></div>
+<div class="face back" id="academy-autonomous-resume-intake-back" hidden>
+<div class="rating" role="group" aria-label="Rate Autonomous resume intake: human review">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Autonomous resume intake: human review card details">
+<button type="button" id="academy-autonomous-resume-intake-schema-tab" role="tab" aria-selected="true" aria-controls="academy-autonomous-resume-intake-schema-panel">Schema</button>
+<button type="button" id="academy-autonomous-resume-intake-comments-tab" role="tab" aria-selected="false" aria-controls="academy-autonomous-resume-intake-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="academy-autonomous-resume-intake-schema-panel" role="tabpanel" aria-labelledby="academy-autonomous-resume-intake-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/academy-autonomous-resume-intake.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Autonomous resume intake: human review">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;academy-autonomous-resume-intake&quot;,
+  &quot;title&quot;: &quot;Autonomous resume intake: human review&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/academy-m09-9-2-4-branch-structure.png&quot;,
+      &quot;alt&quot;: &quot;Designer: email classification, human review, and stop branches&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Stop junk and auto-replies, and ask a reviewer before filing an unclear email as an application.&quot;,
+    &quot;steps&quot;: [
+      &quot;Classify the incoming email as Application, OutOfOffice, Junk, or Other.&quot;,
+      &quot;Stop auto-replies and junk. Send Other to human review before treating it as an application.&quot;,
+      &quot;On No, end as not an application. On Yes, rejoin the application processing path.&quot;,
+      &quot;Detect PDF attachments, file the resume in Dataverse, and attach it to the record.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-run&quot;,
+    &quot;limitations&quot;: &quot;Microsoft training runs show both reviewer decisions. The Yes capture shows filing and attachment in Dataverse; it does not show subsequent matching or Teams notification. No workflow ran in your tenant.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-04T01:30:25Z&quot;,
+      &quot;sha256&quot;: &quot;649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/academy-m09-9-2-4-branch-structure.png&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-2-4-branch-structure.png&quot;,
+          &quot;label&quot;: &quot;Designer: email classification, human review, and stop branches&quot;,
+          &quot;sha256&quot;: &quot;649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/academy-m09-9-3-2-review-no-run-succeeded.png&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-2-review-no-run-succeeded.png&quot;,
+          &quot;label&quot;: &quot;Activity: No stops without filing&quot;,
+          &quot;sha256&quot;: &quot;bd439df0fce7571e126f94b152ad734cad1503346953b011932092117dc6224e&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-4-review-yes-run-succeeded.png&quot;,
+          &quot;label&quot;: &quot;Activity: Yes reaches PDF detection and Dataverse filing&quot;,
+          &quot;sha256&quot;: &quot;c302b14ccbec72ae04281503af1e94ae23885bc507d09250ae6a4add080b33b7&quot;
+        }
+      ]
+    }
+  }
+}</pre></div>
+<div class="tab-panel" id="academy-autonomous-resume-intake-comments-panel" role="tabpanel" aria-labelledby="academy-autonomous-resume-intake-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="academy-autonomous-resume-intake-comment">Add a comment</label>
+<textarea id="academy-autonomous-resume-intake-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
 <button type="submit">Save comment</button>
 </form>
 <output class="comment-status" aria-live="polite"></output>

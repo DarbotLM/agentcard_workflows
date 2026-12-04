@@ -1,0 +1,67 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "academy-autonomous-resume-intake",
+  "title": "Autonomous resume intake: human review",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "HR",
+    "image": {
+      "url": "screenshots/academy-m09-9-2-4-branch-structure.png",
+      "alt": "Designer: email classification, human review, and stop branches"
+    }
+  },
+  "schema": {
+    "summary": "Stop junk and auto-replies, and ask a reviewer before filing an unclear email as an application.",
+    "steps": [
+      "Classify the incoming email as Application, OutOfOffice, Junk, or Other.",
+      "Stop auto-replies and junk. Send Other to human review before treating it as an application.",
+      "On No, end as not an application. On Yes, rejoin the application processing path.",
+      "Detect PDF attachments, file the resume in Dataverse, and attach it to the record."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/",
+    "evidenceType": "lab-run",
+    "limitations": "Microsoft training runs show both reviewer decisions. The Yes capture shows filing and attachment in Dataverse; it does not show subsequent matching or Teams notification. No workflow ran in your tenant.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T01:30:25Z",
+      "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a",
+      "images": [
+        {
+          "url": "screenshots/academy-m09-9-2-4-branch-structure.png",
+          "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-2-4-branch-structure.png",
+          "label": "Designer: email classification, human review, and stop branches",
+          "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a"
+        },
+        {
+          "url": "screenshots/academy-m09-9-3-2-review-no-run-succeeded.png",
+          "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-2-review-no-run-succeeded.png",
+          "label": "Activity: No stops without filing",
+          "sha256": "bd439df0fce7571e126f94b152ad734cad1503346953b011932092117dc6224e"
+        },
+        {
+          "url": "screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png",
+          "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-4-review-yes-run-succeeded.png",
+          "label": "Activity: Yes reaches PDF detection and Dataverse filing",
+          "sha256": "c302b14ccbec72ae04281503af1e94ae23885bc507d09250ae6a4add080b33b7"
+        }
+      ]
+    }
+  }
+}

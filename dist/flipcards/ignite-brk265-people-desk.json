@@ -1,0 +1,78 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "ignite-brk265-people-desk",
+  "title": "People Desk: shared mailbox triage",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "HR",
+    "image": {
+      "url": "screenshots/ignite-brk265-people-desk-build.png",
+      "alt": "Build canvas with connected classification branches · 17:40"
+    }
+  },
+  "schema": {
+    "summary": "Classify incoming People Desk mail and route each category through a different branch.",
+    "steps": [
+      "Trigger on a new email in the shared People Desk mailbox.",
+      "Classify new-hire confirmations, benefits questions, sensitive matters, and vendor pitches.",
+      "On the new-hire branch, extract hiring details, call the onboarding agent, and update Excel tracking.",
+      "Use the Activity view to inspect the path taken by a demo run."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Watch source",
+          "url": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Watch Activity route · 20:20",
+          "url": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft Ignite session",
+          "url": "https://ignite.microsoft.com/en-US/sessions/1787856613341001ExL3-1791588120437001CBBg"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
+    "evidenceType": "video-preview",
+    "limitations": "Original 320 × 180 storyboard frames from the Microsoft Events recording. Both show workflow paths; some node labels are too small to read at this size. Use the linked recording for detail. This is a demo, not a tenant test or an export.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T01:31:43Z",
+      "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71",
+      "images": [
+        {
+          "url": "screenshots/ignite-brk265-people-desk-build.png",
+          "label": "Build canvas with connected classification branches · 17:40",
+          "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
+          "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71"
+        },
+        {
+          "url": "screenshots/ignite-brk265-people-desk-activity.png",
+          "label": "Activity canvas with highlighted route · 20:20",
+          "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s",
+          "sha256": "03c8b9b8266b52637bb1cf5a0c4e0618d2ac025771807aedbb1f33416f7a9a43"
+        }
+      ]
+    },
+    "session": "Ignite BRK265"
+  }
+}

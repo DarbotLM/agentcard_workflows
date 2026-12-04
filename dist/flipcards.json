@@ -1028,6 +1028,84 @@
   {
     "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
     "version": "0.1",
+    "id": "ignite-brk265-people-desk",
+    "title": "People Desk: shared mailbox triage",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "HR",
+      "image": {
+        "url": "screenshots/ignite-brk265-people-desk-build.png",
+        "alt": "Build canvas with connected classification branches · 17:40"
+      }
+    },
+    "schema": {
+      "summary": "Classify incoming People Desk mail and route each category through a different branch.",
+      "steps": [
+        "Trigger on a new email in the shared People Desk mailbox.",
+        "Classify new-hire confirmations, benefits questions, sensitive matters, and vendor pitches.",
+        "On the new-hire branch, extract hiring details, call the onboarding agent, and update Excel tracking.",
+        "Use the Activity view to inspect the path taken by a demo run."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch source",
+            "url": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch Activity route · 20:20",
+            "url": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s"
+          }
+        },
+        {
+          "id": "source-3",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft Ignite session",
+            "url": "https://ignite.microsoft.com/en-US/sessions/1787856613341001ExL3-1791588120437001CBBg"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
+      "evidenceType": "video-preview",
+      "limitations": "Original 320 × 180 storyboard frames from the Microsoft Events recording. Both show workflow paths; some node labels are too small to read at this size. Use the linked recording for detail. This is a demo, not a tenant test or an export.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T01:31:43Z",
+        "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71",
+        "images": [
+          {
+            "url": "screenshots/ignite-brk265-people-desk-build.png",
+            "label": "Build canvas with connected classification branches · 17:40",
+            "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
+            "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71"
+          },
+          {
+            "url": "screenshots/ignite-brk265-people-desk-activity.png",
+            "label": "Activity canvas with highlighted route · 20:20",
+            "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s",
+            "sha256": "03c8b9b8266b52637bb1cf5a0c4e0618d2ac025771807aedbb1f33416f7a9a43"
+          }
+        ]
+      },
+      "session": "Ignite BRK265"
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
     "id": "mechanics-supplier-bid-review",
     "title": "Supplier bid review and approval",
     "design": {
@@ -1601,6 +1679,143 @@
         ]
       },
       "visibleNodes": 7
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "ignite-prel36-device-request",
+    "title": "Contoso IT Concierge: device request",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "IT operations",
+      "image": {
+        "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
+        "alt": "Published canvas: agent trigger, SharePoint lookup, Outlook send"
+      }
+    },
+    "schema": {
+      "summary": "Let an agent look up a device in SharePoint and email a manager for review.",
+      "steps": [
+        "The calling agent passes the device and request details.",
+        "Get the selected device from the SharePoint inventory.",
+        "Send a device-request email to the manager via Outlook.",
+        "Return the device model to the calling agent as ModelValue."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Agent Academy walkthrough",
+            "url": "https://microsoft.github.io/agent-academy/recruit-nextgen/07-automate-with-workflows/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md",
+      "evidenceType": "lab-designer",
+      "limitations": "Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T01:30:25Z",
+        "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372",
+        "images": [
+          {
+            "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
+            "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-confirm-the-device-request-workflow-is-published.png",
+            "label": "Published canvas: agent trigger, SharePoint lookup, Outlook send",
+            "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372"
+          },
+          {
+            "url": "screenshots/academy-07-configure-the-workflow-text-output.png",
+            "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-configure-the-workflow-text-output.png",
+            "label": "Connected draft nodes and the ModelValue output",
+            "sha256": "800105f99c72cc341c2dbb9d25113bfdf0dccb05174b57db53786487c21fff4b"
+          }
+        ]
+      },
+      "session": "Ignite PREL36"
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "academy-autonomous-resume-intake",
+    "title": "Autonomous resume intake: human review",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "HR",
+      "image": {
+        "url": "screenshots/academy-m09-9-2-4-branch-structure.png",
+        "alt": "Designer: email classification, human review, and stop branches"
+      }
+    },
+    "schema": {
+      "summary": "Stop junk and auto-replies, and ask a reviewer before filing an unclear email as an application.",
+      "steps": [
+        "Classify the incoming email as Application, OutOfOffice, Junk, or Other.",
+        "Stop auto-replies and junk. Send Other to human review before treating it as an application.",
+        "On No, end as not an application. On Yes, rejoin the application processing path.",
+        "Detect PDF attachments, file the resume in Dataverse, and attach it to the record."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/",
+      "evidenceType": "lab-run",
+      "limitations": "Microsoft training runs show both reviewer decisions. The Yes capture shows filing and attachment in Dataverse; it does not show subsequent matching or Teams notification. No workflow ran in your tenant.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T01:30:25Z",
+        "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a",
+        "images": [
+          {
+            "url": "screenshots/academy-m09-9-2-4-branch-structure.png",
+            "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-2-4-branch-structure.png",
+            "label": "Designer: email classification, human review, and stop branches",
+            "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a"
+          },
+          {
+            "url": "screenshots/academy-m09-9-3-2-review-no-run-succeeded.png",
+            "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-2-review-no-run-succeeded.png",
+            "label": "Activity: No stops without filing",
+            "sha256": "bd439df0fce7571e126f94b152ad734cad1503346953b011932092117dc6224e"
+          },
+          {
+            "url": "screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png",
+            "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-4-review-yes-run-succeeded.png",
+            "label": "Activity: Yes reaches PDF detection and Dataverse filing",
+            "sha256": "c302b14ccbec72ae04281503af1e94ae23885bc507d09250ae6a4add080b33b7"
+          }
+        ]
+      }
     }
   }
 ]

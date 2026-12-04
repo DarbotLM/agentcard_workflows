@@ -1,0 +1,70 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "ignite-prel36-device-request",
+  "title": "Contoso IT Concierge: device request",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "IT operations",
+    "image": {
+      "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
+      "alt": "Published canvas: agent trigger, SharePoint lookup, Outlook send"
+    }
+  },
+  "schema": {
+    "summary": "Let an agent look up a device in SharePoint and email a manager for review.",
+    "steps": [
+      "The calling agent passes the device and request details.",
+      "Get the selected device from the SharePoint inventory.",
+      "Send a device-request email to the manager via Outlook.",
+      "Return the device model to the calling agent as ModelValue."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Agent Academy walkthrough",
+          "url": "https://microsoft.github.io/agent-academy/recruit-nextgen/07-automate-with-workflows/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md",
+    "evidenceType": "lab-designer",
+    "limitations": "Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T01:30:25Z",
+      "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372",
+      "images": [
+        {
+          "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
+          "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-confirm-the-device-request-workflow-is-published.png",
+          "label": "Published canvas: agent trigger, SharePoint lookup, Outlook send",
+          "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372"
+        },
+        {
+          "url": "screenshots/academy-07-configure-the-workflow-text-output.png",
+          "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-configure-the-workflow-text-output.png",
+          "label": "Connected draft nodes and the ModelValue output",
+          "sha256": "800105f99c72cc341c2dbb9d25113bfdf0dccb05174b57db53786487c21fff4b"
+        }
+      ]
+    },
+    "session": "Ignite PREL36"
+  }
+}

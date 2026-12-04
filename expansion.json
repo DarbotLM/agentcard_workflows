@@ -64,6 +64,45 @@
     "alternateSession": "BRK264"
   },
   {
+    "id": "ignite-brk265-people-desk",
+    "title": "People Desk: shared mailbox triage",
+    "evidenceType": "video-preview",
+    "category": "HR",
+    "summary": "Classify incoming People Desk mail and route each category through a different branch.",
+    "steps": [
+      "Trigger on a new email in the shared People Desk mailbox.",
+      "Classify new-hire confirmations, benefits questions, sensitive matters, and vendor pitches.",
+      "On the new-hire branch, extract hiring details, call the onboarding agent, and update Excel tracking.",
+      "Use the Activity view to inspect the path taken by a demo run."
+    ],
+    "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
+    "limitations": "Original 320 × 180 storyboard frames from the Microsoft Events recording. Both show workflow paths; some node labels are too small to read at this size. Use the linked recording for detail. This is a demo, not a tenant test or an export.",
+    "images": [
+      {
+        "url": "screenshots/ignite-brk265-people-desk-build.png",
+        "label": "Build canvas with connected classification branches · 17:40",
+        "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s"
+      },
+      {
+        "url": "screenshots/ignite-brk265-people-desk-activity.png",
+        "label": "Activity canvas with highlighted route · 20:20",
+        "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s"
+      }
+    ],
+    "links": [
+      [
+        "Watch Activity route · 20:20",
+        "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s"
+      ],
+      [
+        "Microsoft Ignite session",
+        "https://ignite.microsoft.com/en-US/sessions/1787856613341001ExL3-1791588120437001CBBg"
+      ]
+    ],
+    "capturedAt": "2026-12-04T01:31:43Z",
+    "session": "Ignite BRK265"
+  },
+  {
     "id": "mechanics-supplier-bid-review",
     "title": "Supplier bid review and approval",
     "evidenceType": "video-preview",
@@ -322,5 +361,74 @@
     "links": [],
     "capturedAt": "2026-12-04T00:52:32Z",
     "visibleNodes": 7
+  },
+  {
+    "id": "ignite-prel36-device-request",
+    "title": "Contoso IT Concierge: device request",
+    "evidenceType": "lab-designer",
+    "category": "IT operations",
+    "summary": "Let an agent look up a device in SharePoint and email a manager for review.",
+    "steps": [
+      "The calling agent passes the device and request details.",
+      "Get the selected device from the SharePoint inventory.",
+      "Send a device-request email to the manager via Outlook.",
+      "Return the device model to the calling agent as ModelValue."
+    ],
+    "source": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md",
+    "limitations": "Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.",
+    "images": [
+      {
+        "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
+        "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-confirm-the-device-request-workflow-is-published.png",
+        "label": "Published canvas: agent trigger, SharePoint lookup, Outlook send"
+      },
+      {
+        "url": "screenshots/academy-07-configure-the-workflow-text-output.png",
+        "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-configure-the-workflow-text-output.png",
+        "label": "Connected draft nodes and the ModelValue output"
+      }
+    ],
+    "links": [
+      [
+        "Agent Academy walkthrough",
+        "https://microsoft.github.io/agent-academy/recruit-nextgen/07-automate-with-workflows/"
+      ]
+    ],
+    "capturedAt": "2026-12-04T01:30:25Z",
+    "session": "Ignite PREL36"
+  },
+  {
+    "id": "academy-autonomous-resume-intake",
+    "title": "Autonomous resume intake: human review",
+    "evidenceType": "lab-run",
+    "category": "HR",
+    "summary": "Stop junk and auto-replies, and ask a reviewer before filing an unclear email as an application.",
+    "steps": [
+      "Classify the incoming email as Application, OutOfOffice, Junk, or Other.",
+      "Stop auto-replies and junk. Send Other to human review before treating it as an application.",
+      "On No, end as not an application. On Yes, rejoin the application processing path.",
+      "Detect PDF attachments, file the resume in Dataverse, and attach it to the record."
+    ],
+    "source": "https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/",
+    "limitations": "Microsoft training runs show both reviewer decisions. The Yes capture shows filing and attachment in Dataverse; it does not show subsequent matching or Teams notification. No workflow ran in your tenant.",
+    "images": [
+      {
+        "url": "screenshots/academy-m09-9-2-4-branch-structure.png",
+        "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-2-4-branch-structure.png",
+        "label": "Designer: email classification, human review, and stop branches"
+      },
+      {
+        "url": "screenshots/academy-m09-9-3-2-review-no-run-succeeded.png",
+        "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-2-review-no-run-succeeded.png",
+        "label": "Activity: No stops without filing"
+      },
+      {
+        "url": "screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png",
+        "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-4-review-yes-run-succeeded.png",
+        "label": "Activity: Yes reaches PDF detection and Dataverse filing"
+      }
+    ],
+    "links": [],
+    "capturedAt": "2026-12-04T01:30:25Z"
   }
 ]

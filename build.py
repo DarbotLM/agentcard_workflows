@@ -153,8 +153,8 @@ with zipfile.ZipFile(P/"workflows-02.zip","w") as bundle:
             put(file,(P/file).read_bytes())
 
 with zipfile.ZipFile(P/"workflow-library.zip","w",compression=zipfile.ZIP_DEFLATED) as bundle:
-    bundle.writestr("README.txt","Copilot Studio Workflow Flipcard library. All manifests and PNGs are included. See coverage.html for source coverage and verification limits. No tenant workflow was imported or run. Microsoft Labs attribution is in microsoft-labs-license.txt. Video preview PNGs are small stills; their individual manifests link to the publisher’s recording at the source timestamp. FlipCard JSON is reference metadata, not a Copilot Studio import package.\n")
-    paths={"flipcards.json","coverage.html","microsoft-labs-license.txt"}
+    bundle.writestr("README.txt","Copilot Studio Workflow Flipcard library. All manifests and PNGs are included. See coverage.html for source coverage and verification limits. No tenant workflow was imported or run. Microsoft Labs and Agent Academy attribution is in their respective license files. Video preview PNGs are small stills; their individual manifests link to the publisher’s recording at the source timestamp. FlipCard JSON is reference metadata, not a Copilot Studio import package.\n")
+    paths={"flipcards.json","coverage.html","microsoft-labs-license.txt","microsoft-agent-academy-license.txt"}
     for doc in manifests:
         paths.add("flipcards/"+doc["id"]+".json")
         paths.add(doc["design"]["image"]["url"])
