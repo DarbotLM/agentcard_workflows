@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script><script src="workflow-ocr.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>32 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>33 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
 <section id="ignite-and-recent" aria-labelledby="release-title"><h2 class="batch-title" id="release-title">Ignite and recent Microsoft examples</h2><p class="batch-note">Video preview frames, official screenshots, lab runs, and sample designs are labeled separately. Use the timestamped source to see video detail.</p><div class="gallery"><article class="card" id="ignite-2026-helpdesk" data-origin="video" aria-labelledby="ignite-2026-helpdesk-title">
 <div class="bar"><span>IGNITE 2026 · BRK258</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-helpdesk-front ignite-2026-helpdesk-back" aria-label="Flip Ignite help-desk email triage for schema and feedback">Flip card</button></div>
@@ -1416,6 +1416,108 @@
 <form class="comment-form">
 <label for="academy-autonomous-resume-intake-comment">Add a comment</label>
 <textarea id="academy-autonomous-resume-intake-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="learn-classic-teams-summary" data-origin="learn" aria-labelledby="learn-classic-teams-summary-title">
+<div class="bar"><span>MICROSOFT LEARNING · CLASSIC COPILOT STUDIO</span><button type="button" aria-pressed="false" aria-controls="learn-classic-teams-summary-front learn-classic-teams-summary-back" aria-label="Flip Send a task summary to Teams for schema and feedback">Flip card</button></div>
+<h2 id="learn-classic-teams-summary-title">Send a task summary to Teams</h2>
+<div class="face front" id="learn-classic-teams-summary-front"><p>An agent calls a flow to post its task-analysis summary in Teams and gets the message link back.</p><a class="shot" href="screenshots/learn-classic-teams-summary.png"><img loading="lazy" src="screenshots/learn-classic-teams-summary.png" alt="Classic workflow canvas · Teams post connected to agent response"></a><small>Microsoft Learn UI screenshot · Classic workflow canvas · Teams post connected to agent response</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/learn-classic-teams-summary.png">Classic workflow canvas · Teams post connected to agent response</a> · <a href="screenshots/learn-classic-teams-summary.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Accept the Task Summary text when the agent calls the flow.</li><li><span>02</span>Post the summary to a Teams channel as the Flow bot.</li><li><span>03</span>Return the Teams message link to the agent.</li></ol><p class="note">Microsoft training screenshot from the classic designer. The crop shows the connected Teams and response actions; the lab documents the trigger and field mappings. No message was sent or workflow run for this library.</p><nav aria-label="Sources for Send a task summary to Teams"><a class="source" href="https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/standard-04-workflow-tools.html">Open Microsoft source</a><a class="source" href="https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/media/workflow-teams-action.png">Original workflow screenshot</a><a class="source" href="https://github.com/MicrosoftLearning/mslearn-copilotstudio/blob/main/LICENSE">Microsoft Learning source license</a></nav></div>
+<div class="face back" id="learn-classic-teams-summary-back" hidden>
+<div class="rating" role="group" aria-label="Rate Send a task summary to Teams">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Classic workflow canvas · Teams post connected to agent response</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/learn-classic-teams-summary.png" alt="Classic workflow canvas · Teams post connected to agent response" width="648" height="665"><svg class="ocr-overlay" viewBox="0 0 648 665" aria-hidden="true"><rect x="20.0" y="19.0" width="39.5" height="45.0"/><rect x="80.0" y="37.0" width="28.5" height="11.0"/><rect x="112.5" y="40.0" width="58.5" height="11.0"/><rect x="175.5" y="37.0" width="12.0" height="11.0"/><rect x="204.0" y="37.0" width="29.0" height="11.0"/><rect x="237.0" y="40.0" width="14.5" height="8.0"/><rect x="255.0" y="37.0" width="53.0" height="11.0"/><rect x="16.0" y="87.5" width="27.0" height="11.0"/><rect x="31.0" y="118.5" width="29.5" height="11.0"/><rect x="65.5" y="119.0" width="21.5" height="10.5"/><rect x="16.0" y="153.5" width="27.0" height="11.0"/><rect x="30.5" y="184.5" width="53.0" height="11.0"/><rect x="15.5" y="221.5" width="33.5" height="11.0"/><rect x="30.5" y="251.5" width="54.5" height="11.0"/><rect x="15.0" y="289.0" width="53.5" height="11.0"/><rect x="30.5" y="320.0" width="50.0" height="11.0"/><rect x="16.0" y="356.0" width="57.0" height="14.0"/><rect x="108.5" y="392.0" width="48.0" height="11.0"/><rect x="193.5" y="392.0" width="28.5" height="11.0"/><rect x="280.0" y="392.0" width="30.0" height="13.5"/><rect x="363.0" y="389.5" width="78.5" height="15.5"/><rect x="33.0" y="429.5" width="27.5" height="11.5"/><rect x="66.5" y="432.0" width="60.5" height="12.0"/><rect x="80.0" y="615.0" width="58.0" height="14.0"/><rect x="142.0" y="616.0" width="14.0" height="10.0"/><rect x="160.5" y="615.0" width="22.0" height="11.0"/><rect x="186.5" y="616.0" width="38.5" height="13.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (27)</option><option value="0">ab · 88%</option><option value="1">Post · 96%</option><option value="2">message · 96%</option><option value="3">in · 94%</option><option value="4">chat · 97%</option><option value="5">or · 97%</option><option value="6">channel · 96%</option><option value="7">Post · 96%</option><option value="8">Flow · 96%</option><option value="9">bot · 97%</option><option value="10">Post · 96%</option><option value="11">Channel · 95%</option><option value="12">Team · 79%</option><option value="13">Contoso · 91%</option><option value="14">Channel · 87%</option><option value="15">General · 96%</option><option value="16">Message · 90%</option><option value="17">Normal · 91%</option><option value="18">Arial · 97%</option><option value="19">15px · 82%</option><option value="20">Bi · 81%</option><option value="21">Add · 97%</option><option value="22">message · 97%</option><option value="23">Respond · 97%</option><option value="24">to · 97%</option><option value="25">the · 96%</option><option value="26">agent · 96%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/learn-classic-teams-summary.png">Open crop full size</a><a href="ocr/learn-classic-teams-summary.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Send a task summary to Teams card details">
+<button type="button" id="learn-classic-teams-summary-schema-tab" role="tab" aria-selected="true" aria-controls="learn-classic-teams-summary-schema-panel">Schema</button>
+<button type="button" id="learn-classic-teams-summary-comments-tab" role="tab" aria-selected="false" aria-controls="learn-classic-teams-summary-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="learn-classic-teams-summary-schema-panel" role="tabpanel" aria-labelledby="learn-classic-teams-summary-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/learn-classic-teams-summary.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Send a task summary to Teams">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;learn-classic-teams-summary&quot;,
+  &quot;title&quot;: &quot;Send a task summary to Teams&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Microsoft Learning · Classic Copilot Studio&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/learn-classic-teams-summary.png&quot;,
+      &quot;alt&quot;: &quot;Classic workflow canvas · Teams post connected to agent response&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;An agent calls a flow to post its task-analysis summary in Teams and gets the message link back.&quot;,
+    &quot;steps&quot;: [
+      &quot;Accept the Task Summary text when the agent calls the flow.&quot;,
+      &quot;Post the summary to a Teams channel as the Flow bot.&quot;,
+      &quot;Return the Teams message link to the agent.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/standard-04-workflow-tools.html&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Original workflow screenshot&quot;,
+          &quot;url&quot;: &quot;https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/media/workflow-teams-action.png&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-3&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Microsoft Learning source license&quot;,
+          &quot;url&quot;: &quot;https://github.com/MicrosoftLearning/mslearn-copilotstudio/blob/main/LICENSE&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/standard-04-workflow-tools.html&quot;,
+    &quot;evidenceType&quot;: &quot;learn-ui&quot;,
+    &quot;limitations&quot;: &quot;Microsoft training screenshot from the classic designer. The crop shows the connected Teams and response actions; the lab documents the trigger and field mappings. No message was sent or workflow run for this library.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-04T15:23:08Z&quot;,
+      &quot;sha256&quot;: &quot;8fbac9ecba79ba0e56b03f4c3b2e42d7004b2e5c9bd6bb556f714577dd10ec3a&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/learn-classic-teams-summary.png&quot;,
+          &quot;label&quot;: &quot;Classic workflow canvas · Teams post connected to agent response&quot;,
+          &quot;source&quot;: &quot;https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/media/workflow-teams-action.png&quot;,
+          &quot;sha256&quot;: &quot;8fbac9ecba79ba0e56b03f4c3b2e42d7004b2e5c9bd6bb556f714577dd10ec3a&quot;
+        }
+      ]
+    },
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/learn-classic-teams-summary.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="learn-classic-teams-summary-comments-panel" role="tabpanel" aria-labelledby="learn-classic-teams-summary-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="learn-classic-teams-summary-comment">Add a comment</label>
+<textarea id="learn-classic-teams-summary-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
 <button type="submit">Save comment</button>
 </form>
 <output class="comment-status" aria-live="polite"></output>

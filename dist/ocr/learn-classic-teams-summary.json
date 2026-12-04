@@ -1,0 +1,699 @@
+{
+  "width": 648,
+  "height": 665,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "right": 648,
+    "bottom": 665
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1200,
+    "height": 780
+  },
+  "originalSha256": "48b4f67caad0ce55fd7ef7573eac1ce20f53a0b1008755703afb88b705eeb80e",
+  "imageSha256": "8fbac9ecba79ba0e56b03f4c3b2e42d7004b2e5c9bd6bb556f714577dd10ec3a",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "ab Post message in chat or channel\nPost\nFlow bot\nPost\nChannel\nTeam\nContoso\nChannel\nGeneral\nMessage\nNormal\nArial\n15px\nBi\nAdd message\nRespond to the agent",
+    "lines": [
+      {
+        "text": "ab Post message in chat or channel",
+        "words": [
+          {
+            "text": "ab",
+            "confidence": 0.8795,
+            "boundingBox": {
+              "topLeft": {
+                "x": 20.0,
+                "y": 19.0
+              },
+              "topRight": {
+                "x": 59.5,
+                "y": 19.0
+              },
+              "bottomRight": {
+                "x": 59.5,
+                "y": 64.0
+              },
+              "bottomLeft": {
+                "x": 20.0,
+                "y": 64.0
+              }
+            }
+          },
+          {
+            "text": "Post",
+            "confidence": 0.9569,
+            "boundingBox": {
+              "topLeft": {
+                "x": 80.0,
+                "y": 37.0
+              },
+              "topRight": {
+                "x": 108.5,
+                "y": 37.0
+              },
+              "bottomRight": {
+                "x": 108.5,
+                "y": 48.0
+              },
+              "bottomLeft": {
+                "x": 80.0,
+                "y": 48.0
+              }
+            }
+          },
+          {
+            "text": "message",
+            "confidence": 0.9611,
+            "boundingBox": {
+              "topLeft": {
+                "x": 112.5,
+                "y": 40.0
+              },
+              "topRight": {
+                "x": 171.0,
+                "y": 40.0
+              },
+              "bottomRight": {
+                "x": 171.0,
+                "y": 51.0
+              },
+              "bottomLeft": {
+                "x": 112.5,
+                "y": 51.0
+              }
+            }
+          },
+          {
+            "text": "in",
+            "confidence": 0.9433,
+            "boundingBox": {
+              "topLeft": {
+                "x": 175.5,
+                "y": 37.0
+              },
+              "topRight": {
+                "x": 187.5,
+                "y": 37.0
+              },
+              "bottomRight": {
+                "x": 187.5,
+                "y": 48.0
+              },
+              "bottomLeft": {
+                "x": 175.5,
+                "y": 48.0
+              }
+            }
+          },
+          {
+            "text": "chat",
+            "confidence": 0.9674,
+            "boundingBox": {
+              "topLeft": {
+                "x": 204.0,
+                "y": 37.0
+              },
+              "topRight": {
+                "x": 233.0,
+                "y": 37.0
+              },
+              "bottomRight": {
+                "x": 233.0,
+                "y": 48.0
+              },
+              "bottomLeft": {
+                "x": 204.0,
+                "y": 48.0
+              }
+            }
+          },
+          {
+            "text": "or",
+            "confidence": 0.9686,
+            "boundingBox": {
+              "topLeft": {
+                "x": 237.0,
+                "y": 40.0
+              },
+              "topRight": {
+                "x": 251.5,
+                "y": 40.0
+              },
+              "bottomRight": {
+                "x": 251.5,
+                "y": 48.0
+              },
+              "bottomLeft": {
+                "x": 237.0,
+                "y": 48.0
+              }
+            }
+          },
+          {
+            "text": "channel",
+            "confidence": 0.9645,
+            "boundingBox": {
+              "topLeft": {
+                "x": 255.0,
+                "y": 37.0
+              },
+              "topRight": {
+                "x": 308.0,
+                "y": 37.0
+              },
+              "bottomRight": {
+                "x": 308.0,
+                "y": 48.0
+              },
+              "bottomLeft": {
+                "x": 255.0,
+                "y": 48.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Post",
+        "words": [
+          {
+            "text": "Post",
+            "confidence": 0.9623,
+            "boundingBox": {
+              "topLeft": {
+                "x": 16.0,
+                "y": 87.5
+              },
+              "topRight": {
+                "x": 43.0,
+                "y": 87.5
+              },
+              "bottomRight": {
+                "x": 43.0,
+                "y": 98.5
+              },
+              "bottomLeft": {
+                "x": 16.0,
+                "y": 98.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Flow bot",
+        "words": [
+          {
+            "text": "Flow",
+            "confidence": 0.9622,
+            "boundingBox": {
+              "topLeft": {
+                "x": 31.0,
+                "y": 118.5
+              },
+              "topRight": {
+                "x": 60.5,
+                "y": 118.5
+              },
+              "bottomRight": {
+                "x": 60.5,
+                "y": 129.5
+              },
+              "bottomLeft": {
+                "x": 31.0,
+                "y": 129.5
+              }
+            }
+          },
+          {
+            "text": "bot",
+            "confidence": 0.968,
+            "boundingBox": {
+              "topLeft": {
+                "x": 65.5,
+                "y": 119.0
+              },
+              "topRight": {
+                "x": 87.0,
+                "y": 119.0
+              },
+              "bottomRight": {
+                "x": 87.0,
+                "y": 129.5
+              },
+              "bottomLeft": {
+                "x": 65.5,
+                "y": 129.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Post",
+        "words": [
+          {
+            "text": "Post",
+            "confidence": 0.9585,
+            "boundingBox": {
+              "topLeft": {
+                "x": 16.0,
+                "y": 153.5
+              },
+              "topRight": {
+                "x": 43.0,
+                "y": 153.5
+              },
+              "bottomRight": {
+                "x": 43.0,
+                "y": 164.5
+              },
+              "bottomLeft": {
+                "x": 16.0,
+                "y": 164.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Channel",
+        "words": [
+          {
+            "text": "Channel",
+            "confidence": 0.9513,
+            "boundingBox": {
+              "topLeft": {
+                "x": 30.5,
+                "y": 184.5
+              },
+              "topRight": {
+                "x": 83.5,
+                "y": 184.5
+              },
+              "bottomRight": {
+                "x": 83.5,
+                "y": 195.5
+              },
+              "bottomLeft": {
+                "x": 30.5,
+                "y": 195.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Team",
+        "words": [
+          {
+            "text": "Team",
+            "confidence": 0.7946,
+            "boundingBox": {
+              "topLeft": {
+                "x": 15.5,
+                "y": 221.5
+              },
+              "topRight": {
+                "x": 49.0,
+                "y": 221.5
+              },
+              "bottomRight": {
+                "x": 49.0,
+                "y": 232.5
+              },
+              "bottomLeft": {
+                "x": 15.5,
+                "y": 232.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Contoso",
+        "words": [
+          {
+            "text": "Contoso",
+            "confidence": 0.9136,
+            "boundingBox": {
+              "topLeft": {
+                "x": 30.5,
+                "y": 251.5
+              },
+              "topRight": {
+                "x": 85.0,
+                "y": 251.5
+              },
+              "bottomRight": {
+                "x": 85.0,
+                "y": 262.5
+              },
+              "bottomLeft": {
+                "x": 30.5,
+                "y": 262.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Channel",
+        "words": [
+          {
+            "text": "Channel",
+            "confidence": 0.8687,
+            "boundingBox": {
+              "topLeft": {
+                "x": 15.0,
+                "y": 289.0
+              },
+              "topRight": {
+                "x": 68.5,
+                "y": 289.0
+              },
+              "bottomRight": {
+                "x": 68.5,
+                "y": 300.0
+              },
+              "bottomLeft": {
+                "x": 15.0,
+                "y": 300.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "General",
+        "words": [
+          {
+            "text": "General",
+            "confidence": 0.9625,
+            "boundingBox": {
+              "topLeft": {
+                "x": 30.5,
+                "y": 320.0
+              },
+              "topRight": {
+                "x": 80.5,
+                "y": 320.0
+              },
+              "bottomRight": {
+                "x": 80.5,
+                "y": 331.0
+              },
+              "bottomLeft": {
+                "x": 30.5,
+                "y": 331.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Message",
+        "words": [
+          {
+            "text": "Message",
+            "confidence": 0.903,
+            "boundingBox": {
+              "topLeft": {
+                "x": 16.0,
+                "y": 356.0
+              },
+              "topRight": {
+                "x": 73.0,
+                "y": 356.0
+              },
+              "bottomRight": {
+                "x": 73.0,
+                "y": 370.0
+              },
+              "bottomLeft": {
+                "x": 16.0,
+                "y": 370.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Normal",
+        "words": [
+          {
+            "text": "Normal",
+            "confidence": 0.9128,
+            "boundingBox": {
+              "topLeft": {
+                "x": 108.5,
+                "y": 392.0
+              },
+              "topRight": {
+                "x": 156.5,
+                "y": 392.0
+              },
+              "bottomRight": {
+                "x": 156.5,
+                "y": 403.0
+              },
+              "bottomLeft": {
+                "x": 108.5,
+                "y": 403.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Arial",
+        "words": [
+          {
+            "text": "Arial",
+            "confidence": 0.967,
+            "boundingBox": {
+              "topLeft": {
+                "x": 193.5,
+                "y": 392.0
+              },
+              "topRight": {
+                "x": 222.0,
+                "y": 392.0
+              },
+              "bottomRight": {
+                "x": 222.0,
+                "y": 403.0
+              },
+              "bottomLeft": {
+                "x": 193.5,
+                "y": 403.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "15px",
+        "words": [
+          {
+            "text": "15px",
+            "confidence": 0.8162,
+            "boundingBox": {
+              "topLeft": {
+                "x": 280.0,
+                "y": 392.0
+              },
+              "topRight": {
+                "x": 310.0,
+                "y": 392.0
+              },
+              "bottomRight": {
+                "x": 310.0,
+                "y": 405.5
+              },
+              "bottomLeft": {
+                "x": 280.0,
+                "y": 405.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Bi",
+        "words": [
+          {
+            "text": "Bi",
+            "confidence": 0.8077,
+            "boundingBox": {
+              "topLeft": {
+                "x": 363.0,
+                "y": 389.5
+              },
+              "topRight": {
+                "x": 441.5,
+                "y": 389.5
+              },
+              "bottomRight": {
+                "x": 441.5,
+                "y": 405.0
+              },
+              "bottomLeft": {
+                "x": 363.0,
+                "y": 405.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Add message",
+        "words": [
+          {
+            "text": "Add",
+            "confidence": 0.9661,
+            "boundingBox": {
+              "topLeft": {
+                "x": 33.0,
+                "y": 429.5
+              },
+              "topRight": {
+                "x": 60.5,
+                "y": 429.5
+              },
+              "bottomRight": {
+                "x": 60.5,
+                "y": 441.0
+              },
+              "bottomLeft": {
+                "x": 33.0,
+                "y": 441.0
+              }
+            }
+          },
+          {
+            "text": "message",
+            "confidence": 0.9675,
+            "boundingBox": {
+              "topLeft": {
+                "x": 66.5,
+                "y": 432.0
+              },
+              "topRight": {
+                "x": 127.0,
+                "y": 432.0
+              },
+              "bottomRight": {
+                "x": 127.0,
+                "y": 444.0
+              },
+              "bottomLeft": {
+                "x": 66.5,
+                "y": 444.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Respond to the agent",
+        "words": [
+          {
+            "text": "Respond",
+            "confidence": 0.967,
+            "boundingBox": {
+              "topLeft": {
+                "x": 80.0,
+                "y": 615.0
+              },
+              "topRight": {
+                "x": 138.0,
+                "y": 615.0
+              },
+              "bottomRight": {
+                "x": 138.0,
+                "y": 629.0
+              },
+              "bottomLeft": {
+                "x": 80.0,
+                "y": 629.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9675,
+            "boundingBox": {
+              "topLeft": {
+                "x": 142.0,
+                "y": 616.0
+              },
+              "topRight": {
+                "x": 156.0,
+                "y": 616.0
+              },
+              "bottomRight": {
+                "x": 156.0,
+                "y": 626.0
+              },
+              "bottomLeft": {
+                "x": 142.0,
+                "y": 626.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9628,
+            "boundingBox": {
+              "topLeft": {
+                "x": 160.5,
+                "y": 615.0
+              },
+              "topRight": {
+                "x": 182.5,
+                "y": 615.0
+              },
+              "bottomRight": {
+                "x": 182.5,
+                "y": 626.0
+              },
+              "bottomLeft": {
+                "x": 160.5,
+                "y": 626.0
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9628,
+            "boundingBox": {
+              "topLeft": {
+                "x": 186.5,
+                "y": 616.0
+              },
+              "topRight": {
+                "x": 225.0,
+                "y": 616.0
+              },
+              "bottomRight": {
+                "x": 225.0,
+                "y": 629.0
+              },
+              "bottomLeft": {
+                "x": 186.5,
+                "y": 629.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

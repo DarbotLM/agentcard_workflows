@@ -430,5 +430,37 @@
     ],
     "links": [],
     "capturedAt": "2026-12-04T01:30:25Z"
+  },
+  {
+    "id": "learn-classic-teams-summary",
+    "title": "Send a task summary to Teams",
+    "evidenceType": "learn-ui",
+    "category": "Microsoft Learning · Classic Copilot Studio",
+    "summary": "An agent calls a flow to post its task-analysis summary in Teams and gets the message link back.",
+    "steps": [
+      "Accept the Task Summary text when the agent calls the flow.",
+      "Post the summary to a Teams channel as the Flow bot.",
+      "Return the Teams message link to the agent."
+    ],
+    "source": "https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/standard-04-workflow-tools.html",
+    "limitations": "Microsoft training screenshot from the classic designer. The crop shows the connected Teams and response actions; the lab documents the trigger and field mappings. No message was sent or workflow run for this library.",
+    "images": [
+      {
+        "url": "screenshots/learn-classic-teams-summary.png",
+        "label": "Classic workflow canvas · Teams post connected to agent response",
+        "source": "https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/media/workflow-teams-action.png"
+      }
+    ],
+    "links": [
+      [
+        "Original workflow screenshot",
+        "https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/media/workflow-teams-action.png"
+      ],
+      [
+        "Microsoft Learning source license",
+        "https://github.com/MicrosoftLearning/mslearn-copilotstudio/blob/main/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-04T15:23:08Z"
   }
 ]

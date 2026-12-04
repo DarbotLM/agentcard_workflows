@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const arr = JSON.parse(fs.readFileSync('dist/flipcards.json','utf8'));
 const html = fs.readFileSync('dist/index.html','utf8');
 const captures = new Set(arr.flatMap(c=>c.metadata.ocrLayers));
-assert.equal(captures.size,37);
+assert.equal(captures.size,38);
 assert.equal((html.match(/class="ocr-review"/g)||[]).length,arr.length);
 assert.equal((html.match(/class="ocr-capture"/g)||[]).length,captures.size);
 for (const layer of captures) {
