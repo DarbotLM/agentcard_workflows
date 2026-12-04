@@ -1,0 +1,412 @@
+{
+  "width": 1193,
+  "height": 290,
+  "crop": {
+    "left": 82,
+    "top": 101,
+    "right": 1275,
+    "bottom": 391
+  },
+  "excludedChromePixels": [
+    [
+      0,
+      0,
+      133,
+      16
+    ]
+  ],
+  "sourceSize": {
+    "width": 1358,
+    "height": 403
+  },
+  "originalSha256": "e77662b408764f1a9d5459f29ea84bb7a0d07ea2804fadf0504e156be79125f2",
+  "imageSha256": "501dc3ecf1808ddf4d7b3ab85e9413e07dfadf8cbb6ca0a394ee850338c0b275",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "guided\nresolution\nan support\ndomain\nsearch knowledge\nresolution\nsubmitted\nbase diagnostic SOPs\nresolved via\nEscalate",
+    "lines": [
+      {
+        "text": "guided",
+        "words": [
+          {
+            "text": "guided",
+            "confidence": 0.9197,
+            "boundingBox": {
+              "topLeft": {
+                "x": 875.0,
+                "y": 14.0
+              },
+              "topRight": {
+                "x": 906.0,
+                "y": 14.0
+              },
+              "bottomRight": {
+                "x": 906.0,
+                "y": 23.0
+              },
+              "bottomLeft": {
+                "x": 875.0,
+                "y": 23.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "resolution",
+        "words": [
+          {
+            "text": "resolution",
+            "confidence": 0.8065,
+            "boundingBox": {
+              "topLeft": {
+                "x": 872.0,
+                "y": 27.0
+              },
+              "topRight": {
+                "x": 917.0,
+                "y": 27.0
+              },
+              "bottomRight": {
+                "x": 917.0,
+                "y": 34.0
+              },
+              "bottomLeft": {
+                "x": 872.0,
+                "y": 34.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "an support",
+        "words": [
+          {
+            "text": "an",
+            "confidence": 0.8801,
+            "boundingBox": {
+              "topLeft": {
+                "x": 86.0,
+                "y": 81.0
+              },
+              "topRight": {
+                "x": 96.0,
+                "y": 81.0
+              },
+              "bottomRight": {
+                "x": 96.0,
+                "y": 86.0
+              },
+              "bottomLeft": {
+                "x": 86.0,
+                "y": 86.0
+              }
+            }
+          },
+          {
+            "text": "support",
+            "confidence": 0.8961,
+            "boundingBox": {
+              "topLeft": {
+                "x": 111.0,
+                "y": 80.0
+              },
+              "topRight": {
+                "x": 146.0,
+                "y": 80.0
+              },
+              "bottomRight": {
+                "x": 146.0,
+                "y": 88.0
+              },
+              "bottomLeft": {
+                "x": 111.0,
+                "y": 88.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "domain",
+        "words": [
+          {
+            "text": "domain",
+            "confidence": 0.9327,
+            "boundingBox": {
+              "topLeft": {
+                "x": 291.0,
+                "y": 79.0
+              },
+              "topRight": {
+                "x": 324.0,
+                "y": 79.0
+              },
+              "bottomRight": {
+                "x": 324.0,
+                "y": 86.0
+              },
+              "bottomLeft": {
+                "x": 291.0,
+                "y": 86.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "search knowledge",
+        "words": [
+          {
+            "text": "search",
+            "confidence": 0.8307,
+            "boundingBox": {
+              "topLeft": {
+                "x": 447.0,
+                "y": 79.0
+              },
+              "topRight": {
+                "x": 541.0,
+                "y": 79.0
+              },
+              "bottomRight": {
+                "x": 541.0,
+                "y": 88.0
+              },
+              "bottomLeft": {
+                "x": 447.0,
+                "y": 88.0
+              }
+            }
+          },
+          {
+            "text": "knowledge",
+            "confidence": 0.8284,
+            "boundingBox": {
+              "topLeft": {
+                "x": 493.0,
+                "y": 79.0
+              },
+              "topRight": {
+                "x": 541.0,
+                "y": 79.0
+              },
+              "bottomRight": {
+                "x": 541.0,
+                "y": 88.0
+              },
+              "bottomLeft": {
+                "x": 493.0,
+                "y": 88.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "resolution",
+        "words": [
+          {
+            "text": "resolution",
+            "confidence": 0.7561,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1079.0,
+                "y": 67.0
+              },
+              "topRight": {
+                "x": 1126.0,
+                "y": 67.0
+              },
+              "bottomRight": {
+                "x": 1126.0,
+                "y": 95.0
+              },
+              "bottomLeft": {
+                "x": 1079.0,
+                "y": 95.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "submitted",
+        "words": [
+          {
+            "text": "submitted",
+            "confidence": 0.7742,
+            "boundingBox": {
+              "topLeft": {
+                "x": 105.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 150.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 150.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 105.0,
+                "y": 99.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "base diagnostic SOPs",
+        "words": [
+          {
+            "text": "base",
+            "confidence": 0.8916,
+            "boundingBox": {
+              "topLeft": {
+                "x": 447.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 468.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 468.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 447.0,
+                "y": 99.0
+              }
+            }
+          },
+          {
+            "text": "diagnostic",
+            "confidence": 0.849,
+            "boundingBox": {
+              "topLeft": {
+                "x": 481.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 528.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 528.0,
+                "y": 101.0
+              },
+              "bottomLeft": {
+                "x": 481.0,
+                "y": 101.0
+              }
+            }
+          },
+          {
+            "text": "SOPs",
+            "confidence": 0.7601,
+            "boundingBox": {
+              "topLeft": {
+                "x": 531.0,
+                "y": 93.0
+              },
+              "topRight": {
+                "x": 556.0,
+                "y": 93.0
+              },
+              "bottomRight": {
+                "x": 556.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 531.0,
+                "y": 99.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "resolved via",
+        "words": [
+          {
+            "text": "resolved",
+            "confidence": 0.9437,
+            "boundingBox": {
+              "topLeft": {
+                "x": 703.0,
+                "y": 162.0
+              },
+              "topRight": {
+                "x": 741.0,
+                "y": 162.0
+              },
+              "bottomRight": {
+                "x": 741.0,
+                "y": 169.0
+              },
+              "bottomLeft": {
+                "x": 703.0,
+                "y": 169.0
+              }
+            }
+          },
+          {
+            "text": "via",
+            "confidence": 0.7536,
+            "boundingBox": {
+              "topLeft": {
+                "x": 745.0,
+                "y": 164.0
+              },
+              "topRight": {
+                "x": 758.0,
+                "y": 164.0
+              },
+              "bottomRight": {
+                "x": 758.0,
+                "y": 169.0
+              },
+              "bottomLeft": {
+                "x": 745.0,
+                "y": 169.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Escalate",
+        "words": [
+          {
+            "text": "Escalate",
+            "confidence": 0.7265,
+            "boundingBox": {
+              "topLeft": {
+                "x": 836.0,
+                "y": 244.0
+              },
+              "topRight": {
+                "x": 874.0,
+                "y": 244.0
+              },
+              "bottomRight": {
+                "x": 874.0,
+                "y": 251.0
+              },
+              "bottomLeft": {
+                "x": 836.0,
+                "y": 251.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

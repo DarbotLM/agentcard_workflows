@@ -41,27 +41,32 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T01:30:25Z",
-      "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a",
+      "sha256": "7d515d5b10b28d4ec031cf118665618164b6628594d1addbadf659930084110b",
       "images": [
         {
           "url": "screenshots/academy-m09-9-2-4-branch-structure.png",
           "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-2-4-branch-structure.png",
           "label": "Designer: email classification, human review, and stop branches",
-          "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a"
+          "sha256": "7d515d5b10b28d4ec031cf118665618164b6628594d1addbadf659930084110b"
         },
         {
           "url": "screenshots/academy-m09-9-3-2-review-no-run-succeeded.png",
           "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-2-review-no-run-succeeded.png",
           "label": "Activity: No stops without filing",
-          "sha256": "bd439df0fce7571e126f94b152ad734cad1503346953b011932092117dc6224e"
+          "sha256": "b430c71ff3a25cb2307772a94564b542311351c5741d36baa461f619a4158f42"
         },
         {
           "url": "screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png",
           "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-4-review-yes-run-succeeded.png",
           "label": "Activity: Yes reaches PDF detection and Dataverse filing",
-          "sha256": "c302b14ccbec72ae04281503af1e94ae23885bc507d09250ae6a4add080b33b7"
+          "sha256": "842b62945bd0810bd30492b3709cab4715ad13dd5ff09d5a5f5a0c6307347d40"
         }
       ]
-    }
+    },
+    "ocrLayers": [
+      "ocr/academy-m09-9-2-4-branch-structure.json",
+      "ocr/academy-m09-9-3-2-review-no-run-succeeded.json",
+      "ocr/academy-m09-9-3-4-review-yes-run-succeeded.json"
+    ]
   }
 }

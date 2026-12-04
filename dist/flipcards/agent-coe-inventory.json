@@ -60,11 +60,14 @@
       "capturedAt": "2026-12-03T18:37:37.806Z",
       "previewTitle": "CAT - Refresh Power Platform Agent Inventory Daily",
       "visibleNodes": 69,
-      "sha256": "51739df2ebb43b18a764a3d7400618bf484c6a0120b9691508610ee665f0d255",
+      "sha256": "95f31f98af74093eb304fe2be389769523cf1ba9ff43f36ca5ab4c314e5af804",
       "captureMode": "official-export-local-render",
       "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json",
       "graphSha256": "d8a9351fea3eaebe9da22f474da99a8b2a8e8b83c01435702af986d275a85d0a",
       "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json"
-    }
+    },
+    "ocrLayers": [
+      "ocr/agent-coe-inventory.json"
+    ]
   }
 }

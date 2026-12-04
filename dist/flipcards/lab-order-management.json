@@ -42,21 +42,25 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8",
+      "sha256": "f1e3c894b7b8d51f85c41fcb155cb9d6356da5ec3eea1f4dc99208d062d77053",
       "images": [
         {
           "url": "screenshots/lab-order-management.png",
           "label": "Approved-path Activity",
           "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/inquiry-path-succeeded-dark.webp",
-          "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8"
+          "sha256": "f1e3c894b7b8d51f85c41fcb155cb9d6356da5ec3eea1f4dc99208d062d77053"
         },
         {
           "url": "screenshots/lab-order-management-other.png",
           "label": "Other-path Activity",
           "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/other-path-succeeded-dark.webp",
-          "sha256": "d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d"
+          "sha256": "f64d2c06e2853c8dfba312e6e3f08b36b3bdf356780b2c511c598d3656a9df2c"
         }
       ]
-    }
+    },
+    "ocrLayers": [
+      "ocr/lab-order-management.json",
+      "ocr/lab-order-management-other.json"
+    ]
   }
 }

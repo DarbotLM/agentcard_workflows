@@ -1,0 +1,24 @@
+{
+  "width": 165,
+  "height": 90,
+  "crop": {
+    "left": 63,
+    "top": 55,
+    "right": 228,
+    "bottom": 145
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 320,
+    "height": 180
+  },
+  "originalSha256": "03c8b9b8266b52637bb1cf5a0c4e0618d2ac025771807aedbb1f33416f7a9a43",
+  "imageSha256": "e155fc7a307eaa06999b97ac7af51be237e681a984a82308192af333c1cc84f9",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "Storyboard resolution too low for dependable OCR. Open the source recording for legible text.",
+    "text": "",
+    "lines": []
+  }
+}

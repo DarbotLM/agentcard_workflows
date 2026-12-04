@@ -42,7 +42,10 @@
       "capturedAt": "2026-12-03T11:37:15.601Z",
       "previewTitle": "Sales Lead Qualifier - Original",
       "visibleNodes": 4,
-      "sha256": "72473ce2b665a046353c01541d982db80128791a9dfef80900cce8e9d22d0aa3"
-    }
+      "sha256": "8f97835cccd46a3b52b7cfd18cf66593733a2f37b356522720db686098be0a73"
+    },
+    "ocrLayers": [
+      "ocr/sales-lead-qualifier.json"
+    ]
   }
 }

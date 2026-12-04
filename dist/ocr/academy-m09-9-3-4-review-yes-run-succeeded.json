@@ -1,0 +1,904 @@
+{
+  "width": 1273,
+  "height": 788,
+  "crop": {
+    "left": 646,
+    "top": 192,
+    "right": 1919,
+    "bottom": 980
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "c302b14ccbec72ae04281503af1e94ae23885bc507d09250ae6a4add080b33b7",
+  "imageSha256": "842b62945bd0810bd30492b3709cab4715ad13dd5ff09d5a5f5a0c6307347d40",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Process application\nFor each attachment\nIsita PDF?\nFile resume in Dataverse\nthe resume as note\nStop auto-reply\nSkipped\nRemember this resume\n‘Stop junk mail\nos\nTriage an unclear email\nDid the reviewer it\nStop not an application",
+    "lines": [
+      {
+        "text": "Process application",
+        "words": [
+          {
+            "text": "Process",
+            "confidence": 0.7336,
+            "boundingBox": {
+              "topLeft": {
+                "x": 401.0,
+                "y": 30.0
+              },
+              "topRight": {
+                "x": 436.0,
+                "y": 30.0
+              },
+              "bottomRight": {
+                "x": 436.0,
+                "y": 38.0
+              },
+              "bottomLeft": {
+                "x": 401.0,
+                "y": 38.0
+              }
+            }
+          },
+          {
+            "text": "application",
+            "confidence": 0.9466,
+            "boundingBox": {
+              "topLeft": {
+                "x": 440.0,
+                "y": 30.0
+              },
+              "topRight": {
+                "x": 492.0,
+                "y": 30.0
+              },
+              "bottomRight": {
+                "x": 492.0,
+                "y": 41.0
+              },
+              "bottomLeft": {
+                "x": 440.0,
+                "y": 41.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "For each attachment",
+        "words": [
+          {
+            "text": "For",
+            "confidence": 0.9682,
+            "boundingBox": {
+              "topLeft": {
+                "x": 448.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 462.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 462.0,
+                "y": 100.0
+              },
+              "bottomLeft": {
+                "x": 448.0,
+                "y": 100.0
+              }
+            }
+          },
+          {
+            "text": "each",
+            "confidence": 0.872,
+            "boundingBox": {
+              "topLeft": {
+                "x": 466.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 487.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 487.0,
+                "y": 100.0
+              },
+              "bottomLeft": {
+                "x": 466.0,
+                "y": 100.0
+              }
+            }
+          },
+          {
+            "text": "attachment",
+            "confidence": 0.8246,
+            "boundingBox": {
+              "topLeft": {
+                "x": 491.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 545.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 545.0,
+                "y": 100.0
+              },
+              "bottomLeft": {
+                "x": 491.0,
+                "y": 100.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Isita PDF?",
+        "words": [
+          {
+            "text": "Isita",
+            "confidence": 0.7346,
+            "boundingBox": {
+              "topLeft": {
+                "x": 507.0,
+                "y": 200.0
+              },
+              "topRight": {
+                "x": 531.0,
+                "y": 200.0
+              },
+              "bottomRight": {
+                "x": 531.0,
+                "y": 208.0
+              },
+              "bottomLeft": {
+                "x": 507.0,
+                "y": 208.0
+              }
+            }
+          },
+          {
+            "text": "PDF?",
+            "confidence": 0.8338,
+            "boundingBox": {
+              "topLeft": {
+                "x": 536.0,
+                "y": 200.0
+              },
+              "topRight": {
+                "x": 559.0,
+                "y": 200.0
+              },
+              "bottomRight": {
+                "x": 559.0,
+                "y": 208.0
+              },
+              "bottomLeft": {
+                "x": 536.0,
+                "y": 208.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "File resume in Dataverse",
+        "words": [
+          {
+            "text": "File",
+            "confidence": 0.9445,
+            "boundingBox": {
+              "topLeft": {
+                "x": 833.0,
+                "y": 248.0
+              },
+              "topRight": {
+                "x": 849.0,
+                "y": 248.0
+              },
+              "bottomRight": {
+                "x": 849.0,
+                "y": 257.0
+              },
+              "bottomLeft": {
+                "x": 833.0,
+                "y": 257.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9633,
+            "boundingBox": {
+              "topLeft": {
+                "x": 853.0,
+                "y": 251.0
+              },
+              "topRight": {
+                "x": 888.0,
+                "y": 251.0
+              },
+              "bottomRight": {
+                "x": 888.0,
+                "y": 257.0
+              },
+              "bottomLeft": {
+                "x": 853.0,
+                "y": 257.0
+              }
+            }
+          },
+          {
+            "text": "in",
+            "confidence": 0.932,
+            "boundingBox": {
+              "topLeft": {
+                "x": 892.0,
+                "y": 251.0
+              },
+              "topRight": {
+                "x": 900.0,
+                "y": 251.0
+              },
+              "bottomRight": {
+                "x": 900.0,
+                "y": 257.0
+              },
+              "bottomLeft": {
+                "x": 892.0,
+                "y": 257.0
+              }
+            }
+          },
+          {
+            "text": "Dataverse",
+            "confidence": 0.9233,
+            "boundingBox": {
+              "topLeft": {
+                "x": 904.0,
+                "y": 249.0
+              },
+              "topRight": {
+                "x": 952.0,
+                "y": 249.0
+              },
+              "bottomRight": {
+                "x": 952.0,
+                "y": 257.0
+              },
+              "bottomLeft": {
+                "x": 904.0,
+                "y": 257.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "the resume as note",
+        "words": [
+          {
+            "text": "the",
+            "confidence": 0.9668,
+            "boundingBox": {
+              "topLeft": {
+                "x": 883.0,
+                "y": 337.0
+              },
+              "topRight": {
+                "x": 898.0,
+                "y": 337.0
+              },
+              "bottomRight": {
+                "x": 898.0,
+                "y": 345.0
+              },
+              "bottomLeft": {
+                "x": 883.0,
+                "y": 345.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9693,
+            "boundingBox": {
+              "topLeft": {
+                "x": 903.0,
+                "y": 339.0
+              },
+              "topRight": {
+                "x": 938.0,
+                "y": 339.0
+              },
+              "bottomRight": {
+                "x": 938.0,
+                "y": 345.0
+              },
+              "bottomLeft": {
+                "x": 903.0,
+                "y": 345.0
+              }
+            }
+          },
+          {
+            "text": "as",
+            "confidence": 0.9156,
+            "boundingBox": {
+              "topLeft": {
+                "x": 941.0,
+                "y": 339.0
+              },
+              "topRight": {
+                "x": 951.0,
+                "y": 339.0
+              },
+              "bottomRight": {
+                "x": 951.0,
+                "y": 345.0
+              },
+              "bottomLeft": {
+                "x": 941.0,
+                "y": 345.0
+              }
+            }
+          },
+          {
+            "text": "note",
+            "confidence": 0.9015,
+            "boundingBox": {
+              "topLeft": {
+                "x": 964.0,
+                "y": 338.0
+              },
+              "topRight": {
+                "x": 985.0,
+                "y": 338.0
+              },
+              "bottomRight": {
+                "x": 985.0,
+                "y": 345.0
+              },
+              "bottomLeft": {
+                "x": 964.0,
+                "y": 345.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Stop auto-reply",
+        "words": [
+          {
+            "text": "Stop",
+            "confidence": 0.8893,
+            "boundingBox": {
+              "topLeft": {
+                "x": 37.0,
+                "y": 374.0
+              },
+              "topRight": {
+                "x": 59.0,
+                "y": 374.0
+              },
+              "bottomRight": {
+                "x": 59.0,
+                "y": 385.0
+              },
+              "bottomLeft": {
+                "x": 37.0,
+                "y": 385.0
+              }
+            }
+          },
+          {
+            "text": "auto-reply",
+            "confidence": 0.8578,
+            "boundingBox": {
+              "topLeft": {
+                "x": 69.0,
+                "y": 374.0
+              },
+              "topRight": {
+                "x": 120.0,
+                "y": 374.0
+              },
+              "bottomRight": {
+                "x": 120.0,
+                "y": 385.0
+              },
+              "bottomLeft": {
+                "x": 69.0,
+                "y": 385.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Skipped",
+        "words": [
+          {
+            "text": "Skipped",
+            "confidence": 0.7635,
+            "boundingBox": {
+              "topLeft": {
+                "x": 59.0,
+                "y": 393.0
+              },
+              "topRight": {
+                "x": 92.0,
+                "y": 393.0
+              },
+              "bottomRight": {
+                "x": 92.0,
+                "y": 402.0
+              },
+              "bottomLeft": {
+                "x": 59.0,
+                "y": 402.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Remember this resume",
+        "words": [
+          {
+            "text": "Remember",
+            "confidence": 0.9233,
+            "boundingBox": {
+              "topLeft": {
+                "x": 864.0,
+                "y": 426.0
+              },
+              "topRight": {
+                "x": 917.0,
+                "y": 426.0
+              },
+              "bottomRight": {
+                "x": 917.0,
+                "y": 434.0
+              },
+              "bottomLeft": {
+                "x": 864.0,
+                "y": 434.0
+              }
+            }
+          },
+          {
+            "text": "this",
+            "confidence": 0.9675,
+            "boundingBox": {
+              "topLeft": {
+                "x": 920.0,
+                "y": 426.0
+              },
+              "topRight": {
+                "x": 937.0,
+                "y": 426.0
+              },
+              "bottomRight": {
+                "x": 937.0,
+                "y": 434.0
+              },
+              "bottomLeft": {
+                "x": 920.0,
+                "y": 434.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.8563,
+            "boundingBox": {
+              "topLeft": {
+                "x": 942.0,
+                "y": 428.0
+              },
+              "topRight": {
+                "x": 977.0,
+                "y": 428.0
+              },
+              "bottomRight": {
+                "x": 977.0,
+                "y": 434.0
+              },
+              "bottomLeft": {
+                "x": 942.0,
+                "y": 434.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "‘Stop junk mail",
+        "words": [
+          {
+            "text": "‘Stop",
+            "confidence": 0.8112,
+            "boundingBox": {
+              "topLeft": {
+                "x": 52.0,
+                "y": 463.0
+              },
+              "topRight": {
+                "x": 74.0,
+                "y": 463.0
+              },
+              "bottomRight": {
+                "x": 74.0,
+                "y": 474.0
+              },
+              "bottomLeft": {
+                "x": 52.0,
+                "y": 474.0
+              }
+            }
+          },
+          {
+            "text": "junk",
+            "confidence": 0.9565,
+            "boundingBox": {
+              "topLeft": {
+                "x": 84.0,
+                "y": 463.0
+              },
+              "topRight": {
+                "x": 105.0,
+                "y": 463.0
+              },
+              "bottomRight": {
+                "x": 105.0,
+                "y": 474.0
+              },
+              "bottomLeft": {
+                "x": 84.0,
+                "y": 474.0
+              }
+            }
+          },
+          {
+            "text": "mail",
+            "confidence": 0.9512,
+            "boundingBox": {
+              "topLeft": {
+                "x": 110.0,
+                "y": 463.0
+              },
+              "topRight": {
+                "x": 129.0,
+                "y": 463.0
+              },
+              "bottomRight": {
+                "x": 129.0,
+                "y": 471.0
+              },
+              "bottomLeft": {
+                "x": 110.0,
+                "y": 471.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "os",
+        "words": [
+          {
+            "text": "os",
+            "confidence": 0.8064,
+            "boundingBox": {
+              "topLeft": {
+                "x": 119.0,
+                "y": 473.0
+              },
+              "topRight": {
+                "x": 129.0,
+                "y": 473.0
+              },
+              "bottomRight": {
+                "x": 129.0,
+                "y": 501.0
+              },
+              "bottomLeft": {
+                "x": 119.0,
+                "y": 501.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Triage an unclear email",
+        "words": [
+          {
+            "text": "Triage",
+            "confidence": 0.912,
+            "boundingBox": {
+              "topLeft": {
+                "x": 68.0,
+                "y": 551.0
+              },
+              "topRight": {
+                "x": 97.0,
+                "y": 551.0
+              },
+              "bottomRight": {
+                "x": 97.0,
+                "y": 562.0
+              },
+              "bottomLeft": {
+                "x": 68.0,
+                "y": 562.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9687,
+            "boundingBox": {
+              "topLeft": {
+                "x": 101.0,
+                "y": 553.0
+              },
+              "topRight": {
+                "x": 112.0,
+                "y": 553.0
+              },
+              "bottomRight": {
+                "x": 112.0,
+                "y": 559.0
+              },
+              "bottomLeft": {
+                "x": 101.0,
+                "y": 559.0
+              }
+            }
+          },
+          {
+            "text": "unclear",
+            "confidence": 0.9481,
+            "boundingBox": {
+              "topLeft": {
+                "x": 116.0,
+                "y": 551.0
+              },
+              "topRight": {
+                "x": 151.0,
+                "y": 551.0
+              },
+              "bottomRight": {
+                "x": 151.0,
+                "y": 559.0
+              },
+              "bottomLeft": {
+                "x": 116.0,
+                "y": 559.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9511,
+            "boundingBox": {
+              "topLeft": {
+                "x": 155.0,
+                "y": 551.0
+              },
+              "topRight": {
+                "x": 180.0,
+                "y": 551.0
+              },
+              "bottomRight": {
+                "x": 180.0,
+                "y": 559.0
+              },
+              "bottomLeft": {
+                "x": 155.0,
+                "y": 559.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Did the reviewer it",
+        "words": [
+          {
+            "text": "Did",
+            "confidence": 0.8924,
+            "boundingBox": {
+              "topLeft": {
+                "x": 83.0,
+                "y": 636.0
+              },
+              "topRight": {
+                "x": 99.0,
+                "y": 636.0
+              },
+              "bottomRight": {
+                "x": 99.0,
+                "y": 644.0
+              },
+              "bottomLeft": {
+                "x": 83.0,
+                "y": 644.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.964,
+            "boundingBox": {
+              "topLeft": {
+                "x": 102.0,
+                "y": 636.0
+              },
+              "topRight": {
+                "x": 118.0,
+                "y": 636.0
+              },
+              "bottomRight": {
+                "x": 118.0,
+                "y": 644.0
+              },
+              "bottomLeft": {
+                "x": 102.0,
+                "y": 644.0
+              }
+            }
+          },
+          {
+            "text": "reviewer",
+            "confidence": 0.9687,
+            "boundingBox": {
+              "topLeft": {
+                "x": 122.0,
+                "y": 638.0
+              },
+              "topRight": {
+                "x": 163.0,
+                "y": 638.0
+              },
+              "bottomRight": {
+                "x": 163.0,
+                "y": 644.0
+              },
+              "bottomLeft": {
+                "x": 122.0,
+                "y": 644.0
+              }
+            }
+          },
+          {
+            "text": "it",
+            "confidence": 0.9531,
+            "boundingBox": {
+              "topLeft": {
+                "x": 208.0,
+                "y": 637.0
+              },
+              "topRight": {
+                "x": 213.0,
+                "y": 637.0
+              },
+              "bottomRight": {
+                "x": 213.0,
+                "y": 644.0
+              },
+              "bottomLeft": {
+                "x": 208.0,
+                "y": 644.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Stop not an application",
+        "words": [
+          {
+            "text": "Stop",
+            "confidence": 0.7875,
+            "boundingBox": {
+              "topLeft": {
+                "x": 430.0,
+                "y": 720.0
+              },
+              "topRight": {
+                "x": 451.0,
+                "y": 720.0
+              },
+              "bottomRight": {
+                "x": 451.0,
+                "y": 731.0
+              },
+              "bottomLeft": {
+                "x": 430.0,
+                "y": 731.0
+              }
+            }
+          },
+          {
+            "text": "not",
+            "confidence": 0.9141,
+            "boundingBox": {
+              "topLeft": {
+                "x": 463.0,
+                "y": 721.0
+              },
+              "topRight": {
+                "x": 478.0,
+                "y": 721.0
+              },
+              "bottomRight": {
+                "x": 478.0,
+                "y": 728.0
+              },
+              "bottomLeft": {
+                "x": 463.0,
+                "y": 728.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9679,
+            "boundingBox": {
+              "topLeft": {
+                "x": 482.0,
+                "y": 722.0
+              },
+              "topRight": {
+                "x": 493.0,
+                "y": 722.0
+              },
+              "bottomRight": {
+                "x": 493.0,
+                "y": 728.0
+              },
+              "bottomLeft": {
+                "x": 482.0,
+                "y": 728.0
+              }
+            }
+          },
+          {
+            "text": "application",
+            "confidence": 0.9497,
+            "boundingBox": {
+              "topLeft": {
+                "x": 497.0,
+                "y": 720.0
+              },
+              "topRight": {
+                "x": 551.0,
+                "y": 720.0
+              },
+              "bottomRight": {
+                "x": 551.0,
+                "y": 731.0
+              },
+              "bottomLeft": {
+                "x": 497.0,
+                "y": 731.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

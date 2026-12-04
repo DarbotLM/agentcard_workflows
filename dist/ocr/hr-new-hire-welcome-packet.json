@@ -1,0 +1,231 @@
+{
+  "width": 2389,
+  "height": 429,
+  "crop": {
+    "left": 166,
+    "top": 253,
+    "right": 2555,
+    "bottom": 682
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 2716,
+    "height": 806
+  },
+  "originalSha256": "88a76793651943f997d1e010e7c6f0756fa646a7d6324e3e0b066bacb0ac3d31",
+  "imageSha256": "ea02112d024cb48b78cbdb89732aaa6e039a9bbb6f028d6451a11a77badb09e2",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "INLINE AGENT\nAgent\nTRIGGER\nINLINE AGENT\nVARIABLE\nemail",
+    "lines": [
+      {
+        "text": "INLINE AGENT",
+        "words": [
+          {
+            "text": "INLINE",
+            "confidence": 0.876,
+            "boundingBox": {
+              "topLeft": {
+                "x": 921.0,
+                "y": 51.0
+              },
+              "topRight": {
+                "x": 953.0,
+                "y": 51.0
+              },
+              "bottomRight": {
+                "x": 953.0,
+                "y": 57.0
+              },
+              "bottomLeft": {
+                "x": 921.0,
+                "y": 57.0
+              }
+            }
+          },
+          {
+            "text": "AGENT",
+            "confidence": 0.876,
+            "boundingBox": {
+              "topLeft": {
+                "x": 959.0,
+                "y": 50.0
+              },
+              "topRight": {
+                "x": 990.0,
+                "y": 50.0
+              },
+              "bottomRight": {
+                "x": 990.0,
+                "y": 57.0
+              },
+              "bottomLeft": {
+                "x": 959.0,
+                "y": 57.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Agent",
+        "words": [
+          {
+            "text": "Agent",
+            "confidence": 0.966,
+            "boundingBox": {
+              "topLeft": {
+                "x": 997.0,
+                "y": 67.0
+              },
+              "topRight": {
+                "x": 1034.0,
+                "y": 67.0
+              },
+              "bottomRight": {
+                "x": 1034.0,
+                "y": 79.0
+              },
+              "bottomLeft": {
+                "x": 997.0,
+                "y": 79.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "TRIGGER",
+        "words": [
+          {
+            "text": "TRIGGER",
+            "confidence": 0.9249,
+            "boundingBox": {
+              "topLeft": {
+                "x": 93.0,
+                "y": 182.0
+              },
+              "topRight": {
+                "x": 137.0,
+                "y": 182.0
+              },
+              "bottomRight": {
+                "x": 137.0,
+                "y": 189.0
+              },
+              "bottomLeft": {
+                "x": 93.0,
+                "y": 189.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "INLINE AGENT",
+        "words": [
+          {
+            "text": "INLINE",
+            "confidence": 0.9295,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1464.0,
+                "y": 178.0
+              },
+              "topRight": {
+                "x": 1496.0,
+                "y": 178.0
+              },
+              "bottomRight": {
+                "x": 1496.0,
+                "y": 184.0
+              },
+              "bottomLeft": {
+                "x": 1464.0,
+                "y": 184.0
+              }
+            }
+          },
+          {
+            "text": "AGENT",
+            "confidence": 0.9295,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1501.0,
+                "y": 178.0
+              },
+              "topRight": {
+                "x": 1533.0,
+                "y": 178.0
+              },
+              "bottomRight": {
+                "x": 1533.0,
+                "y": 184.0
+              },
+              "bottomLeft": {
+                "x": 1501.0,
+                "y": 184.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "VARIABLE",
+        "words": [
+          {
+            "text": "VARIABLE",
+            "confidence": 0.9427,
+            "boundingBox": {
+              "topLeft": {
+                "x": 435.0,
+                "y": 186.0
+              },
+              "topRight": {
+                "x": 484.0,
+                "y": 186.0
+              },
+              "bottomRight": {
+                "x": 484.0,
+                "y": 192.0
+              },
+              "bottomLeft": {
+                "x": 435.0,
+                "y": 192.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "email",
+        "words": [
+          {
+            "text": "email",
+            "confidence": 0.9549,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2224.0,
+                "y": 184.0
+              },
+              "topRight": {
+                "x": 2254.0,
+                "y": 184.0
+              },
+              "bottomRight": {
+                "x": 2254.0,
+                "y": 194.0
+              },
+              "bottomLeft": {
+                "x": 2224.0,
+                "y": 194.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

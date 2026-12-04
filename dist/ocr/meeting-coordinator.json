@@ -1,0 +1,502 @@
+{
+  "width": 2297,
+  "height": 603,
+  "crop": {
+    "left": 218,
+    "top": 173,
+    "right": 2515,
+    "bottom": 776
+  },
+  "excludedChromePixels": [
+    [
+      0,
+      0,
+      209,
+      60
+    ]
+  ],
+  "sourceSize": {
+    "width": 2716,
+    "height": 806
+  },
+  "originalSha256": "30bec48b4dab17e436c4f4b250eecea38fe9d3ef84dfec7edd15742251c02a13",
+  "imageSha256": "f1153fd71763b2b22e65544939971c472bfb329d40fb66f702a1c1b32ba8caf0",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "‘Loop stot ts found\nCreate Teams meeting\n‘Successtul exit condition\nFor each attendee\nSend slots card\nAdd mew Vote row",
+    "lines": [
+      {
+        "text": "‘Loop stot ts found",
+        "words": [
+          {
+            "text": "‘Loop",
+            "confidence": 0.7334,
+            "boundingBox": {
+              "topLeft": {
+                "x": 896.5,
+                "y": 70.0
+              },
+              "topRight": {
+                "x": 913.5,
+                "y": 70.0
+              },
+              "bottomRight": {
+                "x": 913.5,
+                "y": 82.0
+              },
+              "bottomLeft": {
+                "x": 896.5,
+                "y": 82.0
+              }
+            }
+          },
+          {
+            "text": "stot",
+            "confidence": 0.8771,
+            "boundingBox": {
+              "topLeft": {
+                "x": 937.5,
+                "y": 70.0
+              },
+              "topRight": {
+                "x": 948.5,
+                "y": 70.0
+              },
+              "bottomRight": {
+                "x": 948.5,
+                "y": 82.0
+              },
+              "bottomLeft": {
+                "x": 937.5,
+                "y": 82.0
+              }
+            }
+          },
+          {
+            "text": "ts",
+            "confidence": 0.8881,
+            "boundingBox": {
+              "topLeft": {
+                "x": 951.5,
+                "y": 70.0
+              },
+              "topRight": {
+                "x": 957.5,
+                "y": 70.0
+              },
+              "bottomRight": {
+                "x": 957.5,
+                "y": 82.0
+              },
+              "bottomLeft": {
+                "x": 951.5,
+                "y": 82.0
+              }
+            }
+          },
+          {
+            "text": "found",
+            "confidence": 0.9222,
+            "boundingBox": {
+              "topLeft": {
+                "x": 960.5,
+                "y": 70.0
+              },
+              "topRight": {
+                "x": 981.5,
+                "y": 70.0
+              },
+              "bottomRight": {
+                "x": 981.5,
+                "y": 82.0
+              },
+              "bottomLeft": {
+                "x": 960.5,
+                "y": 82.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Create Teams meeting",
+        "words": [
+          {
+            "text": "Create",
+            "confidence": 0.7971,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1998.5,
+                "y": 196.5
+              },
+              "topRight": {
+                "x": 2082.0,
+                "y": 196.5
+              },
+              "bottomRight": {
+                "x": 2082.0,
+                "y": 204.0
+              },
+              "bottomLeft": {
+                "x": 1998.5,
+                "y": 204.0
+              }
+            }
+          },
+          {
+            "text": "Teams",
+            "confidence": 0.9199,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2031.0,
+                "y": 191.0
+              },
+              "topRight": {
+                "x": 2050.5,
+                "y": 191.0
+              },
+              "bottomRight": {
+                "x": 2050.5,
+                "y": 207.5
+              },
+              "bottomLeft": {
+                "x": 2031.0,
+                "y": 207.5
+              }
+            }
+          },
+          {
+            "text": "meeting",
+            "confidence": 0.9404,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2054.5,
+                "y": 196.5
+              },
+              "topRight": {
+                "x": 2082.0,
+                "y": 196.5
+              },
+              "bottomRight": {
+                "x": 2082.0,
+                "y": 204.0
+              },
+              "bottomLeft": {
+                "x": 2054.5,
+                "y": 204.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "‘Successtul exit condition",
+        "words": [
+          {
+            "text": "‘Successtul",
+            "confidence": 0.8133,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1837.5,
+                "y": 236.5
+              },
+              "topRight": {
+                "x": 1925.5,
+                "y": 236.5
+              },
+              "bottomRight": {
+                "x": 1925.5,
+                "y": 242.5
+              },
+              "bottomLeft": {
+                "x": 1837.5,
+                "y": 242.5
+              }
+            }
+          },
+          {
+            "text": "exit",
+            "confidence": 0.9633,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1878.5,
+                "y": 233.0
+              },
+              "topRight": {
+                "x": 1891.5,
+                "y": 233.0
+              },
+              "bottomRight": {
+                "x": 1891.5,
+                "y": 247.0
+              },
+              "bottomLeft": {
+                "x": 1878.5,
+                "y": 247.0
+              }
+            }
+          },
+          {
+            "text": "condition",
+            "confidence": 0.9568,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1894.5,
+                "y": 236.5
+              },
+              "topRight": {
+                "x": 1925.5,
+                "y": 236.5
+              },
+              "bottomRight": {
+                "x": 1925.5,
+                "y": 242.5
+              },
+              "bottomLeft": {
+                "x": 1894.5,
+                "y": 242.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "For each attendee",
+        "words": [
+          {
+            "text": "For",
+            "confidence": 0.9468,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1256.0,
+                "y": 307.0
+              },
+              "topRight": {
+                "x": 1268.5,
+                "y": 307.0
+              },
+              "bottomRight": {
+                "x": 1268.5,
+                "y": 320.5
+              },
+              "bottomLeft": {
+                "x": 1256.0,
+                "y": 320.5
+              }
+            }
+          },
+          {
+            "text": "each",
+            "confidence": 0.7907,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1272.5,
+                "y": 307.0
+              },
+              "topRight": {
+                "x": 1286.5,
+                "y": 307.0
+              },
+              "bottomRight": {
+                "x": 1286.5,
+                "y": 320.5
+              },
+              "bottomLeft": {
+                "x": 1272.5,
+                "y": 320.5
+              }
+            }
+          },
+          {
+            "text": "attendee",
+            "confidence": 0.9445,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1289.5,
+                "y": 309.0
+              },
+              "topRight": {
+                "x": 1321.0,
+                "y": 309.0
+              },
+              "bottomRight": {
+                "x": 1321.0,
+                "y": 315.5
+              },
+              "bottomLeft": {
+                "x": 1289.5,
+                "y": 315.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Send slots card",
+        "words": [
+          {
+            "text": "Send",
+            "confidence": 0.8151,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1291.5,
+                "y": 360.5
+              },
+              "topRight": {
+                "x": 1310.0,
+                "y": 360.5
+              },
+              "bottomRight": {
+                "x": 1310.0,
+                "y": 377.0
+              },
+              "bottomLeft": {
+                "x": 1291.5,
+                "y": 377.0
+              }
+            }
+          },
+          {
+            "text": "slots",
+            "confidence": 0.8634,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1313.5,
+                "y": 360.5
+              },
+              "topRight": {
+                "x": 1330.5,
+                "y": 360.5
+              },
+              "bottomRight": {
+                "x": 1330.5,
+                "y": 377.0
+              },
+              "bottomLeft": {
+                "x": 1313.5,
+                "y": 377.0
+              }
+            }
+          },
+          {
+            "text": "card",
+            "confidence": 0.8144,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1333.0,
+                "y": 360.5
+              },
+              "topRight": {
+                "x": 1349.5,
+                "y": 360.5
+              },
+              "bottomRight": {
+                "x": 1349.5,
+                "y": 377.0
+              },
+              "bottomLeft": {
+                "x": 1333.0,
+                "y": 377.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Add mew Vote row",
+        "words": [
+          {
+            "text": "Add",
+            "confidence": 0.737,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1454.5,
+                "y": 361.0
+              },
+              "topRight": {
+                "x": 1469.5,
+                "y": 361.0
+              },
+              "bottomRight": {
+                "x": 1469.5,
+                "y": 377.0
+              },
+              "bottomLeft": {
+                "x": 1454.5,
+                "y": 377.0
+              }
+            }
+          },
+          {
+            "text": "mew",
+            "confidence": 0.7686,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1473.0,
+                "y": 361.0
+              },
+              "topRight": {
+                "x": 1485.5,
+                "y": 361.0
+              },
+              "bottomRight": {
+                "x": 1485.5,
+                "y": 377.0
+              },
+              "bottomLeft": {
+                "x": 1473.0,
+                "y": 377.0
+              }
+            }
+          },
+          {
+            "text": "Vote",
+            "confidence": 0.9044,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1489.0,
+                "y": 361.0
+              },
+              "topRight": {
+                "x": 1502.5,
+                "y": 361.0
+              },
+              "bottomRight": {
+                "x": 1502.5,
+                "y": 377.0
+              },
+              "bottomLeft": {
+                "x": 1489.0,
+                "y": 377.0
+              }
+            }
+          },
+          {
+            "text": "row",
+            "confidence": 0.9076,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1506.5,
+                "y": 361.0
+              },
+              "topRight": {
+                "x": 1521.5,
+                "y": 361.0
+              },
+              "bottomRight": {
+                "x": 1521.5,
+                "y": 377.0
+              },
+              "bottomLeft": {
+                "x": 1506.5,
+                "y": 377.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

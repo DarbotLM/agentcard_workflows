@@ -49,16 +49,19 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5",
+      "sha256": "8b7a6ee99f1f010af2cbf9b3c111e0f048b520d47b128a871768616c0ea58918",
       "images": [
         {
           "url": "screenshots/ignite-2026-helpdesk.png",
           "label": "29:20 · Workflow canvas and branches",
           "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1760s",
-          "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5"
+          "sha256": "8b7a6ee99f1f010af2cbf9b3c111e0f048b520d47b128a871768616c0ea58918"
         }
       ]
     },
-    "session": "BRK258"
+    "session": "BRK258",
+    "ocrLayers": [
+      "ocr/ignite-2026-helpdesk.json"
+    ]
   }
 }

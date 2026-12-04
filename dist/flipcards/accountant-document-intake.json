@@ -44,8 +44,11 @@
       "capturedAt": "2026-12-03T18:37:36.587Z",
       "previewTitle": "Document Extraction",
       "visibleNodes": 8,
-      "sha256": "0b2871529fdf0e64f2252e5196ba652a0e7beaa38c49e96df8723e0ff41ee981",
+      "sha256": "5104ce16caa7ed1c0d31254c0fe9225a125da2747601f7f47b2747e8c5a1aac1",
       "captureMode": "public-gallery-panel"
-    }
+    },
+    "ocrLayers": [
+      "ocr/accountant-document-intake.json"
+    ]
   }
 }

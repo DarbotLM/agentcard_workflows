@@ -43,7 +43,10 @@
       "capturedAt": "2026-12-03T11:37:15.601Z",
       "previewTitle": "Team Knowledge Inbox Assistant",
       "visibleNodes": 4,
-      "sha256": "64aaf9145bf6413e3be6df0d4f71f1048dfd6dcfc5e1b703e47ee98f5393d75e"
-    }
+      "sha256": "04157c692c7e229bd30eab6641d743a72de1eb8b3708d49b7fa0a4ea208221d7"
+    },
+    "ocrLayers": [
+      "ocr/outlook-triggered-workflow-agent.json"
+    ]
   }
 }

@@ -43,7 +43,10 @@
       "capturedAt": "2026-12-03T11:37:15.736Z",
       "previewTitle": "BlastBox Post Sales Service",
       "visibleNodes": 21,
-      "sha256": "edf3a2c4669606bd29010c2ce694e5771e29a7e40bdb79c1131c7e2b70cc8627"
-    }
+      "sha256": "d3e0a27295d4a4944b2c4106b9f734bcefd0dc24607c121a07ef0ce2d06e39e2"
+    },
+    "ocrLayers": [
+      "ocr/blastbox-omega.json"
+    ]
   }
 }

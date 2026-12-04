@@ -42,7 +42,7 @@ for card in cards:
 assert len([c for c in cards[9:17] if c["metadata"]["evidenceType"]=="official-export-local-render"])==2
 assert len([c for c in cards[9:17] if c["metadata"]["evidenceType"]=="microsoft-gallery-preview-screenshot"])==6
 with zipfile.ZipFile(root/"workflows-02.zip") as z:
-    assert len(z.namelist())==18 and z.testzip() is None
+    assert len(z.namelist())==26 and z.testzip() is None
     assert json.loads(z.read("flipcards.json"))==cards[9:17]
     for c in cards[9:17]:
         img=c["design"]["image"]["url"]
@@ -56,5 +56,7 @@ with zipfile.ZipFile(root/"workflow-library.zip") as z:
         assert json.loads(z.read("flipcards/"+c["id"]+".json")) == c
         for shot in c["metadata"].get("capture",{}).get("images",[]):
             assert hashlib.sha256(z.read(shot["url"])).hexdigest()==shot["sha256"]
+        for layer in c["metadata"]["ocrLayers"]:
+            assert z.read(layer)==(root/layer).read_bytes()
     assert "MIT License" in z.read("microsoft-labs-license.txt").decode()
 print(f"{len(cards)} valid manifests and cards. Image hashes, local links, and both archives verified.")

@@ -1,0 +1,24 @@
+{
+  "width": 2390,
+  "height": 361,
+  "crop": {
+    "left": 210,
+    "top": 284,
+    "right": 2600,
+    "bottom": 645
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 2716,
+    "height": 806
+  },
+  "originalSha256": "1b6ed2cd9820c069e350cddd761f6cbab5b93d109f9b2748fb8d9c62177afecd",
+  "imageSha256": "ebe208f84c013dcb527b8e9b0644c547442d1a6dd5a641f58eb541a1e68cd1bb",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": false,
+    "message": "No text met the OCR confidence threshold.",
+    "text": "",
+    "lines": []
+  }
+}

@@ -1,0 +1,831 @@
+{
+  "width": 1638,
+  "height": 894,
+  "crop": {
+    "left": 247,
+    "top": 76,
+    "right": 1885,
+    "bottom": 970
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a",
+  "imageSha256": "7d515d5b10b28d4ec031cf118665618164b6628594d1addbadf659930084110b",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Start the resume list\nita PDF?\nIf\nElse\nsort the email\nApplication\nOutOfOffice\nauto-reply\nJunk\nOther\njunk mail\nTriage an unclear email\nDid the reviewer confirm it\nIf\nElse\nStop not an application",
+    "lines": [
+      {
+        "text": "Start the resume list",
+        "words": [
+          {
+            "text": "Start",
+            "confidence": 0.8597,
+            "boundingBox": {
+              "topLeft": {
+                "x": 104.0,
+                "y": 18.0
+              },
+              "topRight": {
+                "x": 141.0,
+                "y": 18.0
+              },
+              "bottomRight": {
+                "x": 141.0,
+                "y": 47.0
+              },
+              "bottomLeft": {
+                "x": 104.0,
+                "y": 47.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9683,
+            "boundingBox": {
+              "topLeft": {
+                "x": 147.0,
+                "y": 26.0
+              },
+              "topRight": {
+                "x": 170.0,
+                "y": 26.0
+              },
+              "bottomRight": {
+                "x": 170.0,
+                "y": 39.0
+              },
+              "bottomLeft": {
+                "x": 147.0,
+                "y": 39.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9627,
+            "boundingBox": {
+              "topLeft": {
+                "x": 176.0,
+                "y": 30.0
+              },
+              "topRight": {
+                "x": 231.0,
+                "y": 30.0
+              },
+              "bottomRight": {
+                "x": 231.0,
+                "y": 39.0
+              },
+              "bottomLeft": {
+                "x": 176.0,
+                "y": 39.0
+              }
+            }
+          },
+          {
+            "text": "list",
+            "confidence": 0.7651,
+            "boundingBox": {
+              "topLeft": {
+                "x": 237.0,
+                "y": 26.0
+              },
+              "topRight": {
+                "x": 257.0,
+                "y": 26.0
+              },
+              "bottomRight": {
+                "x": 257.0,
+                "y": 39.0
+              },
+              "bottomLeft": {
+                "x": 237.0,
+                "y": 39.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "ita PDF?",
+        "words": [
+          {
+            "text": "ita",
+            "confidence": 0.8105,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1376.0,
+                "y": 27.0
+              },
+              "topRight": {
+                "x": 1398.0,
+                "y": 27.0
+              },
+              "bottomRight": {
+                "x": 1398.0,
+                "y": 40.0
+              },
+              "bottomLeft": {
+                "x": 1376.0,
+                "y": 40.0
+              }
+            }
+          },
+          {
+            "text": "PDF?",
+            "confidence": 0.9673,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1405.0,
+                "y": 28.0
+              },
+              "topRight": {
+                "x": 1441.0,
+                "y": 28.0
+              },
+              "bottomRight": {
+                "x": 1441.0,
+                "y": 40.0
+              },
+              "bottomLeft": {
+                "x": 1405.0,
+                "y": 40.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "If",
+        "words": [
+          {
+            "text": "If",
+            "confidence": 0.8854,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1427.0,
+                "y": 99.0
+              },
+              "topRight": {
+                "x": 1436.0,
+                "y": 99.0
+              },
+              "bottomRight": {
+                "x": 1436.0,
+                "y": 112.0
+              },
+              "bottomLeft": {
+                "x": 1427.0,
+                "y": 112.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Else",
+        "words": [
+          {
+            "text": "Else",
+            "confidence": 0.9365,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1418.0,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 1445.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 1445.0,
+                "y": 169.0
+              },
+              "bottomLeft": {
+                "x": 1418.0,
+                "y": 169.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "sort the email",
+        "words": [
+          {
+            "text": "sort",
+            "confidence": 0.7431,
+            "boundingBox": {
+              "topLeft": {
+                "x": 128.0,
+                "y": 157.0
+              },
+              "topRight": {
+                "x": 159.0,
+                "y": 157.0
+              },
+              "bottomRight": {
+                "x": 159.0,
+                "y": 169.0
+              },
+              "bottomLeft": {
+                "x": 128.0,
+                "y": 169.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9682,
+            "boundingBox": {
+              "topLeft": {
+                "x": 165.0,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 189.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 189.0,
+                "y": 169.0
+              },
+              "bottomLeft": {
+                "x": 165.0,
+                "y": 169.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.959,
+            "boundingBox": {
+              "topLeft": {
+                "x": 194.0,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 234.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 234.0,
+                "y": 169.0
+              },
+              "bottomLeft": {
+                "x": 194.0,
+                "y": 169.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Application",
+        "words": [
+          {
+            "text": "Application",
+            "confidence": 0.9613,
+            "boundingBox": {
+              "topLeft": {
+                "x": 157.0,
+                "y": 228.0
+              },
+              "topRight": {
+                "x": 242.0,
+                "y": 228.0
+              },
+              "bottomRight": {
+                "x": 242.0,
+                "y": 245.0
+              },
+              "bottomLeft": {
+                "x": 157.0,
+                "y": 245.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "OutOfOffice",
+        "words": [
+          {
+            "text": "OutOfOffice",
+            "confidence": 0.8958,
+            "boundingBox": {
+              "topLeft": {
+                "x": 155.0,
+                "y": 285.0
+              },
+              "topRight": {
+                "x": 245.0,
+                "y": 285.0
+              },
+              "bottomRight": {
+                "x": 245.0,
+                "y": 298.0
+              },
+              "bottomLeft": {
+                "x": 155.0,
+                "y": 298.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "auto-reply",
+        "words": [
+          {
+            "text": "auto-reply",
+            "confidence": 0.9054,
+            "boundingBox": {
+              "topLeft": {
+                "x": 684.0,
+                "y": 296.0
+              },
+              "topRight": {
+                "x": 763.0,
+                "y": 296.0
+              },
+              "bottomRight": {
+                "x": 763.0,
+                "y": 313.0
+              },
+              "bottomLeft": {
+                "x": 684.0,
+                "y": 313.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Junk",
+        "words": [
+          {
+            "text": "Junk",
+            "confidence": 0.9387,
+            "boundingBox": {
+              "topLeft": {
+                "x": 183.0,
+                "y": 342.0
+              },
+              "topRight": {
+                "x": 216.0,
+                "y": 342.0
+              },
+              "bottomRight": {
+                "x": 216.0,
+                "y": 355.0
+              },
+              "bottomLeft": {
+                "x": 183.0,
+                "y": 355.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Other",
+        "words": [
+          {
+            "text": "Other",
+            "confidence": 0.9694,
+            "boundingBox": {
+              "topLeft": {
+                "x": 179.0,
+                "y": 397.0
+              },
+              "topRight": {
+                "x": 221.0,
+                "y": 397.0
+              },
+              "bottomRight": {
+                "x": 221.0,
+                "y": 410.0
+              },
+              "bottomLeft": {
+                "x": 179.0,
+                "y": 410.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "junk mail",
+        "words": [
+          {
+            "text": "junk",
+            "confidence": 0.9503,
+            "boundingBox": {
+              "topLeft": {
+                "x": 706.0,
+                "y": 433.0
+              },
+              "topRight": {
+                "x": 740.0,
+                "y": 433.0
+              },
+              "bottomRight": {
+                "x": 740.0,
+                "y": 450.0
+              },
+              "bottomLeft": {
+                "x": 706.0,
+                "y": 450.0
+              }
+            }
+          },
+          {
+            "text": "mail",
+            "confidence": 0.9503,
+            "boundingBox": {
+              "topLeft": {
+                "x": 746.0,
+                "y": 433.0
+              },
+              "topRight": {
+                "x": 776.0,
+                "y": 433.0
+              },
+              "bottomRight": {
+                "x": 776.0,
+                "y": 446.0
+              },
+              "bottomLeft": {
+                "x": 746.0,
+                "y": 446.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Triage an unclear email",
+        "words": [
+          {
+            "text": "Triage",
+            "confidence": 0.9337,
+            "boundingBox": {
+              "topLeft": {
+                "x": 681.0,
+                "y": 570.0
+              },
+              "topRight": {
+                "x": 727.0,
+                "y": 570.0
+              },
+              "bottomRight": {
+                "x": 727.0,
+                "y": 587.0
+              },
+              "bottomLeft": {
+                "x": 681.0,
+                "y": 587.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9689,
+            "boundingBox": {
+              "topLeft": {
+                "x": 732.0,
+                "y": 574.0
+              },
+              "topRight": {
+                "x": 749.0,
+                "y": 574.0
+              },
+              "bottomRight": {
+                "x": 749.0,
+                "y": 583.0
+              },
+              "bottomLeft": {
+                "x": 732.0,
+                "y": 583.0
+              }
+            }
+          },
+          {
+            "text": "unclear",
+            "confidence": 0.9692,
+            "boundingBox": {
+              "topLeft": {
+                "x": 756.0,
+                "y": 570.0
+              },
+              "topRight": {
+                "x": 811.0,
+                "y": 570.0
+              },
+              "bottomRight": {
+                "x": 811.0,
+                "y": 583.0
+              },
+              "bottomLeft": {
+                "x": 756.0,
+                "y": 583.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9589,
+            "boundingBox": {
+              "topLeft": {
+                "x": 816.0,
+                "y": 570.0
+              },
+              "topRight": {
+                "x": 855.0,
+                "y": 570.0
+              },
+              "bottomRight": {
+                "x": 855.0,
+                "y": 583.0
+              },
+              "bottomLeft": {
+                "x": 816.0,
+                "y": 583.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Did the reviewer confirm it",
+        "words": [
+          {
+            "text": "Did",
+            "confidence": 0.8488,
+            "boundingBox": {
+              "topLeft": {
+                "x": 705.0,
+                "y": 701.0
+              },
+              "topRight": {
+                "x": 729.0,
+                "y": 701.0
+              },
+              "bottomRight": {
+                "x": 729.0,
+                "y": 714.0
+              },
+              "bottomLeft": {
+                "x": 705.0,
+                "y": 714.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9299,
+            "boundingBox": {
+              "topLeft": {
+                "x": 735.0,
+                "y": 701.0
+              },
+              "topRight": {
+                "x": 759.0,
+                "y": 701.0
+              },
+              "bottomRight": {
+                "x": 759.0,
+                "y": 714.0
+              },
+              "bottomLeft": {
+                "x": 735.0,
+                "y": 714.0
+              }
+            }
+          },
+          {
+            "text": "reviewer",
+            "confidence": 0.9299,
+            "boundingBox": {
+              "topLeft": {
+                "x": 765.0,
+                "y": 701.0
+              },
+              "topRight": {
+                "x": 829.0,
+                "y": 701.0
+              },
+              "bottomRight": {
+                "x": 829.0,
+                "y": 714.0
+              },
+              "bottomLeft": {
+                "x": 765.0,
+                "y": 714.0
+              }
+            }
+          },
+          {
+            "text": "confirm",
+            "confidence": 0.9502,
+            "boundingBox": {
+              "topLeft": {
+                "x": 834.0,
+                "y": 701.0
+              },
+              "topRight": {
+                "x": 891.0,
+                "y": 701.0
+              },
+              "bottomRight": {
+                "x": 891.0,
+                "y": 714.0
+              },
+              "bottomLeft": {
+                "x": 834.0,
+                "y": 714.0
+              }
+            }
+          },
+          {
+            "text": "it",
+            "confidence": 0.9586,
+            "boundingBox": {
+              "topLeft": {
+                "x": 898.0,
+                "y": 701.0
+              },
+              "topRight": {
+                "x": 907.0,
+                "y": 701.0
+              },
+              "bottomRight": {
+                "x": 907.0,
+                "y": 714.0
+              },
+              "bottomLeft": {
+                "x": 898.0,
+                "y": 714.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "If",
+        "words": [
+          {
+            "text": "If",
+            "confidence": 0.8575,
+            "boundingBox": {
+              "topLeft": {
+                "x": 775.0,
+                "y": 773.0
+              },
+              "topRight": {
+                "x": 784.0,
+                "y": 773.0
+              },
+              "bottomRight": {
+                "x": 784.0,
+                "y": 786.0
+              },
+              "bottomLeft": {
+                "x": 775.0,
+                "y": 786.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Else",
+        "words": [
+          {
+            "text": "Else",
+            "confidence": 0.9381,
+            "boundingBox": {
+              "topLeft": {
+                "x": 766.0,
+                "y": 829.0
+              },
+              "topRight": {
+                "x": 793.0,
+                "y": 829.0
+              },
+              "bottomRight": {
+                "x": 793.0,
+                "y": 842.0
+              },
+              "bottomLeft": {
+                "x": 766.0,
+                "y": 842.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Stop not an application",
+        "words": [
+          {
+            "text": "Stop",
+            "confidence": 0.7536,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1241.0,
+                "y": 833.0
+              },
+              "topRight": {
+                "x": 1274.0,
+                "y": 833.0
+              },
+              "bottomRight": {
+                "x": 1274.0,
+                "y": 849.0
+              },
+              "bottomLeft": {
+                "x": 1241.0,
+                "y": 849.0
+              }
+            }
+          },
+          {
+            "text": "not",
+            "confidence": 0.9573,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1292.0,
+                "y": 834.0
+              },
+              "topRight": {
+                "x": 1316.0,
+                "y": 834.0
+              },
+              "bottomRight": {
+                "x": 1316.0,
+                "y": 845.0
+              },
+              "bottomLeft": {
+                "x": 1292.0,
+                "y": 845.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9573,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1322.0,
+                "y": 836.0
+              },
+              "topRight": {
+                "x": 1339.0,
+                "y": 836.0
+              },
+              "bottomRight": {
+                "x": 1339.0,
+                "y": 845.0
+              },
+              "bottomLeft": {
+                "x": 1322.0,
+                "y": 845.0
+              }
+            }
+          },
+          {
+            "text": "application",
+            "confidence": 0.9636,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1345.0,
+                "y": 832.0
+              },
+              "topRight": {
+                "x": 1428.0,
+                "y": 832.0
+              },
+              "bottomRight": {
+                "x": 1428.0,
+                "y": 849.0
+              },
+              "bottomLeft": {
+                "x": 1345.0,
+                "y": 849.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -42,7 +42,10 @@
       "capturedAt": "2026-12-03T11:37:15.602Z",
       "previewTitle": "Inbound Request Triage Routing",
       "visibleNodes": 4,
-      "sha256": "580d4ca4f77c4d15294ddad6790edb5ea04f57b5fba3100748e1378b52d8ff67"
-    }
+      "sha256": "67b9fd0bdc6f17365ac7a2495b6437589527d531872366e72a9145ff0d222320"
+    },
+    "ocrLayers": [
+      "ocr/inbound-request-triage.json"
+    ]
   }
 }

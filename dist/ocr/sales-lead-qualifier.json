@@ -1,0 +1,586 @@
+{
+  "width": 2393,
+  "height": 413,
+  "crop": {
+    "left": 167,
+    "top": 252,
+    "right": 2560,
+    "bottom": 665
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 2716,
+    "height": 806
+  },
+  "originalSha256": "72473ce2b665a046353c01541d982db80128791a9dfef80900cce8e9d22d0aa3",
+  "imageSha256": "8f97835cccd46a3b52b7cfd18cf66593733a2f37b356522720db686098be0a73",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "INLINE AGENT\nINLINE AGENT\nClassifier Agent\nLogging Agent\nTRIGGER\nVARIABLE\nIN\nWhen new email arrives\nConfiguration\nin shared mailbox\nConnector Office 365 Outlook",
+    "lines": [
+      {
+        "text": "INLINE AGENT",
+        "words": [
+          {
+            "text": "INLINE",
+            "confidence": 0.9601,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1472.0,
+                "y": 66.0
+              },
+              "topRight": {
+                "x": 1529.0,
+                "y": 66.0
+              },
+              "bottomRight": {
+                "x": 1529.0,
+                "y": 77.0
+              },
+              "bottomLeft": {
+                "x": 1472.0,
+                "y": 77.0
+              }
+            }
+          },
+          {
+            "text": "AGENT",
+            "confidence": 0.8339,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1536.0,
+                "y": 66.0
+              },
+              "topRight": {
+                "x": 1597.0,
+                "y": 66.0
+              },
+              "bottomRight": {
+                "x": 1597.0,
+                "y": 77.0
+              },
+              "bottomLeft": {
+                "x": 1536.0,
+                "y": 77.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "INLINE AGENT",
+        "words": [
+          {
+            "text": "INLINE",
+            "confidence": 0.9615,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2041.0,
+                "y": 66.0
+              },
+              "topRight": {
+                "x": 2098.0,
+                "y": 66.0
+              },
+              "bottomRight": {
+                "x": 2098.0,
+                "y": 77.0
+              },
+              "bottomLeft": {
+                "x": 2041.0,
+                "y": 77.0
+              }
+            }
+          },
+          {
+            "text": "AGENT",
+            "confidence": 0.7842,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2105.0,
+                "y": 66.0
+              },
+              "topRight": {
+                "x": 2166.0,
+                "y": 66.0
+              },
+              "bottomRight": {
+                "x": 2166.0,
+                "y": 77.0
+              },
+              "bottomLeft": {
+                "x": 2105.0,
+                "y": 77.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Classifier Agent",
+        "words": [
+          {
+            "text": "Classifier",
+            "confidence": 0.9578,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1471.0,
+                "y": 95.0
+              },
+              "topRight": {
+                "x": 1573.0,
+                "y": 95.0
+              },
+              "bottomRight": {
+                "x": 1573.0,
+                "y": 112.0
+              },
+              "bottomLeft": {
+                "x": 1471.0,
+                "y": 112.0
+              }
+            }
+          },
+          {
+            "text": "Agent",
+            "confidence": 0.9625,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1580.0,
+                "y": 96.0
+              },
+              "topRight": {
+                "x": 1644.0,
+                "y": 96.0
+              },
+              "bottomRight": {
+                "x": 1644.0,
+                "y": 117.0
+              },
+              "bottomLeft": {
+                "x": 1580.0,
+                "y": 117.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Logging Agent",
+        "words": [
+          {
+            "text": "Logging",
+            "confidence": 0.9602,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2040.0,
+                "y": 95.0
+              },
+              "topRight": {
+                "x": 2128.0,
+                "y": 95.0
+              },
+              "bottomRight": {
+                "x": 2128.0,
+                "y": 117.0
+              },
+              "bottomLeft": {
+                "x": 2040.0,
+                "y": 117.0
+              }
+            }
+          },
+          {
+            "text": "Agent",
+            "confidence": 0.9688,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2135.0,
+                "y": 96.0
+              },
+              "topRight": {
+                "x": 2200.0,
+                "y": 96.0
+              },
+              "bottomRight": {
+                "x": 2200.0,
+                "y": 117.0
+              },
+              "bottomLeft": {
+                "x": 2135.0,
+                "y": 117.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "TRIGGER",
+        "words": [
+          {
+            "text": "TRIGGER",
+            "confidence": 0.9631,
+            "boundingBox": {
+              "topLeft": {
+                "x": 128.0,
+                "y": 256.0
+              },
+              "topRight": {
+                "x": 209.0,
+                "y": 256.0
+              },
+              "bottomRight": {
+                "x": 209.0,
+                "y": 267.0
+              },
+              "bottomLeft": {
+                "x": 128.0,
+                "y": 267.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "VARIABLE",
+        "words": [
+          {
+            "text": "VARIABLE",
+            "confidence": 0.9663,
+            "boundingBox": {
+              "topLeft": {
+                "x": 841.0,
+                "y": 256.0
+              },
+              "topRight": {
+                "x": 928.0,
+                "y": 256.0
+              },
+              "bottomRight": {
+                "x": 928.0,
+                "y": 267.0
+              },
+              "bottomLeft": {
+                "x": 841.0,
+                "y": 267.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "IN",
+        "words": [
+          {
+            "text": "IN",
+            "confidence": 0.9638,
+            "boundingBox": {
+              "topLeft": {
+                "x": 79.0,
+                "y": 305.0
+              },
+              "topRight": {
+                "x": 95.0,
+                "y": 305.0
+              },
+              "bottomRight": {
+                "x": 95.0,
+                "y": 318.0
+              },
+              "bottomLeft": {
+                "x": 79.0,
+                "y": 318.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "When new email arrives",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.9583,
+            "boundingBox": {
+              "topLeft": {
+                "x": 128.0,
+                "y": 284.0
+              },
+              "topRight": {
+                "x": 189.0,
+                "y": 284.0
+              },
+              "bottomRight": {
+                "x": 189.0,
+                "y": 301.0
+              },
+              "bottomLeft": {
+                "x": 128.0,
+                "y": 301.0
+              }
+            }
+          },
+          {
+            "text": "new",
+            "confidence": 0.9605,
+            "boundingBox": {
+              "topLeft": {
+                "x": 217.0,
+                "y": 289.0
+              },
+              "topRight": {
+                "x": 260.0,
+                "y": 289.0
+              },
+              "bottomRight": {
+                "x": 260.0,
+                "y": 301.0
+              },
+              "bottomLeft": {
+                "x": 217.0,
+                "y": 301.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9605,
+            "boundingBox": {
+              "topLeft": {
+                "x": 267.0,
+                "y": 284.0
+              },
+              "topRight": {
+                "x": 323.0,
+                "y": 284.0
+              },
+              "bottomRight": {
+                "x": 323.0,
+                "y": 301.0
+              },
+              "bottomLeft": {
+                "x": 267.0,
+                "y": 301.0
+              }
+            }
+          },
+          {
+            "text": "arrives",
+            "confidence": 0.965,
+            "boundingBox": {
+              "topLeft": {
+                "x": 332.0,
+                "y": 284.0
+              },
+              "topRight": {
+                "x": 406.0,
+                "y": 284.0
+              },
+              "bottomRight": {
+                "x": 406.0,
+                "y": 301.0
+              },
+              "bottomLeft": {
+                "x": 332.0,
+                "y": 301.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Configuration",
+        "words": [
+          {
+            "text": "Configuration",
+            "confidence": 0.96,
+            "boundingBox": {
+              "topLeft": {
+                "x": 841.0,
+                "y": 285.0
+              },
+              "topRight": {
+                "x": 989.0,
+                "y": 285.0
+              },
+              "bottomRight": {
+                "x": 989.0,
+                "y": 307.0
+              },
+              "bottomLeft": {
+                "x": 841.0,
+                "y": 307.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "in shared mailbox",
+        "words": [
+          {
+            "text": "in",
+            "confidence": 0.9468,
+            "boundingBox": {
+              "topLeft": {
+                "x": 129.0,
+                "y": 315.0
+              },
+              "topRight": {
+                "x": 147.0,
+                "y": 315.0
+              },
+              "bottomRight": {
+                "x": 147.0,
+                "y": 332.0
+              },
+              "bottomLeft": {
+                "x": 129.0,
+                "y": 332.0
+              }
+            }
+          },
+          {
+            "text": "shared",
+            "confidence": 0.9592,
+            "boundingBox": {
+              "topLeft": {
+                "x": 174.0,
+                "y": 315.0
+              },
+              "topRight": {
+                "x": 247.0,
+                "y": 315.0
+              },
+              "bottomRight": {
+                "x": 247.0,
+                "y": 332.0
+              },
+              "bottomLeft": {
+                "x": 174.0,
+                "y": 332.0
+              }
+            }
+          },
+          {
+            "text": "mailbox",
+            "confidence": 0.9607,
+            "boundingBox": {
+              "topLeft": {
+                "x": 256.0,
+                "y": 315.0
+              },
+              "topRight": {
+                "x": 341.0,
+                "y": 315.0
+              },
+              "bottomRight": {
+                "x": 341.0,
+                "y": 332.0
+              },
+              "bottomLeft": {
+                "x": 256.0,
+                "y": 332.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Connector Office 365 Outlook",
+        "words": [
+          {
+            "text": "Connector",
+            "confidence": 0.933,
+            "boundingBox": {
+              "topLeft": {
+                "x": 129.0,
+                "y": 353.0
+              },
+              "topRight": {
+                "x": 218.0,
+                "y": 353.0
+              },
+              "bottomRight": {
+                "x": 218.0,
+                "y": 367.0
+              },
+              "bottomLeft": {
+                "x": 129.0,
+                "y": 367.0
+              }
+            }
+          },
+          {
+            "text": "Office",
+            "confidence": 0.9577,
+            "boundingBox": {
+              "topLeft": {
+                "x": 237.0,
+                "y": 353.0
+              },
+              "topRight": {
+                "x": 286.0,
+                "y": 353.0
+              },
+              "bottomRight": {
+                "x": 286.0,
+                "y": 367.0
+              },
+              "bottomLeft": {
+                "x": 237.0,
+                "y": 367.0
+              }
+            }
+          },
+          {
+            "text": "365",
+            "confidence": 0.964,
+            "boundingBox": {
+              "topLeft": {
+                "x": 293.0,
+                "y": 353.0
+              },
+              "topRight": {
+                "x": 324.0,
+                "y": 353.0
+              },
+              "bottomRight": {
+                "x": 324.0,
+                "y": 367.0
+              },
+              "bottomLeft": {
+                "x": 293.0,
+                "y": 367.0
+              }
+            }
+          },
+          {
+            "text": "Outlook",
+            "confidence": 0.9689,
+            "boundingBox": {
+              "topLeft": {
+                "x": 331.0,
+                "y": 353.0
+              },
+              "topRight": {
+                "x": 398.0,
+                "y": 353.0
+              },
+              "bottomRight": {
+                "x": 398.0,
+                "y": 367.0
+              },
+              "bottomLeft": {
+                "x": 331.0,
+                "y": 367.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

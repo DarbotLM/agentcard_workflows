@@ -1,0 +1,211 @@
+{
+  "width": 1490,
+  "height": 158,
+  "crop": {
+    "left": 260,
+    "top": 502,
+    "right": 1750,
+    "bottom": 660
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372",
+  "imageSha256": "20f06aebbbefab45a82cdb9de1239605bc9eb3fa61888ff243f1545d94763b16",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "When an agent calls the flow\nto manager",
+    "lines": [
+      {
+        "text": "When an agent calls the flow",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.9024,
+            "boundingBox": {
+              "topLeft": {
+                "x": 110.0,
+                "y": 71.0
+              },
+              "topRight": {
+                "x": 155.0,
+                "y": 71.0
+              },
+              "bottomRight": {
+                "x": 155.0,
+                "y": 84.0
+              },
+              "bottomLeft": {
+                "x": 110.0,
+                "y": 84.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9364,
+            "boundingBox": {
+              "topLeft": {
+                "x": 161.0,
+                "y": 75.0
+              },
+              "topRight": {
+                "x": 178.0,
+                "y": 75.0
+              },
+              "bottomRight": {
+                "x": 178.0,
+                "y": 84.0
+              },
+              "bottomLeft": {
+                "x": 161.0,
+                "y": 84.0
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9629,
+            "boundingBox": {
+              "topLeft": {
+                "x": 185.0,
+                "y": 63.0
+              },
+              "topRight": {
+                "x": 222.0,
+                "y": 63.0
+              },
+              "bottomRight": {
+                "x": 222.0,
+                "y": 93.0
+              },
+              "bottomLeft": {
+                "x": 185.0,
+                "y": 93.0
+              }
+            }
+          },
+          {
+            "text": "calls",
+            "confidence": 0.9655,
+            "boundingBox": {
+              "topLeft": {
+                "x": 231.0,
+                "y": 63.0
+              },
+              "topRight": {
+                "x": 267.0,
+                "y": 63.0
+              },
+              "bottomRight": {
+                "x": 267.0,
+                "y": 93.0
+              },
+              "bottomLeft": {
+                "x": 231.0,
+                "y": 93.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9679,
+            "boundingBox": {
+              "topLeft": {
+                "x": 273.0,
+                "y": 71.0
+              },
+              "topRight": {
+                "x": 297.0,
+                "y": 71.0
+              },
+              "bottomRight": {
+                "x": 297.0,
+                "y": 84.0
+              },
+              "bottomLeft": {
+                "x": 273.0,
+                "y": 84.0
+              }
+            }
+          },
+          {
+            "text": "flow",
+            "confidence": 0.9296,
+            "boundingBox": {
+              "topLeft": {
+                "x": 303.0,
+                "y": 71.0
+              },
+              "topRight": {
+                "x": 336.0,
+                "y": 71.0
+              },
+              "bottomRight": {
+                "x": 336.0,
+                "y": 84.0
+              },
+              "bottomLeft": {
+                "x": 303.0,
+                "y": 84.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "to manager",
+        "words": [
+          {
+            "text": "to",
+            "confidence": 0.7798,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1339.0,
+                "y": 73.0
+              },
+              "topRight": {
+                "x": 1355.0,
+                "y": 73.0
+              },
+              "bottomRight": {
+                "x": 1355.0,
+                "y": 84.0
+              },
+              "bottomLeft": {
+                "x": 1339.0,
+                "y": 84.0
+              }
+            }
+          },
+          {
+            "text": "manager",
+            "confidence": 0.7798,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1361.0,
+                "y": 75.0
+              },
+              "topRight": {
+                "x": 1429.0,
+                "y": 75.0
+              },
+              "bottomRight": {
+                "x": 1429.0,
+                "y": 88.0
+              },
+              "bottomLeft": {
+                "x": 1361.0,
+                "y": 88.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

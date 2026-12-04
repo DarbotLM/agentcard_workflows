@@ -375,7 +375,7 @@
       "Return the device model to the calling agent as ModelValue."
     ],
     "source": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md",
-    "limitations": "Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.",
+    "limitations": "Microsoft training designer evidence. The canvas shows where the request is sent; the linked lab explains the ModelValue return. The email requests review; it does not approve or reserve a device.",
     "images": [
       {
         "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
@@ -385,7 +385,7 @@
       {
         "url": "screenshots/academy-07-configure-the-workflow-text-output.png",
         "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-configure-the-workflow-text-output.png",
-        "label": "Connected draft nodes and the ModelValue output"
+        "label": "Connected draft nodes leading to the return step"
       }
     ],
     "links": [

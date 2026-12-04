@@ -44,8 +44,11 @@
       "capturedAt": "2026-12-03T18:37:37.557Z",
       "previewTitle": "Capture transcript before ticket",
       "visibleNodes": 4,
-      "sha256": "d6f6e5d7613b3a8f91f48d182bbcfed84d5058270ffcddbd6d96fd306b5f7a70",
+      "sha256": "e2e4aad654db63c82fc02c94f69580a84f11419e8d97aa827e3528e79c31d857",
       "captureMode": "public-gallery-panel"
-    }
+    },
+    "ocrLayers": [
+      "ocr/transcript-capture-hook.json"
+    ]
   }
 }

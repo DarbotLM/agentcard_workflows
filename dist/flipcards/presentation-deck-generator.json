@@ -41,16 +41,19 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3",
+      "sha256": "07a685746d93b62ef87148264de2e118f72f0460f82d2021960f786ba2a5f920",
       "images": [
         {
           "url": "screenshots/presentation-deck-generator.png",
           "label": "Microsoft Gallery workflow panel",
           "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/",
-          "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3"
+          "sha256": "07a685746d93b62ef87148264de2e118f72f0460f82d2021960f786ba2a5f920"
         }
       ]
     },
-    "visibleNodes": 7
+    "visibleNodes": 7,
+    "ocrLayers": [
+      "ocr/presentation-deck-generator.json"
+    ]
   }
 }

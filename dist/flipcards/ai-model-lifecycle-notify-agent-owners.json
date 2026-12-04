@@ -43,7 +43,10 @@
       "capturedAt": "2026-12-03T11:37:15.737Z",
       "previewTitle": "AI model lifecycle - notify agent owners",
       "visibleNodes": 44,
-      "sha256": "1b6ed2cd9820c069e350cddd761f6cbab5b93d109f9b2748fb8d9c62177afecd"
-    }
+      "sha256": "ebe208f84c013dcb527b8e9b0644c547442d1a6dd5a641f58eb541a1e68cd1bb"
+    },
+    "ocrLayers": [
+      "ocr/ai-model-lifecycle-notify-agent-owners.json"
+    ]
   }
 }

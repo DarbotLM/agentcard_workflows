@@ -1,0 +1,194 @@
+{
+  "width": 860,
+  "height": 338,
+  "crop": {
+    "left": 226,
+    "top": 622,
+    "right": 1086,
+    "bottom": 960
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1508,
+    "height": 1579
+  },
+  "originalSha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878",
+  "imageSha256": "cbbfb473074a2a7c529434513e1c2756b4e00319c074de14c1b5bf2d9ba4d5df",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Apply to each\nREP Response Needed\nOther",
+    "lines": [
+      {
+        "text": "Apply to each",
+        "words": [
+          {
+            "text": "Apply",
+            "confidence": 0.8742,
+            "boundingBox": {
+              "topLeft": {
+                "x": 311.0,
+                "y": 43.0
+              },
+              "topRight": {
+                "x": 340.0,
+                "y": 43.0
+              },
+              "bottomRight": {
+                "x": 340.0,
+                "y": 55.0
+              },
+              "bottomLeft": {
+                "x": 311.0,
+                "y": 55.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.7417,
+            "boundingBox": {
+              "topLeft": {
+                "x": 343.0,
+                "y": 44.0
+              },
+              "topRight": {
+                "x": 353.0,
+                "y": 44.0
+              },
+              "bottomRight": {
+                "x": 353.0,
+                "y": 52.0
+              },
+              "bottomLeft": {
+                "x": 343.0,
+                "y": 52.0
+              }
+            }
+          },
+          {
+            "text": "each",
+            "confidence": 0.7417,
+            "boundingBox": {
+              "topLeft": {
+                "x": 357.0,
+                "y": 43.0
+              },
+              "topRight": {
+                "x": 380.0,
+                "y": 43.0
+              },
+              "bottomRight": {
+                "x": 380.0,
+                "y": 52.0
+              },
+              "bottomLeft": {
+                "x": 357.0,
+                "y": 52.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "REP Response Needed",
+        "words": [
+          {
+            "text": "REP",
+            "confidence": 0.9535,
+            "boundingBox": {
+              "topLeft": {
+                "x": 366.0,
+                "y": 162.0
+              },
+              "topRight": {
+                "x": 384.0,
+                "y": 162.0
+              },
+              "bottomRight": {
+                "x": 384.0,
+                "y": 170.0
+              },
+              "bottomLeft": {
+                "x": 366.0,
+                "y": 170.0
+              }
+            }
+          },
+          {
+            "text": "Response",
+            "confidence": 0.9678,
+            "boundingBox": {
+              "topLeft": {
+                "x": 388.0,
+                "y": 162.0
+              },
+              "topRight": {
+                "x": 436.0,
+                "y": 162.0
+              },
+              "bottomRight": {
+                "x": 436.0,
+                "y": 173.0
+              },
+              "bottomLeft": {
+                "x": 388.0,
+                "y": 173.0
+              }
+            }
+          },
+          {
+            "text": "Needed",
+            "confidence": 0.9114,
+            "boundingBox": {
+              "topLeft": {
+                "x": 440.0,
+                "y": 161.0
+              },
+              "topRight": {
+                "x": 479.0,
+                "y": 161.0
+              },
+              "bottomRight": {
+                "x": 479.0,
+                "y": 170.0
+              },
+              "bottomLeft": {
+                "x": 440.0,
+                "y": 170.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Other",
+        "words": [
+          {
+            "text": "Other",
+            "confidence": 0.9069,
+            "boundingBox": {
+              "topLeft": {
+                "x": 408.0,
+                "y": 201.0
+              },
+              "topRight": {
+                "x": 437.0,
+                "y": 201.0
+              },
+              "bottomRight": {
+                "x": 437.0,
+                "y": 210.0
+              },
+              "bottomLeft": {
+                "x": 408.0,
+                "y": 210.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -42,7 +42,10 @@
       "capturedAt": "2026-12-03T11:37:15.600Z",
       "previewTitle": "HR New Hire Welcome Packet",
       "visibleNodes": 7,
-      "sha256": "88a76793651943f997d1e010e7c6f0756fa646a7d6324e3e0b066bacb0ac3d31"
-    }
+      "sha256": "ea02112d024cb48b78cbdb89732aaa6e039a9bbb6f028d6451a11a77badb09e2"
+    },
+    "ocrLayers": [
+      "ocr/hr-new-hire-welcome-packet.json"
+    ]
   }
 }

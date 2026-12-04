@@ -1,0 +1,461 @@
+{
+  "width": 2365,
+  "height": 418,
+  "crop": {
+    "left": 175,
+    "top": 247,
+    "right": 2540,
+    "bottom": 665
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 2716,
+    "height": 806
+  },
+  "originalSha256": "51fc6d06214b357a20c8aa7665a5cb4c7d9376a03876e459af7ccdc65e313d6c",
+  "imageSha256": "84f5e6c5df70a1318fea9a8c66a9b38e0b51b2eca7f648cd8daf801e99e6e88a",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "TRIGGER\nAGENT COMPONENTS\nWhen an item is created\nIN\nCall SharePoint List\nor modified\nNotifier Agent\nConnector SharePoint",
+    "lines": [
+      {
+        "text": "TRIGGER",
+        "words": [
+          {
+            "text": "TRIGGER",
+            "confidence": 0.9654,
+            "boundingBox": {
+              "topLeft": {
+                "x": 211.0,
+                "y": 104.0
+              },
+              "topRight": {
+                "x": 379.0,
+                "y": 104.0
+              },
+              "bottomRight": {
+                "x": 379.0,
+                "y": 128.0
+              },
+              "bottomLeft": {
+                "x": 211.0,
+                "y": 128.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "AGENT COMPONENTS",
+        "words": [
+          {
+            "text": "AGENT",
+            "confidence": 0.9284,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1702.0,
+                "y": 104.0
+              },
+              "topRight": {
+                "x": 1828.0,
+                "y": 104.0
+              },
+              "bottomRight": {
+                "x": 1828.0,
+                "y": 128.0
+              },
+              "bottomLeft": {
+                "x": 1702.0,
+                "y": 128.0
+              }
+            }
+          },
+          {
+            "text": "COMPONENTS",
+            "confidence": 0.9554,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1905.0,
+                "y": 104.0
+              },
+              "topRight": {
+                "x": 2168.0,
+                "y": 104.0
+              },
+              "bottomRight": {
+                "x": 2168.0,
+                "y": 128.0
+              },
+              "bottomLeft": {
+                "x": 1905.0,
+                "y": 128.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "When an item is created",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.9623,
+            "boundingBox": {
+              "topLeft": {
+                "x": 211.0,
+                "y": 165.0
+              },
+              "topRight": {
+                "x": 337.0,
+                "y": 165.0
+              },
+              "bottomRight": {
+                "x": 337.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 211.0,
+                "y": 200.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9397,
+            "boundingBox": {
+              "topLeft": {
+                "x": 354.0,
+                "y": 173.0
+              },
+              "topRight": {
+                "x": 405.0,
+                "y": 173.0
+              },
+              "bottomRight": {
+                "x": 405.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 354.0,
+                "y": 200.0
+              }
+            }
+          },
+          {
+            "text": "item",
+            "confidence": 0.9397,
+            "boundingBox": {
+              "topLeft": {
+                "x": 424.0,
+                "y": 165.0
+              },
+              "topRight": {
+                "x": 516.0,
+                "y": 165.0
+              },
+              "bottomRight": {
+                "x": 516.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 424.0,
+                "y": 200.0
+              }
+            }
+          },
+          {
+            "text": "is",
+            "confidence": 0.9621,
+            "boundingBox": {
+              "topLeft": {
+                "x": 535.0,
+                "y": 165.0
+              },
+              "topRight": {
+                "x": 570.0,
+                "y": 165.0
+              },
+              "bottomRight": {
+                "x": 570.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 535.0,
+                "y": 200.0
+              }
+            }
+          },
+          {
+            "text": "created",
+            "confidence": 0.9626,
+            "boundingBox": {
+              "topLeft": {
+                "x": 586.0,
+                "y": 165.0
+              },
+              "topRight": {
+                "x": 750.0,
+                "y": 165.0
+              },
+              "bottomRight": {
+                "x": 750.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 586.0,
+                "y": 200.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "IN",
+        "words": [
+          {
+            "text": "IN",
+            "confidence": 0.9677,
+            "boundingBox": {
+              "topLeft": {
+                "x": 110.0,
+                "y": 207.0
+              },
+              "topRight": {
+                "x": 143.0,
+                "y": 207.0
+              },
+              "bottomRight": {
+                "x": 143.0,
+                "y": 233.0
+              },
+              "bottomLeft": {
+                "x": 110.0,
+                "y": 233.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Call SharePoint List",
+        "words": [
+          {
+            "text": "Call",
+            "confidence": 0.9686,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1703.0,
+                "y": 164.0
+              },
+              "topRight": {
+                "x": 1785.0,
+                "y": 164.0
+              },
+              "bottomRight": {
+                "x": 1785.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 1703.0,
+                "y": 200.0
+              }
+            }
+          },
+          {
+            "text": "SharePoint",
+            "confidence": 0.9643,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1803.0,
+                "y": 165.0
+              },
+              "topRight": {
+                "x": 2052.0,
+                "y": 165.0
+              },
+              "bottomRight": {
+                "x": 2052.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 1803.0,
+                "y": 200.0
+              }
+            }
+          },
+          {
+            "text": "List",
+            "confidence": 0.9667,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2068.0,
+                "y": 165.0
+              },
+              "topRight": {
+                "x": 2149.0,
+                "y": 165.0
+              },
+              "bottomRight": {
+                "x": 2149.0,
+                "y": 200.0
+              },
+              "bottomLeft": {
+                "x": 2068.0,
+                "y": 200.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "or modified",
+        "words": [
+          {
+            "text": "or",
+            "confidence": 0.9682,
+            "boundingBox": {
+              "topLeft": {
+                "x": 212.0,
+                "y": 238.0
+              },
+              "topRight": {
+                "x": 257.0,
+                "y": 238.0
+              },
+              "bottomRight": {
+                "x": 257.0,
+                "y": 265.0
+              },
+              "bottomLeft": {
+                "x": 212.0,
+                "y": 265.0
+              }
+            }
+          },
+          {
+            "text": "modified",
+            "confidence": 0.9653,
+            "boundingBox": {
+              "topLeft": {
+                "x": 274.0,
+                "y": 230.0
+              },
+              "topRight": {
+                "x": 466.0,
+                "y": 230.0
+              },
+              "bottomRight": {
+                "x": 466.0,
+                "y": 265.0
+              },
+              "bottomLeft": {
+                "x": 274.0,
+                "y": 265.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Notifier Agent",
+        "words": [
+          {
+            "text": "Notifier",
+            "confidence": 0.9673,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1704.0,
+                "y": 230.0
+              },
+              "topRight": {
+                "x": 1867.0,
+                "y": 230.0
+              },
+              "bottomRight": {
+                "x": 1867.0,
+                "y": 265.0
+              },
+              "bottomLeft": {
+                "x": 1704.0,
+                "y": 265.0
+              }
+            }
+          },
+          {
+            "text": "Agent",
+            "confidence": 0.9683,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1880.0,
+                "y": 231.0
+              },
+              "topRight": {
+                "x": 2013.0,
+                "y": 231.0
+              },
+              "bottomRight": {
+                "x": 2013.0,
+                "y": 274.0
+              },
+              "bottomLeft": {
+                "x": 1880.0,
+                "y": 274.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Connector SharePoint",
+        "words": [
+          {
+            "text": "Connector",
+            "confidence": 0.9324,
+            "boundingBox": {
+              "topLeft": {
+                "x": 213.0,
+                "y": 307.0
+              },
+              "topRight": {
+                "x": 397.0,
+                "y": 307.0
+              },
+              "bottomRight": {
+                "x": 397.0,
+                "y": 335.0
+              },
+              "bottomLeft": {
+                "x": 213.0,
+                "y": 335.0
+              }
+            }
+          },
+          {
+            "text": "SharePoint",
+            "confidence": 0.9658,
+            "boundingBox": {
+              "topLeft": {
+                "x": 436.0,
+                "y": 305.0
+              },
+              "topRight": {
+                "x": 635.0,
+                "y": 305.0
+              },
+              "bottomRight": {
+                "x": 635.0,
+                "y": 335.0
+              },
+              "bottomLeft": {
+                "x": 436.0,
+                "y": 335.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

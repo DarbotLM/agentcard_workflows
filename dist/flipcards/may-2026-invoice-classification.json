@@ -40,16 +40,19 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d",
+      "sha256": "5b79bf0f877af8c6b8ddcdf9c6e6076944efe1f2308c04afb1bc16a1412d7051",
       "images": [
         {
           "url": "screenshots/may-2026-invoice-classification.png",
           "label": "1 s · Invoice Classification designer",
           "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2024/08/Coral-Invoice-example_2.gif",
-          "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d"
+          "sha256": "5b79bf0f877af8c6b8ddcdf9c6e6076944efe1f2308c04afb1bc16a1412d7051"
         }
       ]
     },
-    "publicationDate": "2026-05-26"
+    "publicationDate": "2026-05-26",
+    "ocrLayers": [
+      "ocr/may-2026-invoice-classification.json"
+    ]
   }
 }

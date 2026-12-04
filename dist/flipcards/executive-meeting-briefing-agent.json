@@ -41,16 +41,19 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "075b159449cca6ba3afb9439a38d67faf874eea3f0b59c2e066a9655319ac8e9",
+      "sha256": "365769de28cefd6458e50fb6ba0ebf4dde90ce312bdba209cab72eaab6d3cdd7",
       "images": [
         {
           "url": "screenshots/executive-meeting-briefing-agent.png",
           "label": "Microsoft Gallery workflow panel",
           "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/executive-meeting-briefing-agent/",
-          "sha256": "075b159449cca6ba3afb9439a38d67faf874eea3f0b59c2e066a9655319ac8e9"
+          "sha256": "365769de28cefd6458e50fb6ba0ebf4dde90ce312bdba209cab72eaab6d3cdd7"
         }
       ]
     },
-    "visibleNodes": 7
+    "visibleNodes": 7,
+    "ocrLayers": [
+      "ocr/executive-meeting-briefing-agent.json"
+    ]
   }
 }

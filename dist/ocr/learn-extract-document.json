@@ -1,0 +1,79 @@
+{
+  "width": 520,
+  "height": 155,
+  "crop": {
+    "left": 0,
+    "top": 340,
+    "right": 520,
+    "bottom": 495
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1098,
+    "height": 851
+  },
+  "originalSha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b",
+  "imageSha256": "3d0453730013f334c4a0f7b14ebbd610bbc0c190a0fbf2a21a970daa8172aaa9",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Start\nExtract",
+    "lines": [
+      {
+        "text": "Start",
+        "words": [
+          {
+            "text": "Start",
+            "confidence": 0.9477,
+            "boundingBox": {
+              "topLeft": {
+                "x": 53.0,
+                "y": 80.0
+              },
+              "topRight": {
+                "x": 77.5,
+                "y": 80.0
+              },
+              "bottomRight": {
+                "x": 77.5,
+                "y": 89.0
+              },
+              "bottomLeft": {
+                "x": 53.0,
+                "y": 89.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Extract",
+        "words": [
+          {
+            "text": "Extract",
+            "confidence": 0.7535,
+            "boundingBox": {
+              "topLeft": {
+                "x": 312.0,
+                "y": 80.0
+              },
+              "topRight": {
+                "x": 347.0,
+                "y": 80.0
+              },
+              "bottomRight": {
+                "x": 347.0,
+                "y": 89.0
+              },
+              "bottomLeft": {
+                "x": 312.0,
+                "y": 89.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

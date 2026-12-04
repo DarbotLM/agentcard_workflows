@@ -1,0 +1,527 @@
+{
+  "width": 885,
+  "height": 422,
+  "crop": {
+    "left": 215,
+    "top": 190,
+    "right": 1100,
+    "bottom": 612
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1439,
+    "height": 778
+  },
+  "originalSha256": "ea747f951af25d72c6d182226558e58d4aafa53a786270a011da64b59ae562b1",
+  "imageSha256": "e7b3683ccc9618ea938b6fd136934c2a884b5ca29536e0b75d428170f5044497",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Forward to Comms\nEmail\nCheck if email is external\nives (V3)\nForward to Customer Engagement\nCustomer Partner\nCEO Escalations\nHandle escalation",
+    "lines": [
+      {
+        "text": "Forward to Comms",
+        "words": [
+          {
+            "text": "Forward",
+            "confidence": 0.9578,
+            "boundingBox": {
+              "topLeft": {
+                "x": 699.0,
+                "y": 36.5
+              },
+              "topRight": {
+                "x": 736.5,
+                "y": 36.5
+              },
+              "bottomRight": {
+                "x": 736.5,
+                "y": 51.0
+              },
+              "bottomLeft": {
+                "x": 699.0,
+                "y": 51.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9688,
+            "boundingBox": {
+              "topLeft": {
+                "x": 741.0,
+                "y": 36.5
+              },
+              "topRight": {
+                "x": 751.0,
+                "y": 36.5
+              },
+              "bottomRight": {
+                "x": 751.0,
+                "y": 51.0
+              },
+              "bottomLeft": {
+                "x": 741.0,
+                "y": 51.0
+              }
+            }
+          },
+          {
+            "text": "Comms",
+            "confidence": 0.9638,
+            "boundingBox": {
+              "topLeft": {
+                "x": 755.5,
+                "y": 36.5
+              },
+              "topRight": {
+                "x": 786.0,
+                "y": 36.5
+              },
+              "bottomRight": {
+                "x": 786.0,
+                "y": 51.0
+              },
+              "bottomLeft": {
+                "x": 755.5,
+                "y": 51.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Email",
+        "words": [
+          {
+            "text": "Email",
+            "confidence": 0.9415,
+            "boundingBox": {
+              "topLeft": {
+                "x": 447.0,
+                "y": 70.0
+              },
+              "topRight": {
+                "x": 469.0,
+                "y": 70.0
+              },
+              "bottomRight": {
+                "x": 469.0,
+                "y": 88.5
+              },
+              "bottomLeft": {
+                "x": 447.0,
+                "y": 88.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Check if email is external",
+        "words": [
+          {
+            "text": "Check",
+            "confidence": 0.876,
+            "boundingBox": {
+              "topLeft": {
+                "x": 180.5,
+                "y": 74.0
+              },
+              "topRight": {
+                "x": 205.0,
+                "y": 74.0
+              },
+              "bottomRight": {
+                "x": 205.0,
+                "y": 91.0
+              },
+              "bottomLeft": {
+                "x": 180.5,
+                "y": 91.0
+              }
+            }
+          },
+          {
+            "text": "if",
+            "confidence": 0.9471,
+            "boundingBox": {
+              "topLeft": {
+                "x": 209.0,
+                "y": 74.0
+              },
+              "topRight": {
+                "x": 216.0,
+                "y": 74.0
+              },
+              "bottomRight": {
+                "x": 216.0,
+                "y": 91.0
+              },
+              "bottomLeft": {
+                "x": 209.0,
+                "y": 91.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9389,
+            "boundingBox": {
+              "topLeft": {
+                "x": 220.5,
+                "y": 74.0
+              },
+              "topRight": {
+                "x": 242.0,
+                "y": 74.0
+              },
+              "bottomRight": {
+                "x": 242.0,
+                "y": 91.0
+              },
+              "bottomLeft": {
+                "x": 220.5,
+                "y": 91.0
+              }
+            }
+          },
+          {
+            "text": "is",
+            "confidence": 0.9632,
+            "boundingBox": {
+              "topLeft": {
+                "x": 245.0,
+                "y": 74.0
+              },
+              "topRight": {
+                "x": 252.0,
+                "y": 74.0
+              },
+              "bottomRight": {
+                "x": 252.0,
+                "y": 91.0
+              },
+              "bottomLeft": {
+                "x": 245.0,
+                "y": 91.0
+              }
+            }
+          },
+          {
+            "text": "external",
+            "confidence": 0.881,
+            "boundingBox": {
+              "topLeft": {
+                "x": 254.0,
+                "y": 79.0
+              },
+              "topRight": {
+                "x": 289.5,
+                "y": 79.0
+              },
+              "bottomRight": {
+                "x": 289.5,
+                "y": 87.0
+              },
+              "bottomLeft": {
+                "x": 254.0,
+                "y": 87.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "ives (V3)",
+        "words": [
+          {
+            "text": "ives",
+            "confidence": 0.8847,
+            "boundingBox": {
+              "topLeft": {
+                "x": 0.0,
+                "y": 123.5
+              },
+              "topRight": {
+                "x": 15.0,
+                "y": 123.5
+              },
+              "bottomRight": {
+                "x": 15.0,
+                "y": 139.5
+              },
+              "bottomLeft": {
+                "x": 0.0,
+                "y": 139.5
+              }
+            }
+          },
+          {
+            "text": "(V3)",
+            "confidence": 0.9454,
+            "boundingBox": {
+              "topLeft": {
+                "x": 18.5,
+                "y": 123.5
+              },
+              "topRight": {
+                "x": 36.0,
+                "y": 123.5
+              },
+              "bottomRight": {
+                "x": 36.0,
+                "y": 139.5
+              },
+              "bottomLeft": {
+                "x": 18.5,
+                "y": 139.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Forward to Customer Engagement",
+        "words": [
+          {
+            "text": "Forward",
+            "confidence": 0.9687,
+            "boundingBox": {
+              "topLeft": {
+                "x": 685.0,
+                "y": 126.5
+              },
+              "topRight": {
+                "x": 721.5,
+                "y": 126.5
+              },
+              "bottomRight": {
+                "x": 721.5,
+                "y": 141.0
+              },
+              "bottomLeft": {
+                "x": 685.0,
+                "y": 141.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9642,
+            "boundingBox": {
+              "topLeft": {
+                "x": 726.0,
+                "y": 126.5
+              },
+              "topRight": {
+                "x": 736.0,
+                "y": 126.5
+              },
+              "bottomRight": {
+                "x": 736.0,
+                "y": 141.0
+              },
+              "bottomLeft": {
+                "x": 726.0,
+                "y": 141.0
+              }
+            }
+          },
+          {
+            "text": "Customer",
+            "confidence": 0.9618,
+            "boundingBox": {
+              "topLeft": {
+                "x": 740.5,
+                "y": 126.5
+              },
+              "topRight": {
+                "x": 779.5,
+                "y": 126.5
+              },
+              "bottomRight": {
+                "x": 779.5,
+                "y": 141.0
+              },
+              "bottomLeft": {
+                "x": 740.5,
+                "y": 141.0
+              }
+            }
+          },
+          {
+            "text": "Engagement",
+            "confidence": 0.9599,
+            "boundingBox": {
+              "topLeft": {
+                "x": 784.0,
+                "y": 126.5
+              },
+              "topRight": {
+                "x": 840.0,
+                "y": 126.5
+              },
+              "bottomRight": {
+                "x": 840.0,
+                "y": 141.0
+              },
+              "bottomLeft": {
+                "x": 784.0,
+                "y": 141.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Customer Partner",
+        "words": [
+          {
+            "text": "Customer",
+            "confidence": 0.9322,
+            "boundingBox": {
+              "topLeft": {
+                "x": 407.0,
+                "y": 163.5
+              },
+              "topRight": {
+                "x": 493.5,
+                "y": 163.5
+              },
+              "bottomRight": {
+                "x": 493.5,
+                "y": 172.0
+              },
+              "bottomLeft": {
+                "x": 407.0,
+                "y": 172.0
+              }
+            }
+          },
+          {
+            "text": "Partner",
+            "confidence": 0.9698,
+            "boundingBox": {
+              "topLeft": {
+                "x": 461.0,
+                "y": 163.5
+              },
+              "topRight": {
+                "x": 493.5,
+                "y": 163.5
+              },
+              "bottomRight": {
+                "x": 493.5,
+                "y": 172.0
+              },
+              "bottomLeft": {
+                "x": 461.0,
+                "y": 172.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "CEO Escalations",
+        "words": [
+          {
+            "text": "CEO",
+            "confidence": 0.9307,
+            "boundingBox": {
+              "topLeft": {
+                "x": 414.0,
+                "y": 203.0
+              },
+              "topRight": {
+                "x": 431.0,
+                "y": 203.0
+              },
+              "bottomRight": {
+                "x": 431.0,
+                "y": 218.5
+              },
+              "bottomLeft": {
+                "x": 414.0,
+                "y": 218.5
+              }
+            }
+          },
+          {
+            "text": "Escalations",
+            "confidence": 0.8875,
+            "boundingBox": {
+              "topLeft": {
+                "x": 435.5,
+                "y": 205.0
+              },
+              "topRight": {
+                "x": 484.5,
+                "y": 205.0
+              },
+              "bottomRight": {
+                "x": 484.5,
+                "y": 213.5
+              },
+              "bottomLeft": {
+                "x": 435.5,
+                "y": 213.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Handle escalation",
+        "words": [
+          {
+            "text": "Handle",
+            "confidence": 0.9577,
+            "boundingBox": {
+              "topLeft": {
+                "x": 685.0,
+                "y": 223.5
+              },
+              "topRight": {
+                "x": 716.5,
+                "y": 223.5
+              },
+              "bottomRight": {
+                "x": 716.5,
+                "y": 238.5
+              },
+              "bottomLeft": {
+                "x": 685.0,
+                "y": 238.5
+              }
+            }
+          },
+          {
+            "text": "escalation",
+            "confidence": 0.9617,
+            "boundingBox": {
+              "topLeft": {
+                "x": 720.0,
+                "y": 223.5
+              },
+              "topRight": {
+                "x": 766.5,
+                "y": 223.5
+              },
+              "bottomRight": {
+                "x": 766.5,
+                "y": 238.5
+              },
+              "bottomLeft": {
+                "x": 720.0,
+                "y": 238.5
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

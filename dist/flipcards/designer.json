@@ -49,6 +49,9 @@
     "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer",
     "evidenceType": "official-screenshot",
     "limitations": "Designer screenshot only. It does not show a completed run.",
-    "executed": false
+    "executed": false,
+    "ocrLayers": [
+      "ocr/learn-original-designer.json"
+    ]
   }
 }

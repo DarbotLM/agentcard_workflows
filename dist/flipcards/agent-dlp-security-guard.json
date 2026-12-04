@@ -41,16 +41,19 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "7201fdfc8717bc42546db685a6bf78684659e2adbc98c1b54084db62b2bd12e7",
+      "sha256": "b63950fe61e15053bc0e2aa29936f8264d8512915b822f9fcb2c7de930275721",
       "images": [
         {
           "url": "screenshots/agent-dlp-security-guard.png",
           "label": "Microsoft Gallery workflow panel",
           "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-dlp-security-guard/",
-          "sha256": "7201fdfc8717bc42546db685a6bf78684659e2adbc98c1b54084db62b2bd12e7"
+          "sha256": "b63950fe61e15053bc0e2aa29936f8264d8512915b822f9fcb2c7de930275721"
         }
       ]
     },
-    "visibleNodes": 7
+    "visibleNodes": 7,
+    "ocrLayers": [
+      "ocr/agent-dlp-security-guard.json"
+    ]
   }
 }

@@ -45,26 +45,30 @@
     "publisher": "Microsoft",
     "source": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md",
     "evidenceType": "lab-designer",
-    "limitations": "Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.",
+    "limitations": "Microsoft training designer evidence. The canvas shows where the request is sent; the linked lab explains the ModelValue return. The email requests review; it does not approve or reserve a device.",
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T01:30:25Z",
-      "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372",
+      "sha256": "20f06aebbbefab45a82cdb9de1239605bc9eb3fa61888ff243f1545d94763b16",
       "images": [
         {
           "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
           "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-confirm-the-device-request-workflow-is-published.png",
           "label": "Published canvas: agent trigger, SharePoint lookup, Outlook send",
-          "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372"
+          "sha256": "20f06aebbbefab45a82cdb9de1239605bc9eb3fa61888ff243f1545d94763b16"
         },
         {
           "url": "screenshots/academy-07-configure-the-workflow-text-output.png",
           "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-configure-the-workflow-text-output.png",
-          "label": "Connected draft nodes and the ModelValue output",
-          "sha256": "800105f99c72cc341c2dbb9d25113bfdf0dccb05174b57db53786487c21fff4b"
+          "label": "Connected draft nodes leading to the return step",
+          "sha256": "c23952935d6a1e51f391dd467b1f9a45834542edf533aeb02a9ebedb8d628be3"
         }
       ]
     },
-    "session": "Ignite PREL36"
+    "session": "Ignite PREL36",
+    "ocrLayers": [
+      "ocr/academy-07-confirm-the-device-request-workflow-is-published.json",
+      "ocr/academy-07-configure-the-workflow-text-output.json"
+    ]
   }
 }

@@ -40,15 +40,18 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b",
+      "sha256": "3d0453730013f334c4a0f7b14ebbd610bbc0c190a0fbf2a21a970daa8172aaa9",
       "images": [
         {
           "url": "screenshots/learn-extract-document.png",
           "label": "Document extraction test panel",
           "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/extract-node-workflow/extract-test-document.png",
-          "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b"
+          "sha256": "3d0453730013f334c4a0f7b14ebbd610bbc0c190a0fbf2a21a970daa8172aaa9"
         }
       ]
-    }
+    },
+    "ocrLayers": [
+      "ocr/learn-extract-document.json"
+    ]
   }
 }

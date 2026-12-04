@@ -41,15 +41,18 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08",
+      "sha256": "0477e7fab3aea1d3e669f49e07c5b782a9c78ea94cb5ad0e28b11d7f34935a7d",
       "images": [
         {
           "url": "screenshots/lab-todo-time-block.png",
           "label": "Published designer",
           "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/uc1-workflow-published-dark.webp",
-          "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08"
+          "sha256": "0477e7fab3aea1d3e669f49e07c5b782a9c78ea94cb5ad0e28b11d7f34935a7d"
         }
       ]
-    }
+    },
+    "ocrLayers": [
+      "ocr/lab-todo-time-block.json"
+    ]
   }
 }

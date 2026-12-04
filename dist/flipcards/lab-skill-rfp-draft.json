@@ -42,15 +42,18 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878",
+      "sha256": "cbbfb473074a2a7c529434513e1c2756b4e00319c074de14c1b5bf2d9ba4d5df",
       "images": [
         {
           "url": "screenshots/lab-skill-rfp-draft.png",
           "label": "Microsoft training canvas",
           "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-canvas.png",
-          "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878"
+          "sha256": "cbbfb473074a2a7c529434513e1c2756b4e00319c074de14c1b5bf2d9ba4d5df"
         }
       ]
-    }
+    },
+    "ocrLayers": [
+      "ocr/lab-skill-rfp-draft.json"
+    ]
   }
 }

@@ -1,0 +1,74 @@
+{
+  "width": 420,
+  "height": 90,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "right": 420,
+    "bottom": 90
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 420,
+    "height": 90
+  },
+  "originalSha256": "d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d",
+  "imageSha256": "f64d2c06e2853c8dfba312e6e3f08b36b3bdf356780b2c511c598d3656a9df2c",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Archive email",
+    "lines": [
+      {
+        "text": "Archive email",
+        "words": [
+          {
+            "text": "Archive",
+            "confidence": 0.956,
+            "boundingBox": {
+              "topLeft": {
+                "x": 263.0,
+                "y": 35.5
+              },
+              "topRight": {
+                "x": 298.0,
+                "y": 35.5
+              },
+              "bottomRight": {
+                "x": 298.0,
+                "y": 51.5
+              },
+              "bottomLeft": {
+                "x": 263.0,
+                "y": 51.5
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9588,
+            "boundingBox": {
+              "topLeft": {
+                "x": 301.5,
+                "y": 35.5
+              },
+              "topRight": {
+                "x": 327.0,
+                "y": 35.5
+              },
+              "bottomRight": {
+                "x": 327.0,
+                "y": 51.5
+              },
+              "bottomLeft": {
+                "x": 301.5,
+                "y": 51.5
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

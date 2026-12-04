@@ -1,0 +1,699 @@
+{
+  "width": 1185,
+  "height": 211,
+  "crop": {
+    "left": 85,
+    "top": 132,
+    "right": 1270,
+    "bottom": 343
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1358,
+    "height": 403
+  },
+  "originalSha256": "075b159449cca6ba3afb9439a38d67faf874eea3f0b59c2e066a9655319ac8e9",
+  "imageSha256": "365769de28cefd6458e50fb6ba0ebf4dde90ce312bdba209cab72eaab6d3cdd7",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "unresolved\nblockers and risks\nmeeting briefing is\nIngest upcoming\nResearch attendee\nrecent\nDeliver executive\nevent and\ndossier and\nrequested\nand reporting\nand\nattendees\nstandard\ncontext and\nagenda",
+    "lines": [
+      {
+        "text": "unresolved",
+        "words": [
+          {
+            "text": "unresolved",
+            "confidence": 0.7825,
+            "boundingBox": {
+              "topLeft": {
+                "x": 897.0,
+                "y": 36.0
+              },
+              "topRight": {
+                "x": 948.0,
+                "y": 36.0
+              },
+              "bottomRight": {
+                "x": 948.0,
+                "y": 43.0
+              },
+              "bottomLeft": {
+                "x": 897.0,
+                "y": 43.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "blockers and risks",
+        "words": [
+          {
+            "text": "blockers",
+            "confidence": 0.8409,
+            "boundingBox": {
+              "topLeft": {
+                "x": 844.0,
+                "y": 49.0
+              },
+              "topRight": {
+                "x": 883.0,
+                "y": 49.0
+              },
+              "bottomRight": {
+                "x": 883.0,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 844.0,
+                "y": 56.0
+              }
+            }
+          },
+          {
+            "text": "and",
+            "confidence": 0.8483,
+            "boundingBox": {
+              "topLeft": {
+                "x": 886.0,
+                "y": 49.0
+              },
+              "topRight": {
+                "x": 903.0,
+                "y": 49.0
+              },
+              "bottomRight": {
+                "x": 903.0,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 886.0,
+                "y": 56.0
+              }
+            }
+          },
+          {
+            "text": "risks",
+            "confidence": 0.8657,
+            "boundingBox": {
+              "topLeft": {
+                "x": 906.0,
+                "y": 49.0
+              },
+              "topRight": {
+                "x": 928.0,
+                "y": 49.0
+              },
+              "bottomRight": {
+                "x": 928.0,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 906.0,
+                "y": 56.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "meeting briefing is",
+        "words": [
+          {
+            "text": "meeting",
+            "confidence": 0.9233,
+            "boundingBox": {
+              "topLeft": {
+                "x": 84.0,
+                "y": 93.0
+              },
+              "topRight": {
+                "x": 120.0,
+                "y": 93.0
+              },
+              "bottomRight": {
+                "x": 120.0,
+                "y": 101.0
+              },
+              "bottomLeft": {
+                "x": 84.0,
+                "y": 101.0
+              }
+            }
+          },
+          {
+            "text": "briefing",
+            "confidence": 0.9078,
+            "boundingBox": {
+              "topLeft": {
+                "x": 124.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 158.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 158.0,
+                "y": 101.0
+              },
+              "bottomLeft": {
+                "x": 124.0,
+                "y": 101.0
+              }
+            }
+          },
+          {
+            "text": "is",
+            "confidence": 0.9394,
+            "boundingBox": {
+              "topLeft": {
+                "x": 162.0,
+                "y": 94.0
+              },
+              "topRight": {
+                "x": 169.0,
+                "y": 94.0
+              },
+              "bottomRight": {
+                "x": 169.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 162.0,
+                "y": 99.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Ingest upcoming",
+        "words": [
+          {
+            "text": "Ingest",
+            "confidence": 0.908,
+            "boundingBox": {
+              "topLeft": {
+                "x": 252.0,
+                "y": 93.0
+              },
+              "topRight": {
+                "x": 280.0,
+                "y": 93.0
+              },
+              "bottomRight": {
+                "x": 280.0,
+                "y": 101.0
+              },
+              "bottomLeft": {
+                "x": 252.0,
+                "y": 101.0
+              }
+            }
+          },
+          {
+            "text": "upcoming",
+            "confidence": 0.9619,
+            "boundingBox": {
+              "topLeft": {
+                "x": 283.0,
+                "y": 94.0
+              },
+              "topRight": {
+                "x": 329.0,
+                "y": 94.0
+              },
+              "bottomRight": {
+                "x": 329.0,
+                "y": 101.0
+              },
+              "bottomLeft": {
+                "x": 283.0,
+                "y": 101.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Research attendee",
+        "words": [
+          {
+            "text": "Research",
+            "confidence": 0.8337,
+            "boundingBox": {
+              "topLeft": {
+                "x": 450.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 492.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 492.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 450.0,
+                "y": 99.0
+              }
+            }
+          },
+          {
+            "text": "attendee",
+            "confidence": 0.737,
+            "boundingBox": {
+              "topLeft": {
+                "x": 495.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 535.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 535.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 495.0,
+                "y": 99.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "recent",
+        "words": [
+          {
+            "text": "recent",
+            "confidence": 0.9678,
+            "boundingBox": {
+              "topLeft": {
+                "x": 683.0,
+                "y": 93.0
+              },
+              "topRight": {
+                "x": 712.0,
+                "y": 93.0
+              },
+              "bottomRight": {
+                "x": 712.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 683.0,
+                "y": 99.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Deliver executive",
+        "words": [
+          {
+            "text": "Deliver",
+            "confidence": 0.725,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1041.0,
+                "y": 92.0
+              },
+              "topRight": {
+                "x": 1073.0,
+                "y": 92.0
+              },
+              "bottomRight": {
+                "x": 1073.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 1041.0,
+                "y": 99.0
+              }
+            }
+          },
+          {
+            "text": "executive",
+            "confidence": 0.8579,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1076.0,
+                "y": 93.0
+              },
+              "topRight": {
+                "x": 1120.0,
+                "y": 93.0
+              },
+              "bottomRight": {
+                "x": 1120.0,
+                "y": 99.0
+              },
+              "bottomLeft": {
+                "x": 1076.0,
+                "y": 99.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "event and",
+        "words": [
+          {
+            "text": "event",
+            "confidence": 0.9564,
+            "boundingBox": {
+              "topLeft": {
+                "x": 294.0,
+                "y": 93.0
+              },
+              "topRight": {
+                "x": 318.0,
+                "y": 93.0
+              },
+              "bottomRight": {
+                "x": 318.0,
+                "y": 121.0
+              },
+              "bottomLeft": {
+                "x": 294.0,
+                "y": 121.0
+              }
+            }
+          },
+          {
+            "text": "and",
+            "confidence": 0.9618,
+            "boundingBox": {
+              "topLeft": {
+                "x": 322.0,
+                "y": 105.0
+              },
+              "topRight": {
+                "x": 339.0,
+                "y": 105.0
+              },
+              "bottomRight": {
+                "x": 339.0,
+                "y": 112.0
+              },
+              "bottomLeft": {
+                "x": 322.0,
+                "y": 112.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "dossier and",
+        "words": [
+          {
+            "text": "dossier",
+            "confidence": 0.77,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1041.0,
+                "y": 105.0
+              },
+              "topRight": {
+                "x": 1075.0,
+                "y": 105.0
+              },
+              "bottomRight": {
+                "x": 1075.0,
+                "y": 112.0
+              },
+              "bottomLeft": {
+                "x": 1041.0,
+                "y": 112.0
+              }
+            }
+          },
+          {
+            "text": "and",
+            "confidence": 0.9278,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1078.0,
+                "y": 105.0
+              },
+              "topRight": {
+                "x": 1095.0,
+                "y": 105.0
+              },
+              "bottomRight": {
+                "x": 1095.0,
+                "y": 112.0
+              },
+              "bottomLeft": {
+                "x": 1078.0,
+                "y": 112.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "requested",
+        "words": [
+          {
+            "text": "requested",
+            "confidence": 0.8927,
+            "boundingBox": {
+              "topLeft": {
+                "x": 55.0,
+                "y": 105.0
+              },
+              "topRight": {
+                "x": 100.0,
+                "y": 105.0
+              },
+              "bottomRight": {
+                "x": 100.0,
+                "y": 114.0
+              },
+              "bottomLeft": {
+                "x": 55.0,
+                "y": 114.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "and reporting",
+        "words": [
+          {
+            "text": "and",
+            "confidence": 0.8715,
+            "boundingBox": {
+              "topLeft": {
+                "x": 487.0,
+                "y": 105.0
+              },
+              "topRight": {
+                "x": 503.0,
+                "y": 105.0
+              },
+              "bottomRight": {
+                "x": 503.0,
+                "y": 112.0
+              },
+              "bottomLeft": {
+                "x": 487.0,
+                "y": 112.0
+              }
+            }
+          },
+          {
+            "text": "reporting",
+            "confidence": 0.7533,
+            "boundingBox": {
+              "topLeft": {
+                "x": 507.0,
+                "y": 106.0
+              },
+              "topRight": {
+                "x": 548.0,
+                "y": 106.0
+              },
+              "bottomRight": {
+                "x": 548.0,
+                "y": 114.0
+              },
+              "bottomLeft": {
+                "x": 507.0,
+                "y": 114.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "and",
+        "words": [
+          {
+            "text": "and",
+            "confidence": 0.9661,
+            "boundingBox": {
+              "topLeft": {
+                "x": 699.0,
+                "y": 105.0
+              },
+              "topRight": {
+                "x": 716.0,
+                "y": 105.0
+              },
+              "bottomRight": {
+                "x": 716.0,
+                "y": 112.0
+              },
+              "bottomLeft": {
+                "x": 699.0,
+                "y": 112.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "attendees",
+        "words": [
+          {
+            "text": "attendees",
+            "confidence": 0.7723,
+            "boundingBox": {
+              "topLeft": {
+                "x": 252.0,
+                "y": 118.0
+              },
+              "topRight": {
+                "x": 297.0,
+                "y": 118.0
+              },
+              "bottomRight": {
+                "x": 297.0,
+                "y": 125.0
+              },
+              "bottomLeft": {
+                "x": 252.0,
+                "y": 125.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "standard",
+        "words": [
+          {
+            "text": "standard",
+            "confidence": 0.8838,
+            "boundingBox": {
+              "topLeft": {
+                "x": 885.0,
+                "y": 148.0
+              },
+              "topRight": {
+                "x": 925.0,
+                "y": 148.0
+              },
+              "bottomRight": {
+                "x": 925.0,
+                "y": 155.0
+              },
+              "bottomLeft": {
+                "x": 885.0,
+                "y": 155.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "context and",
+        "words": [
+          {
+            "text": "context",
+            "confidence": 0.9646,
+            "boundingBox": {
+              "topLeft": {
+                "x": 884.0,
+                "y": 162.0
+              },
+              "topRight": {
+                "x": 918.0,
+                "y": 162.0
+              },
+              "bottomRight": {
+                "x": 918.0,
+                "y": 168.0
+              },
+              "bottomLeft": {
+                "x": 884.0,
+                "y": 168.0
+              }
+            }
+          },
+          {
+            "text": "and",
+            "confidence": 0.9658,
+            "boundingBox": {
+              "topLeft": {
+                "x": 921.0,
+                "y": 161.0
+              },
+              "topRight": {
+                "x": 937.0,
+                "y": 161.0
+              },
+              "bottomRight": {
+                "x": 937.0,
+                "y": 168.0
+              },
+              "bottomLeft": {
+                "x": 921.0,
+                "y": 168.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "agenda",
+        "words": [
+          {
+            "text": "agenda",
+            "confidence": 0.7398,
+            "boundingBox": {
+              "topLeft": {
+                "x": 844.0,
+                "y": 174.0
+              },
+              "topRight": {
+                "x": 878.0,
+                "y": 174.0
+              },
+              "bottomRight": {
+                "x": 878.0,
+                "y": 183.0
+              },
+              "bottomLeft": {
+                "x": 844.0,
+                "y": 183.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

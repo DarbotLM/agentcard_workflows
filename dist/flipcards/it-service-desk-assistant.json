@@ -41,16 +41,19 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "e77662b408764f1a9d5459f29ea84bb7a0d07ea2804fadf0504e156be79125f2",
+      "sha256": "501dc3ecf1808ddf4d7b3ab85e9413e07dfadf8cbb6ca0a394ee850338c0b275",
       "images": [
         {
           "url": "screenshots/it-service-desk-assistant.png",
           "label": "Microsoft Gallery workflow panel",
           "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/it-service-desk-assistant/",
-          "sha256": "e77662b408764f1a9d5459f29ea84bb7a0d07ea2804fadf0504e156be79125f2"
+          "sha256": "501dc3ecf1808ddf4d7b3ab85e9413e07dfadf8cbb6ca0a394ee850338c0b275"
         }
       ]
     },
-    "visibleNodes": 7
+    "visibleNodes": 7,
+    "ocrLayers": [
+      "ocr/it-service-desk-assistant.json"
+    ]
   }
 }

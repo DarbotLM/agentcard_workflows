@@ -1,0 +1,471 @@
+{
+  "width": 1187,
+  "height": 314,
+  "crop": {
+    "left": 85,
+    "top": 78,
+    "right": 1272,
+    "bottom": 392
+  },
+  "excludedChromePixels": [
+    [
+      0,
+      0,
+      130,
+      39
+    ]
+  ],
+  "sourceSize": {
+    "width": 1358,
+    "height": 403
+  },
+  "originalSha256": "7201fdfc8717bc42546db685a6bf78684659e2adbc98c1b54084db62b2bd12e7",
+  "imageSha256": "b63950fe61e15053bc0e2aa29936f8264d8512915b822f9fcb2c7de930275721",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "prompts for\nleakage\nagent\nsubmitted connectors and\nEvaluate\nLog compliance\npublication\nendpoints\nin\nDLP\non\npublication\nadmin",
+    "lines": [
+      {
+        "text": "prompts for",
+        "words": [
+          {
+            "text": "prompts",
+            "confidence": 0.9653,
+            "boundingBox": {
+              "topLeft": {
+                "x": 859.0,
+                "y": 38.0
+              },
+              "topRight": {
+                "x": 896.0,
+                "y": 38.0
+              },
+              "bottomRight": {
+                "x": 896.0,
+                "y": 46.0
+              },
+              "bottomLeft": {
+                "x": 859.0,
+                "y": 46.0
+              }
+            }
+          },
+          {
+            "text": "for",
+            "confidence": 0.9685,
+            "boundingBox": {
+              "topLeft": {
+                "x": 899.0,
+                "y": 37.0
+              },
+              "topRight": {
+                "x": 912.0,
+                "y": 37.0
+              },
+              "bottomRight": {
+                "x": 912.0,
+                "y": 44.0
+              },
+              "bottomLeft": {
+                "x": 899.0,
+                "y": 44.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "leakage",
+        "words": [
+          {
+            "text": "leakage",
+            "confidence": 0.7995,
+            "boundingBox": {
+              "topLeft": {
+                "x": 899.0,
+                "y": 50.0
+              },
+              "topRight": {
+                "x": 933.0,
+                "y": 50.0
+              },
+              "bottomRight": {
+                "x": 933.0,
+                "y": 59.0
+              },
+              "bottomLeft": {
+                "x": 899.0,
+                "y": 59.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "agent",
+        "words": [
+          {
+            "text": "agent",
+            "confidence": 0.9677,
+            "boundingBox": {
+              "topLeft": {
+                "x": 83.0,
+                "y": 103.0
+              },
+              "topRight": {
+                "x": 108.0,
+                "y": 103.0
+              },
+              "bottomRight": {
+                "x": 108.0,
+                "y": 111.0
+              },
+              "bottomLeft": {
+                "x": 83.0,
+                "y": 111.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "submitted connectors and",
+        "words": [
+          {
+            "text": "submitted",
+            "confidence": 0.8042,
+            "boundingBox": {
+              "topLeft": {
+                "x": 122.0,
+                "y": 102.0
+              },
+              "topRight": {
+                "x": 166.0,
+                "y": 102.0
+              },
+              "bottomRight": {
+                "x": 166.0,
+                "y": 109.0
+              },
+              "bottomLeft": {
+                "x": 122.0,
+                "y": 109.0
+              }
+            }
+          },
+          {
+            "text": "connectors",
+            "confidence": 0.7414,
+            "boundingBox": {
+              "topLeft": {
+                "x": 286.0,
+                "y": 91.0
+              },
+              "topRight": {
+                "x": 335.0,
+                "y": 91.0
+              },
+              "bottomRight": {
+                "x": 335.0,
+                "y": 119.0
+              },
+              "bottomLeft": {
+                "x": 286.0,
+                "y": 119.0
+              }
+            }
+          },
+          {
+            "text": "and",
+            "confidence": 0.9363,
+            "boundingBox": {
+              "topLeft": {
+                "x": 339.0,
+                "y": 91.0
+              },
+              "topRight": {
+                "x": 354.0,
+                "y": 91.0
+              },
+              "bottomRight": {
+                "x": 354.0,
+                "y": 119.0
+              },
+              "bottomLeft": {
+                "x": 339.0,
+                "y": 119.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Evaluate",
+        "words": [
+          {
+            "text": "Evaluate",
+            "confidence": 0.724,
+            "boundingBox": {
+              "topLeft": {
+                "x": 444.0,
+                "y": 102.0
+              },
+              "topRight": {
+                "x": 534.0,
+                "y": 102.0
+              },
+              "bottomRight": {
+                "x": 534.0,
+                "y": 111.0
+              },
+              "bottomLeft": {
+                "x": 444.0,
+                "y": 111.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Log compliance",
+        "words": [
+          {
+            "text": "Log",
+            "confidence": 0.8399,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1043.0,
+                "y": 103.0
+              },
+              "topRight": {
+                "x": 1060.0,
+                "y": 103.0
+              },
+              "bottomRight": {
+                "x": 1060.0,
+                "y": 111.0
+              },
+              "bottomLeft": {
+                "x": 1043.0,
+                "y": 111.0
+              }
+            }
+          },
+          {
+            "text": "compliance",
+            "confidence": 0.8401,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1063.0,
+                "y": 102.0
+              },
+              "topRight": {
+                "x": 1115.0,
+                "y": 102.0
+              },
+              "bottomRight": {
+                "x": 1115.0,
+                "y": 111.0
+              },
+              "bottomLeft": {
+                "x": 1063.0,
+                "y": 111.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "publication",
+        "words": [
+          {
+            "text": "publication",
+            "confidence": 0.8996,
+            "boundingBox": {
+              "topLeft": {
+                "x": 70.0,
+                "y": 115.0
+              },
+              "topRight": {
+                "x": 120.0,
+                "y": 115.0
+              },
+              "bottomRight": {
+                "x": 120.0,
+                "y": 124.0
+              },
+              "bottomLeft": {
+                "x": 70.0,
+                "y": 124.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "endpoints",
+        "words": [
+          {
+            "text": "endpoints",
+            "confidence": 0.7504,
+            "boundingBox": {
+              "topLeft": {
+                "x": 249.0,
+                "y": 115.0
+              },
+              "topRight": {
+                "x": 294.0,
+                "y": 115.0
+              },
+              "bottomRight": {
+                "x": 294.0,
+                "y": 124.0
+              },
+              "bottomLeft": {
+                "x": 249.0,
+                "y": 124.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "in",
+        "words": [
+          {
+            "text": "in",
+            "confidence": 0.8731,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1091.0,
+                "y": 117.0
+              },
+              "topRight": {
+                "x": 1098.0,
+                "y": 117.0
+              },
+              "bottomRight": {
+                "x": 1098.0,
+                "y": 122.0
+              },
+              "bottomLeft": {
+                "x": 1091.0,
+                "y": 122.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "DLP",
+        "words": [
+          {
+            "text": "DLP",
+            "confidence": 0.8441,
+            "boundingBox": {
+              "topLeft": {
+                "x": 719.0,
+                "y": 186.0
+              },
+              "topRight": {
+                "x": 737.0,
+                "y": 186.0
+              },
+              "bottomRight": {
+                "x": 737.0,
+                "y": 192.0
+              },
+              "bottomLeft": {
+                "x": 719.0,
+                "y": 192.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "on",
+        "words": [
+          {
+            "text": "on",
+            "confidence": 0.7912,
+            "boundingBox": {
+              "topLeft": {
+                "x": 871.0,
+                "y": 256.0
+              },
+              "topRight": {
+                "x": 881.0,
+                "y": 256.0
+              },
+              "bottomRight": {
+                "x": 881.0,
+                "y": 261.0
+              },
+              "bottomLeft": {
+                "x": 871.0,
+                "y": 261.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "publication",
+        "words": [
+          {
+            "text": "publication",
+            "confidence": 0.7944,
+            "boundingBox": {
+              "topLeft": {
+                "x": 862.0,
+                "y": 267.0
+              },
+              "topRight": {
+                "x": 950.0,
+                "y": 267.0
+              },
+              "bottomRight": {
+                "x": 950.0,
+                "y": 276.0
+              },
+              "bottomLeft": {
+                "x": 862.0,
+                "y": 276.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "admin",
+        "words": [
+          {
+            "text": "admin",
+            "confidence": 0.8268,
+            "boundingBox": {
+              "topLeft": {
+                "x": 872.0,
+                "y": 280.0
+              },
+              "topRight": {
+                "x": 900.0,
+                "y": 280.0
+              },
+              "bottomRight": {
+                "x": 900.0,
+                "y": 287.0
+              },
+              "bottomLeft": {
+                "x": 872.0,
+                "y": 287.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -56,17 +56,20 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb",
+      "sha256": "a6ddfb2ae7dfa72264d92c011e5137cce77c77186349317dbea3a39a4401f8e3",
       "images": [
         {
           "url": "screenshots/ignite-2026-financial-insights.png",
           "label": "16:00 · Workflow canvas",
           "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=960s",
-          "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb"
+          "sha256": "a6ddfb2ae7dfa72264d92c011e5137cce77c77186349317dbea3a39a4401f8e3"
         }
       ]
     },
     "session": "BRK267",
-    "alternateSession": "BRK264"
+    "alternateSession": "BRK264",
+    "ocrLayers": [
+      "ocr/ignite-2026-financial-insights.json"
+    ]
   }
 }

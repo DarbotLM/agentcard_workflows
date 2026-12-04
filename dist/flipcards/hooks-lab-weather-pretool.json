@@ -43,8 +43,11 @@
       "capturedAt": "2026-12-03T18:37:37.557Z",
       "previewTitle": "Hooks Lab - Weather pre tool",
       "visibleNodes": 3,
-      "sha256": "705c4de45fa72b11f28577390705ec8ce5ecbcb832c0cc32d09c9aa67ea24cd6",
+      "sha256": "513fdb44e50ff40373c6ec22f09bdb8b25d8ddd3426c6c23b3b3cbc6f4197422",
       "captureMode": "public-gallery-panel"
-    }
+    },
+    "ocrLayers": [
+      "ocr/hooks-lab-weather-pretool.json"
+    ]
   }
 }

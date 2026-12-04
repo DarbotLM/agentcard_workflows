@@ -45,8 +45,11 @@
       "capturedAt": "2026-12-03T18:37:36.595Z",
       "previewTitle": "Meeting Coordinator",
       "visibleNodes": 19,
-      "sha256": "30bec48b4dab17e436c4f4b250eecea38fe9d3ef84dfec7edd15742251c02a13",
+      "sha256": "f1153fd71763b2b22e65544939971c472bfb329d40fb66f702a1c1b32ba8caf0",
       "captureMode": "public-gallery-panel"
-    }
+    },
+    "ocrLayers": [
+      "ocr/meeting-coordinator.json"
+    ]
   }
 }

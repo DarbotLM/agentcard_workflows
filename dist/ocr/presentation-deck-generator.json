@@ -1,0 +1,483 @@
+{
+  "width": 1190,
+  "height": 217,
+  "crop": {
+    "left": 85,
+    "top": 87,
+    "right": 1275,
+    "bottom": 304
+  },
+  "excludedChromePixels": [
+    [
+      0,
+      0,
+      130,
+      30
+    ]
+  ],
+  "sourceSize": {
+    "width": 1358,
+    "height": 403
+  },
+  "originalSha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3",
+  "imageSha256": "07a685746d93b62ef87148264de2e118f72f0460f82d2021960f786ba2a5f920",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Draft presenter speaking\neno\npresentation\ncorporate template\nValidate\nDeliver presentation deck\nnarrative\nlayouts\nle\nlay:\nFlag layout adjustment",
+    "lines": [
+      {
+        "text": "Draft presenter speaking",
+        "words": [
+          {
+            "text": "Draft",
+            "confidence": 0.8799,
+            "boundingBox": {
+              "topLeft": {
+                "x": 844.0,
+                "y": 88.0
+              },
+              "topRight": {
+                "x": 866.0,
+                "y": 88.0
+              },
+              "bottomRight": {
+                "x": 866.0,
+                "y": 95.0
+              },
+              "bottomLeft": {
+                "x": 844.0,
+                "y": 95.0
+              }
+            }
+          },
+          {
+            "text": "presenter",
+            "confidence": 0.9639,
+            "boundingBox": {
+              "topLeft": {
+                "x": 869.0,
+                "y": 89.0
+              },
+              "topRight": {
+                "x": 913.0,
+                "y": 89.0
+              },
+              "bottomRight": {
+                "x": 913.0,
+                "y": 97.0
+              },
+              "bottomLeft": {
+                "x": 869.0,
+                "y": 97.0
+              }
+            }
+          },
+          {
+            "text": "speaking",
+            "confidence": 0.8686,
+            "boundingBox": {
+              "topLeft": {
+                "x": 916.0,
+                "y": 88.0
+              },
+              "topRight": {
+                "x": 957.0,
+                "y": 88.0
+              },
+              "bottomRight": {
+                "x": 957.0,
+                "y": 97.0
+              },
+              "bottomLeft": {
+                "x": 916.0,
+                "y": 97.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "eno",
+        "words": [
+          {
+            "text": "eno",
+            "confidence": 0.7286,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1042.0,
+                "y": 132.0
+              },
+              "topRight": {
+                "x": 1056.0,
+                "y": 132.0
+              },
+              "bottomRight": {
+                "x": 1056.0,
+                "y": 137.0
+              },
+              "bottomLeft": {
+                "x": 1042.0,
+                "y": 137.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "presentation",
+        "words": [
+          {
+            "text": "presentation",
+            "confidence": 0.969,
+            "boundingBox": {
+              "topLeft": {
+                "x": 84.0,
+                "y": 144.0
+              },
+              "topRight": {
+                "x": 141.0,
+                "y": 144.0
+              },
+              "bottomRight": {
+                "x": 141.0,
+                "y": 152.0
+              },
+              "bottomLeft": {
+                "x": 84.0,
+                "y": 152.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "corporate template",
+        "words": [
+          {
+            "text": "corporate",
+            "confidence": 0.7587,
+            "boundingBox": {
+              "topLeft": {
+                "x": 480.0,
+                "y": 144.0
+              },
+              "topRight": {
+                "x": 525.0,
+                "y": 144.0
+              },
+              "bottomRight": {
+                "x": 525.0,
+                "y": 152.0
+              },
+              "bottomLeft": {
+                "x": 480.0,
+                "y": 152.0
+              }
+            }
+          },
+          {
+            "text": "template",
+            "confidence": 0.7587,
+            "boundingBox": {
+              "topLeft": {
+                "x": 528.0,
+                "y": 143.0
+              },
+              "topRight": {
+                "x": 567.0,
+                "y": 143.0
+              },
+              "bottomRight": {
+                "x": 567.0,
+                "y": 152.0
+              },
+              "bottomLeft": {
+                "x": 528.0,
+                "y": 152.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Validate",
+        "words": [
+          {
+            "text": "Validate",
+            "confidence": 0.8088,
+            "boundingBox": {
+              "topLeft": {
+                "x": 647.0,
+                "y": 143.0
+              },
+              "topRight": {
+                "x": 683.0,
+                "y": 143.0
+              },
+              "bottomRight": {
+                "x": 683.0,
+                "y": 150.0
+              },
+              "bottomLeft": {
+                "x": 647.0,
+                "y": 150.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Deliver presentation deck",
+        "words": [
+          {
+            "text": "Deliver",
+            "confidence": 0.8837,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1041.0,
+                "y": 143.0
+              },
+              "topRight": {
+                "x": 1073.0,
+                "y": 143.0
+              },
+              "bottomRight": {
+                "x": 1073.0,
+                "y": 150.0
+              },
+              "bottomLeft": {
+                "x": 1041.0,
+                "y": 150.0
+              }
+            }
+          },
+          {
+            "text": "presentation",
+            "confidence": 0.9626,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1076.0,
+                "y": 144.0
+              },
+              "topRight": {
+                "x": 1133.0,
+                "y": 144.0
+              },
+              "bottomRight": {
+                "x": 1133.0,
+                "y": 152.0
+              },
+              "bottomLeft": {
+                "x": 1076.0,
+                "y": 152.0
+              }
+            }
+          },
+          {
+            "text": "deck",
+            "confidence": 0.9671,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1137.0,
+                "y": 143.0
+              },
+              "topRight": {
+                "x": 1158.0,
+                "y": 143.0
+              },
+              "bottomRight": {
+                "x": 1158.0,
+                "y": 150.0
+              },
+              "bottomLeft": {
+                "x": 1137.0,
+                "y": 150.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "narrative",
+        "words": [
+          {
+            "text": "narrative",
+            "confidence": 0.763,
+            "boundingBox": {
+              "topLeft": {
+                "x": 272.0,
+                "y": 158.0
+              },
+              "topRight": {
+                "x": 312.0,
+                "y": 158.0
+              },
+              "bottomRight": {
+                "x": 312.0,
+                "y": 164.0
+              },
+              "bottomLeft": {
+                "x": 272.0,
+                "y": 164.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "layouts",
+        "words": [
+          {
+            "text": "layouts",
+            "confidence": 0.9187,
+            "boundingBox": {
+              "topLeft": {
+                "x": 450.0,
+                "y": 157.0
+              },
+              "topRight": {
+                "x": 483.0,
+                "y": 157.0
+              },
+              "bottomRight": {
+                "x": 483.0,
+                "y": 166.0
+              },
+              "bottomLeft": {
+                "x": 450.0,
+                "y": 166.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "le",
+        "words": [
+          {
+            "text": "le",
+            "confidence": 0.769,
+            "boundingBox": {
+              "topLeft": {
+                "x": 807.0,
+                "y": 183.0
+              },
+              "topRight": {
+                "x": 832.0,
+                "y": 183.0
+              },
+              "bottomRight": {
+                "x": 832.0,
+                "y": 217
+              },
+              "bottomLeft": {
+                "x": 807.0,
+                "y": 217
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "lay:",
+        "words": [
+          {
+            "text": "lay:",
+            "confidence": 0.8751,
+            "boundingBox": {
+              "topLeft": {
+                "x": 865.0,
+                "y": 198.0
+              },
+              "topRight": {
+                "x": 882.0,
+                "y": 198.0
+              },
+              "bottomRight": {
+                "x": 882.0,
+                "y": 217
+              },
+              "bottomLeft": {
+                "x": 865.0,
+                "y": 217
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Flag layout adjustment",
+        "words": [
+          {
+            "text": "Flag",
+            "confidence": 0.8557,
+            "boundingBox": {
+              "topLeft": {
+                "x": 844.0,
+                "y": 199.0
+              },
+              "topRight": {
+                "x": 863.0,
+                "y": 199.0
+              },
+              "bottomRight": {
+                "x": 863.0,
+                "y": 208.0
+              },
+              "bottomLeft": {
+                "x": 844.0,
+                "y": 208.0
+              }
+            }
+          },
+          {
+            "text": "layout",
+            "confidence": 0.7542,
+            "boundingBox": {
+              "topLeft": {
+                "x": 867.0,
+                "y": 187.0
+              },
+              "topRight": {
+                "x": 894.0,
+                "y": 187.0
+              },
+              "bottomRight": {
+                "x": 894.0,
+                "y": 215.0
+              },
+              "bottomLeft": {
+                "x": 867.0,
+                "y": 215.0
+              }
+            }
+          },
+          {
+            "text": "adjustment",
+            "confidence": 0.8784,
+            "boundingBox": {
+              "topLeft": {
+                "x": 898.0,
+                "y": 187.0
+              },
+              "topRight": {
+                "x": 949.0,
+                "y": 187.0
+              },
+              "bottomRight": {
+                "x": 949.0,
+                "y": 215.0
+              },
+              "bottomLeft": {
+                "x": 898.0,
+                "y": 215.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

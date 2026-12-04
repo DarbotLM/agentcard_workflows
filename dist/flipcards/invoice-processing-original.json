@@ -44,8 +44,11 @@
       "capturedAt": "2026-12-03T18:37:36.596Z",
       "previewTitle": "Invoice Processing - Original",
       "visibleNodes": 5,
-      "sha256": "99fa2d500221aa1594c922ae2b31ec5aa05a8083b7ce4d63f2c9a90f5fcbf598",
+      "sha256": "a97710c2ef193129e07384b934e2bd4ecb8a60e3439d7c0ff6638c1ff4ede434",
       "captureMode": "public-gallery-panel"
-    }
+    },
+    "ocrLayers": [
+      "ocr/invoice-processing-original.json"
+    ]
   }
 }

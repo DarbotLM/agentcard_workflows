@@ -1,0 +1,224 @@
+{
+  "academy-07-configure-the-workflow-text-output.png": [
+    345,
+    588,
+    1249,
+    712
+  ],
+  "academy-07-confirm-the-device-request-workflow-is-published.png": [
+    260,
+    502,
+    1750,
+    660
+  ],
+  "academy-m09-9-2-4-branch-structure.png": [
+    247,
+    76,
+    1885,
+    970
+  ],
+  "academy-m09-9-3-2-review-no-run-succeeded.png": [
+    646,
+    340,
+    1565,
+    828
+  ],
+  "academy-m09-9-3-4-review-yes-run-succeeded.png": [
+    646,
+    192,
+    1919,
+    980
+  ],
+  "accountant-document-intake.png": [
+    176,
+    258,
+    2550,
+    690
+  ],
+  "agent-coe-decision.png": [
+    165,
+    330,
+    2530,
+    620
+  ],
+  "agent-coe-inventory.png": [
+    275,
+    220,
+    2535,
+    770
+  ],
+  "agent-dlp-security-guard.png": [
+    85,
+    78,
+    1272,
+    392
+  ],
+  "ai-model-lifecycle-notify-agent-owners.png": [
+    210,
+    284,
+    2600,
+    645
+  ],
+  "blastbox-omega.png": [
+    510,
+    167,
+    2210,
+    784
+  ],
+  "executive-meeting-briefing-agent.png": [
+    85,
+    132,
+    1270,
+    343
+  ],
+  "hooks-lab-weather-pretool.png": [
+    175,
+    346,
+    2550,
+    603
+  ],
+  "hr-new-hire-welcome-packet.png": [
+    166,
+    253,
+    2555,
+    682
+  ],
+  "ignite-2026-financial-insights.png": [
+    53,
+    48,
+    217,
+    145
+  ],
+  "ignite-2026-helpdesk.png": [
+    43,
+    43,
+    228,
+    144
+  ],
+  "ignite-brk265-people-desk-activity.png": [
+    63,
+    55,
+    228,
+    145
+  ],
+  "ignite-brk265-people-desk-build.png": [
+    38,
+    32,
+    229,
+    151
+  ],
+  "inbound-request-triage.png": [
+    173,
+    326,
+    2550,
+    612
+  ],
+  "invoice-processing-original.png": [
+    286,
+    168,
+    2440,
+    775
+  ],
+  "invoice-processing-revised.png": [
+    175,
+    270,
+    2550,
+    722
+  ],
+  "it-service-desk-assistant.png": [
+    82,
+    101,
+    1275,
+    391
+  ],
+  "lab-order-management-other.png": [
+    0,
+    0,
+    420,
+    90
+  ],
+  "lab-order-management.png": [
+    0,
+    0,
+    875,
+    160
+  ],
+  "lab-skill-rfp-draft.png": [
+    226,
+    622,
+    1086,
+    960
+  ],
+  "lab-todo-time-block.png": [
+    282,
+    476,
+    1224,
+    808
+  ],
+  "learn-extract-document.png": [
+    0,
+    340,
+    520,
+    495
+  ],
+  "learn-original-designer.png": [
+    215,
+    190,
+    1100,
+    612
+  ],
+  "may-2026-invoice-classification.png": [
+    184,
+    132,
+    694,
+    465
+  ],
+  "mechanics-supplier-bid-review.png": [
+    99,
+    40,
+    319,
+    167
+  ],
+  "meeting-coordinator.png": [
+    218,
+    173,
+    2515,
+    776
+  ],
+  "outlook-triggered-workflow-agent.png": [
+    164,
+    359,
+    2562,
+    616
+  ],
+  "presentation-deck-generator.png": [
+    85,
+    87,
+    1275,
+    304
+  ],
+  "rfp-response-manager.png": [
+    175,
+    242,
+    2570,
+    557
+  ],
+  "sales-lead-qualifier.png": [
+    167,
+    252,
+    2560,
+    665
+  ],
+  "sharepoint-list-update-notifier.png": [
+    175,
+    247,
+    2540,
+    665
+  ],
+  "transcript-capture-hook.png": [
+    167,
+    330,
+    2550,
+    610
+  ]
+}

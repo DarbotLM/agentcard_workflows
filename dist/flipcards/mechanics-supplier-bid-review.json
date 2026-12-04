@@ -58,15 +58,18 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
-      "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a",
+      "sha256": "eb112b216671e2e7a21371267edcc69e758e6c997e70dafd769c290f439f0e7f",
       "images": [
         {
           "url": "screenshots/mechanics-supplier-bid-review.png",
           "label": "7:55 · Activity and workflow canvas",
           "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=475s",
-          "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a"
+          "sha256": "eb112b216671e2e7a21371267edcc69e758e6c997e70dafd769c290f439f0e7f"
         }
       ]
-    }
+    },
+    "ocrLayers": [
+      "ocr/mechanics-supplier-bid-review.json"
+    ]
   }
 }

@@ -57,22 +57,26 @@
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T01:31:43Z",
-      "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71",
+      "sha256": "adfc4479e61264d1c0f8dbb087fe7d2a2ed8ed14cdaa521ff8854f686b72c1aa",
       "images": [
         {
           "url": "screenshots/ignite-brk265-people-desk-build.png",
           "label": "Build canvas with connected classification branches · 17:40",
           "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
-          "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71"
+          "sha256": "adfc4479e61264d1c0f8dbb087fe7d2a2ed8ed14cdaa521ff8854f686b72c1aa"
         },
         {
           "url": "screenshots/ignite-brk265-people-desk-activity.png",
           "label": "Activity canvas with highlighted route · 20:20",
           "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s",
-          "sha256": "03c8b9b8266b52637bb1cf5a0c4e0618d2ac025771807aedbb1f33416f7a9a43"
+          "sha256": "e155fc7a307eaa06999b97ac7af51be237e681a984a82308192af333c1cc84f9"
         }
       ]
     },
-    "session": "Ignite BRK265"
+    "session": "Ignite BRK265",
+    "ocrLayers": [
+      "ocr/ignite-brk265-people-desk-build.json",
+      "ocr/ignite-brk265-people-desk-activity.json"
+    ]
   }
 }

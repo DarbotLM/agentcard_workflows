@@ -50,7 +50,10 @@
       "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer",
       "evidenceType": "official-screenshot",
       "limitations": "Designer screenshot only. It does not show a completed run.",
-      "executed": false
+      "executed": false,
+      "ocrLayers": [
+        "ocr/learn-original-designer.json"
+      ]
     }
   },
   {
@@ -98,8 +101,11 @@
         "capturedAt": "2026-12-03T11:37:15.602Z",
         "previewTitle": "RFP Response Manager",
         "visibleNodes": 8,
-        "sha256": "705b84184e1d833a7a8e0998401a560eed4bbf79583569325b9a6ae4c446301a"
-      }
+        "sha256": "7516bf7b50eb35a8530a66bf6bb0f47b87cbf18c2d46c31e7ef5b5241ecd33f1"
+      },
+      "ocrLayers": [
+        "ocr/rfp-response-manager.json"
+      ]
     }
   },
   {
@@ -146,8 +152,11 @@
         "capturedAt": "2026-12-03T11:37:15.601Z",
         "previewTitle": "Sales Lead Qualifier - Original",
         "visibleNodes": 4,
-        "sha256": "72473ce2b665a046353c01541d982db80128791a9dfef80900cce8e9d22d0aa3"
-      }
+        "sha256": "8f97835cccd46a3b52b7cfd18cf66593733a2f37b356522720db686098be0a73"
+      },
+      "ocrLayers": [
+        "ocr/sales-lead-qualifier.json"
+      ]
     }
   },
   {
@@ -194,8 +203,11 @@
         "capturedAt": "2026-12-03T11:37:15.600Z",
         "previewTitle": "HR New Hire Welcome Packet",
         "visibleNodes": 7,
-        "sha256": "88a76793651943f997d1e010e7c6f0756fa646a7d6324e3e0b066bacb0ac3d31"
-      }
+        "sha256": "ea02112d024cb48b78cbdb89732aaa6e039a9bbb6f028d6451a11a77badb09e2"
+      },
+      "ocrLayers": [
+        "ocr/hr-new-hire-welcome-packet.json"
+      ]
     }
   },
   {
@@ -242,8 +254,11 @@
         "capturedAt": "2026-12-03T11:37:15.602Z",
         "previewTitle": "Inbound Request Triage Routing",
         "visibleNodes": 4,
-        "sha256": "580d4ca4f77c4d15294ddad6790edb5ea04f57b5fba3100748e1378b52d8ff67"
-      }
+        "sha256": "67b9fd0bdc6f17365ac7a2495b6437589527d531872366e72a9145ff0d222320"
+      },
+      "ocrLayers": [
+        "ocr/inbound-request-triage.json"
+      ]
     }
   },
   {
@@ -291,8 +306,11 @@
         "capturedAt": "2026-12-03T11:37:15.533Z",
         "previewTitle": "SharePoint List Notifier Trigger",
         "visibleNodes": 2,
-        "sha256": "51fc6d06214b357a20c8aa7665a5cb4c7d9376a03876e459af7ccdc65e313d6c"
-      }
+        "sha256": "84f5e6c5df70a1318fea9a8c66a9b38e0b51b2eca7f648cd8daf801e99e6e88a"
+      },
+      "ocrLayers": [
+        "ocr/sharepoint-list-update-notifier.json"
+      ]
     }
   },
   {
@@ -340,8 +358,11 @@
         "capturedAt": "2026-12-03T11:37:15.601Z",
         "previewTitle": "Team Knowledge Inbox Assistant",
         "visibleNodes": 4,
-        "sha256": "64aaf9145bf6413e3be6df0d4f71f1048dfd6dcfc5e1b703e47ee98f5393d75e"
-      }
+        "sha256": "04157c692c7e229bd30eab6641d743a72de1eb8b3708d49b7fa0a4ea208221d7"
+      },
+      "ocrLayers": [
+        "ocr/outlook-triggered-workflow-agent.json"
+      ]
     }
   },
   {
@@ -389,8 +410,11 @@
         "capturedAt": "2026-12-03T11:37:15.737Z",
         "previewTitle": "AI model lifecycle - notify agent owners",
         "visibleNodes": 44,
-        "sha256": "1b6ed2cd9820c069e350cddd761f6cbab5b93d109f9b2748fb8d9c62177afecd"
-      }
+        "sha256": "ebe208f84c013dcb527b8e9b0644c547442d1a6dd5a641f58eb541a1e68cd1bb"
+      },
+      "ocrLayers": [
+        "ocr/ai-model-lifecycle-notify-agent-owners.json"
+      ]
     }
   },
   {
@@ -438,8 +462,11 @@
         "capturedAt": "2026-12-03T11:37:15.736Z",
         "previewTitle": "BlastBox Post Sales Service",
         "visibleNodes": 21,
-        "sha256": "edf3a2c4669606bd29010c2ce694e5771e29a7e40bdb79c1131c7e2b70cc8627"
-      }
+        "sha256": "d3e0a27295d4a4944b2c4106b9f734bcefd0dc24607c121a07ef0ce2d06e39e2"
+      },
+      "ocrLayers": [
+        "ocr/blastbox-omega.json"
+      ]
     }
   },
   {
@@ -488,9 +515,12 @@
         "capturedAt": "2026-12-03T18:37:36.596Z",
         "previewTitle": "Invoice Processing - Original",
         "visibleNodes": 5,
-        "sha256": "99fa2d500221aa1594c922ae2b31ec5aa05a8083b7ce4d63f2c9a90f5fcbf598",
+        "sha256": "a97710c2ef193129e07384b934e2bd4ecb8a60e3439d7c0ff6638c1ff4ede434",
         "captureMode": "public-gallery-panel"
-      }
+      },
+      "ocrLayers": [
+        "ocr/invoice-processing-original.json"
+      ]
     }
   },
   {
@@ -555,12 +585,15 @@
         "capturedAt": "2026-12-03T18:37:36.602Z",
         "previewTitle": "Invoice Processing - Revised",
         "visibleNodes": 8,
-        "sha256": "e7ff8c4e617054c802ca8dbba9772852937c076c29a831ae303c7e58b5c4e8ab",
+        "sha256": "4becf15c8f17f51cc3dda532a2da7574c9f4a5448df46e84ad4d4b0da0721e53",
         "captureMode": "official-export-local-render",
         "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json",
         "graphSha256": "e81e5fc2f98c23d64d324226d03d2d4fc2e8ae86dee0479054e86e1011e7a9bb",
         "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json"
-      }
+      },
+      "ocrLayers": [
+        "ocr/invoice-processing-revised.json"
+      ]
     }
   },
   {
@@ -609,9 +642,12 @@
         "capturedAt": "2026-12-03T18:37:36.587Z",
         "previewTitle": "Document Extraction",
         "visibleNodes": 8,
-        "sha256": "0b2871529fdf0e64f2252e5196ba652a0e7beaa38c49e96df8723e0ff41ee981",
+        "sha256": "5104ce16caa7ed1c0d31254c0fe9225a125da2747601f7f47b2747e8c5a1aac1",
         "captureMode": "public-gallery-panel"
-      }
+      },
+      "ocrLayers": [
+        "ocr/accountant-document-intake.json"
+      ]
     }
   },
   {
@@ -661,9 +697,12 @@
         "capturedAt": "2026-12-03T18:37:36.595Z",
         "previewTitle": "Meeting Coordinator",
         "visibleNodes": 19,
-        "sha256": "30bec48b4dab17e436c4f4b250eecea38fe9d3ef84dfec7edd15742251c02a13",
+        "sha256": "f1153fd71763b2b22e65544939971c472bfb329d40fb66f702a1c1b32ba8caf0",
         "captureMode": "public-gallery-panel"
-      }
+      },
+      "ocrLayers": [
+        "ocr/meeting-coordinator.json"
+      ]
     }
   },
   {
@@ -713,9 +752,12 @@
         "capturedAt": "2026-12-03T18:37:37.765Z",
         "previewTitle": "CAT - Notify Requester of CoE Decision",
         "visibleNodes": 34,
-        "sha256": "271787fcb7907ff61fbf828f5f03fab89afb954db743e4dcaea0d6b7b96a4eaa",
+        "sha256": "063c932577fb4f9c4b2dee973fb0aba71707e6bb1a9ca35ce493fb606f94fa41",
         "captureMode": "public-gallery-panel"
-      }
+      },
+      "ocrLayers": [
+        "ocr/agent-coe-decision.json"
+      ]
     }
   },
   {
@@ -780,12 +822,15 @@
         "capturedAt": "2026-12-03T18:37:37.806Z",
         "previewTitle": "CAT - Refresh Power Platform Agent Inventory Daily",
         "visibleNodes": 69,
-        "sha256": "51739df2ebb43b18a764a3d7400618bf484c6a0120b9691508610ee665f0d255",
+        "sha256": "95f31f98af74093eb304fe2be389769523cf1ba9ff43f36ca5ab4c314e5af804",
         "captureMode": "official-export-local-render",
         "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json",
         "graphSha256": "d8a9351fea3eaebe9da22f474da99a8b2a8e8b83c01435702af986d275a85d0a",
         "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json"
-      }
+      },
+      "ocrLayers": [
+        "ocr/agent-coe-inventory.json"
+      ]
     }
   },
   {
@@ -834,9 +879,12 @@
         "capturedAt": "2026-12-03T18:37:37.557Z",
         "previewTitle": "Capture transcript before ticket",
         "visibleNodes": 4,
-        "sha256": "d6f6e5d7613b3a8f91f48d182bbcfed84d5058270ffcddbd6d96fd306b5f7a70",
+        "sha256": "e2e4aad654db63c82fc02c94f69580a84f11419e8d97aa827e3528e79c31d857",
         "captureMode": "public-gallery-panel"
-      }
+      },
+      "ocrLayers": [
+        "ocr/transcript-capture-hook.json"
+      ]
     }
   },
   {
@@ -884,9 +932,12 @@
         "capturedAt": "2026-12-03T18:37:37.557Z",
         "previewTitle": "Hooks Lab - Weather pre tool",
         "visibleNodes": 3,
-        "sha256": "705c4de45fa72b11f28577390705ec8ce5ecbcb832c0cc32d09c9aa67ea24cd6",
+        "sha256": "513fdb44e50ff40373c6ec22f09bdb8b25d8ddd3426c6c23b3b3cbc6f4197422",
         "captureMode": "public-gallery-panel"
-      }
+      },
+      "ocrLayers": [
+        "ocr/hooks-lab-weather-pretool.json"
+      ]
     }
   },
   {
@@ -940,17 +991,20 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5",
+        "sha256": "8b7a6ee99f1f010af2cbf9b3c111e0f048b520d47b128a871768616c0ea58918",
         "images": [
           {
             "url": "screenshots/ignite-2026-helpdesk.png",
             "label": "29:20 · Workflow canvas and branches",
             "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1760s",
-            "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5"
+            "sha256": "8b7a6ee99f1f010af2cbf9b3c111e0f048b520d47b128a871768616c0ea58918"
           }
         ]
       },
-      "session": "BRK258"
+      "session": "BRK258",
+      "ocrLayers": [
+        "ocr/ignite-2026-helpdesk.json"
+      ]
     }
   },
   {
@@ -1011,18 +1065,21 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb",
+        "sha256": "a6ddfb2ae7dfa72264d92c011e5137cce77c77186349317dbea3a39a4401f8e3",
         "images": [
           {
             "url": "screenshots/ignite-2026-financial-insights.png",
             "label": "16:00 · Workflow canvas",
             "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=960s",
-            "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb"
+            "sha256": "a6ddfb2ae7dfa72264d92c011e5137cce77c77186349317dbea3a39a4401f8e3"
           }
         ]
       },
       "session": "BRK267",
-      "alternateSession": "BRK264"
+      "alternateSession": "BRK264",
+      "ocrLayers": [
+        "ocr/ignite-2026-financial-insights.json"
+      ]
     }
   },
   {
@@ -1084,23 +1141,27 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T01:31:43Z",
-        "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71",
+        "sha256": "adfc4479e61264d1c0f8dbb087fe7d2a2ed8ed14cdaa521ff8854f686b72c1aa",
         "images": [
           {
             "url": "screenshots/ignite-brk265-people-desk-build.png",
             "label": "Build canvas with connected classification branches · 17:40",
             "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
-            "sha256": "c8975fbab342781d5e1e835b62610fe2c4bb54861379f939ee9bcf6e583f2a71"
+            "sha256": "adfc4479e61264d1c0f8dbb087fe7d2a2ed8ed14cdaa521ff8854f686b72c1aa"
           },
           {
             "url": "screenshots/ignite-brk265-people-desk-activity.png",
             "label": "Activity canvas with highlighted route · 20:20",
             "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s",
-            "sha256": "03c8b9b8266b52637bb1cf5a0c4e0618d2ac025771807aedbb1f33416f7a9a43"
+            "sha256": "e155fc7a307eaa06999b97ac7af51be237e681a984a82308192af333c1cc84f9"
           }
         ]
       },
-      "session": "Ignite BRK265"
+      "session": "Ignite BRK265",
+      "ocrLayers": [
+        "ocr/ignite-brk265-people-desk-build.json",
+        "ocr/ignite-brk265-people-desk-activity.json"
+      ]
     }
   },
   {
@@ -1163,16 +1224,19 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a",
+        "sha256": "eb112b216671e2e7a21371267edcc69e758e6c997e70dafd769c290f439f0e7f",
         "images": [
           {
             "url": "screenshots/mechanics-supplier-bid-review.png",
             "label": "7:55 · Activity and workflow canvas",
             "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=475s",
-            "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a"
+            "sha256": "eb112b216671e2e7a21371267edcc69e758e6c997e70dafd769c290f439f0e7f"
           }
         ]
-      }
+      },
+      "ocrLayers": [
+        "ocr/mechanics-supplier-bid-review.json"
+      ]
     }
   },
   {
@@ -1217,17 +1281,20 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d",
+        "sha256": "5b79bf0f877af8c6b8ddcdf9c6e6076944efe1f2308c04afb1bc16a1412d7051",
         "images": [
           {
             "url": "screenshots/may-2026-invoice-classification.png",
             "label": "1 s · Invoice Classification designer",
             "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2024/08/Coral-Invoice-example_2.gif",
-            "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d"
+            "sha256": "5b79bf0f877af8c6b8ddcdf9c6e6076944efe1f2308c04afb1bc16a1412d7051"
           }
         ]
       },
-      "publicationDate": "2026-05-26"
+      "publicationDate": "2026-05-26",
+      "ocrLayers": [
+        "ocr/may-2026-invoice-classification.json"
+      ]
     }
   },
   {
@@ -1273,16 +1340,19 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08",
+        "sha256": "0477e7fab3aea1d3e669f49e07c5b782a9c78ea94cb5ad0e28b11d7f34935a7d",
         "images": [
           {
             "url": "screenshots/lab-todo-time-block.png",
             "label": "Published designer",
             "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/uc1-workflow-published-dark.webp",
-            "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08"
+            "sha256": "0477e7fab3aea1d3e669f49e07c5b782a9c78ea94cb5ad0e28b11d7f34935a7d"
           }
         ]
-      }
+      },
+      "ocrLayers": [
+        "ocr/lab-todo-time-block.json"
+      ]
     }
   },
   {
@@ -1329,22 +1399,26 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8",
+        "sha256": "f1e3c894b7b8d51f85c41fcb155cb9d6356da5ec3eea1f4dc99208d062d77053",
         "images": [
           {
             "url": "screenshots/lab-order-management.png",
             "label": "Approved-path Activity",
             "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/inquiry-path-succeeded-dark.webp",
-            "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8"
+            "sha256": "f1e3c894b7b8d51f85c41fcb155cb9d6356da5ec3eea1f4dc99208d062d77053"
           },
           {
             "url": "screenshots/lab-order-management-other.png",
             "label": "Other-path Activity",
             "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/other-path-succeeded-dark.webp",
-            "sha256": "d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d"
+            "sha256": "f64d2c06e2853c8dfba312e6e3f08b36b3bdf356780b2c511c598d3656a9df2c"
           }
         ]
-      }
+      },
+      "ocrLayers": [
+        "ocr/lab-order-management.json",
+        "ocr/lab-order-management-other.json"
+      ]
     }
   },
   {
@@ -1391,16 +1465,19 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878",
+        "sha256": "cbbfb473074a2a7c529434513e1c2756b4e00319c074de14c1b5bf2d9ba4d5df",
         "images": [
           {
             "url": "screenshots/lab-skill-rfp-draft.png",
             "label": "Microsoft training canvas",
             "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-canvas.png",
-            "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878"
+            "sha256": "cbbfb473074a2a7c529434513e1c2756b4e00319c074de14c1b5bf2d9ba4d5df"
           }
         ]
-      }
+      },
+      "ocrLayers": [
+        "ocr/lab-skill-rfp-draft.json"
+      ]
     }
   },
   {
@@ -1445,16 +1522,19 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b",
+        "sha256": "3d0453730013f334c4a0f7b14ebbd610bbc0c190a0fbf2a21a970daa8172aaa9",
         "images": [
           {
             "url": "screenshots/learn-extract-document.png",
             "label": "Document extraction test panel",
             "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/extract-node-workflow/extract-test-document.png",
-            "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b"
+            "sha256": "3d0453730013f334c4a0f7b14ebbd610bbc0c190a0fbf2a21a970daa8172aaa9"
           }
         ]
-      }
+      },
+      "ocrLayers": [
+        "ocr/learn-extract-document.json"
+      ]
     }
   },
   {
@@ -1500,17 +1580,20 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "7201fdfc8717bc42546db685a6bf78684659e2adbc98c1b54084db62b2bd12e7",
+        "sha256": "b63950fe61e15053bc0e2aa29936f8264d8512915b822f9fcb2c7de930275721",
         "images": [
           {
             "url": "screenshots/agent-dlp-security-guard.png",
             "label": "Microsoft Gallery workflow panel",
             "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-dlp-security-guard/",
-            "sha256": "7201fdfc8717bc42546db685a6bf78684659e2adbc98c1b54084db62b2bd12e7"
+            "sha256": "b63950fe61e15053bc0e2aa29936f8264d8512915b822f9fcb2c7de930275721"
           }
         ]
       },
-      "visibleNodes": 7
+      "visibleNodes": 7,
+      "ocrLayers": [
+        "ocr/agent-dlp-security-guard.json"
+      ]
     }
   },
   {
@@ -1556,17 +1639,20 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "075b159449cca6ba3afb9439a38d67faf874eea3f0b59c2e066a9655319ac8e9",
+        "sha256": "365769de28cefd6458e50fb6ba0ebf4dde90ce312bdba209cab72eaab6d3cdd7",
         "images": [
           {
             "url": "screenshots/executive-meeting-briefing-agent.png",
             "label": "Microsoft Gallery workflow panel",
             "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/executive-meeting-briefing-agent/",
-            "sha256": "075b159449cca6ba3afb9439a38d67faf874eea3f0b59c2e066a9655319ac8e9"
+            "sha256": "365769de28cefd6458e50fb6ba0ebf4dde90ce312bdba209cab72eaab6d3cdd7"
           }
         ]
       },
-      "visibleNodes": 7
+      "visibleNodes": 7,
+      "ocrLayers": [
+        "ocr/executive-meeting-briefing-agent.json"
+      ]
     }
   },
   {
@@ -1612,17 +1698,20 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "e77662b408764f1a9d5459f29ea84bb7a0d07ea2804fadf0504e156be79125f2",
+        "sha256": "501dc3ecf1808ddf4d7b3ab85e9413e07dfadf8cbb6ca0a394ee850338c0b275",
         "images": [
           {
             "url": "screenshots/it-service-desk-assistant.png",
             "label": "Microsoft Gallery workflow panel",
             "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/it-service-desk-assistant/",
-            "sha256": "e77662b408764f1a9d5459f29ea84bb7a0d07ea2804fadf0504e156be79125f2"
+            "sha256": "501dc3ecf1808ddf4d7b3ab85e9413e07dfadf8cbb6ca0a394ee850338c0b275"
           }
         ]
       },
-      "visibleNodes": 7
+      "visibleNodes": 7,
+      "ocrLayers": [
+        "ocr/it-service-desk-assistant.json"
+      ]
     }
   },
   {
@@ -1668,17 +1757,20 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3",
+        "sha256": "07a685746d93b62ef87148264de2e118f72f0460f82d2021960f786ba2a5f920",
         "images": [
           {
             "url": "screenshots/presentation-deck-generator.png",
             "label": "Microsoft Gallery workflow panel",
             "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/",
-            "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3"
+            "sha256": "07a685746d93b62ef87148264de2e118f72f0460f82d2021960f786ba2a5f920"
           }
         ]
       },
-      "visibleNodes": 7
+      "visibleNodes": 7,
+      "ocrLayers": [
+        "ocr/presentation-deck-generator.json"
+      ]
     }
   },
   {
@@ -1728,27 +1820,31 @@
       "publisher": "Microsoft",
       "source": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/05-Build-The-Device-Request-Workflow.md",
       "evidenceType": "lab-designer",
-      "limitations": "Microsoft training designer evidence. The published canvas and draft output-node view show configuration, not a successful run. The email requests review; it does not approve or reserve a device.",
+      "limitations": "Microsoft training designer evidence. The canvas shows where the request is sent; the linked lab explains the ModelValue return. The email requests review; it does not approve or reserve a device.",
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T01:30:25Z",
-        "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372",
+        "sha256": "20f06aebbbefab45a82cdb9de1239605bc9eb3fa61888ff243f1545d94763b16",
         "images": [
           {
             "url": "screenshots/academy-07-confirm-the-device-request-workflow-is-published.png",
             "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-confirm-the-device-request-workflow-is-published.png",
             "label": "Published canvas: agent trigger, SharePoint lookup, Outlook send",
-            "sha256": "0c1bd3715471767461b78e5a907dae7a96013f2b80891e61dede0d0fc562b372"
+            "sha256": "20f06aebbbefab45a82cdb9de1239605bc9eb3fa61888ff243f1545d94763b16"
           },
           {
             "url": "screenshots/academy-07-configure-the-workflow-text-output.png",
             "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/recruit-nextgen/07-automate-with-workflows/assets/07-configure-the-workflow-text-output.png",
-            "label": "Connected draft nodes and the ModelValue output",
-            "sha256": "800105f99c72cc341c2dbb9d25113bfdf0dccb05174b57db53786487c21fff4b"
+            "label": "Connected draft nodes leading to the return step",
+            "sha256": "c23952935d6a1e51f391dd467b1f9a45834542edf533aeb02a9ebedb8d628be3"
           }
         ]
       },
-      "session": "Ignite PREL36"
+      "session": "Ignite PREL36",
+      "ocrLayers": [
+        "ocr/academy-07-confirm-the-device-request-workflow-is-published.json",
+        "ocr/academy-07-configure-the-workflow-text-output.json"
+      ]
     }
   },
   {
@@ -1794,28 +1890,33 @@
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T01:30:25Z",
-        "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a",
+        "sha256": "7d515d5b10b28d4ec031cf118665618164b6628594d1addbadf659930084110b",
         "images": [
           {
             "url": "screenshots/academy-m09-9-2-4-branch-structure.png",
             "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-2-4-branch-structure.png",
             "label": "Designer: email classification, human review, and stop branches",
-            "sha256": "649e2c9f103b1bdd880f51c707e5af1a8c21ff35f3e518d4b8f93adbae216f8a"
+            "sha256": "7d515d5b10b28d4ec031cf118665618164b6628594d1addbadf659930084110b"
           },
           {
             "url": "screenshots/academy-m09-9-3-2-review-no-run-succeeded.png",
             "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-2-review-no-run-succeeded.png",
             "label": "Activity: No stops without filing",
-            "sha256": "bd439df0fce7571e126f94b152ad734cad1503346953b011932092117dc6224e"
+            "sha256": "b430c71ff3a25cb2307772a94564b542311351c5741d36baa461f619a4158f42"
           },
           {
             "url": "screenshots/academy-m09-9-3-4-review-yes-run-succeeded.png",
             "source": "https://github.com/microsoft/agent-academy/blob/0726a031369829ebc22938207cc04bab7819c6d8/docs/operative-nextgen/09-human-oversight/assets/m09-9-3-4-review-yes-run-succeeded.png",
             "label": "Activity: Yes reaches PDF detection and Dataverse filing",
-            "sha256": "c302b14ccbec72ae04281503af1e94ae23885bc507d09250ae6a4add080b33b7"
+            "sha256": "842b62945bd0810bd30492b3709cab4715ad13dd5ff09d5a5f5a0c6307347d40"
           }
         ]
-      }
+      },
+      "ocrLayers": [
+        "ocr/academy-m09-9-2-4-branch-structure.json",
+        "ocr/academy-m09-9-3-2-review-no-run-succeeded.json",
+        "ocr/academy-m09-9-3-4-review-yes-run-succeeded.json"
+      ]
     }
   }
 ]

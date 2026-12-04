@@ -1,0 +1,596 @@
+{
+  "width": 2375,
+  "height": 452,
+  "crop": {
+    "left": 175,
+    "top": 270,
+    "right": 2550,
+    "bottom": 722
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 2716,
+    "height": 806
+  },
+  "originalSha256": "e7ff8c4e617054c802ca8dbba9772852937c076c29a831ae303c7e58b5c4e8ab",
+  "imageSha256": "4becf15c8f17f51cc3dda532a2da7574c9f4a5448df46e84ad4d4b0da0721e53",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Loop\nINLINE AGENT\nAGENT\nconnector\nanew row\nExtract\nList rows\nLedger agent\nDataverse\nWhen new email arrives\nDataverse\nshared mailbox\nConnector 265 Outlook",
+    "lines": [
+      {
+        "text": "Loop",
+        "words": [
+          {
+            "text": "Loop",
+            "confidence": 0.9364,
+            "boundingBox": {
+              "topLeft": {
+                "x": 799.0,
+                "y": 12.0
+              },
+              "topRight": {
+                "x": 827.0,
+                "y": 12.0
+              },
+              "bottomRight": {
+                "x": 827.0,
+                "y": 23.0
+              },
+              "bottomLeft": {
+                "x": 799.0,
+                "y": 23.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "INLINE AGENT",
+        "words": [
+          {
+            "text": "INLINE",
+            "confidence": 0.7791,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1477.0,
+                "y": 144.0
+              },
+              "topRight": {
+                "x": 1506.0,
+                "y": 144.0
+              },
+              "bottomRight": {
+                "x": 1506.0,
+                "y": 150.0
+              },
+              "bottomLeft": {
+                "x": 1477.0,
+                "y": 150.0
+              }
+            }
+          },
+          {
+            "text": "AGENT",
+            "confidence": 0.9375,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1512.0,
+                "y": 144.0
+              },
+              "topRight": {
+                "x": 1541.0,
+                "y": 144.0
+              },
+              "bottomRight": {
+                "x": 1541.0,
+                "y": 150.0
+              },
+              "bottomLeft": {
+                "x": 1512.0,
+                "y": 150.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "AGENT",
+        "words": [
+          {
+            "text": "AGENT",
+            "confidence": 0.9348,
+            "boundingBox": {
+              "topLeft": {
+                "x": 829.0,
+                "y": 148.0
+              },
+              "topRight": {
+                "x": 860.0,
+                "y": 148.0
+              },
+              "bottomRight": {
+                "x": 860.0,
+                "y": 154.0
+              },
+              "bottomLeft": {
+                "x": 829.0,
+                "y": 154.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "connector",
+        "words": [
+          {
+            "text": "connector",
+            "confidence": 0.85,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1122.0,
+                "y": 148.0
+              },
+              "topRight": {
+                "x": 1180.0,
+                "y": 148.0
+              },
+              "bottomRight": {
+                "x": 1180.0,
+                "y": 154.0
+              },
+              "bottomLeft": {
+                "x": 1122.0,
+                "y": 154.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "anew row",
+        "words": [
+          {
+            "text": "anew",
+            "confidence": 0.9131,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2114.0,
+                "y": 148.0
+              },
+              "topRight": {
+                "x": 2147.0,
+                "y": 148.0
+              },
+              "bottomRight": {
+                "x": 2147.0,
+                "y": 154.0
+              },
+              "bottomLeft": {
+                "x": 2114.0,
+                "y": 154.0
+              }
+            }
+          },
+          {
+            "text": "row",
+            "confidence": 0.9367,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2151.0,
+                "y": 148.0
+              },
+              "topRight": {
+                "x": 2171.0,
+                "y": 148.0
+              },
+              "bottomRight": {
+                "x": 2171.0,
+                "y": 154.0
+              },
+              "bottomLeft": {
+                "x": 2151.0,
+                "y": 154.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Extract",
+        "words": [
+          {
+            "text": "Extract",
+            "confidence": 0.9509,
+            "boundingBox": {
+              "topLeft": {
+                "x": 829.0,
+                "y": 163.0
+              },
+              "topRight": {
+                "x": 869.0,
+                "y": 163.0
+              },
+              "bottomRight": {
+                "x": 869.0,
+                "y": 171.0
+              },
+              "bottomLeft": {
+                "x": 829.0,
+                "y": 171.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "List rows",
+        "words": [
+          {
+            "text": "List",
+            "confidence": 0.891,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1118.0,
+                "y": 154.0
+              },
+              "topRight": {
+                "x": 1144.0,
+                "y": 154.0
+              },
+              "bottomRight": {
+                "x": 1144.0,
+                "y": 182.0
+              },
+              "bottomLeft": {
+                "x": 1118.0,
+                "y": 182.0
+              }
+            }
+          },
+          {
+            "text": "rows",
+            "confidence": 0.9254,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1148.0,
+                "y": 154.0
+              },
+              "topRight": {
+                "x": 1177.0,
+                "y": 154.0
+              },
+              "bottomRight": {
+                "x": 1177.0,
+                "y": 182.0
+              },
+              "bottomLeft": {
+                "x": 1148.0,
+                "y": 182.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Ledger agent",
+        "words": [
+          {
+            "text": "Ledger",
+            "confidence": 0.7503,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1477.0,
+                "y": 159.0
+              },
+              "topRight": {
+                "x": 1516.0,
+                "y": 159.0
+              },
+              "bottomRight": {
+                "x": 1516.0,
+                "y": 171.0
+              },
+              "bottomLeft": {
+                "x": 1477.0,
+                "y": 171.0
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9572,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1519.0,
+                "y": 160.0
+              },
+              "topRight": {
+                "x": 1552.0,
+                "y": 160.0
+              },
+              "bottomRight": {
+                "x": 1552.0,
+                "y": 171.0
+              },
+              "bottomLeft": {
+                "x": 1519.0,
+                "y": 171.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Dataverse",
+        "words": [
+          {
+            "text": "Dataverse",
+            "confidence": 0.8345,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2132.0,
+                "y": 165.0
+              },
+              "topRight": {
+                "x": 2177.0,
+                "y": 165.0
+              },
+              "bottomRight": {
+                "x": 2177.0,
+                "y": 172.0
+              },
+              "bottomLeft": {
+                "x": 2132.0,
+                "y": 172.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "When new email arrives",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.8934,
+            "boundingBox": {
+              "topLeft": {
+                "x": 76.0,
+                "y": 176.0
+              },
+              "topRight": {
+                "x": 107.0,
+                "y": 176.0
+              },
+              "bottomRight": {
+                "x": 107.0,
+                "y": 185.0
+              },
+              "bottomLeft": {
+                "x": 76.0,
+                "y": 185.0
+              }
+            }
+          },
+          {
+            "text": "new",
+            "confidence": 0.9557,
+            "boundingBox": {
+              "topLeft": {
+                "x": 122.0,
+                "y": 179.0
+              },
+              "topRight": {
+                "x": 144.0,
+                "y": 179.0
+              },
+              "bottomRight": {
+                "x": 144.0,
+                "y": 185.0
+              },
+              "bottomLeft": {
+                "x": 122.0,
+                "y": 185.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9651,
+            "boundingBox": {
+              "topLeft": {
+                "x": 147.0,
+                "y": 176.0
+              },
+              "topRight": {
+                "x": 177.0,
+                "y": 176.0
+              },
+              "bottomRight": {
+                "x": 177.0,
+                "y": 185.0
+              },
+              "bottomLeft": {
+                "x": 147.0,
+                "y": 185.0
+              }
+            }
+          },
+          {
+            "text": "arrives",
+            "confidence": 0.8778,
+            "boundingBox": {
+              "topLeft": {
+                "x": 181.0,
+                "y": 176.0
+              },
+              "topRight": {
+                "x": 219.0,
+                "y": 176.0
+              },
+              "bottomRight": {
+                "x": 219.0,
+                "y": 185.0
+              },
+              "bottomLeft": {
+                "x": 181.0,
+                "y": 185.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Dataverse",
+        "words": [
+          {
+            "text": "Dataverse",
+            "confidence": 0.7935,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1166.0,
+                "y": 182.0
+              },
+              "topRight": {
+                "x": 1211.0,
+                "y": 182.0
+              },
+              "bottomRight": {
+                "x": 1211.0,
+                "y": 189.0
+              },
+              "bottomLeft": {
+                "x": 1166.0,
+                "y": 189.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "shared mailbox",
+        "words": [
+          {
+            "text": "shared",
+            "confidence": 0.9004,
+            "boundingBox": {
+              "topLeft": {
+                "x": 100.0,
+                "y": 192.0
+              },
+              "topRight": {
+                "x": 137.0,
+                "y": 192.0
+              },
+              "bottomRight": {
+                "x": 137.0,
+                "y": 201.0
+              },
+              "bottomLeft": {
+                "x": 100.0,
+                "y": 201.0
+              }
+            }
+          },
+          {
+            "text": "mailbox",
+            "confidence": 0.965,
+            "boundingBox": {
+              "topLeft": {
+                "x": 142.0,
+                "y": 192.0
+              },
+              "topRight": {
+                "x": 186.0,
+                "y": 192.0
+              },
+              "bottomRight": {
+                "x": 186.0,
+                "y": 201.0
+              },
+              "bottomLeft": {
+                "x": 142.0,
+                "y": 201.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Connector 265 Outlook",
+        "words": [
+          {
+            "text": "Connector",
+            "confidence": 0.8257,
+            "boundingBox": {
+              "topLeft": {
+                "x": 76.0,
+                "y": 212.0
+              },
+              "topRight": {
+                "x": 122.0,
+                "y": 212.0
+              },
+              "bottomRight": {
+                "x": 122.0,
+                "y": 219.0
+              },
+              "bottomLeft": {
+                "x": 76.0,
+                "y": 219.0
+              }
+            }
+          },
+          {
+            "text": "265",
+            "confidence": 0.9228,
+            "boundingBox": {
+              "topLeft": {
+                "x": 163.0,
+                "y": 212.0
+              },
+              "topRight": {
+                "x": 177.0,
+                "y": 212.0
+              },
+              "bottomRight": {
+                "x": 177.0,
+                "y": 219.0
+              },
+              "bottomLeft": {
+                "x": 163.0,
+                "y": 219.0
+              }
+            }
+          },
+          {
+            "text": "Outlook",
+            "confidence": 0.7566,
+            "boundingBox": {
+              "topLeft": {
+                "x": 181.0,
+                "y": 200.0
+              },
+              "topRight": {
+                "x": 215.0,
+                "y": 200.0
+              },
+              "bottomRight": {
+                "x": 215.0,
+                "y": 228.0
+              },
+              "bottomLeft": {
+                "x": 181.0,
+                "y": 228.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

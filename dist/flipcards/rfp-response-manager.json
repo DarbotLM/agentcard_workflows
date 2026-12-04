@@ -43,7 +43,10 @@
       "capturedAt": "2026-12-03T11:37:15.602Z",
       "previewTitle": "RFP Response Manager",
       "visibleNodes": 8,
-      "sha256": "705b84184e1d833a7a8e0998401a560eed4bbf79583569325b9a6ae4c446301a"
-    }
+      "sha256": "7516bf7b50eb35a8530a66bf6bb0f47b87cbf18c2d46c31e7ef5b5241ecd33f1"
+    },
+    "ocrLayers": [
+      "ocr/rfp-response-manager.json"
+    ]
   }
 }

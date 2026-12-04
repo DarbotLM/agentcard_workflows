@@ -1,0 +1,96 @@
+{
+  "width": 904,
+  "height": 124,
+  "crop": {
+    "left": 345,
+    "top": 588,
+    "right": 1249,
+    "bottom": 712
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "800105f99c72cc341c2dbb9d25113bfdf0dccb05174b57db53786487c21fff4b",
+  "imageSha256": "c23952935d6a1e51f391dd467b1f9a45834542edf533aeb02a9ebedb8d628be3",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Respond to th",
+    "lines": [
+      {
+        "text": "Respond to th",
+        "words": [
+          {
+            "text": "Respond",
+            "confidence": 0.9663,
+            "boundingBox": {
+              "topLeft": {
+                "x": 820.0,
+                "y": 54.0
+              },
+              "topRight": {
+                "x": 871.0,
+                "y": 54.0
+              },
+              "bottomRight": {
+                "x": 871.0,
+                "y": 67.0
+              },
+              "bottomLeft": {
+                "x": 820.0,
+                "y": 67.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9694,
+            "boundingBox": {
+              "topLeft": {
+                "x": 876.0,
+                "y": 55.0
+              },
+              "topRight": {
+                "x": 888.0,
+                "y": 55.0
+              },
+              "bottomRight": {
+                "x": 888.0,
+                "y": 64.0
+              },
+              "bottomLeft": {
+                "x": 876.0,
+                "y": 64.0
+              }
+            }
+          },
+          {
+            "text": "th",
+            "confidence": 0.9681,
+            "boundingBox": {
+              "topLeft": {
+                "x": 893.0,
+                "y": 54.0
+              },
+              "topRight": {
+                "x": 904,
+                "y": 54.0
+              },
+              "bottomRight": {
+                "x": 904,
+                "y": 64.0
+              },
+              "bottomLeft": {
+                "x": 893.0,
+                "y": 64.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

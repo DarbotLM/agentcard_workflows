@@ -60,11 +60,14 @@
       "capturedAt": "2026-12-03T18:37:36.602Z",
       "previewTitle": "Invoice Processing - Revised",
       "visibleNodes": 8,
-      "sha256": "e7ff8c4e617054c802ca8dbba9772852937c076c29a831ae303c7e58b5c4e8ab",
+      "sha256": "4becf15c8f17f51cc3dda532a2da7574c9f4a5448df46e84ad4d4b0da0721e53",
       "captureMode": "official-export-local-render",
       "graphSource": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json",
       "graphSha256": "e81e5fc2f98c23d64d324226d03d2d4fc2e8ae86dee0479054e86e1011e7a9bb",
       "exportFile": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json"
-    }
+    },
+    "ocrLayers": [
+      "ocr/invoice-processing-revised.json"
+    ]
   }
 }

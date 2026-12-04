@@ -1,0 +1,368 @@
+{
+  "width": 919,
+  "height": 488,
+  "crop": {
+    "left": 646,
+    "top": 340,
+    "right": 1565,
+    "bottom": 828
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "bd439df0fce7571e126f94b152ad734cad1503346953b011932092117dc6224e",
+  "imageSha256": "b430c71ff3a25cb2307772a94564b542311351c5741d36baa461f619a4158f42",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "unclear email\n22s\nthe reviewer confirm it\n0.03s\nIf\nStop not an application\nElse",
+    "lines": [
+      {
+        "text": "unclear email",
+        "words": [
+          {
+            "text": "unclear",
+            "confidence": 0.7876,
+            "boundingBox": {
+              "topLeft": {
+                "x": 22.0,
+                "y": 53.0
+              },
+              "topRight": {
+                "x": 89.0,
+                "y": 53.0
+              },
+              "bottomRight": {
+                "x": 89.0,
+                "y": 68.0
+              },
+              "bottomLeft": {
+                "x": 22.0,
+                "y": 68.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9662,
+            "boundingBox": {
+              "topLeft": {
+                "x": 95.0,
+                "y": 53.0
+              },
+              "topRight": {
+                "x": 143.0,
+                "y": 53.0
+              },
+              "bottomRight": {
+                "x": 143.0,
+                "y": 68.0
+              },
+              "bottomLeft": {
+                "x": 95.0,
+                "y": 68.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "22s",
+        "words": [
+          {
+            "text": "22s",
+            "confidence": 0.9589,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1.0,
+                "y": 90.0
+              },
+              "topRight": {
+                "x": 27.0,
+                "y": 90.0
+              },
+              "bottomRight": {
+                "x": 27.0,
+                "y": 102.0
+              },
+              "bottomLeft": {
+                "x": 1.0,
+                "y": 102.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "the reviewer confirm it",
+        "words": [
+          {
+            "text": "the",
+            "confidence": 0.9656,
+            "boundingBox": {
+              "topLeft": {
+                "x": 0.0,
+                "y": 212.0
+              },
+              "topRight": {
+                "x": 26.0,
+                "y": 212.0
+              },
+              "bottomRight": {
+                "x": 26.0,
+                "y": 227.0
+              },
+              "bottomLeft": {
+                "x": 0.0,
+                "y": 227.0
+              }
+            }
+          },
+          {
+            "text": "reviewer",
+            "confidence": 0.9695,
+            "boundingBox": {
+              "topLeft": {
+                "x": 34.0,
+                "y": 212.0
+              },
+              "topRight": {
+                "x": 111.0,
+                "y": 212.0
+              },
+              "bottomRight": {
+                "x": 111.0,
+                "y": 227.0
+              },
+              "bottomLeft": {
+                "x": 34.0,
+                "y": 227.0
+              }
+            }
+          },
+          {
+            "text": "confirm",
+            "confidence": 0.9681,
+            "boundingBox": {
+              "topLeft": {
+                "x": 117.0,
+                "y": 212.0
+              },
+              "topRight": {
+                "x": 187.0,
+                "y": 212.0
+              },
+              "bottomRight": {
+                "x": 187.0,
+                "y": 227.0
+              },
+              "bottomLeft": {
+                "x": 117.0,
+                "y": 227.0
+              }
+            }
+          },
+          {
+            "text": "it",
+            "confidence": 0.9618,
+            "boundingBox": {
+              "topLeft": {
+                "x": 195.0,
+                "y": 212.0
+              },
+              "topRight": {
+                "x": 206.0,
+                "y": 212.0
+              },
+              "bottomRight": {
+                "x": 206.0,
+                "y": 227.0
+              },
+              "bottomLeft": {
+                "x": 195.0,
+                "y": 227.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "0.03s",
+        "words": [
+          {
+            "text": "0.03s",
+            "confidence": 0.9262,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1.0,
+                "y": 247.0
+              },
+              "topRight": {
+                "x": 41.0,
+                "y": 247.0
+              },
+              "bottomRight": {
+                "x": 41.0,
+                "y": 259.0
+              },
+              "bottomLeft": {
+                "x": 1.0,
+                "y": 259.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "If",
+        "words": [
+          {
+            "text": "If",
+            "confidence": 0.8899,
+            "boundingBox": {
+              "topLeft": {
+                "x": 46.0,
+                "y": 328.0
+              },
+              "topRight": {
+                "x": 56.0,
+                "y": 328.0
+              },
+              "bottomRight": {
+                "x": 56.0,
+                "y": 343.0
+              },
+              "bottomLeft": {
+                "x": 46.0,
+                "y": 343.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Stop not an application",
+        "words": [
+          {
+            "text": "Stop",
+            "confidence": 0.9009,
+            "boundingBox": {
+              "topLeft": {
+                "x": 611.0,
+                "y": 372.0
+              },
+              "topRight": {
+                "x": 651.0,
+                "y": 372.0
+              },
+              "bottomRight": {
+                "x": 651.0,
+                "y": 391.0
+              },
+              "bottomLeft": {
+                "x": 611.0,
+                "y": 391.0
+              }
+            }
+          },
+          {
+            "text": "not",
+            "confidence": 0.9645,
+            "boundingBox": {
+              "topLeft": {
+                "x": 673.0,
+                "y": 373.0
+              },
+              "topRight": {
+                "x": 702.0,
+                "y": 373.0
+              },
+              "bottomRight": {
+                "x": 702.0,
+                "y": 386.0
+              },
+              "bottomLeft": {
+                "x": 673.0,
+                "y": 386.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9645,
+            "boundingBox": {
+              "topLeft": {
+                "x": 709.0,
+                "y": 376.0
+              },
+              "topRight": {
+                "x": 729.0,
+                "y": 376.0
+              },
+              "bottomRight": {
+                "x": 729.0,
+                "y": 386.0
+              },
+              "bottomLeft": {
+                "x": 709.0,
+                "y": 386.0
+              }
+            }
+          },
+          {
+            "text": "application",
+            "confidence": 0.9623,
+            "boundingBox": {
+              "topLeft": {
+                "x": 737.0,
+                "y": 371.0
+              },
+              "topRight": {
+                "x": 838.0,
+                "y": 371.0
+              },
+              "bottomRight": {
+                "x": 838.0,
+                "y": 391.0
+              },
+              "bottomLeft": {
+                "x": 737.0,
+                "y": 391.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Else",
+        "words": [
+          {
+            "text": "Else",
+            "confidence": 0.9686,
+            "boundingBox": {
+              "topLeft": {
+                "x": 35.0,
+                "y": 396.0
+              },
+              "topRight": {
+                "x": 67.0,
+                "y": 396.0
+              },
+              "bottomRight": {
+                "x": 67.0,
+                "y": 411.0
+              },
+              "bottomLeft": {
+                "x": 35.0,
+                "y": 411.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

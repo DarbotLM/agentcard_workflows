@@ -43,7 +43,10 @@
       "capturedAt": "2026-12-03T11:37:15.533Z",
       "previewTitle": "SharePoint List Notifier Trigger",
       "visibleNodes": 2,
-      "sha256": "51fc6d06214b357a20c8aa7665a5cb4c7d9376a03876e459af7ccdc65e313d6c"
-    }
+      "sha256": "84f5e6c5df70a1318fea9a8c66a9b38e0b51b2eca7f648cd8daf801e99e6e88a"
+    },
+    "ocrLayers": [
+      "ocr/sharepoint-list-update-notifier.json"
+    ]
   }
 }

@@ -1,0 +1,868 @@
+{
+  "width": 2395,
+  "height": 315,
+  "crop": {
+    "left": 175,
+    "top": 242,
+    "right": 2570,
+    "bottom": 557
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 2716,
+    "height": 806
+  },
+  "originalSha256": "705b84184e1d833a7a8e0998401a560eed4bbf79583569325b9a6ae4c446301a",
+  "imageSha256": "7516bf7b50eb35a8530a66bf6bb0f47b87cbf18c2d46c31e7ef5b5241ecd33f1",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "TRIGGER\nVARIABLE\nVARIABLE\nAGENT EXTRACT\nINLINE AGENT\nINLINE AGENT\nWhen is created\nCustomisation Variables\nWorkflow Variables\nGet file content using\nExtract\nAgent Drafting\nHuman review\nAgent Finalization\n(properties only)\npath\nHuman review\nSharePoint\nSharePoint",
+    "lines": [
+      {
+        "text": "TRIGGER",
+        "words": [
+          {
+            "text": "TRIGGER",
+            "confidence": 0.9558,
+            "boundingBox": {
+              "topLeft": {
+                "x": 82.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 126.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 126.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 82.0,
+                "y": 203.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "VARIABLE",
+        "words": [
+          {
+            "text": "VARIABLE",
+            "confidence": 0.7291,
+            "boundingBox": {
+              "topLeft": {
+                "x": 460.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 508.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 508.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 460.0,
+                "y": 203.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "VARIABLE",
+        "words": [
+          {
+            "text": "VARIABLE",
+            "confidence": 0.8347,
+            "boundingBox": {
+              "topLeft": {
+                "x": 743.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 791.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 791.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 743.0,
+                "y": 203.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "AGENT EXTRACT",
+        "words": [
+          {
+            "text": "AGENT",
+            "confidence": 0.9544,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1317.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 1351.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 1351.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 1317.0,
+                "y": 203.0
+              }
+            }
+          },
+          {
+            "text": "EXTRACT",
+            "confidence": 0.9337,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1356.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 1402.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 1402.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 1356.0,
+                "y": 203.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "INLINE AGENT",
+        "words": [
+          {
+            "text": "INLINE",
+            "confidence": 0.9456,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1601.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 1633.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 1633.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 1601.0,
+                "y": 203.0
+              }
+            }
+          },
+          {
+            "text": "AGENT",
+            "confidence": 0.9456,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1639.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 1671.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 1671.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 1639.0,
+                "y": 203.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "INLINE AGENT",
+        "words": [
+          {
+            "text": "INLINE",
+            "confidence": 0.9454,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2168.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 2199.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 2199.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 2168.0,
+                "y": 203.0
+              }
+            }
+          },
+          {
+            "text": "AGENT",
+            "confidence": 0.9431,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2206.0,
+                "y": 197.0
+              },
+              "topRight": {
+                "x": 2237.0,
+                "y": 197.0
+              },
+              "bottomRight": {
+                "x": 2237.0,
+                "y": 203.0
+              },
+              "bottomLeft": {
+                "x": 2206.0,
+                "y": 203.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "When is created",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.933,
+            "boundingBox": {
+              "topLeft": {
+                "x": 81.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 115.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 115.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 81.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "is",
+            "confidence": 0.9685,
+            "boundingBox": {
+              "topLeft": {
+                "x": 153.0,
+                "y": 215.0
+              },
+              "topRight": {
+                "x": 162.0,
+                "y": 215.0
+              },
+              "bottomRight": {
+                "x": 162.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 153.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "created",
+            "confidence": 0.9341,
+            "boundingBox": {
+              "topLeft": {
+                "x": 167.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 211.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 211.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 167.0,
+                "y": 222.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Customisation Variables",
+        "words": [
+          {
+            "text": "Customisation",
+            "confidence": 0.84,
+            "boundingBox": {
+              "topLeft": {
+                "x": 460.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 547.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 547.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 460.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "Variables",
+            "confidence": 0.9652,
+            "boundingBox": {
+              "topLeft": {
+                "x": 552.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 607.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 607.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 552.0,
+                "y": 222.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Workflow Variables",
+        "words": [
+          {
+            "text": "Workflow",
+            "confidence": 0.9565,
+            "boundingBox": {
+              "topLeft": {
+                "x": 743.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 800.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 800.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 743.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "Variables",
+            "confidence": 0.7949,
+            "boundingBox": {
+              "topLeft": {
+                "x": 803.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 859.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 859.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 803.0,
+                "y": 222.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Get file content using",
+        "words": [
+          {
+            "text": "Get",
+            "confidence": 0.9538,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1026.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 1047.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 1047.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 1026.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "file",
+            "confidence": 0.9503,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1051.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 1069.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 1069.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 1051.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "content",
+            "confidence": 0.9681,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1073.0,
+                "y": 214.0
+              },
+              "topRight": {
+                "x": 1119.0,
+                "y": 214.0
+              },
+              "bottomRight": {
+                "x": 1119.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 1073.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "using",
+            "confidence": 0.9344,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1123.0,
+                "y": 215.0
+              },
+              "topRight": {
+                "x": 1156.0,
+                "y": 215.0
+              },
+              "bottomRight": {
+                "x": 1156.0,
+                "y": 225.0
+              },
+              "bottomLeft": {
+                "x": 1123.0,
+                "y": 225.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Extract",
+        "words": [
+          {
+            "text": "Extract",
+            "confidence": 0.7272,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1318.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 1361.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 1361.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 1318.0,
+                "y": 222.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Agent Drafting",
+        "words": [
+          {
+            "text": "Agent",
+            "confidence": 0.7847,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1601.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 1637.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 1637.0,
+                "y": 225.0
+              },
+              "bottomLeft": {
+                "x": 1601.0,
+                "y": 225.0
+              }
+            }
+          },
+          {
+            "text": "Drafting",
+            "confidence": 0.9396,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1648.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 1696.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 1696.0,
+                "y": 225.0
+              },
+              "bottomLeft": {
+                "x": 1648.0,
+                "y": 225.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Human review",
+        "words": [
+          {
+            "text": "Human",
+            "confidence": 0.8486,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1884.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 1926.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 1926.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 1884.0,
+                "y": 222.0
+              }
+            }
+          },
+          {
+            "text": "review",
+            "confidence": 0.9639,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1931.0,
+                "y": 215.0
+              },
+              "topRight": {
+                "x": 1970.0,
+                "y": 215.0
+              },
+              "bottomRight": {
+                "x": 1970.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 1931.0,
+                "y": 222.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Agent Finalization",
+        "words": [
+          {
+            "text": "Agent",
+            "confidence": 0.8448,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2167.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 2203.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 2203.0,
+                "y": 225.0
+              },
+              "bottomLeft": {
+                "x": 2167.0,
+                "y": 225.0
+              }
+            }
+          },
+          {
+            "text": "Finalization",
+            "confidence": 0.9688,
+            "boundingBox": {
+              "topLeft": {
+                "x": 2215.0,
+                "y": 213.0
+              },
+              "topRight": {
+                "x": 2284.0,
+                "y": 213.0
+              },
+              "bottomRight": {
+                "x": 2284.0,
+                "y": 222.0
+              },
+              "bottomLeft": {
+                "x": 2215.0,
+                "y": 222.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "(properties only)",
+        "words": [
+          {
+            "text": "(properties",
+            "confidence": 0.969,
+            "boundingBox": {
+              "topLeft": {
+                "x": 82.0,
+                "y": 230.0
+              },
+              "topRight": {
+                "x": 147.0,
+                "y": 230.0
+              },
+              "bottomRight": {
+                "x": 147.0,
+                "y": 242.0
+              },
+              "bottomLeft": {
+                "x": 82.0,
+                "y": 242.0
+              }
+            }
+          },
+          {
+            "text": "only)",
+            "confidence": 0.958,
+            "boundingBox": {
+              "topLeft": {
+                "x": 152.0,
+                "y": 230.0
+              },
+              "topRight": {
+                "x": 181.0,
+                "y": 230.0
+              },
+              "bottomRight": {
+                "x": 181.0,
+                "y": 242.0
+              },
+              "bottomLeft": {
+                "x": 152.0,
+                "y": 242.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "path",
+        "words": [
+          {
+            "text": "path",
+            "confidence": 0.8449,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1027.0,
+                "y": 230.0
+              },
+              "topRight": {
+                "x": 1052.0,
+                "y": 230.0
+              },
+              "bottomRight": {
+                "x": 1052.0,
+                "y": 242.0
+              },
+              "bottomLeft": {
+                "x": 1027.0,
+                "y": 242.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Human review",
+        "words": [
+          {
+            "text": "Human",
+            "confidence": 0.9548,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1885.0,
+                "y": 234.0
+              },
+              "topRight": {
+                "x": 1918.0,
+                "y": 234.0
+              },
+              "bottomRight": {
+                "x": 1918.0,
+                "y": 241.0
+              },
+              "bottomLeft": {
+                "x": 1885.0,
+                "y": 241.0
+              }
+            }
+          },
+          {
+            "text": "review",
+            "confidence": 0.961,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1922.0,
+                "y": 235.0
+              },
+              "topRight": {
+                "x": 1953.0,
+                "y": 235.0
+              },
+              "bottomRight": {
+                "x": 1953.0,
+                "y": 241.0
+              },
+              "bottomLeft": {
+                "x": 1922.0,
+                "y": 241.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "SharePoint",
+        "words": [
+          {
+            "text": "SharePoint",
+            "confidence": 0.8477,
+            "boundingBox": {
+              "topLeft": {
+                "x": 142.0,
+                "y": 250.0
+              },
+              "topRight": {
+                "x": 195.0,
+                "y": 250.0
+              },
+              "bottomRight": {
+                "x": 195.0,
+                "y": 258.0
+              },
+              "bottomLeft": {
+                "x": 142.0,
+                "y": 258.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "SharePoint",
+        "words": [
+          {
+            "text": "SharePoint",
+            "confidence": 0.9027,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1027.0,
+                "y": 250.0
+              },
+              "topRight": {
+                "x": 1080.0,
+                "y": 250.0
+              },
+              "bottomRight": {
+                "x": 1080.0,
+                "y": 258.0
+              },
+              "bottomLeft": {
+                "x": 1027.0,
+                "y": 258.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

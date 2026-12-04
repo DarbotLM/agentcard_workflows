@@ -1,0 +1,505 @@
+{
+  "width": 510,
+  "height": 333,
+  "crop": {
+    "left": 184,
+    "top": 132,
+    "right": 694,
+    "bottom": 465
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 960,
+    "height": 540
+  },
+  "originalSha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d",
+  "imageSha256": "5b79bf0f877af8c6b8ddcdf9c6e6076944efe1f2308c04afb1bc16a1412d7051",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Material Goods\nTechnology Infra\nab Post card in chat or\nOperational Overhead\nAdd new row\nAgent\nconnected to\nSetup needed",
+    "lines": [
+      {
+        "text": "Material Goods",
+        "words": [
+          {
+            "text": "Material",
+            "confidence": 0.9664,
+            "boundingBox": {
+              "topLeft": {
+                "x": 32.5,
+                "y": 89.0
+              },
+              "topRight": {
+                "x": 69.0,
+                "y": 89.0
+              },
+              "bottomRight": {
+                "x": 69.0,
+                "y": 104.0
+              },
+              "bottomLeft": {
+                "x": 32.5,
+                "y": 104.0
+              }
+            }
+          },
+          {
+            "text": "Goods",
+            "confidence": 0.9697,
+            "boundingBox": {
+              "topLeft": {
+                "x": 72.5,
+                "y": 89.0
+              },
+              "topRight": {
+                "x": 96.5,
+                "y": 89.0
+              },
+              "bottomRight": {
+                "x": 96.5,
+                "y": 104.0
+              },
+              "bottomLeft": {
+                "x": 72.5,
+                "y": 104.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Technology Infra",
+        "words": [
+          {
+            "text": "Technology",
+            "confidence": 0.9491,
+            "boundingBox": {
+              "topLeft": {
+                "x": 27.0,
+                "y": 150.0
+              },
+              "topRight": {
+                "x": 102.0,
+                "y": 150.0
+              },
+              "bottomRight": {
+                "x": 102.0,
+                "y": 160.0
+              },
+              "bottomLeft": {
+                "x": 27.0,
+                "y": 160.0
+              }
+            }
+          },
+          {
+            "text": "Infra",
+            "confidence": 0.9591,
+            "boundingBox": {
+              "topLeft": {
+                "x": 83.0,
+                "y": 150.0
+              },
+              "topRight": {
+                "x": 102.0,
+                "y": 150.0
+              },
+              "bottomRight": {
+                "x": 102.0,
+                "y": 160.0
+              },
+              "bottomLeft": {
+                "x": 83.0,
+                "y": 160.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "ab Post card in chat or",
+        "words": [
+          {
+            "text": "ab",
+            "confidence": 0.9105,
+            "boundingBox": {
+              "topLeft": {
+                "x": 365.5,
+                "y": 154.0
+              },
+              "topRight": {
+                "x": 385.5,
+                "y": 154.0
+              },
+              "bottomRight": {
+                "x": 385.5,
+                "y": 177.5
+              },
+              "bottomLeft": {
+                "x": 365.5,
+                "y": 177.5
+              }
+            }
+          },
+          {
+            "text": "Post",
+            "confidence": 0.9669,
+            "boundingBox": {
+              "topLeft": {
+                "x": 391.5,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 409.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 409.0,
+                "y": 175.0
+              },
+              "bottomLeft": {
+                "x": 391.5,
+                "y": 175.0
+              }
+            }
+          },
+          {
+            "text": "card",
+            "confidence": 0.968,
+            "boundingBox": {
+              "topLeft": {
+                "x": 413.5,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 428.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 428.0,
+                "y": 175.0
+              },
+              "bottomLeft": {
+                "x": 413.5,
+                "y": 175.0
+              }
+            }
+          },
+          {
+            "text": "in",
+            "confidence": 0.942,
+            "boundingBox": {
+              "topLeft": {
+                "x": 431.0,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 439.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 439.0,
+                "y": 175.0
+              },
+              "bottomLeft": {
+                "x": 431.0,
+                "y": 175.0
+              }
+            }
+          },
+          {
+            "text": "chat",
+            "confidence": 0.9662,
+            "boundingBox": {
+              "topLeft": {
+                "x": 450.0,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 466.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 466.0,
+                "y": 175.0
+              },
+              "bottomLeft": {
+                "x": 450.0,
+                "y": 175.0
+              }
+            }
+          },
+          {
+            "text": "or",
+            "confidence": 0.964,
+            "boundingBox": {
+              "topLeft": {
+                "x": 469.0,
+                "y": 156.0
+              },
+              "topRight": {
+                "x": 477.0,
+                "y": 156.0
+              },
+              "bottomRight": {
+                "x": 477.0,
+                "y": 175.0
+              },
+              "bottomLeft": {
+                "x": 469.0,
+                "y": 175.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Operational Overhead",
+        "words": [
+          {
+            "text": "Operational",
+            "confidence": 0.9428,
+            "boundingBox": {
+              "topLeft": {
+                "x": 18.5,
+                "y": 177.5
+              },
+              "topRight": {
+                "x": 68.0,
+                "y": 177.5
+              },
+              "bottomRight": {
+                "x": 68.0,
+                "y": 191.0
+              },
+              "bottomLeft": {
+                "x": 18.5,
+                "y": 191.0
+              }
+            }
+          },
+          {
+            "text": "Overhead",
+            "confidence": 0.9602,
+            "boundingBox": {
+              "topLeft": {
+                "x": 72.5,
+                "y": 177.5
+              },
+              "topRight": {
+                "x": 110.0,
+                "y": 177.5
+              },
+              "bottomRight": {
+                "x": 110.0,
+                "y": 191.0
+              },
+              "bottomLeft": {
+                "x": 72.5,
+                "y": 191.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Add new row",
+        "words": [
+          {
+            "text": "Add",
+            "confidence": 0.9539,
+            "boundingBox": {
+              "topLeft": {
+                "x": 395.0,
+                "y": 221.0
+              },
+              "topRight": {
+                "x": 411.5,
+                "y": 221.0
+              },
+              "bottomRight": {
+                "x": 411.5,
+                "y": 235.0
+              },
+              "bottomLeft": {
+                "x": 395.0,
+                "y": 235.0
+              }
+            }
+          },
+          {
+            "text": "new",
+            "confidence": 0.8709,
+            "boundingBox": {
+              "topLeft": {
+                "x": 424.0,
+                "y": 221.0
+              },
+              "topRight": {
+                "x": 438.5,
+                "y": 221.0
+              },
+              "bottomRight": {
+                "x": 438.5,
+                "y": 235.0
+              },
+              "bottomLeft": {
+                "x": 424.0,
+                "y": 235.0
+              }
+            }
+          },
+          {
+            "text": "row",
+            "confidence": 0.9562,
+            "boundingBox": {
+              "topLeft": {
+                "x": 442.5,
+                "y": 221.0
+              },
+              "topRight": {
+                "x": 459.5,
+                "y": 221.0
+              },
+              "bottomRight": {
+                "x": 459.5,
+                "y": 235.0
+              },
+              "bottomLeft": {
+                "x": 442.5,
+                "y": 235.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Agent",
+        "words": [
+          {
+            "text": "Agent",
+            "confidence": 0.9581,
+            "boundingBox": {
+              "topLeft": {
+                "x": 213.5,
+                "y": 269.0
+              },
+              "topRight": {
+                "x": 237.5,
+                "y": 269.0
+              },
+              "bottomRight": {
+                "x": 237.5,
+                "y": 278.0
+              },
+              "bottomLeft": {
+                "x": 213.5,
+                "y": 278.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "connected to",
+        "words": [
+          {
+            "text": "connected",
+            "confidence": 0.7564,
+            "boundingBox": {
+              "topLeft": {
+                "x": 228.0,
+                "y": 282.5
+              },
+              "topRight": {
+                "x": 262.0,
+                "y": 282.5
+              },
+              "bottomRight": {
+                "x": 262.0,
+                "y": 288.0
+              },
+              "bottomLeft": {
+                "x": 228.0,
+                "y": 288.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.8865,
+            "boundingBox": {
+              "topLeft": {
+                "x": 265.0,
+                "y": 276.0
+              },
+              "topRight": {
+                "x": 272.5,
+                "y": 276.0
+              },
+              "bottomRight": {
+                "x": 272.5,
+                "y": 293.5
+              },
+              "bottomLeft": {
+                "x": 265.0,
+                "y": 293.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Setup needed",
+        "words": [
+          {
+            "text": "Setup",
+            "confidence": 0.9277,
+            "boundingBox": {
+              "topLeft": {
+                "x": 225.5,
+                "y": 289.5
+              },
+              "topRight": {
+                "x": 243.0,
+                "y": 289.5
+              },
+              "bottomRight": {
+                "x": 243.0,
+                "y": 304.0
+              },
+              "bottomLeft": {
+                "x": 225.5,
+                "y": 304.0
+              }
+            }
+          },
+          {
+            "text": "needed",
+            "confidence": 0.8078,
+            "boundingBox": {
+              "topLeft": {
+                "x": 246.0,
+                "y": 289.5
+              },
+              "topRight": {
+                "x": 268.0,
+                "y": 289.5
+              },
+              "bottomRight": {
+                "x": 268.0,
+                "y": 304.0
+              },
+              "bottomLeft": {
+                "x": 246.0,
+                "y": 304.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

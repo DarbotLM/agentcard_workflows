@@ -1,0 +1,211 @@
+{
+  "width": 942,
+  "height": 332,
+  "crop": {
+    "left": 282,
+    "top": 476,
+    "right": 1224,
+    "bottom": 808
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1536,
+    "height": 820
+  },
+  "originalSha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08",
+  "imageSha256": "0477e7fab3aea1d3e669f49e07c5b782a9c78ea94cb5ad0e28b11d7f34935a7d",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Apply to each\nnew to-do in specific fold...",
+    "lines": [
+      {
+        "text": "Apply to each",
+        "words": [
+          {
+            "text": "Apply",
+            "confidence": 0.9232,
+            "boundingBox": {
+              "topLeft": {
+                "x": 458.0,
+                "y": 39.0
+              },
+              "topRight": {
+                "x": 510.0,
+                "y": 39.0
+              },
+              "bottomRight": {
+                "x": 510.0,
+                "y": 52.0
+              },
+              "bottomLeft": {
+                "x": 458.0,
+                "y": 52.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9232,
+            "boundingBox": {
+              "topLeft": {
+                "x": 498.0,
+                "y": 30.0
+              },
+              "topRight": {
+                "x": 511.0,
+                "y": 30.0
+              },
+              "bottomRight": {
+                "x": 511.0,
+                "y": 59.0
+              },
+              "bottomLeft": {
+                "x": 498.0,
+                "y": 59.0
+              }
+            }
+          },
+          {
+            "text": "each",
+            "confidence": 0.9566,
+            "boundingBox": {
+              "topLeft": {
+                "x": 515.0,
+                "y": 39.0
+              },
+              "topRight": {
+                "x": 543.0,
+                "y": 39.0
+              },
+              "bottomRight": {
+                "x": 543.0,
+                "y": 49.0
+              },
+              "bottomLeft": {
+                "x": 515.0,
+                "y": 49.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "new to-do in specific fold...",
+        "words": [
+          {
+            "text": "new",
+            "confidence": 0.7533,
+            "boundingBox": {
+              "topLeft": {
+                "x": 131.0,
+                "y": 36.0
+              },
+              "topRight": {
+                "x": 154.0,
+                "y": 36.0
+              },
+              "bottomRight": {
+                "x": 154.0,
+                "y": 65.0
+              },
+              "bottomLeft": {
+                "x": 131.0,
+                "y": 65.0
+              }
+            }
+          },
+          {
+            "text": "to-do",
+            "confidence": 0.965,
+            "boundingBox": {
+              "topLeft": {
+                "x": 160.0,
+                "y": 36.0
+              },
+              "topRight": {
+                "x": 193.0,
+                "y": 36.0
+              },
+              "bottomRight": {
+                "x": 193.0,
+                "y": 65.0
+              },
+              "bottomLeft": {
+                "x": 160.0,
+                "y": 65.0
+              }
+            }
+          },
+          {
+            "text": "in",
+            "confidence": 0.9349,
+            "boundingBox": {
+              "topLeft": {
+                "x": 201.0,
+                "y": 45.0
+              },
+              "topRight": {
+                "x": 209.0,
+                "y": 45.0
+              },
+              "bottomRight": {
+                "x": 209.0,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 201.0,
+                "y": 56.0
+              }
+            }
+          },
+          {
+            "text": "specific",
+            "confidence": 0.9674,
+            "boundingBox": {
+              "topLeft": {
+                "x": 228.0,
+                "y": 36.0
+              },
+              "topRight": {
+                "x": 272.0,
+                "y": 36.0
+              },
+              "bottomRight": {
+                "x": 272.0,
+                "y": 65.0
+              },
+              "bottomLeft": {
+                "x": 228.0,
+                "y": 65.0
+              }
+            }
+          },
+          {
+            "text": "fold...",
+            "confidence": 0.9079,
+            "boundingBox": {
+              "topLeft": {
+                "x": 279.0,
+                "y": 36.0
+              },
+              "topRight": {
+                "x": 318.0,
+                "y": 36.0
+              },
+              "bottomRight": {
+                "x": 318.0,
+                "y": 65.0
+              },
+              "bottomLeft": {
+                "x": 279.0,
+                "y": 65.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
