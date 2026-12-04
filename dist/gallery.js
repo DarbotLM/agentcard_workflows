@@ -8,8 +8,8 @@ document.querySelectorAll(".card").forEach(card => {
     front.hidden = flipped;
     back.hidden = !flipped;
     button.setAttribute("aria-pressed", String(flipped));
-    button.textContent = flipped ? "Back to workflow" : "Flip to schema";
-    button.setAttribute("aria-label", flipped ? "Return to " + title : "Flip " + title + " to inspect its manifest");
+    button.textContent = flipped ? "Back to workflow" : "Flip card";
+    button.setAttribute("aria-label", flipped ? "Return to " + title : "Flip " + title + " for schema and feedback");
     const face = flipped ? back : front;
     face.classList.remove("turn");
     void face.offsetWidth;

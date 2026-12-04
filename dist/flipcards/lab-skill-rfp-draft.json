@@ -38,7 +38,7 @@
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/",
     "evidenceType": "lab-designer",
-    "limitations": "Microsoft training canvas and draft screenshot. Draft creation is not dispatch, and the agent itself does not send mail in this lab.",
+    "limitations": "Microsoft training workflow canvas. The published lab describes creating a draft, not dispatch; this capture does not prove draft creation.",
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
@@ -49,12 +49,6 @@
           "label": "Microsoft training canvas",
           "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-canvas.png",
           "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878"
-        },
-        {
-          "url": "screenshots/lab-skill-rfp-draft-output.png",
-          "label": "Outlook draft result · not sent",
-          "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-draft-result-final.png",
-          "sha256": "4f1fbc686e846f2ac8d657b21bb72238aa685682adf0d351f0c9c1f9dffd4076"
         }
       ]
     }

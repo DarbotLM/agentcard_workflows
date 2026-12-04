@@ -3,16 +3,27 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Copilot Studio Workflows · Flipcard Library</title>
 <meta name="description" content="Explore Copilot Studio workflows from Ignite, Microsoft demos, labs, Learn, and Gallery samples.">
-<link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script>
+<link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its manifest.</p><div class="toolbar"><span>32 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its manifest, ratings, and comments.</p><div class="toolbar"><span>29 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
 <section id="ignite-and-recent" aria-labelledby="release-title"><h2 class="batch-title" id="release-title">Ignite and recent Microsoft examples</h2><p class="batch-note">Video preview frames, official screenshots, lab runs, and sample designs are labeled separately. Use the timestamped source to see video detail.</p><div class="gallery"><article class="card" id="ignite-2026-helpdesk" data-origin="video" aria-labelledby="ignite-2026-helpdesk-title">
-<div class="bar"><span>IGNITE 2026 · BRK258</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-helpdesk-front ignite-2026-helpdesk-back" aria-label="Flip Ignite help-desk email triage to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>IGNITE 2026 · BRK258</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-helpdesk-front ignite-2026-helpdesk-back" aria-label="Flip Ignite help-desk email triage for schema and feedback">Flip card</button></div>
 <h2 id="ignite-2026-helpdesk-title">Ignite help-desk email triage</h2>
-<div class="face front" id="ignite-2026-helpdesk-front"><p>Joe Fernandez demonstrates agent-assisted mailbox routing on the Copilot Studio canvas.</p><a class="shot" href="screenshots/ignite-2026-helpdesk.png"><img loading="lazy" src="screenshots/ignite-2026-helpdesk.png" alt="29:20 · Workflow canvas and branches"></a><small>Microsoft video preview frame · 29:20 · Workflow canvas and branches</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/ignite-2026-helpdesk.png">29:20 · Workflow canvas and branches</a> · <a href="screenshots/ignite-2026-helpdesk.png" download>Save PNG</a></li><li><a href="screenshots/ignite-2026-helpdesk-2.png">33:00 · Specialist agent and node settings</a> · <a href="screenshots/ignite-2026-helpdesk-2.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Start from incoming messages in the Ignite help-desk mailbox.</li><li><span>02</span>Classify the message to choose a branch and hand off to the relevant specialist.</li><li><span>03</span>Inspect document extraction and approval steps in the demo; use the session recording to examine the detailed paths.</li><li><span>04</span>Review costs and Activity separately from the canvas.</li></ol><p class="note">Microsoft demo. Saved 320 × 180 video preview frames show portions of the canvas, not a complete export or an independently verified run.</p><nav aria-label="Sources for Ignite help-desk email triage"><a class="source" href="https://www.youtube.com/watch?v=AHB2g2UFo1E&amp;t=1683s">Watch source</a><a class="source" href="https://tech.hub.ms/all/videos/agentic-automation-how-copilot-studio-blends-workflows-and-agents-brk258">Session and chapter list</a></nav></div>
-<div class="face back" id="ignite-2026-helpdesk-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-2026-helpdesk.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Ignite help-desk email triage">{
+<div class="face front" id="ignite-2026-helpdesk-front"><p>Joe Fernandez demonstrates agent-assisted mailbox routing on the Copilot Studio canvas.</p><a class="shot" href="screenshots/ignite-2026-helpdesk.png"><img loading="lazy" src="screenshots/ignite-2026-helpdesk.png" alt="29:20 · Workflow canvas and branches"></a><small>Microsoft video preview frame · 29:20 · Workflow canvas and branches</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/ignite-2026-helpdesk.png">29:20 · Workflow canvas and branches</a> · <a href="screenshots/ignite-2026-helpdesk.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Start from incoming messages in the Ignite help-desk mailbox.</li><li><span>02</span>Classify the message to choose a branch and hand off to the relevant specialist.</li><li><span>03</span>Inspect document extraction and approval steps in the demo; use the session recording to examine the detailed paths.</li><li><span>04</span>Review costs and Activity separately from the canvas.</li></ol><p class="note">Microsoft demo. The 320 × 180 preview shows the workflow canvas, not a complete export or an independently verified run.</p><nav aria-label="Sources for Ignite help-desk email triage"><a class="source" href="https://www.youtube.com/watch?v=AHB2g2UFo1E&amp;t=1683s">Watch source</a><a class="source" href="https://tech.hub.ms/all/videos/agentic-automation-how-copilot-studio-blends-workflows-and-agents-brk258">Session and chapter list</a></nav></div>
+<div class="face back" id="ignite-2026-helpdesk-back" hidden>
+<div class="rating" role="group" aria-label="Rate Ignite help-desk email triage">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Ignite help-desk email triage card details">
+<button type="button" id="ignite-2026-helpdesk-schema-tab" role="tab" aria-selected="true" aria-controls="ignite-2026-helpdesk-schema-panel">Schema</button>
+<button type="button" id="ignite-2026-helpdesk-comments-tab" role="tab" aria-selected="false" aria-controls="ignite-2026-helpdesk-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="ignite-2026-helpdesk-schema-panel" role="tabpanel" aria-labelledby="ignite-2026-helpdesk-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-2026-helpdesk.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Ignite help-desk email triage">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;ignite-2026-helpdesk&quot;,
@@ -59,7 +70,7 @@
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://www.youtube.com/watch?v=AHB2g2UFo1E&amp;t=1683s&quot;,
     &quot;evidenceType&quot;: &quot;video-preview&quot;,
-    &quot;limitations&quot;: &quot;Microsoft demo. Saved 320 × 180 video preview frames show portions of the canvas, not a complete export or an independently verified run.&quot;,
+    &quot;limitations&quot;: &quot;Microsoft demo. The 320 × 180 preview shows the workflow canvas, not a complete export or an independently verified run.&quot;,
     &quot;executed&quot;: false,
     &quot;capture&quot;: {
       &quot;capturedAt&quot;: &quot;2026-12-04T00:52:32Z&quot;,
@@ -70,24 +81,41 @@
           &quot;label&quot;: &quot;29:20 · Workflow canvas and branches&quot;,
           &quot;source&quot;: &quot;https://www.youtube.com/watch?v=AHB2g2UFo1E&amp;t=1760s&quot;,
           &quot;sha256&quot;: &quot;20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5&quot;
-        },
-        {
-          &quot;url&quot;: &quot;screenshots/ignite-2026-helpdesk-2.png&quot;,
-          &quot;label&quot;: &quot;33:00 · Specialist agent and node settings&quot;,
-          &quot;source&quot;: &quot;https://www.youtube.com/watch?v=AHB2g2UFo1E&amp;t=1980s&quot;,
-          &quot;sha256&quot;: &quot;7e1feb3c10ea411141ac07cbd5f862273b17e9e227c869a9e11ec9e00e051bcf&quot;
         }
       ]
     },
     &quot;session&quot;: &quot;BRK258&quot;
   }
 }</pre></div>
+<div class="tab-panel" id="ignite-2026-helpdesk-comments-panel" role="tabpanel" aria-labelledby="ignite-2026-helpdesk-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="ignite-2026-helpdesk-comment">Add a comment</label>
+<textarea id="ignite-2026-helpdesk-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="ignite-2026-financial-insights" data-origin="video" aria-labelledby="ignite-2026-financial-insights-title">
-<div class="bar"><span>IGNITE 2026 · BRK267</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-financial-insights-front ignite-2026-financial-insights-back" aria-label="Flip Financial Insights: Cowork to Copilot Studio to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>IGNITE 2026 · BRK267</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-financial-insights-front ignite-2026-financial-insights-back" aria-label="Flip Financial Insights: Cowork to Copilot Studio for schema and feedback">Flip card</button></div>
 <h2 id="ignite-2026-financial-insights-title">Financial Insights: Cowork to Copilot Studio</h2>
-<div class="face front" id="ignite-2026-financial-insights-front"><p>The flagship session shows a natural-language Financial Insights build with a separate approval workflow.</p><a class="shot" href="screenshots/ignite-2026-financial-insights.png"><img loading="lazy" src="screenshots/ignite-2026-financial-insights.png" alt="16:00 · Workflow canvas"></a><small>Microsoft video preview frame · 16:00 · Workflow canvas</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/ignite-2026-financial-insights.png">16:00 · Workflow canvas</a> · <a href="screenshots/ignite-2026-financial-insights.png" download>Save PNG</a></li><li><a href="screenshots/ignite-2026-financial-insights-agent.png">15:30 · Financial Insights Agent authoring</a> · <a href="screenshots/ignite-2026-financial-insights-agent.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Describe the financial insights agent in Cowork.</li><li><span>02</span>Review the generated agent and its financial data connection in Copilot Studio.</li><li><span>03</span>Open the separate approval workflow to review its branch structure.</li></ol><p class="note">Microsoft demo. The 320 × 180 preview shows the workflow canvas; fine node labels and downstream delivery are not verified.</p><nav aria-label="Sources for Financial Insights: Cowork to Copilot Studio"><a class="source" href="https://www.youtube.com/watch?v=F1uiehsuwAU&amp;t=684s">Watch source</a><a class="source" href="https://ignite.microsoft.com/en-US/sessions/1787856613640001EPcc-1791587921531001Fi0n?source=sessions">Official Ignite session</a><a class="source" href="https://www.youtube.com/watch?v=ICjBg7vcIBE&amp;t=780s">Related harness demo · BRK264</a></nav></div>
-<div class="face back" id="ignite-2026-financial-insights-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-2026-financial-insights.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Financial Insights: Cowork to Copilot Studio">{
+<div class="face front" id="ignite-2026-financial-insights-front"><p>The flagship session shows a natural-language Financial Insights build with a separate approval workflow.</p><a class="shot" href="screenshots/ignite-2026-financial-insights.png"><img loading="lazy" src="screenshots/ignite-2026-financial-insights.png" alt="16:00 · Workflow canvas"></a><small>Microsoft video preview frame · 16:00 · Workflow canvas</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/ignite-2026-financial-insights.png">16:00 · Workflow canvas</a> · <a href="screenshots/ignite-2026-financial-insights.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Describe the financial insights agent in Cowork.</li><li><span>02</span>Review the generated agent and its financial data connection in Copilot Studio.</li><li><span>03</span>Open the separate approval workflow to review its branch structure.</li></ol><p class="note">Microsoft demo. The 320 × 180 preview shows the workflow canvas; fine node labels and downstream delivery are not verified.</p><nav aria-label="Sources for Financial Insights: Cowork to Copilot Studio"><a class="source" href="https://www.youtube.com/watch?v=F1uiehsuwAU&amp;t=684s">Watch source</a><a class="source" href="https://ignite.microsoft.com/en-US/sessions/1787856613640001EPcc-1791587921531001Fi0n?source=sessions">Official Ignite session</a><a class="source" href="https://www.youtube.com/watch?v=ICjBg7vcIBE&amp;t=780s">Related harness demo · BRK264</a></nav></div>
+<div class="face back" id="ignite-2026-financial-insights-back" hidden>
+<div class="rating" role="group" aria-label="Rate Financial Insights: Cowork to Copilot Studio">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Financial Insights: Cowork to Copilot Studio card details">
+<button type="button" id="ignite-2026-financial-insights-schema-tab" role="tab" aria-selected="true" aria-controls="ignite-2026-financial-insights-schema-panel">Schema</button>
+<button type="button" id="ignite-2026-financial-insights-comments-tab" role="tab" aria-selected="false" aria-controls="ignite-2026-financial-insights-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="ignite-2026-financial-insights-schema-panel" role="tabpanel" aria-labelledby="ignite-2026-financial-insights-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-2026-financial-insights.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Financial Insights: Cowork to Copilot Studio">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;ignite-2026-financial-insights&quot;,
@@ -152,12 +180,6 @@
           &quot;label&quot;: &quot;16:00 · Workflow canvas&quot;,
           &quot;source&quot;: &quot;https://www.youtube.com/watch?v=F1uiehsuwAU&amp;t=960s&quot;,
           &quot;sha256&quot;: &quot;54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb&quot;
-        },
-        {
-          &quot;url&quot;: &quot;screenshots/ignite-2026-financial-insights-agent.png&quot;,
-          &quot;label&quot;: &quot;15:30 · Financial Insights Agent authoring&quot;,
-          &quot;source&quot;: &quot;https://www.youtube.com/watch?v=F1uiehsuwAU&amp;t=930s&quot;,
-          &quot;sha256&quot;: &quot;e8beed3a3cc007b016814cdf92f6042ee684288b6b3cb6eddd23d25a47c285da&quot;
         }
       ]
     },
@@ -165,155 +187,35 @@
     &quot;alternateSession&quot;: &quot;BRK264&quot;
   }
 }</pre></div>
-</article>
-<article class="card" id="ignite-2026-feedback-to-issues" data-origin="video" aria-labelledby="ignite-2026-feedback-to-issues-title">
-<div class="bar"><span>IGNITE 2026 · THR887</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-feedback-to-issues-front ignite-2026-feedback-to-issues-back" aria-label="Flip Customer feedback to GitHub issues to inspect its manifest">Flip to schema</button></div>
-<h2 id="ignite-2026-feedback-to-issues-title">Customer feedback to GitHub issues</h2>
-<div class="face front" id="ignite-2026-feedback-to-issues-front"><p>Jessica Lo demonstrates a feedback tracker built in Copilot Studio, with inline agents and a path from feedback to bug reports.</p><a class="shot" href="screenshots/ignite-2026-feedback-to-issues.png"><img loading="lazy" src="screenshots/ignite-2026-feedback-to-issues.png" alt="17:20 · Feedback app and item details"></a><small>Microsoft video preview frame · 17:20 · Feedback app and item details</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/ignite-2026-feedback-to-issues.png">17:20 · Feedback app and item details</a> · <a href="screenshots/ignite-2026-feedback-to-issues.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Generate the customer feedback app from a description.</li><li><span>02</span>Review the app preview, connector settings, and Dataverse tables.</li><li><span>03</span>Summarize community feedback with an inline agent.</li><li><span>04</span>Use the GitHub issue-creation path for bug reports.</li></ol><p class="note">Microsoft demo. The 320 × 180 still is from the app demonstration, not a separate workflow designer capture or GitHub delivery receipt.</p><nav aria-label="Sources for Customer feedback to GitHub issues"><a class="source" href="https://www.youtube.com/watch?v=mmek56xgkfM&amp;t=994s">Watch source</a><a class="source" href="https://tech.hub.ms/all/videos/build-an-enterprise-app-from-a-single-prompt-with-copilot-studio-thr887">Session and chapter list</a></nav></div>
-<div class="face back" id="ignite-2026-feedback-to-issues-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-2026-feedback-to-issues.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Customer feedback to GitHub issues">{
-  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
-  &quot;version&quot;: &quot;0.1&quot;,
-  &quot;id&quot;: &quot;ignite-2026-feedback-to-issues&quot;,
-  &quot;title&quot;: &quot;Customer feedback to GitHub issues&quot;,
-  &quot;design&quot;: {
-    &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Ignite 2026 · THR887&quot;,
-    &quot;image&quot;: {
-      &quot;url&quot;: &quot;screenshots/ignite-2026-feedback-to-issues.png&quot;,
-      &quot;alt&quot;: &quot;17:20 · Feedback app and item details&quot;
-    }
-  },
-  &quot;schema&quot;: {
-    &quot;summary&quot;: &quot;Jessica Lo demonstrates a feedback tracker built in Copilot Studio, with inline agents and a path from feedback to bug reports.&quot;,
-    &quot;steps&quot;: [
-      &quot;Generate the customer feedback app from a description.&quot;,
-      &quot;Review the app preview, connector settings, and Dataverse tables.&quot;,
-      &quot;Summarize community feedback with an inline agent.&quot;,
-      &quot;Use the GitHub issue-creation path for bug reports.&quot;
-    ]
-  },
-  &quot;workflow&quot;: {
-    &quot;onFlip&quot;: &quot;show-manifest&quot;,
-    &quot;actions&quot;: [
-      {
-        &quot;id&quot;: &quot;source-1&quot;,
-        &quot;type&quot;: &quot;openUrl&quot;,
-        &quot;data&quot;: {
-          &quot;label&quot;: &quot;Watch source&quot;,
-          &quot;url&quot;: &quot;https://www.youtube.com/watch?v=mmek56xgkfM&amp;t=994s&quot;
-        }
-      },
-      {
-        &quot;id&quot;: &quot;source-2&quot;,
-        &quot;type&quot;: &quot;openUrl&quot;,
-        &quot;data&quot;: {
-          &quot;label&quot;: &quot;Session and chapter list&quot;,
-          &quot;url&quot;: &quot;https://tech.hub.ms/all/videos/build-an-enterprise-app-from-a-single-prompt-with-copilot-studio-thr887&quot;
-        }
-      }
-    ]
-  },
-  &quot;metadata&quot;: {
-    &quot;publisher&quot;: &quot;Microsoft&quot;,
-    &quot;source&quot;: &quot;https://www.youtube.com/watch?v=mmek56xgkfM&amp;t=994s&quot;,
-    &quot;evidenceType&quot;: &quot;video-preview&quot;,
-    &quot;limitations&quot;: &quot;Microsoft demo. The 320 × 180 still is from the app demonstration, not a separate workflow designer capture or GitHub delivery receipt.&quot;,
-    &quot;executed&quot;: false,
-    &quot;capture&quot;: {
-      &quot;capturedAt&quot;: &quot;2026-12-04T00:52:32Z&quot;,
-      &quot;sha256&quot;: &quot;19d7712c8467f2e2d9ea1ec09de18d720ef5a5e8dfb6a21da7b06f8710f16f7c&quot;,
-      &quot;images&quot;: [
-        {
-          &quot;url&quot;: &quot;screenshots/ignite-2026-feedback-to-issues.png&quot;,
-          &quot;label&quot;: &quot;17:20 · Feedback app and item details&quot;,
-          &quot;source&quot;: &quot;https://www.youtube.com/watch?v=mmek56xgkfM&amp;t=1040s&quot;,
-          &quot;sha256&quot;: &quot;19d7712c8467f2e2d9ea1ec09de18d720ef5a5e8dfb6a21da7b06f8710f16f7c&quot;
-        }
-      ]
-    },
-    &quot;session&quot;: &quot;THR887&quot;
-  }
-}</pre></div>
-</article>
-<article class="card" id="ignite-2026-gopher-launch" data-origin="video" aria-labelledby="ignite-2026-gopher-launch-title">
-<div class="bar"><span>IGNITE 2026 · BRK261</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-gopher-launch-front ignite-2026-gopher-launch-back" aria-label="Flip Gopher Launch agent coordination to inspect its manifest">Flip to schema</button></div>
-<h2 id="ignite-2026-gopher-launch-title">Gopher Launch agent coordination</h2>
-<div class="face front" id="ignite-2026-gopher-launch-front"><p>Evan Lew and Matt Hidinger demonstrate a persistent teammate coordinating a launch across Microsoft 365.</p><a class="shot" href="screenshots/ignite-2026-gopher-launch.png"><img loading="lazy" src="screenshots/ignite-2026-gopher-launch.png" alt="9:00 · Gopher Launch agent setup"></a><small>Microsoft video preview frame · 9:00 · Gopher Launch agent setup</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/ignite-2026-gopher-launch.png">9:00 · Gopher Launch agent setup</a> · <a href="screenshots/ignite-2026-gopher-launch.png" download>Save PNG</a></li><li><a href="screenshots/ignite-2026-gopher-launch-outlook.png">18:30 · Outlook launch follow-up</a> · <a href="screenshots/ignite-2026-gopher-launch-outlook.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Give the agent a dedicated identity and scoped collaboration tools.</li><li><span>02</span>Use Teams, Outlook, and SharePoint to gather updates and review launch material.</li><li><span>03</span>Maintain process state and record updates across the participating apps and Dataverse.</li></ol><p class="note">Recorded persistent-agent scenario, not a standalone Copilot Studio flow export. The 320 × 180 stills show setup and collaboration surfaces, not an independent run receipt.</p><nav aria-label="Sources for Gopher Launch agent coordination"><a class="source" href="https://www.youtube.com/watch?v=14DpRGE6wqA&amp;t=909s">Watch source</a><a class="source" href="https://ignite.microsoft.com/en-US/sessions/1787856612754001EwNc-1791588132209001CdtH?source=sessions">Official Ignite session</a></nav></div>
-<div class="face back" id="ignite-2026-gopher-launch-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ignite-2026-gopher-launch.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Gopher Launch agent coordination">{
-  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
-  &quot;version&quot;: &quot;0.1&quot;,
-  &quot;id&quot;: &quot;ignite-2026-gopher-launch&quot;,
-  &quot;title&quot;: &quot;Gopher Launch agent coordination&quot;,
-  &quot;design&quot;: {
-    &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Ignite 2026 · BRK261&quot;,
-    &quot;image&quot;: {
-      &quot;url&quot;: &quot;screenshots/ignite-2026-gopher-launch.png&quot;,
-      &quot;alt&quot;: &quot;9:00 · Gopher Launch agent setup&quot;
-    }
-  },
-  &quot;schema&quot;: {
-    &quot;summary&quot;: &quot;Evan Lew and Matt Hidinger demonstrate a persistent teammate coordinating a launch across Microsoft 365.&quot;,
-    &quot;steps&quot;: [
-      &quot;Give the agent a dedicated identity and scoped collaboration tools.&quot;,
-      &quot;Use Teams, Outlook, and SharePoint to gather updates and review launch material.&quot;,
-      &quot;Maintain process state and record updates across the participating apps and Dataverse.&quot;
-    ]
-  },
-  &quot;workflow&quot;: {
-    &quot;onFlip&quot;: &quot;show-manifest&quot;,
-    &quot;actions&quot;: [
-      {
-        &quot;id&quot;: &quot;source-1&quot;,
-        &quot;type&quot;: &quot;openUrl&quot;,
-        &quot;data&quot;: {
-          &quot;label&quot;: &quot;Watch source&quot;,
-          &quot;url&quot;: &quot;https://www.youtube.com/watch?v=14DpRGE6wqA&amp;t=909s&quot;
-        }
-      },
-      {
-        &quot;id&quot;: &quot;source-2&quot;,
-        &quot;type&quot;: &quot;openUrl&quot;,
-        &quot;data&quot;: {
-          &quot;label&quot;: &quot;Official Ignite session&quot;,
-          &quot;url&quot;: &quot;https://ignite.microsoft.com/en-US/sessions/1787856612754001EwNc-1791588132209001CdtH?source=sessions&quot;
-        }
-      }
-    ]
-  },
-  &quot;metadata&quot;: {
-    &quot;publisher&quot;: &quot;Microsoft&quot;,
-    &quot;source&quot;: &quot;https://www.youtube.com/watch?v=14DpRGE6wqA&amp;t=909s&quot;,
-    &quot;evidenceType&quot;: &quot;video-preview&quot;,
-    &quot;limitations&quot;: &quot;Recorded persistent-agent scenario, not a standalone Copilot Studio flow export. The 320 × 180 stills show setup and collaboration surfaces, not an independent run receipt.&quot;,
-    &quot;executed&quot;: false,
-    &quot;capture&quot;: {
-      &quot;capturedAt&quot;: &quot;2026-12-04T00:52:32Z&quot;,
-      &quot;sha256&quot;: &quot;3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93&quot;,
-      &quot;images&quot;: [
-        {
-          &quot;url&quot;: &quot;screenshots/ignite-2026-gopher-launch.png&quot;,
-          &quot;label&quot;: &quot;9:00 · Gopher Launch agent setup&quot;,
-          &quot;source&quot;: &quot;https://www.youtube.com/watch?v=14DpRGE6wqA&amp;t=540s&quot;,
-          &quot;sha256&quot;: &quot;3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93&quot;
-        },
-        {
-          &quot;url&quot;: &quot;screenshots/ignite-2026-gopher-launch-outlook.png&quot;,
-          &quot;label&quot;: &quot;18:30 · Outlook launch follow-up&quot;,
-          &quot;source&quot;: &quot;https://www.youtube.com/watch?v=14DpRGE6wqA&amp;t=1110s&quot;,
-          &quot;sha256&quot;: &quot;45e483945c2b76badfc596611399767c620f9259f9369046dd961df60806757e&quot;
-        }
-      ]
-    },
-    &quot;session&quot;: &quot;BRK261&quot;
-  }
-}</pre></div>
+<div class="tab-panel" id="ignite-2026-financial-insights-comments-panel" role="tabpanel" aria-labelledby="ignite-2026-financial-insights-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="ignite-2026-financial-insights-comment">Add a comment</label>
+<textarea id="ignite-2026-financial-insights-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="mechanics-supplier-bid-review" data-origin="video" aria-labelledby="mechanics-supplier-bid-review-title">
-<div class="bar"><span>MICROSOFT MECHANICS</span><button type="button" aria-pressed="false" aria-controls="mechanics-supplier-bid-review-front mechanics-supplier-bid-review-back" aria-label="Flip Supplier bid review and approval to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>MICROSOFT MECHANICS</span><button type="button" aria-pressed="false" aria-controls="mechanics-supplier-bid-review-front mechanics-supplier-bid-review-back" aria-label="Flip Supplier bid review and approval for schema and feedback">Flip card</button></div>
 <h2 id="mechanics-supplier-bid-review-title">Supplier bid review and approval</h2>
 <div class="face front" id="mechanics-supplier-bid-review-front"><p>A supplier email starts a multi-agent review, with a shared procurement app for the final decision.</p><a class="shot" href="screenshots/mechanics-supplier-bid-review.png"><img loading="lazy" src="screenshots/mechanics-supplier-bid-review.png" alt="7:55 · Activity and workflow canvas"></a><small>Microsoft video preview frame · 7:55 · Activity and workflow canvas</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/mechanics-supplier-bid-review.png">7:55 · Activity and workflow canvas</a> · <a href="screenshots/mechanics-supplier-bid-review.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a new Outlook message and classify whether it is a bid.</li><li><span>02</span>Get the attachment and evaluate the bid against tender requirements.</li><li><span>03</span>Route flagged cases to human review.</li><li><span>04</span>Use Researcher for additional context and a recommendation agent to assemble the decision.</li><li><span>05</span>Save the recommendation in Dataverse and show it in the procurement app.</li></ol><p class="note">Microsoft demonstration, separate from the RFP draft-only lab and Gallery template. The 320 × 180 stills are UI previews, not a saved workflow export.</p><nav aria-label="Sources for Supplier bid review and approval"><a class="source" href="https://www.youtube.com/watch?v=k4V44dn_TQo&amp;t=359s">Watch source</a><a class="source" href="https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/build-automated-agents-workflows-and-apps---new-in-copilot-studio/4562164">Microsoft transcript</a><a class="source" href="https://www.youtube.com/watch?v=k4V44dn_TQo&amp;t=462s">Watch Activity chapter</a></nav></div>
-<div class="face back" id="mechanics-supplier-bid-review-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/mechanics-supplier-bid-review.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Supplier bid review and approval">{
+<div class="face back" id="mechanics-supplier-bid-review-back" hidden>
+<div class="rating" role="group" aria-label="Rate Supplier bid review and approval">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Supplier bid review and approval card details">
+<button type="button" id="mechanics-supplier-bid-review-schema-tab" role="tab" aria-selected="true" aria-controls="mechanics-supplier-bid-review-schema-panel">Schema</button>
+<button type="button" id="mechanics-supplier-bid-review-comments-tab" role="tab" aria-selected="false" aria-controls="mechanics-supplier-bid-review-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="mechanics-supplier-bid-review-schema-panel" role="tabpanel" aria-labelledby="mechanics-supplier-bid-review-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/mechanics-supplier-bid-review.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Supplier bid review and approval">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;mechanics-supplier-bid-review&quot;,
@@ -385,12 +287,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="mechanics-supplier-bid-review-comments-panel" role="tabpanel" aria-labelledby="mechanics-supplier-bid-review-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="mechanics-supplier-bid-review-comment">Add a comment</label>
+<textarea id="mechanics-supplier-bid-review-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="may-2026-invoice-classification" data-origin="video" aria-labelledby="may-2026-invoice-classification-title">
-<div class="bar"><span>MICROSOFT ANNOUNCEMENTS</span><button type="button" aria-pressed="false" aria-controls="may-2026-invoice-classification-front may-2026-invoice-classification-back" aria-label="Flip Invoice classification: May announcement to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>MICROSOFT ANNOUNCEMENTS</span><button type="button" aria-pressed="false" aria-controls="may-2026-invoice-classification-front may-2026-invoice-classification-back" aria-label="Flip Invoice classification: May announcement for schema and feedback">Flip card</button></div>
 <h2 id="may-2026-invoice-classification-title">Invoice classification: May announcement</h2>
 <div class="face front" id="may-2026-invoice-classification-front"><p>Microsoft’s May introduction to the redesigned canvas shows category branches and an Invoice Audit Agent.</p><a class="shot" href="screenshots/may-2026-invoice-classification.png"><img loading="lazy" src="screenshots/may-2026-invoice-classification.png" alt="1 s · Invoice Classification designer"></a><small>Microsoft announcement GIF still · 1 s · Invoice Classification designer</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/may-2026-invoice-classification.png">1 s · Invoice Classification designer</a> · <a href="screenshots/may-2026-invoice-classification.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Use Classify to separate invoice-related categories and the Other route.</li><li><span>02</span>Choose the needed data action, Teams post, or request for information per branch.</li><li><span>03</span>Configure the Invoice Audit Agent on the workflow canvas.</li></ol><p class="note">Official announcement GIF still showing the designer. This is distinct from the Gallery’s importable Invoice Processing samples; no completion is shown.</p><nav aria-label="Sources for Invoice classification: May announcement"><a class="source" href="https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/">Open Microsoft source</a></nav></div>
-<div class="face back" id="may-2026-invoice-classification-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/may-2026-invoice-classification.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice classification: May announcement">{
+<div class="face back" id="may-2026-invoice-classification-back" hidden>
+<div class="rating" role="group" aria-label="Rate Invoice classification: May announcement">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Invoice classification: May announcement card details">
+<button type="button" id="may-2026-invoice-classification-schema-tab" role="tab" aria-selected="true" aria-controls="may-2026-invoice-classification-schema-panel">Schema</button>
+<button type="button" id="may-2026-invoice-classification-comments-tab" role="tab" aria-selected="false" aria-controls="may-2026-invoice-classification-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="may-2026-invoice-classification-schema-panel" role="tabpanel" aria-labelledby="may-2026-invoice-classification-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/may-2026-invoice-classification.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice classification: May announcement">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;may-2026-invoice-classification&quot;,
@@ -445,12 +370,35 @@
     &quot;publicationDate&quot;: &quot;2026-05-26&quot;
   }
 }</pre></div>
+<div class="tab-panel" id="may-2026-invoice-classification-comments-panel" role="tabpanel" aria-labelledby="may-2026-invoice-classification-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="may-2026-invoice-classification-comment">Add a comment</label>
+<textarea id="may-2026-invoice-classification-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="lab-todo-time-block" data-origin="lab" aria-labelledby="lab-todo-time-block-title">
-<div class="bar"><span>MICROSOFT LABS</span><button type="button" aria-pressed="false" aria-controls="lab-todo-time-block-front lab-todo-time-block-back" aria-label="Flip To Do Time Block to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>MICROSOFT LABS</span><button type="button" aria-pressed="false" aria-controls="lab-todo-time-block-front lab-todo-time-block-back" aria-label="Flip To Do Time Block for schema and feedback">Flip card</button></div>
 <h2 id="lab-todo-time-block-title">To Do Time Block</h2>
 <div class="face front" id="lab-todo-time-block-front"><p>A To Do task starts a workflow that finds a working-hours calendar slot and updates the task.</p><a class="shot" href="screenshots/lab-todo-time-block.png"><img loading="lazy" src="screenshots/lab-todo-time-block.png" alt="Published designer"></a><small>Microsoft training screenshot · Published designer</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/lab-todo-time-block.png">Published designer</a> · <a href="screenshots/lab-todo-time-block.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Watch the training user’s Tasks list for a new Microsoft To Do item.</li><li><span>02</span>Pass the task title to an inline agent, once per item.</li><li><span>03</span>Find a meeting slot and create a personal time block in Outlook.</li><li><span>04</span>Update To Do with the due date, notes, and reminder.</li></ol><p class="note">Microsoft training screenshot shows the published canvas. It does not show a completed calendar write.</p><nav aria-label="Sources for To Do Time Block"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/">Open Microsoft source</a></nav></div>
-<div class="face back" id="lab-todo-time-block-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-todo-time-block.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for To Do Time Block">{
+<div class="face back" id="lab-todo-time-block-back" hidden>
+<div class="rating" role="group" aria-label="Rate To Do Time Block">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="To Do Time Block card details">
+<button type="button" id="lab-todo-time-block-schema-tab" role="tab" aria-selected="true" aria-controls="lab-todo-time-block-schema-panel">Schema</button>
+<button type="button" id="lab-todo-time-block-comments-tab" role="tab" aria-selected="false" aria-controls="lab-todo-time-block-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-todo-time-block-schema-panel" role="tabpanel" aria-labelledby="lab-todo-time-block-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-todo-time-block.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for To Do Time Block">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;lab-todo-time-block&quot;,
@@ -505,12 +453,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="lab-todo-time-block-comments-panel" role="tabpanel" aria-labelledby="lab-todo-time-block-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-todo-time-block-comment">Add a comment</label>
+<textarea id="lab-todo-time-block-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="lab-order-management" data-origin="lab" aria-labelledby="lab-order-management-title">
-<div class="bar"><span>MICROSOFT LABS</span><button type="button" aria-pressed="false" aria-controls="lab-order-management-front lab-order-management-back" aria-label="Flip Order Management: classify, review, reply to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>MICROSOFT LABS</span><button type="button" aria-pressed="false" aria-controls="lab-order-management-front lab-order-management-back" aria-label="Flip Order Management: classify, review, reply for schema and feedback">Flip card</button></div>
 <h2 id="lab-order-management-title">Order Management: classify, review, reply</h2>
-<div class="face front" id="lab-order-management-front"><p>One mailbox workflow branches to a grounded draft for approval, archives unrelated mail, or passes items to specialist paths.</p><a class="shot" href="screenshots/lab-order-management.png"><img loading="lazy" src="screenshots/lab-order-management.png" alt="Approved-path Activity"></a><small>Microsoft training run capture · Approved-path Activity</small><details><summary>Open or save captures (3)</summary><ul><li><a href="screenshots/lab-order-management.png">Approved-path Activity</a> · <a href="screenshots/lab-order-management.png" download>Save PNG</a></li><li><a href="screenshots/lab-order-management-other.png">Other-path Activity</a> · <a href="screenshots/lab-order-management-other.png" download>Save PNG</a></li><li><a href="screenshots/lab-order-management-classify.png">Quote Request node test · no email sent</a> · <a href="screenshots/lab-order-management-classify.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on Order Management email and classify the body.</li><li><span>02</span>For customer inquiries, draft a grounded response or a holding reply.</li><li><span>03</span>Pause for human review. Approval replies to the original message; rejection flags it instead.</li><li><span>04</span>For Other, archive the original message.</li><li><span>05</span>In Activity, check the path and verify mailbox delivery independently.</li></ol><p class="note">Screenshots are from Microsoft’s training run and node test, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender. The quote screenshot shows only a classification result.</p><nav aria-label="Sources for Order Management: classify, review, reply"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review">Open Microsoft source</a></nav></div>
-<div class="face back" id="lab-order-management-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-order-management.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Order Management: classify, review, reply">{
+<div class="face front" id="lab-order-management-front"><p>One mailbox workflow branches to a grounded draft for approval, archives unrelated mail, or passes items to specialist paths.</p><a class="shot" href="screenshots/lab-order-management.png"><img loading="lazy" src="screenshots/lab-order-management.png" alt="Approved-path Activity"></a><small>Microsoft training run capture · Approved-path Activity</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/lab-order-management.png">Approved-path Activity</a> · <a href="screenshots/lab-order-management.png" download>Save PNG</a></li><li><a href="screenshots/lab-order-management-other.png">Other-path Activity</a> · <a href="screenshots/lab-order-management-other.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on Order Management email and classify the body.</li><li><span>02</span>For customer inquiries, draft a grounded response or a holding reply.</li><li><span>03</span>Pause for human review. Approval replies to the original message; rejection flags it instead.</li><li><span>04</span>For Other, archive the original message.</li><li><span>05</span>In Activity, check the path and verify mailbox delivery independently.</li></ol><p class="note">Microsoft training Activity shows two different run paths, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender.</p><nav aria-label="Sources for Order Management: classify, review, reply"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review">Open Microsoft source</a></nav></div>
+<div class="face back" id="lab-order-management-back" hidden>
+<div class="rating" role="group" aria-label="Rate Order Management: classify, review, reply">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Order Management: classify, review, reply card details">
+<button type="button" id="lab-order-management-schema-tab" role="tab" aria-selected="true" aria-controls="lab-order-management-schema-panel">Schema</button>
+<button type="button" id="lab-order-management-comments-tab" role="tab" aria-selected="false" aria-controls="lab-order-management-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-order-management-schema-panel" role="tabpanel" aria-labelledby="lab-order-management-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-order-management.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Order Management: classify, review, reply">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;lab-order-management&quot;,
@@ -550,7 +521,7 @@
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review&quot;,
     &quot;evidenceType&quot;: &quot;lab-run&quot;,
-    &quot;limitations&quot;: &quot;Screenshots are from Microsoft’s training run and node test, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender. The quote screenshot shows only a classification result.&quot;,
+    &quot;limitations&quot;: &quot;Microsoft training Activity shows two different run paths, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender.&quot;,
     &quot;executed&quot;: false,
     &quot;capture&quot;: {
       &quot;capturedAt&quot;: &quot;2026-12-04T00:52:32Z&quot;,
@@ -567,23 +538,40 @@
           &quot;label&quot;: &quot;Other-path Activity&quot;,
           &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/other-path-succeeded-dark.webp&quot;,
           &quot;sha256&quot;: &quot;d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d&quot;
-        },
-        {
-          &quot;url&quot;: &quot;screenshots/lab-order-management-classify.png&quot;,
-          &quot;label&quot;: &quot;Quote Request node test · no email sent&quot;,
-          &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/classify-quote-result-dark.webp&quot;,
-          &quot;sha256&quot;: &quot;58a328dcec2cfa6d8e0c0b02af98ef127fa826999967585898a224a703680604&quot;
         }
       ]
     }
   }
 }</pre></div>
+<div class="tab-panel" id="lab-order-management-comments-panel" role="tabpanel" aria-labelledby="lab-order-management-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-order-management-comment">Add a comment</label>
+<textarea id="lab-order-management-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="lab-skill-rfp-draft" data-origin="lab" aria-labelledby="lab-skill-rfp-draft-title">
-<div class="bar"><span>MICROSOFT LABS</span><button type="button" aria-pressed="false" aria-controls="lab-skill-rfp-draft-front lab-skill-rfp-draft-back" aria-label="Flip RFP response with reusable skills to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>MICROSOFT LABS</span><button type="button" aria-pressed="false" aria-controls="lab-skill-rfp-draft-front lab-skill-rfp-draft-back" aria-label="Flip RFP response with reusable skills for schema and feedback">Flip card</button></div>
 <h2 id="lab-skill-rfp-draft-title">RFP response with reusable skills</h2>
-<div class="face front" id="lab-skill-rfp-draft-front"><p>An attached solicitation triggers a skills-equipped RFP agent and an Outlook draft for a human to review.</p><a class="shot" href="screenshots/lab-skill-rfp-draft.png"><img loading="lazy" src="screenshots/lab-skill-rfp-draft.png" alt="Microsoft training canvas"></a><small>Microsoft training screenshot · Microsoft training canvas</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/lab-skill-rfp-draft.png">Microsoft training canvas</a> · <a href="screenshots/lab-skill-rfp-draft.png" download>Save PNG</a></li><li><a href="screenshots/lab-skill-rfp-draft-output.png">Outlook draft result · not sent</a> · <a href="screenshots/lab-skill-rfp-draft-output.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a training Inbox message that contains attachments.</li><li><span>02</span>Loop over the attachments and classify which ones need an RFP response.</li><li><span>03</span>Send the request and attachments to the published RFP Response Agent with the reusable skill.</li><li><span>04</span>Create an Outlook draft using the agent result, the original subject, and sender.</li><li><span>05</span>Confirm the draft exists and that unsupported compliance requirements are called out.</li></ol><p class="note">Microsoft training canvas and draft screenshot. Draft creation is not dispatch, and the agent itself does not send mail in this lab.</p><nav aria-label="Sources for RFP response with reusable skills"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/mcs-skills/">Open Microsoft source</a></nav></div>
-<div class="face back" id="lab-skill-rfp-draft-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-skill-rfp-draft.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for RFP response with reusable skills">{
+<div class="face front" id="lab-skill-rfp-draft-front"><p>An attached solicitation triggers a skills-equipped RFP agent and an Outlook draft for a human to review.</p><a class="shot" href="screenshots/lab-skill-rfp-draft.png"><img loading="lazy" src="screenshots/lab-skill-rfp-draft.png" alt="Microsoft training canvas"></a><small>Microsoft training screenshot · Microsoft training canvas</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/lab-skill-rfp-draft.png">Microsoft training canvas</a> · <a href="screenshots/lab-skill-rfp-draft.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a training Inbox message that contains attachments.</li><li><span>02</span>Loop over the attachments and classify which ones need an RFP response.</li><li><span>03</span>Send the request and attachments to the published RFP Response Agent with the reusable skill.</li><li><span>04</span>Create an Outlook draft using the agent result, the original subject, and sender.</li><li><span>05</span>Confirm the draft exists and that unsupported compliance requirements are called out.</li></ol><p class="note">Microsoft training workflow canvas. The published lab describes creating a draft, not dispatch; this capture does not prove draft creation.</p><nav aria-label="Sources for RFP response with reusable skills"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/mcs-skills/">Open Microsoft source</a></nav></div>
+<div class="face back" id="lab-skill-rfp-draft-back" hidden>
+<div class="rating" role="group" aria-label="Rate RFP response with reusable skills">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="RFP response with reusable skills card details">
+<button type="button" id="lab-skill-rfp-draft-schema-tab" role="tab" aria-selected="true" aria-controls="lab-skill-rfp-draft-schema-panel">Schema</button>
+<button type="button" id="lab-skill-rfp-draft-comments-tab" role="tab" aria-selected="false" aria-controls="lab-skill-rfp-draft-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-skill-rfp-draft-schema-panel" role="tabpanel" aria-labelledby="lab-skill-rfp-draft-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-skill-rfp-draft.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for RFP response with reusable skills">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;lab-skill-rfp-draft&quot;,
@@ -623,7 +611,7 @@
     &quot;publisher&quot;: &quot;Microsoft&quot;,
     &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/mcs-skills/&quot;,
     &quot;evidenceType&quot;: &quot;lab-designer&quot;,
-    &quot;limitations&quot;: &quot;Microsoft training canvas and draft screenshot. Draft creation is not dispatch, and the agent itself does not send mail in this lab.&quot;,
+    &quot;limitations&quot;: &quot;Microsoft training workflow canvas. The published lab describes creating a draft, not dispatch; this capture does not prove draft creation.&quot;,
     &quot;executed&quot;: false,
     &quot;capture&quot;: {
       &quot;capturedAt&quot;: &quot;2026-12-04T00:52:32Z&quot;,
@@ -634,23 +622,40 @@
           &quot;label&quot;: &quot;Microsoft training canvas&quot;,
           &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-canvas.png&quot;,
           &quot;sha256&quot;: &quot;d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878&quot;
-        },
-        {
-          &quot;url&quot;: &quot;screenshots/lab-skill-rfp-draft-output.png&quot;,
-          &quot;label&quot;: &quot;Outlook draft result · not sent&quot;,
-          &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-draft-result-final.png&quot;,
-          &quot;sha256&quot;: &quot;4f1fbc686e846f2ac8d657b21bb72238aa685682adf0d351f0c9c1f9dffd4076&quot;
         }
       ]
     }
   }
 }</pre></div>
+<div class="tab-panel" id="lab-skill-rfp-draft-comments-panel" role="tabpanel" aria-labelledby="lab-skill-rfp-draft-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-skill-rfp-draft-comment">Add a comment</label>
+<textarea id="lab-skill-rfp-draft-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="learn-extract-document" data-origin="learn" aria-labelledby="learn-extract-document-title">
-<div class="bar"><span>MICROSOFT LEARN</span><button type="button" aria-pressed="false" aria-controls="learn-extract-document-front learn-extract-document-back" aria-label="Flip Extract structured document fields to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>MICROSOFT LEARN</span><button type="button" aria-pressed="false" aria-controls="learn-extract-document-front learn-extract-document-back" aria-label="Flip Extract structured document fields for schema and feedback">Flip card</button></div>
 <h2 id="learn-extract-document-title">Extract structured document fields</h2>
 <div class="face front" id="learn-extract-document-front"><p>The Extract node turns a document into fields and tables downstream nodes can use.</p><a class="shot" href="screenshots/learn-extract-document.png"><img loading="lazy" src="screenshots/learn-extract-document.png" alt="Document extraction test panel"></a><small>Microsoft Learn UI screenshot · Document extraction test panel</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/learn-extract-document.png">Document extraction test panel</a> · <a href="screenshots/learn-extract-document.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Bind the document input from a trigger or prior connector output.</li><li><span>02</span>Create fields from a template, a sample document, or manual definitions.</li><li><span>03</span>Test the extractor and inspect the returned values before wiring them to an action.</li></ol><p class="note">Microsoft node-test screenshot, not the complete workflow or proof of a downstream write.</p><nav aria-label="Sources for Extract structured document fields"><a class="source" href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/extract-node-workflow">Open Microsoft source</a></nav></div>
-<div class="face back" id="learn-extract-document-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/learn-extract-document.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Extract structured document fields">{
+<div class="face back" id="learn-extract-document-back" hidden>
+<div class="rating" role="group" aria-label="Rate Extract structured document fields">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Extract structured document fields card details">
+<button type="button" id="learn-extract-document-schema-tab" role="tab" aria-selected="true" aria-controls="learn-extract-document-schema-panel">Schema</button>
+<button type="button" id="learn-extract-document-comments-tab" role="tab" aria-selected="false" aria-controls="learn-extract-document-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="learn-extract-document-schema-panel" role="tabpanel" aria-labelledby="learn-extract-document-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/learn-extract-document.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Extract structured document fields">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;learn-extract-document&quot;,
@@ -704,72 +709,35 @@
     }
   }
 }</pre></div>
-</article>
-<article class="card" id="learn-human-review" data-origin="learn" aria-labelledby="learn-human-review-title">
-<div class="bar"><span>MICROSOFT LEARN</span><button type="button" aria-pressed="false" aria-controls="learn-human-review-front learn-human-review-back" aria-label="Flip Request structured human review to inspect its manifest">Flip to schema</button></div>
-<h2 id="learn-human-review-title">Request structured human review</h2>
-<div class="face front" id="learn-human-review-front"><p>A Human review node pauses the workflow and returns structured input to the next branch.</p><a class="shot" href="screenshots/learn-human-review.png"><img loading="lazy" src="screenshots/learn-human-review.png" alt="Human review input configuration"></a><small>Microsoft Learn UI screenshot · Human review input configuration</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/learn-human-review.png">Human review input configuration</a> · <a href="screenshots/learn-human-review.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Add the Human review node after the step that needs a human decision.</li><li><span>02</span>Select the reviewer and delivery method; include the context and the decision to make.</li><li><span>03</span>Choose the field type for the answer and map it to the workflow branch.</li><li><span>04</span>Keep reject and missing-response behavior separate from approval.</li></ol><p class="note">Microsoft configuration screenshot; it does not show a response or a completed approval.</p><nav aria-label="Sources for Request structured human review"><a class="source" href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information">Open Microsoft source</a></nav></div>
-<div class="face back" id="learn-human-review-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/learn-human-review.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Request structured human review">{
-  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
-  &quot;version&quot;: &quot;0.1&quot;,
-  &quot;id&quot;: &quot;learn-human-review&quot;,
-  &quot;title&quot;: &quot;Request structured human review&quot;,
-  &quot;design&quot;: {
-    &quot;theme&quot;: &quot;terminal-grid&quot;,
-    &quot;category&quot;: &quot;Microsoft Learn&quot;,
-    &quot;image&quot;: {
-      &quot;url&quot;: &quot;screenshots/learn-human-review.png&quot;,
-      &quot;alt&quot;: &quot;Human review input configuration&quot;
-    }
-  },
-  &quot;schema&quot;: {
-    &quot;summary&quot;: &quot;A Human review node pauses the workflow and returns structured input to the next branch.&quot;,
-    &quot;steps&quot;: [
-      &quot;Add the Human review node after the step that needs a human decision.&quot;,
-      &quot;Select the reviewer and delivery method; include the context and the decision to make.&quot;,
-      &quot;Choose the field type for the answer and map it to the workflow branch.&quot;,
-      &quot;Keep reject and missing-response behavior separate from approval.&quot;
-    ]
-  },
-  &quot;workflow&quot;: {
-    &quot;onFlip&quot;: &quot;show-manifest&quot;,
-    &quot;actions&quot;: [
-      {
-        &quot;id&quot;: &quot;source-1&quot;,
-        &quot;type&quot;: &quot;openUrl&quot;,
-        &quot;data&quot;: {
-          &quot;label&quot;: &quot;Open Microsoft source&quot;,
-          &quot;url&quot;: &quot;https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information&quot;
-        }
-      }
-    ]
-  },
-  &quot;metadata&quot;: {
-    &quot;publisher&quot;: &quot;Microsoft&quot;,
-    &quot;source&quot;: &quot;https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information&quot;,
-    &quot;evidenceType&quot;: &quot;learn-ui&quot;,
-    &quot;limitations&quot;: &quot;Microsoft configuration screenshot; it does not show a response or a completed approval.&quot;,
-    &quot;executed&quot;: false,
-    &quot;capture&quot;: {
-      &quot;capturedAt&quot;: &quot;2026-12-04T00:52:32Z&quot;,
-      &quot;sha256&quot;: &quot;64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c&quot;,
-      &quot;images&quot;: [
-        {
-          &quot;url&quot;: &quot;screenshots/learn-human-review.png&quot;,
-          &quot;label&quot;: &quot;Human review input configuration&quot;,
-          &quot;source&quot;: &quot;https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flows-request-for-information/input-type-selection.png&quot;,
-          &quot;sha256&quot;: &quot;64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c&quot;
-        }
-      ]
-    }
-  }
-}</pre></div>
+<div class="tab-panel" id="learn-extract-document-comments-panel" role="tabpanel" aria-labelledby="learn-extract-document-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="learn-extract-document-comment">Add a comment</label>
+<textarea id="learn-extract-document-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="agent-dlp-security-guard" data-origin="gallery" aria-labelledby="agent-dlp-security-guard-title">
-<div class="bar"><span>GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-dlp-security-guard-front agent-dlp-security-guard-back" aria-label="Flip Agent DLP and Security Guard to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-dlp-security-guard-front agent-dlp-security-guard-back" aria-label="Flip Agent DLP and Security Guard for schema and feedback">Flip card</button></div>
 <h2 id="agent-dlp-security-guard-title">Agent DLP and Security Guard</h2>
 <div class="face front" id="agent-dlp-security-guard-front"><p>Review connector and endpoint boundaries before authorizing agent publication.</p><a class="shot" href="screenshots/agent-dlp-security-guard.png"><img loading="lazy" src="screenshots/agent-dlp-security-guard.png" alt="Microsoft Gallery workflow panel"></a><small>Microsoft Gallery preview capture · Microsoft Gallery workflow panel</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/agent-dlp-security-guard.png">Microsoft Gallery workflow panel</a> · <a href="screenshots/agent-dlp-security-guard.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Start with an agent publication submission.</li><li><span>02</span>Extract connectors and endpoints and check boundaries against DLP policy.</li><li><span>03</span>Route violations to a publication hold and notify the security admin.</li><li><span>04</span>Review compliant submissions for data leakage risks and record the decision.</li></ol><p class="note">Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.</p><nav aria-label="Sources for Agent DLP and Security Guard"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/agent-dlp-security-guard/">Open Microsoft source</a></nav></div>
-<div class="face back" id="agent-dlp-security-guard-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-dlp-security-guard.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent DLP and Security Guard">{
+<div class="face back" id="agent-dlp-security-guard-back" hidden>
+<div class="rating" role="group" aria-label="Rate Agent DLP and Security Guard">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Agent DLP and Security Guard card details">
+<button type="button" id="agent-dlp-security-guard-schema-tab" role="tab" aria-selected="true" aria-controls="agent-dlp-security-guard-schema-panel">Schema</button>
+<button type="button" id="agent-dlp-security-guard-comments-tab" role="tab" aria-selected="false" aria-controls="agent-dlp-security-guard-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="agent-dlp-security-guard-schema-panel" role="tabpanel" aria-labelledby="agent-dlp-security-guard-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-dlp-security-guard.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent DLP and Security Guard">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;agent-dlp-security-guard&quot;,
@@ -825,12 +793,35 @@
     &quot;visibleNodes&quot;: 7
   }
 }</pre></div>
+<div class="tab-panel" id="agent-dlp-security-guard-comments-panel" role="tabpanel" aria-labelledby="agent-dlp-security-guard-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="agent-dlp-security-guard-comment">Add a comment</label>
+<textarea id="agent-dlp-security-guard-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="executive-meeting-briefing-agent" data-origin="gallery" aria-labelledby="executive-meeting-briefing-agent-title">
-<div class="bar"><span>PRODUCTIVITY</span><button type="button" aria-pressed="false" aria-controls="executive-meeting-briefing-agent-front executive-meeting-briefing-agent-back" aria-label="Flip Executive meeting briefing to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>PRODUCTIVITY</span><button type="button" aria-pressed="false" aria-controls="executive-meeting-briefing-agent-front executive-meeting-briefing-agent-back" aria-label="Flip Executive meeting briefing for schema and feedback">Flip card</button></div>
 <h2 id="executive-meeting-briefing-agent-title">Executive meeting briefing</h2>
 <div class="face front" id="executive-meeting-briefing-agent-front"><p>Turn upcoming meetings and recent exchanges into an executive briefing.</p><a class="shot" href="screenshots/executive-meeting-briefing-agent.png"><img loading="lazy" src="screenshots/executive-meeting-briefing-agent.png" alt="Microsoft Gallery workflow panel"></a><small>Microsoft Gallery preview capture · Microsoft Gallery workflow panel</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/executive-meeting-briefing-agent.png">Microsoft Gallery workflow panel</a> · <a href="screenshots/executive-meeting-briefing-agent.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Ingest the upcoming event and attendee list.</li><li><span>02</span>Gather attendee and reporting context.</li><li><span>03</span>Check whether recent exchanges or open threads need attention.</li><li><span>04</span>Highlight blockers or assemble standard context, then deliver the briefing card.</li></ol><p class="note">Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.</p><nav aria-label="Sources for Executive meeting briefing"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/executive-meeting-briefing-agent/">Open Microsoft source</a></nav></div>
-<div class="face back" id="executive-meeting-briefing-agent-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/executive-meeting-briefing-agent.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Executive meeting briefing">{
+<div class="face back" id="executive-meeting-briefing-agent-back" hidden>
+<div class="rating" role="group" aria-label="Rate Executive meeting briefing">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Executive meeting briefing card details">
+<button type="button" id="executive-meeting-briefing-agent-schema-tab" role="tab" aria-selected="true" aria-controls="executive-meeting-briefing-agent-schema-panel">Schema</button>
+<button type="button" id="executive-meeting-briefing-agent-comments-tab" role="tab" aria-selected="false" aria-controls="executive-meeting-briefing-agent-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="executive-meeting-briefing-agent-schema-panel" role="tabpanel" aria-labelledby="executive-meeting-briefing-agent-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/executive-meeting-briefing-agent.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Executive meeting briefing">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;executive-meeting-briefing-agent&quot;,
@@ -886,12 +877,35 @@
     &quot;visibleNodes&quot;: 7
   }
 }</pre></div>
+<div class="tab-panel" id="executive-meeting-briefing-agent-comments-panel" role="tabpanel" aria-labelledby="executive-meeting-briefing-agent-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="executive-meeting-briefing-agent-comment">Add a comment</label>
+<textarea id="executive-meeting-briefing-agent-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="it-service-desk-assistant" data-origin="gallery" aria-labelledby="it-service-desk-assistant-title">
-<div class="bar"><span>IT OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="it-service-desk-assistant-front it-service-desk-assistant-back" aria-label="Flip IT service desk triage to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>IT OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="it-service-desk-assistant-front it-service-desk-assistant-back" aria-label="Flip IT service desk triage for schema and feedback">Flip card</button></div>
 <h2 id="it-service-desk-assistant-title">IT service desk triage</h2>
 <div class="face front" id="it-service-desk-assistant-front"><p>Triage tickets against diagnostic guidance, then guide self-service or escalate.</p><a class="shot" href="screenshots/it-service-desk-assistant.png"><img loading="lazy" src="screenshots/it-service-desk-assistant.png" alt="Microsoft Gallery workflow panel"></a><small>Microsoft Gallery preview capture · Microsoft Gallery workflow panel</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/it-service-desk-assistant.png">Microsoft Gallery workflow panel</a> · <a href="screenshots/it-service-desk-assistant.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Classify the submitted request by area and urgency.</li><li><span>02</span>Search approved support knowledge and diagnostic procedures.</li><li><span>03</span>Route to guided self-service when appropriate or escalate to the second-line queue.</li><li><span>04</span>Deliver the resolution status and audit record.</li></ol><p class="note">Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.</p><nav aria-label="Sources for IT service desk triage"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/it-service-desk-assistant/">Open Microsoft source</a></nav></div>
-<div class="face back" id="it-service-desk-assistant-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/it-service-desk-assistant.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for IT service desk triage">{
+<div class="face back" id="it-service-desk-assistant-back" hidden>
+<div class="rating" role="group" aria-label="Rate IT service desk triage">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="IT service desk triage card details">
+<button type="button" id="it-service-desk-assistant-schema-tab" role="tab" aria-selected="true" aria-controls="it-service-desk-assistant-schema-panel">Schema</button>
+<button type="button" id="it-service-desk-assistant-comments-tab" role="tab" aria-selected="false" aria-controls="it-service-desk-assistant-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="it-service-desk-assistant-schema-panel" role="tabpanel" aria-labelledby="it-service-desk-assistant-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/it-service-desk-assistant.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for IT service desk triage">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;it-service-desk-assistant&quot;,
@@ -947,12 +961,35 @@
     &quot;visibleNodes&quot;: 7
   }
 }</pre></div>
+<div class="tab-panel" id="it-service-desk-assistant-comments-panel" role="tabpanel" aria-labelledby="it-service-desk-assistant-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="it-service-desk-assistant-comment">Add a comment</label>
+<textarea id="it-service-desk-assistant-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="presentation-deck-generator" data-origin="gallery" aria-labelledby="presentation-deck-generator-title">
-<div class="bar"><span>PRODUCTIVITY</span><button type="button" aria-pressed="false" aria-controls="presentation-deck-generator-front presentation-deck-generator-back" aria-label="Flip Presentation deck generator to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>PRODUCTIVITY</span><button type="button" aria-pressed="false" aria-controls="presentation-deck-generator-front presentation-deck-generator-back" aria-label="Flip Presentation deck generator for schema and feedback">Flip card</button></div>
 <h2 id="presentation-deck-generator-title">Presentation deck generator</h2>
 <div class="face front" id="presentation-deck-generator-front"><p>Turn a presentation brief into a narrative and layouts with a brand check.</p><a class="shot" href="screenshots/presentation-deck-generator.png"><img loading="lazy" src="screenshots/presentation-deck-generator.png" alt="Microsoft Gallery workflow panel"></a><small>Microsoft Gallery preview capture · Microsoft Gallery workflow panel</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/presentation-deck-generator.png">Microsoft Gallery workflow panel</a> · <a href="screenshots/presentation-deck-generator.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Create a narrative and proposed slide outline.</li><li><span>02</span>Select corporate template layouts.</li><li><span>03</span>Check brand compliance, then draft presenter notes or flag layout adjustments.</li><li><span>04</span>Return a deck summary for review.</li></ol><p class="note">Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.</p><nav aria-label="Sources for Presentation deck generator"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/">Open Microsoft source</a></nav></div>
-<div class="face back" id="presentation-deck-generator-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/presentation-deck-generator.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Presentation deck generator">{
+<div class="face back" id="presentation-deck-generator-back" hidden>
+<div class="rating" role="group" aria-label="Rate Presentation deck generator">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Presentation deck generator card details">
+<button type="button" id="presentation-deck-generator-schema-tab" role="tab" aria-selected="true" aria-controls="presentation-deck-generator-schema-panel">Schema</button>
+<button type="button" id="presentation-deck-generator-comments-tab" role="tab" aria-selected="false" aria-controls="presentation-deck-generator-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="presentation-deck-generator-schema-panel" role="tabpanel" aria-labelledby="presentation-deck-generator-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/presentation-deck-generator.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Presentation deck generator">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;presentation-deck-generator&quot;,
@@ -1008,12 +1045,35 @@
     &quot;visibleNodes&quot;: 7
   }
 }</pre></div>
+<div class="tab-panel" id="presentation-deck-generator-comments-panel" role="tabpanel" aria-labelledby="presentation-deck-generator-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="presentation-deck-generator-comment">Add a comment</label>
+<textarea id="presentation-deck-generator-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article></div></section>
 <section id="batch-02" aria-labelledby="batch-02-title"><h2 class="batch-title" id="batch-02-title">Second collection</h2><p class="batch-note">Six public Gallery panels and two alternate exports rendered locally in Microsoft’s Gallery viewer. <a href="workflows-02.zip" download>Download these eight</a></p><div class="gallery"><article class="card" id="invoice-processing-original" data-batch="02" data-origin="gallery" aria-labelledby="invoice-processing-original-title">
-<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="invoice-processing-original-front invoice-processing-original-back" aria-label="Flip Invoice Processing · Excel to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="invoice-processing-original-front invoice-processing-original-back" aria-label="Flip Invoice Processing · Excel for schema and feedback">Flip card</button></div>
 <h2 id="invoice-processing-original-title">Invoice Processing · Excel</h2>
 <div class="face front" id="invoice-processing-original-front"><p>Process invoice attachments from email and write the extracted fields to an Excel ledger.</p><a class="shot" href="screenshots/invoice-processing-original.png"><img loading="lazy" src="screenshots/invoice-processing-original.png" alt="Microsoft Gallery preview capture: Invoice Processing - Original"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Watch for a new invoice email.</li><li><span>02</span>Loop through the attachments one at a time.</li><li><span>03</span>Extract invoice number, date, amount and customer.</li><li><span>04</span>Log available fields to Excel; create the workbook and table if missing, and skip records with no extracted fields.</li></ol><p class="note">Microsoft Gallery sample. The screenshot shows the design, not an email run or a written Excel row.</p><nav aria-label="Sources for Invoice Processing · Excel"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="invoice-processing-original-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/invoice-processing-original.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice Processing · Excel">{
+<div class="face back" id="invoice-processing-original-back" hidden>
+<div class="rating" role="group" aria-label="Rate Invoice Processing · Excel">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Invoice Processing · Excel card details">
+<button type="button" id="invoice-processing-original-schema-tab" role="tab" aria-selected="true" aria-controls="invoice-processing-original-schema-panel">Schema</button>
+<button type="button" id="invoice-processing-original-comments-tab" role="tab" aria-selected="false" aria-controls="invoice-processing-original-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="invoice-processing-original-schema-panel" role="tabpanel" aria-labelledby="invoice-processing-original-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/invoice-processing-original.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice Processing · Excel">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;invoice-processing-original&quot;,
@@ -1064,12 +1124,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="invoice-processing-original-comments-panel" role="tabpanel" aria-labelledby="invoice-processing-original-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="invoice-processing-original-comment">Add a comment</label>
+<textarea id="invoice-processing-original-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="invoice-processing-revised" data-batch="02" data-origin="gallery" aria-labelledby="invoice-processing-revised-title">
-<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="invoice-processing-revised-front invoice-processing-revised-back" aria-label="Flip Invoice Processing · Dataverse to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="invoice-processing-revised-front invoice-processing-revised-back" aria-label="Flip Invoice Processing · Dataverse for schema and feedback">Flip card</button></div>
 <h2 id="invoice-processing-revised-title">Invoice Processing · Dataverse</h2>
 <div class="face front" id="invoice-processing-revised-front"><p>Add invoice matching and a status-aware Dataverse ledger to the attachment pipeline.</p><a class="shot" href="screenshots/invoice-processing-revised.png"><img loading="lazy" src="screenshots/invoice-processing-revised.png" alt="Official export · locally rendered in Microsoft’s Gallery viewer: Invoice Processing - Revised"></a><small>Official export · locally rendered in Microsoft’s Gallery viewer · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Watch the shared mailbox and loop through attachments.</li><li><span>02</span>Extract the invoice fields and query existing Dataverse rows by invoice number.</li><li><span>03</span>Prepare a ledger row and evaluate ShouldLog.</li><li><span>04</span>Write Complete or Partial records. Keep duplicate records linked to the prior row when a match is found.</li></ol><p class="note">Alternate export rendered locally. The sample notes that attachment binding needs configuration. Duplicate matching is not rejection, and no rows were written here.</p><nav aria-label="Sources for Invoice Processing · Dataverse"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/">Microsoft Gallery preview</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-processing.json">Inspect official export graph</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/invoice-processing/solution/Workflows/InvoiceProcessing-Revised-BA925418-4DDE-41EF-84BA-B7468A670026.json">View source workflow export</a></nav></div>
-<div class="face back" id="invoice-processing-revised-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/invoice-processing-revised.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice Processing · Dataverse">{
+<div class="face back" id="invoice-processing-revised-back" hidden>
+<div class="rating" role="group" aria-label="Rate Invoice Processing · Dataverse">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Invoice Processing · Dataverse card details">
+<button type="button" id="invoice-processing-revised-schema-tab" role="tab" aria-selected="true" aria-controls="invoice-processing-revised-schema-panel">Schema</button>
+<button type="button" id="invoice-processing-revised-comments-tab" role="tab" aria-selected="false" aria-controls="invoice-processing-revised-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="invoice-processing-revised-schema-panel" role="tabpanel" aria-labelledby="invoice-processing-revised-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/invoice-processing-revised.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Invoice Processing · Dataverse">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;invoice-processing-revised&quot;,
@@ -1139,12 +1222,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="invoice-processing-revised-comments-panel" role="tabpanel" aria-labelledby="invoice-processing-revised-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="invoice-processing-revised-comment">Add a comment</label>
+<textarea id="invoice-processing-revised-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="accountant-document-intake" data-batch="02" data-origin="gallery" aria-labelledby="accountant-document-intake-title">
-<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="accountant-document-intake-front accountant-document-intake-back" aria-label="Flip Accounting Document Extraction to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / FINANCE</span><button type="button" aria-pressed="false" aria-controls="accountant-document-intake-front accountant-document-intake-back" aria-label="Flip Accounting Document Extraction for schema and feedback">Flip card</button></div>
 <h2 id="accountant-document-intake-title">Accounting Document Extraction</h2>
 <div class="face front" id="accountant-document-intake-front"><p>Turn incoming SharePoint documents into accounting extraction records for later review.</p><a class="shot" href="screenshots/accountant-document-intake.png"><img loading="lazy" src="screenshots/accountant-document-intake.png" alt="Microsoft Gallery preview capture: Document Extraction"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a new SharePoint file; stop for folders and temporary Office files.</li><li><span>02</span>Exclude previously generated outputs and get source file content.</li><li><span>03</span>Extract amounts, status and anomalies from the source document.</li><li><span>04</span>Create the Dataverse extraction row, retaining Partial results for review.</li></ol><p class="note">The companion Q&amp;A agent is separate. No SharePoint files were opened or Dataverse records created.</p><nav aria-label="Sources for Accounting Document Extraction"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/accountant-document-intake/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="accountant-document-intake-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/accountant-document-intake.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Accounting Document Extraction">{
+<div class="face back" id="accountant-document-intake-back" hidden>
+<div class="rating" role="group" aria-label="Rate Accounting Document Extraction">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Accounting Document Extraction card details">
+<button type="button" id="accountant-document-intake-schema-tab" role="tab" aria-selected="true" aria-controls="accountant-document-intake-schema-panel">Schema</button>
+<button type="button" id="accountant-document-intake-comments-tab" role="tab" aria-selected="false" aria-controls="accountant-document-intake-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="accountant-document-intake-schema-panel" role="tabpanel" aria-labelledby="accountant-document-intake-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/accountant-document-intake.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Accounting Document Extraction">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;accountant-document-intake&quot;,
@@ -1195,12 +1301,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="accountant-document-intake-comments-panel" role="tabpanel" aria-labelledby="accountant-document-intake-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="accountant-document-intake-comment">Add a comment</label>
+<textarea id="accountant-document-intake-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="meeting-coordinator" data-batch="02" data-origin="gallery" aria-labelledby="meeting-coordinator-title">
-<div class="bar"><span>WORKFLOW / COLLABORATION</span><button type="button" aria-pressed="false" aria-controls="meeting-coordinator-front meeting-coordinator-back" aria-label="Flip Meeting Coordinator · Ranked Slots to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / COLLABORATION</span><button type="button" aria-pressed="false" aria-controls="meeting-coordinator-front meeting-coordinator-back" aria-label="Flip Meeting Coordinator · Ranked Slots for schema and feedback">Flip card</button></div>
 <h2 id="meeting-coordinator-title">Meeting Coordinator · Ranked Slots</h2>
 <div class="face front" id="meeting-coordinator-front"><p>Collect ranked availability rather than picking the first slot that fits.</p><a class="shot" href="screenshots/meeting-coordinator.png"><img loading="lazy" src="screenshots/meeting-coordinator.png" alt="Microsoft Gallery preview capture: Meeting Coordinator"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a To Do task; stop if it is unrelated to scheduling.</li><li><span>02</span>Identify attendees, inspect Outlook availability, and propose candidate slots.</li><li><span>03</span>Send Teams Adaptive Cards; store the recipients’ ranked votes in Dataverse.</li><li><span>04</span>Score candidate slots with required-attendee weighting and create the Teams meeting if a slot is selected.</li><li><span>05</span>Follow the abort path when no slot can be chosen.</li></ol><p class="note">Community submission hosted by Microsoft. No invites were sent; validate timeout and abort behavior before adopting the sample.</p><nav aria-label="Sources for Meeting Coordinator · Ranked Slots"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/meeting-coordinator/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="meeting-coordinator-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/meeting-coordinator.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Meeting Coordinator · Ranked Slots">{
+<div class="face back" id="meeting-coordinator-back" hidden>
+<div class="rating" role="group" aria-label="Rate Meeting Coordinator · Ranked Slots">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Meeting Coordinator · Ranked Slots card details">
+<button type="button" id="meeting-coordinator-schema-tab" role="tab" aria-selected="true" aria-controls="meeting-coordinator-schema-panel">Schema</button>
+<button type="button" id="meeting-coordinator-comments-tab" role="tab" aria-selected="false" aria-controls="meeting-coordinator-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="meeting-coordinator-schema-panel" role="tabpanel" aria-labelledby="meeting-coordinator-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/meeting-coordinator.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Meeting Coordinator · Ranked Slots">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;meeting-coordinator&quot;,
@@ -1252,12 +1381,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="meeting-coordinator-comments-panel" role="tabpanel" aria-labelledby="meeting-coordinator-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="meeting-coordinator-comment">Add a comment</label>
+<textarea id="meeting-coordinator-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="agent-coe-decision" data-batch="02" data-origin="gallery" aria-labelledby="agent-coe-decision-title">
-<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-coe-decision-front agent-coe-decision-back" aria-label="Flip Agent CoE · Decision Notice to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-coe-decision-front agent-coe-decision-back" aria-label="Flip Agent CoE · Decision Notice for schema and feedback">Flip card</button></div>
 <h2 id="agent-coe-decision-title">Agent CoE · Decision Notice</h2>
 <div class="face front" id="agent-coe-decision-front"><p>Notify a requester after a governance decision while avoiding duplicate or ambiguous sends.</p><a class="shot" href="screenshots/agent-coe-decision.png"><img loading="lazy" src="screenshots/agent-coe-decision.png" alt="Microsoft Gallery preview capture: CAT - Notify Requester of CoE Decision"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Watch Dataverse for a request decision change.</li><li><span>02</span>Verify the decision is current, has not been notified, and has an unambiguous delivery state.</li><li><span>03</span>Validate requester and the configured notification template.</li><li><span>04</span>Mark sending, send the Outlook decision message, and record the outcome.</li><li><span>05</span>Route uncertain prior delivery for review rather than blindly sending again.</li></ol><p class="note">The sample ships with flows turned off. Its author warns that resaving in the designer can strip safeguards. No message was sent.</p><nav aria-label="Sources for Agent CoE · Decision Notice"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="agent-coe-decision-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-coe-decision.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent CoE · Decision Notice">{
+<div class="face back" id="agent-coe-decision-back" hidden>
+<div class="rating" role="group" aria-label="Rate Agent CoE · Decision Notice">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Agent CoE · Decision Notice card details">
+<button type="button" id="agent-coe-decision-schema-tab" role="tab" aria-selected="true" aria-controls="agent-coe-decision-schema-panel">Schema</button>
+<button type="button" id="agent-coe-decision-comments-tab" role="tab" aria-selected="false" aria-controls="agent-coe-decision-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="agent-coe-decision-schema-panel" role="tabpanel" aria-labelledby="agent-coe-decision-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-coe-decision.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent CoE · Decision Notice">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;agent-coe-decision&quot;,
@@ -1309,12 +1461,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="agent-coe-decision-comments-panel" role="tabpanel" aria-labelledby="agent-coe-decision-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="agent-coe-decision-comment">Add a comment</label>
+<textarea id="agent-coe-decision-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="agent-coe-inventory" data-batch="02" data-origin="gallery" aria-labelledby="agent-coe-inventory-title">
-<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-coe-inventory-front agent-coe-inventory-back" aria-label="Flip Agent CoE · Daily Inventory to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="agent-coe-inventory-front agent-coe-inventory-back" aria-label="Flip Agent CoE · Daily Inventory for schema and feedback">Flip card</button></div>
 <h2 id="agent-coe-inventory-title">Agent CoE · Daily Inventory</h2>
 <div class="face front" id="agent-coe-inventory-front"><p>Refresh a Dataverse inventory of Copilot Studio and Agent Builder agents.</p><a class="shot" href="screenshots/agent-coe-inventory.png"><img loading="lazy" src="screenshots/agent-coe-inventory.png" alt="Official export · locally rendered in Microsoft’s Gallery viewer: CAT - Refresh Power Platform Agent Inventory Daily"></a><small>Official export · locally rendered in Microsoft’s Gallery viewer · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Start on recurrence and initialize refresh state.</li><li><span>02</span>Read and validate each Power Platform inventory page; upsert agents into Dataverse.</li><li><span>03</span>For approved environments, optionally retrieve secured authoring instructions and generate a short summary.</li><li><span>04</span>Reconcile stale inventory only after the full retrieval completes.</li></ol><p class="note">Alternate export rendered locally; dense overview. The sample ships off. No tenant inventory was read or changed.</p><nav aria-label="Sources for Agent CoE · Daily Inventory"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/agent-coe-front-door/">Microsoft Gallery preview</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/agent-coe-front-door.json">Inspect official export graph</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/agent-coe-front-door/solution/Workflows/CAT-RefreshPowerPlatformAgentInventoryDaily-0BBD7758-85D8-4C30-B3BA-E58CDAF62FA0.json">View source workflow export</a></nav></div>
-<div class="face back" id="agent-coe-inventory-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-coe-inventory.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent CoE · Daily Inventory">{
+<div class="face back" id="agent-coe-inventory-back" hidden>
+<div class="rating" role="group" aria-label="Rate Agent CoE · Daily Inventory">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Agent CoE · Daily Inventory card details">
+<button type="button" id="agent-coe-inventory-schema-tab" role="tab" aria-selected="true" aria-controls="agent-coe-inventory-schema-panel">Schema</button>
+<button type="button" id="agent-coe-inventory-comments-tab" role="tab" aria-selected="false" aria-controls="agent-coe-inventory-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="agent-coe-inventory-schema-panel" role="tabpanel" aria-labelledby="agent-coe-inventory-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/agent-coe-inventory.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Agent CoE · Daily Inventory">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;agent-coe-inventory&quot;,
@@ -1384,12 +1559,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="agent-coe-inventory-comments-panel" role="tabpanel" aria-labelledby="agent-coe-inventory-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="agent-coe-inventory-comment">Add a comment</label>
+<textarea id="agent-coe-inventory-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="transcript-capture-hook" data-batch="02" data-origin="gallery" aria-labelledby="transcript-capture-hook-title">
-<div class="bar"><span>WORKFLOW / OBSERVABILITY</span><button type="button" aria-pressed="false" aria-controls="transcript-capture-hook-front transcript-capture-hook-back" aria-label="Flip Transcript Capture · Before Ticket to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / OBSERVABILITY</span><button type="button" aria-pressed="false" aria-controls="transcript-capture-hook-front transcript-capture-hook-back" aria-label="Flip Transcript Capture · Before Ticket for schema and feedback">Flip card</button></div>
 <h2 id="transcript-capture-hook-title">Transcript Capture · Before Ticket</h2>
 <div class="face front" id="transcript-capture-hook-front"><p>Add available conversation context to a ticket tool call before that tool executes.</p><a class="shot" href="screenshots/transcript-capture-hook.png"><img loading="lazy" src="screenshots/transcript-capture-hook.png" alt="Microsoft Gallery preview capture: Capture transcript before ticket"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Use a Pre tool use hook scoped to Log ticket.</li><li><span>02</span>Wait briefly for telemetry ingestion and query Application Insights through Azure Monitor Logs.</li><li><span>03</span>Add the available transcript and conversation ID without replacing unrelated tool arguments.</li><li><span>04</span>Return the updated arguments to the agent.</li></ol><p class="note">Gallery demo targets Microsoft 365 Copilot, not Teams. Telemetry snapshots can be incomplete; the sample’s ticket tool is simulated. No transcript or ticket was created.</p><nav aria-label="Sources for Transcript Capture · Before Ticket"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="transcript-capture-hook-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/transcript-capture-hook.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Transcript Capture · Before Ticket">{
+<div class="face back" id="transcript-capture-hook-back" hidden>
+<div class="rating" role="group" aria-label="Rate Transcript Capture · Before Ticket">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Transcript Capture · Before Ticket card details">
+<button type="button" id="transcript-capture-hook-schema-tab" role="tab" aria-selected="true" aria-controls="transcript-capture-hook-schema-panel">Schema</button>
+<button type="button" id="transcript-capture-hook-comments-tab" role="tab" aria-selected="false" aria-controls="transcript-capture-hook-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="transcript-capture-hook-schema-panel" role="tabpanel" aria-labelledby="transcript-capture-hook-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/transcript-capture-hook.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Transcript Capture · Before Ticket">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;transcript-capture-hook&quot;,
@@ -1440,12 +1638,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="transcript-capture-hook-comments-panel" role="tabpanel" aria-labelledby="transcript-capture-hook-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="transcript-capture-hook-comment">Add a comment</label>
+<textarea id="transcript-capture-hook-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="hooks-lab-weather-pretool" data-batch="02" data-origin="gallery" aria-labelledby="hooks-lab-weather-pretool-title">
-<div class="bar"><span>WORKFLOW / GUARDRAILS</span><button type="button" aria-pressed="false" aria-controls="hooks-lab-weather-pretool-front hooks-lab-weather-pretool-back" aria-label="Flip Hooks Lab · Weather Pre Tool to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / GUARDRAILS</span><button type="button" aria-pressed="false" aria-controls="hooks-lab-weather-pretool-front hooks-lab-weather-pretool-back" aria-label="Flip Hooks Lab · Weather Pre Tool for schema and feedback">Flip card</button></div>
 <h2 id="hooks-lab-weather-pretool-title">Hooks Lab · Weather Pre Tool</h2>
 <div class="face front" id="hooks-lab-weather-pretool-front"><p>Inspect a proposed tool call and either adjust it or block it before connector execution.</p><a class="shot" href="screenshots/hooks-lab-weather-pretool.png"><img loading="lazy" src="screenshots/hooks-lab-weather-pretool.png" alt="Microsoft Gallery preview capture: Hooks Lab - Weather pre tool"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Receive the proposed weather call through the Pre tool use hook.</li><li><span>02</span>Select the requested demo: rewrite the unit to Celsius or block the call.</li><li><span>03</span>Return the hook response before the MSN Weather tool executes. Leave baseline calls unchanged.</li></ol><p class="note">Demo for tool-call controls, not production policy. The connector was not run.</p><nav aria-label="Sources for Hooks Lab · Weather Pre Tool"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="hooks-lab-weather-pretool-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/hooks-lab-weather-pretool.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Hooks Lab · Weather Pre Tool">{
+<div class="face back" id="hooks-lab-weather-pretool-back" hidden>
+<div class="rating" role="group" aria-label="Rate Hooks Lab · Weather Pre Tool">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Hooks Lab · Weather Pre Tool card details">
+<button type="button" id="hooks-lab-weather-pretool-schema-tab" role="tab" aria-selected="true" aria-controls="hooks-lab-weather-pretool-schema-panel">Schema</button>
+<button type="button" id="hooks-lab-weather-pretool-comments-tab" role="tab" aria-selected="false" aria-controls="hooks-lab-weather-pretool-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="hooks-lab-weather-pretool-schema-panel" role="tabpanel" aria-labelledby="hooks-lab-weather-pretool-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/hooks-lab-weather-pretool.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Hooks Lab · Weather Pre Tool">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;hooks-lab-weather-pretool&quot;,
@@ -1495,12 +1716,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="hooks-lab-weather-pretool-comments-panel" role="tabpanel" aria-labelledby="hooks-lab-weather-pretool-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="hooks-lab-weather-pretool-comment">Add a comment</label>
+<textarea id="hooks-lab-weather-pretool-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article></div></section>
 <section aria-labelledby="batch-01-title"><h2 class="batch-title" id="batch-01-title">Original collection</h2><div class="gallery"><article class="card featured" id="designer" data-origin="learn" aria-labelledby="designer-title">
-<div class="bar"><span>ORIGINAL SCREENSHOT</span><button type="button" aria-pressed="false" aria-controls="designer-front designer-back" aria-label="Flip Copilot Studio Workflow Designer to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>ORIGINAL SCREENSHOT</span><button type="button" aria-pressed="false" aria-controls="designer-front designer-back" aria-label="Flip Copilot Studio Workflow Designer for schema and feedback">Flip card</button></div>
 <h2 id="designer-title">Copilot Studio Workflow Designer</h2>
 <div class="face front" id="designer-front"><p>The original screenshot from Microsoft Learn. Open it full-size to inspect the trigger and action layout.</p><a class="shot" href="screenshots/learn-original-designer.png"><img src="screenshots/learn-original-designer.png" alt="Copilot Studio designer with a trigger and several connected actions"></a><small>Original screenshot © Microsoft · open full size</small><p class="note">Designer screenshot only. It does not show a completed run.</p><nav aria-label="Sources for Copilot Studio Workflow Designer"><a class="source" href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer#display-a-workflow-in-the-designer">Microsoft Learn</a><a class="source" href="https://www.youtube.com/watch?v=k4V44dn_TQo&amp;t=359s">Watch Microsoft’s demo · 5:59</a><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/invoice-processing/">Open Invoice Processing sample</a><a href="adaptive-card.json" download>Download Adaptive Card JSON</a></nav></div>
-<div class="face back" id="designer-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/designer.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Copilot Studio Workflow Designer">{
+<div class="face back" id="designer-back" hidden>
+<div class="rating" role="group" aria-label="Rate Copilot Studio Workflow Designer">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Copilot Studio Workflow Designer card details">
+<button type="button" id="designer-schema-tab" role="tab" aria-selected="true" aria-controls="designer-schema-panel">Schema</button>
+<button type="button" id="designer-comments-tab" role="tab" aria-selected="false" aria-controls="designer-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="designer-schema-panel" role="tabpanel" aria-labelledby="designer-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/designer.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Copilot Studio Workflow Designer">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;designer&quot;,
@@ -1554,12 +1798,35 @@
     &quot;executed&quot;: false
   }
 }</pre></div>
+<div class="tab-panel" id="designer-comments-panel" role="tabpanel" aria-labelledby="designer-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="designer-comment">Add a comment</label>
+<textarea id="designer-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="rfp-response-manager" data-origin="gallery" aria-labelledby="rfp-response-manager-title">
-<div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="rfp-response-manager-front rfp-response-manager-back" aria-label="Flip RFP Response Manager to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="rfp-response-manager-front rfp-response-manager-back" aria-label="Flip RFP Response Manager for schema and feedback">Flip card</button></div>
 <h2 id="rfp-response-manager-title">RFP Response Manager</h2>
 <div class="face front" id="rfp-response-manager-front"><p>Drafts a Word proposal from an incoming RFP and asks a reviewer before copying the approved document to its final folder.</p><a class="shot" href="screenshots/rfp-response-manager.png"><img loading="lazy" src="screenshots/rfp-response-manager.png" alt="Microsoft Gallery preview capture: RFP Response Manager"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>SharePoint RFP</li><li><span>02</span>Draft proposal</li><li><span>03</span>Human approval</li><li><span>04</span>File approved copy</li></ol><p class="note">The gallery says approval safeguards are in agent instructions, not explicit condition branches.</p><nav aria-label="Sources for RFP Response Manager"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/rfp-response-manager/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="rfp-response-manager-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/rfp-response-manager.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for RFP Response Manager">{
+<div class="face back" id="rfp-response-manager-back" hidden>
+<div class="rating" role="group" aria-label="Rate RFP Response Manager">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="RFP Response Manager card details">
+<button type="button" id="rfp-response-manager-schema-tab" role="tab" aria-selected="true" aria-controls="rfp-response-manager-schema-panel">Schema</button>
+<button type="button" id="rfp-response-manager-comments-tab" role="tab" aria-selected="false" aria-controls="rfp-response-manager-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="rfp-response-manager-schema-panel" role="tabpanel" aria-labelledby="rfp-response-manager-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/rfp-response-manager.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for RFP Response Manager">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;rfp-response-manager&quot;,
@@ -1608,12 +1875,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="rfp-response-manager-comments-panel" role="tabpanel" aria-labelledby="rfp-response-manager-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="rfp-response-manager-comment">Add a comment</label>
+<textarea id="rfp-response-manager-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="sales-lead-qualifier" data-origin="gallery" aria-labelledby="sales-lead-qualifier-title">
-<div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="sales-lead-qualifier-front sales-lead-qualifier-back" aria-label="Flip Sales Lead Qualifier to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / SALES</span><button type="button" aria-pressed="false" aria-controls="sales-lead-qualifier-front sales-lead-qualifier-back" aria-label="Flip Sales Lead Qualifier for schema and feedback">Flip card</button></div>
 <h2 id="sales-lead-qualifier-title">Sales Lead Qualifier</h2>
 <div class="face front" id="sales-lead-qualifier-front"><p>Qualifies leads by budget, authority, need, and timing, then logs them in tiered Excel tables.</p><a class="shot" href="screenshots/sales-lead-qualifier.png"><img loading="lazy" src="screenshots/sales-lead-qualifier.png" alt="Microsoft Gallery preview capture: Sales Lead Qualifier - Original"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Classify lead</li><li><span>03</span>Log to Excel</li></ol><p class="note">This screenshot shows the Original (Excel) variant. The source also provides a Dataverse variant.</p><nav aria-label="Sources for Sales Lead Qualifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="sales-lead-qualifier-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sales-lead-qualifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Sales Lead Qualifier">{
+<div class="face back" id="sales-lead-qualifier-back" hidden>
+<div class="rating" role="group" aria-label="Rate Sales Lead Qualifier">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Sales Lead Qualifier card details">
+<button type="button" id="sales-lead-qualifier-schema-tab" role="tab" aria-selected="true" aria-controls="sales-lead-qualifier-schema-panel">Schema</button>
+<button type="button" id="sales-lead-qualifier-comments-tab" role="tab" aria-selected="false" aria-controls="sales-lead-qualifier-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="sales-lead-qualifier-schema-panel" role="tabpanel" aria-labelledby="sales-lead-qualifier-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sales-lead-qualifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Sales Lead Qualifier">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;sales-lead-qualifier&quot;,
@@ -1661,12 +1951,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="sales-lead-qualifier-comments-panel" role="tabpanel" aria-labelledby="sales-lead-qualifier-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="sales-lead-qualifier-comment">Add a comment</label>
+<textarea id="sales-lead-qualifier-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="hr-new-hire-welcome-packet" data-origin="gallery" aria-labelledby="hr-new-hire-welcome-packet-title">
-<div class="bar"><span>WORKFLOW / HR</span><button type="button" aria-pressed="false" aria-controls="hr-new-hire-welcome-packet-front hr-new-hire-welcome-packet-back" aria-label="Flip New Hire Welcome Packet to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / HR</span><button type="button" aria-pressed="false" aria-controls="hr-new-hire-welcome-packet-front hr-new-hire-welcome-packet-back" aria-label="Flip New Hire Welcome Packet for schema and feedback">Flip card</button></div>
 <h2 id="hr-new-hire-welcome-packet-title">New Hire Welcome Packet</h2>
 <div class="face front" id="hr-new-hire-welcome-packet-front"><p>Uses a SharePoint new-hire list to send a role-specific welcome packet and a separate team introduction.</p><a class="shot" href="screenshots/hr-new-hire-welcome-packet.png"><img loading="lazy" src="screenshots/hr-new-hire-welcome-packet.png" alt="Microsoft Gallery preview capture: HR New Hire Welcome Packet"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>New hire added</li><li><span>02</span>Build packet and team intro in parallel</li><li><span>03</span>Send two emails</li></ol><p class="note">The team bios are AI-generated and confidence-scored; they are not independently verified.</p><nav aria-label="Sources for New Hire Welcome Packet"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/hr-new-hire-welcome-packet/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="hr-new-hire-welcome-packet-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/hr-new-hire-welcome-packet.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for New Hire Welcome Packet">{
+<div class="face back" id="hr-new-hire-welcome-packet-back" hidden>
+<div class="rating" role="group" aria-label="Rate New Hire Welcome Packet">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="New Hire Welcome Packet card details">
+<button type="button" id="hr-new-hire-welcome-packet-schema-tab" role="tab" aria-selected="true" aria-controls="hr-new-hire-welcome-packet-schema-panel">Schema</button>
+<button type="button" id="hr-new-hire-welcome-packet-comments-tab" role="tab" aria-selected="false" aria-controls="hr-new-hire-welcome-packet-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="hr-new-hire-welcome-packet-schema-panel" role="tabpanel" aria-labelledby="hr-new-hire-welcome-packet-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/hr-new-hire-welcome-packet.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for New Hire Welcome Packet">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;hr-new-hire-welcome-packet&quot;,
@@ -1714,12 +2027,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="hr-new-hire-welcome-packet-comments-panel" role="tabpanel" aria-labelledby="hr-new-hire-welcome-packet-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="hr-new-hire-welcome-packet-comment">Add a comment</label>
+<textarea id="hr-new-hire-welcome-packet-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="inbound-request-triage" data-origin="gallery" aria-labelledby="inbound-request-triage-title">
-<div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="inbound-request-triage-front inbound-request-triage-back" aria-label="Flip Inbound Request Triage to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="inbound-request-triage-front inbound-request-triage-back" aria-label="Flip Inbound Request Triage for schema and feedback">Flip card</button></div>
 <h2 id="inbound-request-triage-title">Inbound Request Triage</h2>
 <div class="face front" id="inbound-request-triage-front"><p>Classifies a message, acknowledges the sender, and routes an internal summary to the team selected by the agent.</p><a class="shot" href="screenshots/inbound-request-triage.png"><img loading="lazy" src="screenshots/inbound-request-triage.png" alt="Microsoft Gallery preview capture: Inbound Request Triage Routing"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared mailbox</li><li><span>02</span>Classify request</li><li><span>03</span>Acknowledge and route summary</li></ol><p class="note">Verify team-address selection before allowing unattended sends.</p><nav aria-label="Sources for Inbound Request Triage"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/inbound-request-triage/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="inbound-request-triage-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/inbound-request-triage.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Inbound Request Triage">{
+<div class="face back" id="inbound-request-triage-back" hidden>
+<div class="rating" role="group" aria-label="Rate Inbound Request Triage">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Inbound Request Triage card details">
+<button type="button" id="inbound-request-triage-schema-tab" role="tab" aria-selected="true" aria-controls="inbound-request-triage-schema-panel">Schema</button>
+<button type="button" id="inbound-request-triage-comments-tab" role="tab" aria-selected="false" aria-controls="inbound-request-triage-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="inbound-request-triage-schema-panel" role="tabpanel" aria-labelledby="inbound-request-triage-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/inbound-request-triage.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Inbound Request Triage">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;inbound-request-triage&quot;,
@@ -1767,12 +2103,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="inbound-request-triage-comments-panel" role="tabpanel" aria-labelledby="inbound-request-triage-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="inbound-request-triage-comment">Add a comment</label>
+<textarea id="inbound-request-triage-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="sharepoint-list-update-notifier" data-origin="gallery" aria-labelledby="sharepoint-list-update-notifier-title">
-<div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="sharepoint-list-update-notifier-front sharepoint-list-update-notifier-back" aria-label="Flip SharePoint List Change Notifier to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="sharepoint-list-update-notifier-front sharepoint-list-update-notifier-back" aria-label="Flip SharePoint List Change Notifier for schema and feedback">Flip card</button></div>
 <h2 id="sharepoint-list-update-notifier-title">SharePoint List Change Notifier</h2>
 <div class="face front" id="sharepoint-list-update-notifier-front"><p>After a list change, an agent retrieves the item, resolves the recipient, and sends a Teams and email notification.</p><a class="shot" href="screenshots/sharepoint-list-update-notifier.png"><img loading="lazy" src="screenshots/sharepoint-list-update-notifier.png" alt="Microsoft Gallery preview capture: SharePoint List Notifier Trigger"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>List item changes</li><li><span>02</span>Get item</li><li><span>03</span>Resolve user</li><li><span>04</span>Notify in Teams and email</li></ol><p class="note">The screenshot shows the trigger handing off to an agent. The SharePoint, Teams, and email actions are configured inside that agent, not visible as separate nodes here.</p><nav aria-label="Sources for SharePoint List Change Notifier"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/sharepoint-list-update-notifier/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="sharepoint-list-update-notifier-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sharepoint-list-update-notifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for SharePoint List Change Notifier">{
+<div class="face back" id="sharepoint-list-update-notifier-back" hidden>
+<div class="rating" role="group" aria-label="Rate SharePoint List Change Notifier">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="SharePoint List Change Notifier card details">
+<button type="button" id="sharepoint-list-update-notifier-schema-tab" role="tab" aria-selected="true" aria-controls="sharepoint-list-update-notifier-schema-panel">Schema</button>
+<button type="button" id="sharepoint-list-update-notifier-comments-tab" role="tab" aria-selected="false" aria-controls="sharepoint-list-update-notifier-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="sharepoint-list-update-notifier-schema-panel" role="tabpanel" aria-labelledby="sharepoint-list-update-notifier-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/sharepoint-list-update-notifier.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for SharePoint List Change Notifier">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;sharepoint-list-update-notifier&quot;,
@@ -1821,12 +2180,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="sharepoint-list-update-notifier-comments-panel" role="tabpanel" aria-labelledby="sharepoint-list-update-notifier-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="sharepoint-list-update-notifier-comment">Add a comment</label>
+<textarea id="sharepoint-list-update-notifier-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="outlook-triggered-workflow-agent" data-origin="gallery" aria-labelledby="outlook-triggered-workflow-agent-title">
-<div class="bar"><span>WORKFLOW / SERVICE</span><button type="button" aria-pressed="false" aria-controls="outlook-triggered-workflow-agent-front outlook-triggered-workflow-agent-back" aria-label="Flip Team Knowledge Inbox Assistant to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / SERVICE</span><button type="button" aria-pressed="false" aria-controls="outlook-triggered-workflow-agent-front outlook-triggered-workflow-agent-back" aria-label="Flip Team Knowledge Inbox Assistant for schema and feedback">Flip card</button></div>
 <h2 id="outlook-triggered-workflow-agent-title">Team Knowledge Inbox Assistant</h2>
 <div class="face front" id="outlook-triggered-workflow-agent-front"><p>Looks up answers to shared-inbox questions and replies with sources in the original thread. It skips messages that do not need an answer.</p><a class="shot" href="screenshots/outlook-triggered-workflow-agent.png"><img loading="lazy" src="screenshots/outlook-triggered-workflow-agent.png" alt="Microsoft Gallery preview capture: Team Knowledge Inbox Assistant"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Shared inbox</li><li><span>02</span>Check for question</li><li><span>03</span>Research sources</li><li><span>04</span>Reply if needed</li></ol><p class="note">The sample auto-replies. Validate sourcing and no-reply cases before enabling it.</p><nav aria-label="Sources for Team Knowledge Inbox Assistant"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/outlook-triggered-workflow-agent/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="outlook-triggered-workflow-agent-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/outlook-triggered-workflow-agent.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Team Knowledge Inbox Assistant">{
+<div class="face back" id="outlook-triggered-workflow-agent-back" hidden>
+<div class="rating" role="group" aria-label="Rate Team Knowledge Inbox Assistant">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="Team Knowledge Inbox Assistant card details">
+<button type="button" id="outlook-triggered-workflow-agent-schema-tab" role="tab" aria-selected="true" aria-controls="outlook-triggered-workflow-agent-schema-panel">Schema</button>
+<button type="button" id="outlook-triggered-workflow-agent-comments-tab" role="tab" aria-selected="false" aria-controls="outlook-triggered-workflow-agent-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="outlook-triggered-workflow-agent-schema-panel" role="tabpanel" aria-labelledby="outlook-triggered-workflow-agent-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/outlook-triggered-workflow-agent.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Team Knowledge Inbox Assistant">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;outlook-triggered-workflow-agent&quot;,
@@ -1875,12 +2257,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="outlook-triggered-workflow-agent-comments-panel" role="tabpanel" aria-labelledby="outlook-triggered-workflow-agent-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="outlook-triggered-workflow-agent-comment">Add a comment</label>
+<textarea id="outlook-triggered-workflow-agent-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="ai-model-lifecycle-notify-agent-owners" data-origin="gallery" aria-labelledby="ai-model-lifecycle-notify-agent-owners-title">
-<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="ai-model-lifecycle-notify-agent-owners-front ai-model-lifecycle-notify-agent-owners-back" aria-label="Flip AI Model Lifecycle Notices to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="ai-model-lifecycle-notify-agent-owners-front ai-model-lifecycle-notify-agent-owners-back" aria-label="Flip AI Model Lifecycle Notices for schema and feedback">Flip card</button></div>
 <h2 id="ai-model-lifecycle-notify-agent-owners-title">AI Model Lifecycle Notices</h2>
 <div class="face front" id="ai-model-lifecycle-notify-agent-owners-front"><p>Checks Microsoft 365 Message Center posts against the agent inventory and notifies owners of model changes.</p><a class="shot" href="screenshots/ai-model-lifecycle-notify-agent-owners.png"><img loading="lazy" src="screenshots/ai-model-lifecycle-notify-agent-owners.png" alt="Microsoft Gallery preview capture: AI model lifecycle - notify agent owners"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Daily schedule</li><li><span>02</span>Read and deduplicate notices</li><li><span>03</span>Match agent inventory</li><li><span>04</span>Notify owners</li></ol><p class="note">This sample sends notices but does not change agents. Model matches can be wrong and should be checked.</p><nav aria-label="Sources for AI Model Lifecycle Notices"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/ai-model-lifecycle-notify-agent-owners/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="ai-model-lifecycle-notify-agent-owners-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ai-model-lifecycle-notify-agent-owners.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for AI Model Lifecycle Notices">{
+<div class="face back" id="ai-model-lifecycle-notify-agent-owners-back" hidden>
+<div class="rating" role="group" aria-label="Rate AI Model Lifecycle Notices">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="AI Model Lifecycle Notices card details">
+<button type="button" id="ai-model-lifecycle-notify-agent-owners-schema-tab" role="tab" aria-selected="true" aria-controls="ai-model-lifecycle-notify-agent-owners-schema-panel">Schema</button>
+<button type="button" id="ai-model-lifecycle-notify-agent-owners-comments-tab" role="tab" aria-selected="false" aria-controls="ai-model-lifecycle-notify-agent-owners-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="ai-model-lifecycle-notify-agent-owners-schema-panel" role="tabpanel" aria-labelledby="ai-model-lifecycle-notify-agent-owners-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/ai-model-lifecycle-notify-agent-owners.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for AI Model Lifecycle Notices">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;ai-model-lifecycle-notify-agent-owners&quot;,
@@ -1929,12 +2334,35 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="ai-model-lifecycle-notify-agent-owners-comments-panel" role="tabpanel" aria-labelledby="ai-model-lifecycle-notify-agent-owners-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="ai-model-lifecycle-notify-agent-owners-comment">Add a comment</label>
+<textarea id="ai-model-lifecycle-notify-agent-owners-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article>
 <article class="card" id="blastbox-post-sales" data-origin="gallery" aria-labelledby="blastbox-post-sales-title">
-<div class="bar"><span>WORKFLOW / RETAIL</span><button type="button" aria-pressed="false" aria-controls="blastbox-post-sales-front blastbox-post-sales-back" aria-label="Flip BlastBox Post Sales Service to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>WORKFLOW / RETAIL</span><button type="button" aria-pressed="false" aria-controls="blastbox-post-sales-front blastbox-post-sales-back" aria-label="Flip BlastBox Post Sales Service for schema and feedback">Flip card</button></div>
 <h2 id="blastbox-post-sales-title">BlastBox Post Sales Service</h2>
 <div class="face front" id="blastbox-post-sales-front"><p>Classifies post-sale emails, sends shipment or policy responses, and asks a manager to review policy exceptions before a return or exchange.</p><a class="shot" href="screenshots/blastbox-omega.png"><img loading="lazy" src="screenshots/blastbox-omega.png" alt="Microsoft Gallery preview capture: BlastBox Post Sales Service"></a><small>Microsoft Gallery preview capture · open full size</small><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Email arrives</li><li><span>02</span>Classify issue</li><li><span>03</span>Review order or policy</li><li><span>04</span>Route exceptions to human review</li></ol><p class="note">This is the Post Sales Service workflow in Store Operations. The sample uses mock data.</p><nav aria-label="Sources for BlastBox Post Sales Service"><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega/">Microsoft Gallery preview</a></nav></div>
-<div class="face back" id="blastbox-post-sales-back" hidden><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/blastbox-post-sales.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for BlastBox Post Sales Service">{
+<div class="face back" id="blastbox-post-sales-back" hidden>
+<div class="rating" role="group" aria-label="Rate BlastBox Post Sales Service">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="BlastBox Post Sales Service card details">
+<button type="button" id="blastbox-post-sales-schema-tab" role="tab" aria-selected="true" aria-controls="blastbox-post-sales-schema-panel">Schema</button>
+<button type="button" id="blastbox-post-sales-comments-tab" role="tab" aria-selected="false" aria-controls="blastbox-post-sales-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="blastbox-post-sales-schema-panel" role="tabpanel" aria-labelledby="blastbox-post-sales-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/blastbox-post-sales.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for BlastBox Post Sales Service">{
   &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
   &quot;version&quot;: &quot;0.1&quot;,
   &quot;id&quot;: &quot;blastbox-post-sales&quot;,
@@ -1983,6 +2411,18 @@
     }
   }
 }</pre></div>
+<div class="tab-panel" id="blastbox-post-sales-comments-panel" role="tabpanel" aria-labelledby="blastbox-post-sales-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="blastbox-post-sales-comment">Add a comment</label>
+<textarea id="blastbox-post-sales-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
 </article></div></section>
 <footer>These are references. Microsoft’s recorded examples and lab evidence are not tenant runs. No workflow was imported or executed for this library.</footer>
 </main></body>

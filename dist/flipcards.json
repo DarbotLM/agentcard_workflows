@@ -936,7 +936,7 @@
       "publisher": "Microsoft",
       "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s",
       "evidenceType": "video-preview",
-      "limitations": "Microsoft demo. Saved 320 × 180 video preview frames show portions of the canvas, not a complete export or an independently verified run.",
+      "limitations": "Microsoft demo. The 320 × 180 preview shows the workflow canvas, not a complete export or an independently verified run.",
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
@@ -947,12 +947,6 @@
             "label": "29:20 · Workflow canvas and branches",
             "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1760s",
             "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5"
-          },
-          {
-            "url": "screenshots/ignite-2026-helpdesk-2.png",
-            "label": "33:00 · Specialist agent and node settings",
-            "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1980s",
-            "sha256": "7e1feb3c10ea411141ac07cbd5f862273b17e9e227c869a9e11ec9e00e051bcf"
           }
         ]
       },
@@ -1024,150 +1018,11 @@
             "label": "16:00 · Workflow canvas",
             "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=960s",
             "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb"
-          },
-          {
-            "url": "screenshots/ignite-2026-financial-insights-agent.png",
-            "label": "15:30 · Financial Insights Agent authoring",
-            "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=930s",
-            "sha256": "e8beed3a3cc007b016814cdf92f6042ee684288b6b3cb6eddd23d25a47c285da"
           }
         ]
       },
       "session": "BRK267",
       "alternateSession": "BRK264"
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "ignite-2026-feedback-to-issues",
-    "title": "Customer feedback to GitHub issues",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "Ignite 2026 · THR887",
-      "image": {
-        "url": "screenshots/ignite-2026-feedback-to-issues.png",
-        "alt": "17:20 · Feedback app and item details"
-      }
-    },
-    "schema": {
-      "summary": "Jessica Lo demonstrates a feedback tracker built in Copilot Studio, with inline agents and a path from feedback to bug reports.",
-      "steps": [
-        "Generate the customer feedback app from a description.",
-        "Review the app preview, connector settings, and Dataverse tables.",
-        "Summarize community feedback with an inline agent.",
-        "Use the GitHub issue-creation path for bug reports."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch source",
-            "url": "https://www.youtube.com/watch?v=mmek56xgkfM&t=994s"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Session and chapter list",
-            "url": "https://tech.hub.ms/all/videos/build-an-enterprise-app-from-a-single-prompt-with-copilot-studio-thr887"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://www.youtube.com/watch?v=mmek56xgkfM&t=994s",
-      "evidenceType": "video-preview",
-      "limitations": "Microsoft demo. The 320 × 180 still is from the app demonstration, not a separate workflow designer capture or GitHub delivery receipt.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "19d7712c8467f2e2d9ea1ec09de18d720ef5a5e8dfb6a21da7b06f8710f16f7c",
-        "images": [
-          {
-            "url": "screenshots/ignite-2026-feedback-to-issues.png",
-            "label": "17:20 · Feedback app and item details",
-            "source": "https://www.youtube.com/watch?v=mmek56xgkfM&t=1040s",
-            "sha256": "19d7712c8467f2e2d9ea1ec09de18d720ef5a5e8dfb6a21da7b06f8710f16f7c"
-          }
-        ]
-      },
-      "session": "THR887"
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "ignite-2026-gopher-launch",
-    "title": "Gopher Launch agent coordination",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "Ignite 2026 · BRK261",
-      "image": {
-        "url": "screenshots/ignite-2026-gopher-launch.png",
-        "alt": "9:00 · Gopher Launch agent setup"
-      }
-    },
-    "schema": {
-      "summary": "Evan Lew and Matt Hidinger demonstrate a persistent teammate coordinating a launch across Microsoft 365.",
-      "steps": [
-        "Give the agent a dedicated identity and scoped collaboration tools.",
-        "Use Teams, Outlook, and SharePoint to gather updates and review launch material.",
-        "Maintain process state and record updates across the participating apps and Dataverse."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch source",
-            "url": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=909s"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Official Ignite session",
-            "url": "https://ignite.microsoft.com/en-US/sessions/1787856612754001EwNc-1791588132209001CdtH?source=sessions"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=909s",
-      "evidenceType": "video-preview",
-      "limitations": "Recorded persistent-agent scenario, not a standalone Copilot Studio flow export. The 320 × 180 stills show setup and collaboration surfaces, not an independent run receipt.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93",
-        "images": [
-          {
-            "url": "screenshots/ignite-2026-gopher-launch.png",
-            "label": "9:00 · Gopher Launch agent setup",
-            "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=540s",
-            "sha256": "3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93"
-          },
-          {
-            "url": "screenshots/ignite-2026-gopher-launch-outlook.png",
-            "label": "18:30 · Outlook launch follow-up",
-            "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=1110s",
-            "sha256": "45e483945c2b76badfc596611399767c620f9259f9369046dd961df60806757e"
-          }
-        ]
-      },
-      "session": "BRK261"
     }
   },
   {
@@ -1392,7 +1247,7 @@
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review",
       "evidenceType": "lab-run",
-      "limitations": "Screenshots are from Microsoft’s training run and node test, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender. The quote screenshot shows only a classification result.",
+      "limitations": "Microsoft training Activity shows two different run paths, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender.",
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
@@ -1409,12 +1264,6 @@
             "label": "Other-path Activity",
             "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/other-path-succeeded-dark.webp",
             "sha256": "d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d"
-          },
-          {
-            "url": "screenshots/lab-order-management-classify.png",
-            "label": "Quote Request node test · no email sent",
-            "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/classify-quote-result-dark.webp",
-            "sha256": "58a328dcec2cfa6d8e0c0b02af98ef127fa826999967585898a224a703680604"
           }
         ]
       }
@@ -1460,7 +1309,7 @@
       "publisher": "Microsoft",
       "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/",
       "evidenceType": "lab-designer",
-      "limitations": "Microsoft training canvas and draft screenshot. Draft creation is not dispatch, and the agent itself does not send mail in this lab.",
+      "limitations": "Microsoft training workflow canvas. The published lab describes creating a draft, not dispatch; this capture does not prove draft creation.",
       "executed": false,
       "capture": {
         "capturedAt": "2026-12-04T00:52:32Z",
@@ -1471,12 +1320,6 @@
             "label": "Microsoft training canvas",
             "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-canvas.png",
             "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878"
-          },
-          {
-            "url": "screenshots/lab-skill-rfp-draft-output.png",
-            "label": "Outlook draft result · not sent",
-            "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-draft-result-final.png",
-            "sha256": "4f1fbc686e846f2ac8d657b21bb72238aa685682adf0d351f0c9c1f9dffd4076"
           }
         ]
       }
@@ -1531,61 +1374,6 @@
             "label": "Document extraction test panel",
             "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/extract-node-workflow/extract-test-document.png",
             "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "learn-human-review",
-    "title": "Request structured human review",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "Microsoft Learn",
-      "image": {
-        "url": "screenshots/learn-human-review.png",
-        "alt": "Human review input configuration"
-      }
-    },
-    "schema": {
-      "summary": "A Human review node pauses the workflow and returns structured input to the next branch.",
-      "steps": [
-        "Add the Human review node after the step that needs a human decision.",
-        "Select the reviewer and delivery method; include the context and the decision to make.",
-        "Choose the field type for the answer and map it to the workflow branch.",
-        "Keep reject and missing-response behavior separate from approval."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Open Microsoft source",
-            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information",
-      "evidenceType": "learn-ui",
-      "limitations": "Microsoft configuration screenshot; it does not show a response or a completed approval.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c",
-        "images": [
-          {
-            "url": "screenshots/learn-human-review.png",
-            "label": "Human review input configuration",
-            "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flows-request-for-information/input-type-selection.png",
-            "sha256": "64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c"
           }
         ]
       }

@@ -45,7 +45,7 @@
     "publisher": "Microsoft",
     "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s",
     "evidenceType": "video-preview",
-    "limitations": "Microsoft demo. Saved 320 × 180 video preview frames show portions of the canvas, not a complete export or an independently verified run.",
+    "limitations": "Microsoft demo. The 320 × 180 preview shows the workflow canvas, not a complete export or an independently verified run.",
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
@@ -56,12 +56,6 @@
           "label": "29:20 · Workflow canvas and branches",
           "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1760s",
           "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5"
-        },
-        {
-          "url": "screenshots/ignite-2026-helpdesk-2.png",
-          "label": "33:00 · Specialist agent and node settings",
-          "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1980s",
-          "sha256": "7e1feb3c10ea411141ac07cbd5f862273b17e9e227c869a9e11ec9e00e051bcf"
         }
       ]
     },

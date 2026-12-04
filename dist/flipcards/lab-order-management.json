@@ -38,7 +38,7 @@
     "publisher": "Microsoft",
     "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review",
     "evidenceType": "lab-run",
-    "limitations": "Screenshots are from Microsoft’s training run and node test, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender. The quote screenshot shows only a classification result.",
+    "limitations": "Microsoft training Activity shows two different run paths, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender.",
     "executed": false,
     "capture": {
       "capturedAt": "2026-12-04T00:52:32Z",
@@ -55,12 +55,6 @@
           "label": "Other-path Activity",
           "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/other-path-succeeded-dark.webp",
           "sha256": "d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d"
-        },
-        {
-          "url": "screenshots/lab-order-management-classify.png",
-          "label": "Quote Request node test · no email sent",
-          "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/classify-quote-result-dark.webp",
-          "sha256": "58a328dcec2cfa6d8e0c0b02af98ef127fa826999967585898a224a703680604"
         }
       ]
     }

@@ -63,12 +63,6 @@
           "label": "16:00 · Workflow canvas",
           "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=960s",
           "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb"
-        },
-        {
-          "url": "screenshots/ignite-2026-financial-insights-agent.png",
-          "label": "15:30 · Financial Insights Agent authoring",
-          "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=930s",
-          "sha256": "e8beed3a3cc007b016814cdf92f6042ee684288b6b3cb6eddd23d25a47c285da"
         }
       ]
     },

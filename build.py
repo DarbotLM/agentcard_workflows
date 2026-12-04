@@ -12,6 +12,32 @@ DEMO="https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
 captures = {c["slug"]:c for c in json.loads(Path("captures.json").read_text())}
 rows=json.loads(Path("workflows.json").read_text())
 assert len(rows)==17 and len({r[0] for r in rows})==17
+def back_face(key,title,data):
+    return f'''<div class="face back" id="{key}-back" hidden>
+<div class="rating" role="group" aria-label="Rate {e(title)}">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<div class="back-tabs" role="tablist" aria-label="{e(title)} card details">
+<button type="button" id="{key}-schema-tab" role="tab" aria-selected="true" aria-controls="{key}-schema-panel">Schema</button>
+<button type="button" id="{key}-comments-tab" role="tab" aria-selected="false" aria-controls="{key}-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="{key}-schema-panel" role="tabpanel" aria-labelledby="{key}-schema-tab" tabindex="0"><p><a href="{e(SCHEMA)}">FlipCard manifest schema v0.1</a> · <a href="flipcards/{key}.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for {e(title)}">{e(data)}</pre></div>
+<div class="tab-panel" id="{key}-comments-panel" role="tabpanel" aria-labelledby="{key}-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="{key}-comment">Add a comment</label>
+<textarea id="{key}-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>'''
+
 cards=[]
 manifests=[]
 for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
@@ -56,10 +82,10 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
     marker=' data-batch="02"' if i>=9 else ''
     marker+=' data-origin="gallery"' if capture else ' data-origin="learn"'
     cards.append(f'''<article class="card{' featured' if featured else ''}" id="{key}"{marker} aria-labelledby="{key}-title">
-<div class="bar"><span>{'ORIGINAL SCREENSHOT' if featured else 'WORKFLOW / '+e(group.upper())}</span><button type="button" aria-pressed="false" aria-controls="{key}-front {key}-back" aria-label="Flip {e(title)} to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>{'ORIGINAL SCREENSHOT' if featured else 'WORKFLOW / '+e(group.upper())}</span><button type="button" aria-pressed="false" aria-controls="{key}-front {key}-back" aria-label="Flip {e(title)} for schema and feedback">Flip card</button></div>
 <h2 id="{key}-title">{e(title)}</h2>
 <div class="face front" id="{key}-front"><p>{e(summary)}</p>{art}<p class="note">{e(limit)}</p><nav aria-label="Sources for {e(title)}">{links}{extras}</nav></div>
-<div class="face back" id="{key}-back" hidden><p><a href="{e(SCHEMA)}">FlipCard manifest schema v0.1</a> · <a href="flipcards/{key}.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for {e(title)}">{e(data)}</pre></div>
+{back_face(key,title,data)}
 </article>''')
 new_cards=json.loads(Path("expansion.json").read_text())
 labels={
@@ -100,10 +126,10 @@ for r in new_cards:
     steps=''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(r["steps"],1))
     references=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for label,url in links)
     release_cards.append(f'''<article class="card" id="{key}" data-origin="{origin}" aria-labelledby="{key}-title">
-<div class="bar"><span>{e(group.upper())}</span><button type="button" aria-pressed="false" aria-controls="{key}-front {key}-back" aria-label="Flip {e(title)} to inspect its manifest">Flip to schema</button></div>
+<div class="bar"><span>{e(group.upper())}</span><button type="button" aria-pressed="false" aria-controls="{key}-front {key}-back" aria-label="Flip {e(title)} for schema and feedback">Flip card</button></div>
 <h2 id="{key}-title">{e(title)}</h2>
 <div class="face front" id="{key}-front"><p>{e(r["summary"])}</p>{figures}<details><summary>Open or save captures ({len(assets)})</summary><ul>{downloads}</ul></details><ol class="flow" aria-label="Workflow steps">{steps}</ol><p class="note">{e(r["limitations"])}</p><nav aria-label="Sources for {e(title)}">{references}</nav></div>
-<div class="face back" id="{key}-back" hidden><p><a href="{e(SCHEMA)}">FlipCard manifest schema v0.1</a> · <a href="flipcards/{key}.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for {e(title)}">{e(data)}</pre></div>
+{back_face(key,title,data)}
 </article>''')
 (P/"flipcards.json").write_text(json.dumps(manifests,ensure_ascii=False,indent=2)+"\n")
 (P/"index.html").write_text(Path("page.html").read_text().replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)))
