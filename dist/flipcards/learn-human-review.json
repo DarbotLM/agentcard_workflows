@@ -1,0 +1,55 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "learn-human-review",
+  "title": "Request structured human review",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Microsoft Learn",
+    "image": {
+      "url": "screenshots/learn-human-review.png",
+      "alt": "Human review input configuration"
+    }
+  },
+  "schema": {
+    "summary": "A Human review node pauses the workflow and returns structured input to the next branch.",
+    "steps": [
+      "Add the Human review node after the step that needs a human decision.",
+      "Select the reviewer and delivery method; include the context and the decision to make.",
+      "Choose the field type for the answer and map it to the workflow branch.",
+      "Keep reject and missing-response behavior separate from approval."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information",
+    "evidenceType": "learn-ui",
+    "limitations": "Microsoft configuration screenshot; it does not show a response or a completed approval.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c",
+      "images": [
+        {
+          "url": "screenshots/learn-human-review.png",
+          "label": "Human review input configuration",
+          "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flows-request-for-information/input-type-selection.png",
+          "sha256": "64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c"
+        }
+      ]
+    }
+  }
+}

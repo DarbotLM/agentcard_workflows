@@ -1,0 +1,55 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "may-2026-invoice-classification",
+  "title": "Invoice classification: May announcement",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Microsoft announcements",
+    "image": {
+      "url": "screenshots/may-2026-invoice-classification.png",
+      "alt": "1 s · Invoice Classification designer"
+    }
+  },
+  "schema": {
+    "summary": "Microsoft’s May introduction to the redesigned canvas shows category branches and an Invoice Audit Agent.",
+    "steps": [
+      "Use Classify to separate invoice-related categories and the Other route.",
+      "Choose the needed data action, Teams post, or request for information per branch.",
+      "Configure the Invoice Audit Agent on the workflow canvas."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/",
+    "evidenceType": "announcement-still",
+    "limitations": "Official announcement GIF still showing the designer. This is distinct from the Gallery’s importable Invoice Processing samples; no completion is shown.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d",
+      "images": [
+        {
+          "url": "screenshots/may-2026-invoice-classification.png",
+          "label": "1 s · Invoice Classification designer",
+          "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2024/08/Coral-Invoice-example_2.gif",
+          "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d"
+        }
+      ]
+    },
+    "publicationDate": "2026-05-26"
+  }
+}

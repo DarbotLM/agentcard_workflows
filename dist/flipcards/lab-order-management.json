@@ -1,0 +1,68 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-order-management",
+  "title": "Order Management: classify, review, reply",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Microsoft Labs",
+    "image": {
+      "url": "screenshots/lab-order-management.png",
+      "alt": "Approved-path Activity"
+    }
+  },
+  "schema": {
+    "summary": "One mailbox workflow branches to a grounded draft for approval, archives unrelated mail, or passes items to specialist paths.",
+    "steps": [
+      "Trigger on Order Management email and classify the body.",
+      "For customer inquiries, draft a grounded response or a holding reply.",
+      "Pause for human review. Approval replies to the original message; rejection flags it instead.",
+      "For Other, archive the original message.",
+      "In Activity, check the path and verify mailbox delivery independently."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review",
+    "evidenceType": "lab-run",
+    "limitations": "Screenshots are from Microsoft’s training run and node test, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender. The quote screenshot shows only a classification result.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8",
+      "images": [
+        {
+          "url": "screenshots/lab-order-management.png",
+          "label": "Approved-path Activity",
+          "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/inquiry-path-succeeded-dark.webp",
+          "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8"
+        },
+        {
+          "url": "screenshots/lab-order-management-other.png",
+          "label": "Other-path Activity",
+          "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/other-path-succeeded-dark.webp",
+          "sha256": "d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d"
+        },
+        {
+          "url": "screenshots/lab-order-management-classify.png",
+          "label": "Quote Request node test · no email sent",
+          "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/classify-quote-result-dark.webp",
+          "sha256": "58a328dcec2cfa6d8e0c0b02af98ef127fa826999967585898a224a703680604"
+        }
+      ]
+    }
+  }
+}

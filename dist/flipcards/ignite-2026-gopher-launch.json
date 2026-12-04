@@ -1,0 +1,69 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "ignite-2026-gopher-launch",
+  "title": "Gopher Launch agent coordination",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Ignite 2026 · BRK261",
+    "image": {
+      "url": "screenshots/ignite-2026-gopher-launch.png",
+      "alt": "9:00 · Gopher Launch agent setup"
+    }
+  },
+  "schema": {
+    "summary": "Evan Lew and Matt Hidinger demonstrate a persistent teammate coordinating a launch across Microsoft 365.",
+    "steps": [
+      "Give the agent a dedicated identity and scoped collaboration tools.",
+      "Use Teams, Outlook, and SharePoint to gather updates and review launch material.",
+      "Maintain process state and record updates across the participating apps and Dataverse."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Watch source",
+          "url": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=909s"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Official Ignite session",
+          "url": "https://ignite.microsoft.com/en-US/sessions/1787856612754001EwNc-1791588132209001CdtH?source=sessions"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=909s",
+    "evidenceType": "video-preview",
+    "limitations": "Recorded persistent-agent scenario, not a standalone Copilot Studio flow export. The 320 × 180 stills show setup and collaboration surfaces, not an independent run receipt.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93",
+      "images": [
+        {
+          "url": "screenshots/ignite-2026-gopher-launch.png",
+          "label": "9:00 · Gopher Launch agent setup",
+          "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=540s",
+          "sha256": "3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93"
+        },
+        {
+          "url": "screenshots/ignite-2026-gopher-launch-outlook.png",
+          "label": "18:30 · Outlook launch follow-up",
+          "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=1110s",
+          "sha256": "45e483945c2b76badfc596611399767c620f9259f9369046dd961df60806757e"
+        }
+      ]
+    },
+    "session": "BRK261"
+  }
+}

@@ -7,7 +7,7 @@
     "theme": "terminal-grid",
     "category": "Reference",
     "image": {
-      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png",
+      "url": "screenshots/learn-original-designer.png",
       "alt": "Copilot Studio workflow designer showing a published workflow"
     }
   },

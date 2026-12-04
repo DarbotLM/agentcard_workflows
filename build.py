@@ -38,7 +38,7 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
         actions += [("demo","Watch Microsoft’s demo · 5:59",DEMO),("sample","Open Invoice Processing sample",GALLERY+"invoice-processing/")]
     doc={
         "$schema":SCHEMA,"version":"0.1","id":key,"title":title,
-        "design":{"theme":"terminal-grid","category":group,**({"image":{"url":PIC,"alt":"Copilot Studio workflow designer showing a published workflow"}} if featured else {"image":image_data})},
+        "design":{"theme":"terminal-grid","category":group,**({"image":{"url":"screenshots/learn-original-designer.png","alt":"Copilot Studio workflow designer showing a published workflow"}} if featured else {"image":image_data})},
         "schema":{"summary":summary,"steps":steps},
         "workflow":{"onFlip":"show-manifest","actions":[{"id":aid,"type":"openUrl","data":{"label":label,"url":url}} for aid,label,url in actions]},
         "metadata":{"publisher":"Microsoft","source":source,"evidenceType":"official-screenshot" if featured else ("official-export-local-render" if alternate else "microsoft-gallery-preview-screenshot"),"limitations":limit,"executed":False,**({"sampleAuthor":capture["sampleAuthor"]} if capture and capture.get("sampleAuthor") else {}),**({"capture":proof} if capture else {})}
@@ -46,7 +46,7 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
     data=json.dumps(doc,ensure_ascii=False,indent=2)
     (F/(key+".json")).write_text(data+"\n")
     manifests.append(doc)
-    art=(f'<a class="shot" href="{e(PIC)}"><img src="{e(PIC)}" alt="Copilot Studio designer with a trigger and several connected actions"></a><small>Original screenshot © Microsoft · open full size</small>' if featured else
+    art=(f'<a class="shot" href="screenshots/learn-original-designer.png"><img src="screenshots/learn-original-designer.png" alt="Copilot Studio designer with a trigger and several connected actions"></a><small>Original screenshot © Microsoft · open full size</small>' if featured else
          '<ol class="flow" aria-label="Workflow steps">'+''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(steps,1))+'</ol>')
     if capture:
         art=(f'<a class="shot" href="{e(local_pic)}"><img loading="lazy" src="{e(local_pic)}" alt="{e(image_data["alt"])}"></a>'
@@ -54,16 +54,61 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
     links=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for _,label,url in actions)
     extras='<a href="adaptive-card.json" download>Download Adaptive Card JSON</a>' if featured else ""
     marker=' data-batch="02"' if i>=9 else ''
+    marker+=' data-origin="gallery"' if capture else ' data-origin="learn"'
     cards.append(f'''<article class="card{' featured' if featured else ''}" id="{key}"{marker} aria-labelledby="{key}-title">
 <div class="bar"><span>{'ORIGINAL SCREENSHOT' if featured else 'WORKFLOW / '+e(group.upper())}</span><button type="button" aria-pressed="false" aria-controls="{key}-front {key}-back" aria-label="Flip {e(title)} to inspect its manifest">Flip to schema</button></div>
 <h2 id="{key}-title">{e(title)}</h2>
 <div class="face front" id="{key}-front"><p>{e(summary)}</p>{art}<p class="note">{e(limit)}</p><nav aria-label="Sources for {e(title)}">{links}{extras}</nav></div>
 <div class="face back" id="{key}-back" hidden><p><a href="{e(SCHEMA)}">FlipCard manifest schema v0.1</a> · <a href="flipcards/{key}.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for {e(title)}">{e(data)}</pre></div>
 </article>''')
+new_cards=json.loads(Path("expansion.json").read_text())
+labels={
+    "video-preview":("video","Microsoft video preview frame"),
+    "announcement-still":("video","Microsoft announcement GIF still"),
+    "lab-designer":("lab","Microsoft training screenshot"),
+    "lab-run":("lab","Microsoft training run capture"),
+    "learn-ui":("learn","Microsoft Learn UI screenshot"),
+    "gallery":("gallery","Microsoft Gallery preview capture"),
+}
+assert len({r["id"] for r in new_cards}|{r[0] for r in rows}) == len(rows)+len(new_cards)
+release_cards=[]
+for r in new_cards:
+    key=r["id"]; title=r["title"]; group=r["category"]
+    origin,badge=labels[r["evidenceType"]]
+    assets=r["images"]
+    for image in assets:
+        shot=(P/image["url"]).read_bytes()
+        assert shot.startswith(bytes.fromhex("89504e470d0a1a0a"))
+        image["sha256"]=hashlib.sha256(shot).hexdigest()
+    links=[["Watch source" if r["evidenceType"]=="video-preview" else "Open Microsoft source",r["source"]]]+r["links"]
+    assert all(urlparse(url).scheme=="https" for _,url in links)
+    doc={
+        "$schema":SCHEMA,"version":"0.1","id":key,"title":title,
+        "design":{"theme":"terminal-grid","category":group,"image":{"url":assets[0]["url"],"alt":assets[0]["label"]}},
+        "schema":{"summary":r["summary"],"steps":r["steps"]},
+        "workflow":{"onFlip":"show-manifest","actions":[{"id":f"source-{i}","type":"openUrl","data":{"label":label,"url":url}} for i,(label,url) in enumerate(links,1)]},
+        "metadata":{"publisher":"Microsoft","source":r["source"],"evidenceType":r["evidenceType"],"limitations":r["limitations"],"executed":False,
+                    "capture":{"capturedAt":r["capturedAt"],"sha256":assets[0]["sha256"],"images":assets},
+                    **{k:r[k] for k in ("session","alternateSession","publicationDate","visibleNodes") if k in r}}
+    }
+    data=json.dumps(doc,ensure_ascii=False,indent=2)
+    (F/(key+".json")).write_text(data+"\n")
+    manifests.append(doc)
+    one=assets[0]
+    figures=f'<a class="shot" href="{e(one["url"])}"><img loading="lazy" src="{e(one["url"])}" alt="{e(one["label"])}"></a><small>{e(badge)} · {e(one["label"])}</small>'
+    downloads=''.join(f'<li><a href="{e(i["url"])}">{e(i["label"])}</a> · <a href="{e(i["url"])}" download>Save PNG</a></li>' for i in assets)
+    steps=''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(r["steps"],1))
+    references=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for label,url in links)
+    release_cards.append(f'''<article class="card" id="{key}" data-origin="{origin}" aria-labelledby="{key}-title">
+<div class="bar"><span>{e(group.upper())}</span><button type="button" aria-pressed="false" aria-controls="{key}-front {key}-back" aria-label="Flip {e(title)} to inspect its manifest">Flip to schema</button></div>
+<h2 id="{key}-title">{e(title)}</h2>
+<div class="face front" id="{key}-front"><p>{e(r["summary"])}</p>{figures}<details><summary>Open or save captures ({len(assets)})</summary><ul>{downloads}</ul></details><ol class="flow" aria-label="Workflow steps">{steps}</ol><p class="note">{e(r["limitations"])}</p><nav aria-label="Sources for {e(title)}">{references}</nav></div>
+<div class="face back" id="{key}-back" hidden><p><a href="{e(SCHEMA)}">FlipCard manifest schema v0.1</a> · <a href="flipcards/{key}.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for {e(title)}">{e(data)}</pre></div>
+</article>''')
 (P/"flipcards.json").write_text(json.dumps(manifests,ensure_ascii=False,indent=2)+"\n")
-(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])))
+(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)))
 
-batch=manifests[9:]
+batch=manifests[9:17]
 readme="""Copilot Studio Workflow Flipcards · Batch 02
 
 Eight workflow reference cards with full-resolution PNGs, source links, steps, and FlipCard v0.1 JSON manifests.
@@ -80,3 +125,13 @@ with zipfile.ZipFile(P/"workflows-02.zip","w") as bundle:
         manifest="flipcards/"+card["id"]+".json"
         for file in (image,manifest):
             put(file,(P/file).read_bytes())
+
+with zipfile.ZipFile(P/"workflow-library.zip","w",compression=zipfile.ZIP_DEFLATED) as bundle:
+    bundle.writestr("README.txt","Copilot Studio Workflow Flipcard library. All manifests and PNGs are included. See coverage.html for source coverage and verification limits. No tenant workflow was imported or run. Microsoft Labs attribution is in microsoft-labs-license.txt. Video preview PNGs are small stills; their individual manifests link to the publisher’s recording at the source timestamp. FlipCard JSON is reference metadata, not a Copilot Studio import package.\n")
+    paths={"flipcards.json","coverage.html","microsoft-labs-license.txt"}
+    for doc in manifests:
+        paths.add("flipcards/"+doc["id"]+".json")
+        paths.add(doc["design"]["image"]["url"])
+        paths.update(i["url"] for i in doc["metadata"].get("capture",{}).get("images",[]))
+    for filename in sorted(paths):
+        bundle.write(P/filename,filename)

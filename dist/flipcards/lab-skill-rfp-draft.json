@@ -1,0 +1,62 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-skill-rfp-draft",
+  "title": "RFP response with reusable skills",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Microsoft Labs",
+    "image": {
+      "url": "screenshots/lab-skill-rfp-draft.png",
+      "alt": "Microsoft training canvas"
+    }
+  },
+  "schema": {
+    "summary": "An attached solicitation triggers a skills-equipped RFP agent and an Outlook draft for a human to review.",
+    "steps": [
+      "Trigger on a training Inbox message that contains attachments.",
+      "Loop over the attachments and classify which ones need an RFP response.",
+      "Send the request and attachments to the published RFP Response Agent with the reusable skill.",
+      "Create an Outlook draft using the agent result, the original subject, and sender.",
+      "Confirm the draft exists and that unsupported compliance requirements are called out."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/",
+    "evidenceType": "lab-designer",
+    "limitations": "Microsoft training canvas and draft screenshot. Draft creation is not dispatch, and the agent itself does not send mail in this lab.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878",
+      "images": [
+        {
+          "url": "screenshots/lab-skill-rfp-draft.png",
+          "label": "Microsoft training canvas",
+          "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-canvas.png",
+          "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878"
+        },
+        {
+          "url": "screenshots/lab-skill-rfp-draft-output.png",
+          "label": "Outlook draft result · not sent",
+          "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-draft-result-final.png",
+          "sha256": "4f1fbc686e846f2ac8d657b21bb72238aa685682adf0d351f0c9c1f9dffd4076"
+        }
+      ]
+    }
+  }
+}

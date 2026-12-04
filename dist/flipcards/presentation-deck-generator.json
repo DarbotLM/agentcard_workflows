@@ -1,0 +1,56 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "presentation-deck-generator",
+  "title": "Presentation deck generator",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Productivity",
+    "image": {
+      "url": "screenshots/presentation-deck-generator.png",
+      "alt": "Microsoft Gallery workflow panel"
+    }
+  },
+  "schema": {
+    "summary": "Turn a presentation brief into a narrative and layouts with a brand check.",
+    "steps": [
+      "Create a narrative and proposed slide outline.",
+      "Select corporate template layouts.",
+      "Check brand compliance, then draft presenter notes or flag layout adjustments.",
+      "Return a deck summary for review."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/",
+    "evidenceType": "gallery",
+    "limitations": "Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3",
+      "images": [
+        {
+          "url": "screenshots/presentation-deck-generator.png",
+          "label": "Microsoft Gallery workflow panel",
+          "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/",
+          "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3"
+        }
+      ]
+    },
+    "visibleNodes": 7
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "mechanics-supplier-bid-review",
+  "title": "Supplier bid review and approval",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Microsoft Mechanics",
+    "image": {
+      "url": "screenshots/mechanics-supplier-bid-review.png",
+      "alt": "7:55 · Activity and workflow canvas"
+    }
+  },
+  "schema": {
+    "summary": "A supplier email starts a multi-agent review, with a shared procurement app for the final decision.",
+    "steps": [
+      "Trigger on a new Outlook message and classify whether it is a bid.",
+      "Get the attachment and evaluate the bid against tender requirements.",
+      "Route flagged cases to human review.",
+      "Use Researcher for additional context and a recommendation agent to assemble the decision.",
+      "Save the recommendation in Dataverse and show it in the procurement app."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Watch source",
+          "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Microsoft transcript",
+          "url": "https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/build-automated-agents-workflows-and-apps---new-in-copilot-studio/4562164"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "Watch Activity chapter",
+          "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=462s"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s",
+    "evidenceType": "video-preview",
+    "limitations": "Microsoft demonstration, separate from the RFP draft-only lab and Gallery template. The 320 × 180 stills are UI previews, not a saved workflow export.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a",
+      "images": [
+        {
+          "url": "screenshots/mechanics-supplier-bid-review.png",
+          "label": "7:55 · Activity and workflow canvas",
+          "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=475s",
+          "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a"
+        }
+      ]
+    }
+  }
+}

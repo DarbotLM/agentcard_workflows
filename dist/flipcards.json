@@ -8,7 +8,7 @@
       "theme": "terminal-grid",
       "category": "Reference",
       "image": {
-        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png",
+        "url": "screenshots/learn-original-designer.png",
         "alt": "Copilot Studio workflow designer showing a published workflow"
       }
     },
@@ -887,6 +887,932 @@
         "sha256": "705c4de45fa72b11f28577390705ec8ce5ecbcb832c0cc32d09c9aa67ea24cd6",
         "captureMode": "public-gallery-panel"
       }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "ignite-2026-helpdesk",
+    "title": "Ignite help-desk email triage",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Ignite 2026 · BRK258",
+      "image": {
+        "url": "screenshots/ignite-2026-helpdesk.png",
+        "alt": "29:20 · Workflow canvas and branches"
+      }
+    },
+    "schema": {
+      "summary": "Joe Fernandez demonstrates agent-assisted mailbox routing on the Copilot Studio canvas.",
+      "steps": [
+        "Start from incoming messages in the Ignite help-desk mailbox.",
+        "Classify the message to choose a branch and hand off to the relevant specialist.",
+        "Inspect document extraction and approval steps in the demo; use the session recording to examine the detailed paths.",
+        "Review costs and Activity separately from the canvas."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch source",
+            "url": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Session and chapter list",
+            "url": "https://tech.hub.ms/all/videos/agentic-automation-how-copilot-studio-blends-workflows-and-agents-brk258"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s",
+      "evidenceType": "video-preview",
+      "limitations": "Microsoft demo. Saved 320 × 180 video preview frames show portions of the canvas, not a complete export or an independently verified run.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5",
+        "images": [
+          {
+            "url": "screenshots/ignite-2026-helpdesk.png",
+            "label": "29:20 · Workflow canvas and branches",
+            "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1760s",
+            "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5"
+          },
+          {
+            "url": "screenshots/ignite-2026-helpdesk-2.png",
+            "label": "33:00 · Specialist agent and node settings",
+            "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1980s",
+            "sha256": "7e1feb3c10ea411141ac07cbd5f862273b17e9e227c869a9e11ec9e00e051bcf"
+          }
+        ]
+      },
+      "session": "BRK258"
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "ignite-2026-financial-insights",
+    "title": "Financial Insights: Cowork to Copilot Studio",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Ignite 2026 · BRK267",
+      "image": {
+        "url": "screenshots/ignite-2026-financial-insights.png",
+        "alt": "16:00 · Workflow canvas"
+      }
+    },
+    "schema": {
+      "summary": "The flagship session shows a natural-language Financial Insights build with a separate approval workflow.",
+      "steps": [
+        "Describe the financial insights agent in Cowork.",
+        "Review the generated agent and its financial data connection in Copilot Studio.",
+        "Open the separate approval workflow to review its branch structure."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch source",
+            "url": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=684s"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Official Ignite session",
+            "url": "https://ignite.microsoft.com/en-US/sessions/1787856613640001EPcc-1791587921531001Fi0n?source=sessions"
+          }
+        },
+        {
+          "id": "source-3",
+          "type": "openUrl",
+          "data": {
+            "label": "Related harness demo · BRK264",
+            "url": "https://www.youtube.com/watch?v=ICjBg7vcIBE&t=780s"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=684s",
+      "evidenceType": "video-preview",
+      "limitations": "Microsoft demo. The 320 × 180 preview shows the workflow canvas; fine node labels and downstream delivery are not verified.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb",
+        "images": [
+          {
+            "url": "screenshots/ignite-2026-financial-insights.png",
+            "label": "16:00 · Workflow canvas",
+            "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=960s",
+            "sha256": "54c5619e5185a389cbb626da92f8e8637357807ec6a015d2ad997ac0c993c1eb"
+          },
+          {
+            "url": "screenshots/ignite-2026-financial-insights-agent.png",
+            "label": "15:30 · Financial Insights Agent authoring",
+            "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=930s",
+            "sha256": "e8beed3a3cc007b016814cdf92f6042ee684288b6b3cb6eddd23d25a47c285da"
+          }
+        ]
+      },
+      "session": "BRK267",
+      "alternateSession": "BRK264"
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "ignite-2026-feedback-to-issues",
+    "title": "Customer feedback to GitHub issues",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Ignite 2026 · THR887",
+      "image": {
+        "url": "screenshots/ignite-2026-feedback-to-issues.png",
+        "alt": "17:20 · Feedback app and item details"
+      }
+    },
+    "schema": {
+      "summary": "Jessica Lo demonstrates a feedback tracker built in Copilot Studio, with inline agents and a path from feedback to bug reports.",
+      "steps": [
+        "Generate the customer feedback app from a description.",
+        "Review the app preview, connector settings, and Dataverse tables.",
+        "Summarize community feedback with an inline agent.",
+        "Use the GitHub issue-creation path for bug reports."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch source",
+            "url": "https://www.youtube.com/watch?v=mmek56xgkfM&t=994s"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Session and chapter list",
+            "url": "https://tech.hub.ms/all/videos/build-an-enterprise-app-from-a-single-prompt-with-copilot-studio-thr887"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://www.youtube.com/watch?v=mmek56xgkfM&t=994s",
+      "evidenceType": "video-preview",
+      "limitations": "Microsoft demo. The 320 × 180 still is from the app demonstration, not a separate workflow designer capture or GitHub delivery receipt.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "19d7712c8467f2e2d9ea1ec09de18d720ef5a5e8dfb6a21da7b06f8710f16f7c",
+        "images": [
+          {
+            "url": "screenshots/ignite-2026-feedback-to-issues.png",
+            "label": "17:20 · Feedback app and item details",
+            "source": "https://www.youtube.com/watch?v=mmek56xgkfM&t=1040s",
+            "sha256": "19d7712c8467f2e2d9ea1ec09de18d720ef5a5e8dfb6a21da7b06f8710f16f7c"
+          }
+        ]
+      },
+      "session": "THR887"
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "ignite-2026-gopher-launch",
+    "title": "Gopher Launch agent coordination",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Ignite 2026 · BRK261",
+      "image": {
+        "url": "screenshots/ignite-2026-gopher-launch.png",
+        "alt": "9:00 · Gopher Launch agent setup"
+      }
+    },
+    "schema": {
+      "summary": "Evan Lew and Matt Hidinger demonstrate a persistent teammate coordinating a launch across Microsoft 365.",
+      "steps": [
+        "Give the agent a dedicated identity and scoped collaboration tools.",
+        "Use Teams, Outlook, and SharePoint to gather updates and review launch material.",
+        "Maintain process state and record updates across the participating apps and Dataverse."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch source",
+            "url": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=909s"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Official Ignite session",
+            "url": "https://ignite.microsoft.com/en-US/sessions/1787856612754001EwNc-1791588132209001CdtH?source=sessions"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=909s",
+      "evidenceType": "video-preview",
+      "limitations": "Recorded persistent-agent scenario, not a standalone Copilot Studio flow export. The 320 × 180 stills show setup and collaboration surfaces, not an independent run receipt.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93",
+        "images": [
+          {
+            "url": "screenshots/ignite-2026-gopher-launch.png",
+            "label": "9:00 · Gopher Launch agent setup",
+            "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=540s",
+            "sha256": "3174d6b0a573cc9885c8881d62024c86b3bcb81b13ec944338b1af7b103fda93"
+          },
+          {
+            "url": "screenshots/ignite-2026-gopher-launch-outlook.png",
+            "label": "18:30 · Outlook launch follow-up",
+            "source": "https://www.youtube.com/watch?v=14DpRGE6wqA&t=1110s",
+            "sha256": "45e483945c2b76badfc596611399767c620f9259f9369046dd961df60806757e"
+          }
+        ]
+      },
+      "session": "BRK261"
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "mechanics-supplier-bid-review",
+    "title": "Supplier bid review and approval",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Microsoft Mechanics",
+      "image": {
+        "url": "screenshots/mechanics-supplier-bid-review.png",
+        "alt": "7:55 · Activity and workflow canvas"
+      }
+    },
+    "schema": {
+      "summary": "A supplier email starts a multi-agent review, with a shared procurement app for the final decision.",
+      "steps": [
+        "Trigger on a new Outlook message and classify whether it is a bid.",
+        "Get the attachment and evaluate the bid against tender requirements.",
+        "Route flagged cases to human review.",
+        "Use Researcher for additional context and a recommendation agent to assemble the decision.",
+        "Save the recommendation in Dataverse and show it in the procurement app."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch source",
+            "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Microsoft transcript",
+            "url": "https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/build-automated-agents-workflows-and-apps---new-in-copilot-studio/4562164"
+          }
+        },
+        {
+          "id": "source-3",
+          "type": "openUrl",
+          "data": {
+            "label": "Watch Activity chapter",
+            "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=462s"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s",
+      "evidenceType": "video-preview",
+      "limitations": "Microsoft demonstration, separate from the RFP draft-only lab and Gallery template. The 320 × 180 stills are UI previews, not a saved workflow export.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a",
+        "images": [
+          {
+            "url": "screenshots/mechanics-supplier-bid-review.png",
+            "label": "7:55 · Activity and workflow canvas",
+            "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=475s",
+            "sha256": "53048ba14d495b495176e4585f19fdd921409de7983187edf1e02b5f841bb73a"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "may-2026-invoice-classification",
+    "title": "Invoice classification: May announcement",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Microsoft announcements",
+      "image": {
+        "url": "screenshots/may-2026-invoice-classification.png",
+        "alt": "1 s · Invoice Classification designer"
+      }
+    },
+    "schema": {
+      "summary": "Microsoft’s May introduction to the redesigned canvas shows category branches and an Invoice Audit Agent.",
+      "steps": [
+        "Use Classify to separate invoice-related categories and the Other route.",
+        "Choose the needed data action, Teams post, or request for information per branch.",
+        "Configure the Invoice Audit Agent on the workflow canvas."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/",
+      "evidenceType": "announcement-still",
+      "limitations": "Official announcement GIF still showing the designer. This is distinct from the Gallery’s importable Invoice Processing samples; no completion is shown.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d",
+        "images": [
+          {
+            "url": "screenshots/may-2026-invoice-classification.png",
+            "label": "1 s · Invoice Classification designer",
+            "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2024/08/Coral-Invoice-example_2.gif",
+            "sha256": "5a85e082372d1020b79948eb96ea3a55fc5b60eb2f548147ce74d62da86a3f1d"
+          }
+        ]
+      },
+      "publicationDate": "2026-05-26"
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "lab-todo-time-block",
+    "title": "To Do Time Block",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Microsoft Labs",
+      "image": {
+        "url": "screenshots/lab-todo-time-block.png",
+        "alt": "Published designer"
+      }
+    },
+    "schema": {
+      "summary": "A To Do task starts a workflow that finds a working-hours calendar slot and updates the task.",
+      "steps": [
+        "Watch the training user’s Tasks list for a new Microsoft To Do item.",
+        "Pass the task title to an inline agent, once per item.",
+        "Find a meeting slot and create a personal time block in Outlook.",
+        "Update To Do with the due date, notes, and reminder."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/",
+      "evidenceType": "lab-designer",
+      "limitations": "Microsoft training screenshot shows the published canvas. It does not show a completed calendar write.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08",
+        "images": [
+          {
+            "url": "screenshots/lab-todo-time-block.png",
+            "label": "Published designer",
+            "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/uc1-workflow-published-dark.webp",
+            "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "lab-order-management",
+    "title": "Order Management: classify, review, reply",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Microsoft Labs",
+      "image": {
+        "url": "screenshots/lab-order-management.png",
+        "alt": "Approved-path Activity"
+      }
+    },
+    "schema": {
+      "summary": "One mailbox workflow branches to a grounded draft for approval, archives unrelated mail, or passes items to specialist paths.",
+      "steps": [
+        "Trigger on Order Management email and classify the body.",
+        "For customer inquiries, draft a grounded response or a holding reply.",
+        "Pause for human review. Approval replies to the original message; rejection flags it instead.",
+        "For Other, archive the original message.",
+        "In Activity, check the path and verify mailbox delivery independently."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/#review",
+      "evidenceType": "lab-run",
+      "limitations": "Screenshots are from Microsoft’s training run and node test, not this tenant. Use a designated internal reviewer for adaptation; the self-email lab maps reviewer to sender. The quote screenshot shows only a classification result.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8",
+        "images": [
+          {
+            "url": "screenshots/lab-order-management.png",
+            "label": "Approved-path Activity",
+            "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/inquiry-path-succeeded-dark.webp",
+            "sha256": "d85fb97c09923c799bc0266d3f38459aa328b8a47ac8ab06db4fcb15663e04e8"
+          },
+          {
+            "url": "screenshots/lab-order-management-other.png",
+            "label": "Other-path Activity",
+            "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/other-path-succeeded-dark.webp",
+            "sha256": "d23c30ad5b4056755facd99bd2be86af184ed59d95233e4f1f04bfd37356bd3d"
+          },
+          {
+            "url": "screenshots/lab-order-management-classify.png",
+            "label": "Quote Request node test · no email sent",
+            "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/classify-quote-result-dark.webp",
+            "sha256": "58a328dcec2cfa6d8e0c0b02af98ef127fa826999967585898a224a703680604"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "lab-skill-rfp-draft",
+    "title": "RFP response with reusable skills",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Microsoft Labs",
+      "image": {
+        "url": "screenshots/lab-skill-rfp-draft.png",
+        "alt": "Microsoft training canvas"
+      }
+    },
+    "schema": {
+      "summary": "An attached solicitation triggers a skills-equipped RFP agent and an Outlook draft for a human to review.",
+      "steps": [
+        "Trigger on a training Inbox message that contains attachments.",
+        "Loop over the attachments and classify which ones need an RFP response.",
+        "Send the request and attachments to the published RFP Response Agent with the reusable skill.",
+        "Create an Outlook draft using the agent result, the original subject, and sender.",
+        "Confirm the draft exists and that unsupported compliance requirements are called out."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/",
+      "evidenceType": "lab-designer",
+      "limitations": "Microsoft training canvas and draft screenshot. Draft creation is not dispatch, and the agent itself does not send mail in this lab.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878",
+        "images": [
+          {
+            "url": "screenshots/lab-skill-rfp-draft.png",
+            "label": "Microsoft training canvas",
+            "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-canvas.png",
+            "sha256": "d00dc689d02e68145ae2dd234af4623197d635ca7b7632dc3fa853da83252878"
+          },
+          {
+            "url": "screenshots/lab-skill-rfp-draft-output.png",
+            "label": "Outlook draft result · not sent",
+            "source": "https://microsoft.github.io/mcs-labs/labs/mcs-skills/images/uc2-draft-result-final.png",
+            "sha256": "4f1fbc686e846f2ac8d657b21bb72238aa685682adf0d351f0c9c1f9dffd4076"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "learn-extract-document",
+    "title": "Extract structured document fields",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Microsoft Learn",
+      "image": {
+        "url": "screenshots/learn-extract-document.png",
+        "alt": "Document extraction test panel"
+      }
+    },
+    "schema": {
+      "summary": "The Extract node turns a document into fields and tables downstream nodes can use.",
+      "steps": [
+        "Bind the document input from a trigger or prior connector output.",
+        "Create fields from a template, a sample document, or manual definitions.",
+        "Test the extractor and inspect the returned values before wiring them to an action."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/extract-node-workflow"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/extract-node-workflow",
+      "evidenceType": "learn-ui",
+      "limitations": "Microsoft node-test screenshot, not the complete workflow or proof of a downstream write.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b",
+        "images": [
+          {
+            "url": "screenshots/learn-extract-document.png",
+            "label": "Document extraction test panel",
+            "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/extract-node-workflow/extract-test-document.png",
+            "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "learn-human-review",
+    "title": "Request structured human review",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Microsoft Learn",
+      "image": {
+        "url": "screenshots/learn-human-review.png",
+        "alt": "Human review input configuration"
+      }
+    },
+    "schema": {
+      "summary": "A Human review node pauses the workflow and returns structured input to the next branch.",
+      "steps": [
+        "Add the Human review node after the step that needs a human decision.",
+        "Select the reviewer and delivery method; include the context and the decision to make.",
+        "Choose the field type for the answer and map it to the workflow branch.",
+        "Keep reject and missing-response behavior separate from approval."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-request-for-information",
+      "evidenceType": "learn-ui",
+      "limitations": "Microsoft configuration screenshot; it does not show a response or a completed approval.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c",
+        "images": [
+          {
+            "url": "screenshots/learn-human-review.png",
+            "label": "Human review input configuration",
+            "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flows-request-for-information/input-type-selection.png",
+            "sha256": "64b8306b50e3506c3400c6c569239021d373c3d76c8a7157bf933e5e80914e3c"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "agent-dlp-security-guard",
+    "title": "Agent DLP and Security Guard",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Governance",
+      "image": {
+        "url": "screenshots/agent-dlp-security-guard.png",
+        "alt": "Microsoft Gallery workflow panel"
+      }
+    },
+    "schema": {
+      "summary": "Review connector and endpoint boundaries before authorizing agent publication.",
+      "steps": [
+        "Start with an agent publication submission.",
+        "Extract connectors and endpoints and check boundaries against DLP policy.",
+        "Route violations to a publication hold and notify the security admin.",
+        "Review compliant submissions for data leakage risks and record the decision."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-dlp-security-guard/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-dlp-security-guard/",
+      "evidenceType": "gallery",
+      "limitations": "Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "7201fdfc8717bc42546db685a6bf78684659e2adbc98c1b54084db62b2bd12e7",
+        "images": [
+          {
+            "url": "screenshots/agent-dlp-security-guard.png",
+            "label": "Microsoft Gallery workflow panel",
+            "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/agent-dlp-security-guard/",
+            "sha256": "7201fdfc8717bc42546db685a6bf78684659e2adbc98c1b54084db62b2bd12e7"
+          }
+        ]
+      },
+      "visibleNodes": 7
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "executive-meeting-briefing-agent",
+    "title": "Executive meeting briefing",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Productivity",
+      "image": {
+        "url": "screenshots/executive-meeting-briefing-agent.png",
+        "alt": "Microsoft Gallery workflow panel"
+      }
+    },
+    "schema": {
+      "summary": "Turn upcoming meetings and recent exchanges into an executive briefing.",
+      "steps": [
+        "Ingest the upcoming event and attendee list.",
+        "Gather attendee and reporting context.",
+        "Check whether recent exchanges or open threads need attention.",
+        "Highlight blockers or assemble standard context, then deliver the briefing card."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/executive-meeting-briefing-agent/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/executive-meeting-briefing-agent/",
+      "evidenceType": "gallery",
+      "limitations": "Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "075b159449cca6ba3afb9439a38d67faf874eea3f0b59c2e066a9655319ac8e9",
+        "images": [
+          {
+            "url": "screenshots/executive-meeting-briefing-agent.png",
+            "label": "Microsoft Gallery workflow panel",
+            "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/executive-meeting-briefing-agent/",
+            "sha256": "075b159449cca6ba3afb9439a38d67faf874eea3f0b59c2e066a9655319ac8e9"
+          }
+        ]
+      },
+      "visibleNodes": 7
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "it-service-desk-assistant",
+    "title": "IT service desk triage",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "IT operations",
+      "image": {
+        "url": "screenshots/it-service-desk-assistant.png",
+        "alt": "Microsoft Gallery workflow panel"
+      }
+    },
+    "schema": {
+      "summary": "Triage tickets against diagnostic guidance, then guide self-service or escalate.",
+      "steps": [
+        "Classify the submitted request by area and urgency.",
+        "Search approved support knowledge and diagnostic procedures.",
+        "Route to guided self-service when appropriate or escalate to the second-line queue.",
+        "Deliver the resolution status and audit record."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/it-service-desk-assistant/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/it-service-desk-assistant/",
+      "evidenceType": "gallery",
+      "limitations": "Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "e77662b408764f1a9d5459f29ea84bb7a0d07ea2804fadf0504e156be79125f2",
+        "images": [
+          {
+            "url": "screenshots/it-service-desk-assistant.png",
+            "label": "Microsoft Gallery workflow panel",
+            "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/it-service-desk-assistant/",
+            "sha256": "e77662b408764f1a9d5459f29ea84bb7a0d07ea2804fadf0504e156be79125f2"
+          }
+        ]
+      },
+      "visibleNodes": 7
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "presentation-deck-generator",
+    "title": "Presentation deck generator",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Productivity",
+      "image": {
+        "url": "screenshots/presentation-deck-generator.png",
+        "alt": "Microsoft Gallery workflow panel"
+      }
+    },
+    "schema": {
+      "summary": "Turn a presentation brief into a narrative and layouts with a brand check.",
+      "steps": [
+        "Create a narrative and proposed slide outline.",
+        "Select corporate template layouts.",
+        "Check brand compliance, then draft presenter notes or flag layout adjustments.",
+        "Return a deck summary for review."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/",
+      "evidenceType": "gallery",
+      "limitations": "Public Gallery design preview. The screenshot does not establish importability, connector permissions, or successful execution.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-04T00:52:32Z",
+        "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3",
+        "images": [
+          {
+            "url": "screenshots/presentation-deck-generator.png",
+            "label": "Microsoft Gallery workflow panel",
+            "source": "https://microsoft.github.io/copilot-studio-gallery/solutions/presentation-deck-generator/",
+            "sha256": "3a721b31de7feac3c0eefc0f68ac40daf2f89c4069d1ef78516d57b58e4c36b3"
+          }
+        ]
+      },
+      "visibleNodes": 7
     }
   }
 ]

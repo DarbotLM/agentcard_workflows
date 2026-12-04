@@ -1,0 +1,55 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-todo-time-block",
+  "title": "To Do Time Block",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Microsoft Labs",
+    "image": {
+      "url": "screenshots/lab-todo-time-block.png",
+      "alt": "Published designer"
+    }
+  },
+  "schema": {
+    "summary": "A To Do task starts a workflow that finds a working-hours calendar slot and updates the task.",
+    "steps": [
+      "Watch the training user’s Tasks list for a new Microsoft To Do item.",
+      "Pass the task title to an inline agent, once per item.",
+      "Find a meeting slot and create a personal time block in Outlook.",
+      "Update To Do with the due date, notes, and reminder."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/",
+    "evidenceType": "lab-designer",
+    "limitations": "Microsoft training screenshot shows the published canvas. It does not show a completed calendar write.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08",
+      "images": [
+        {
+          "url": "screenshots/lab-todo-time-block.png",
+          "label": "Published designer",
+          "source": "https://microsoft.github.io/mcs-labs/labs/workflows-autonomous/images/uc1-workflow-published-dark.webp",
+          "sha256": "a4d985803653e505af18da8b3ef91350fafa8689b4fb2cd6525abdd184931e08"
+        }
+      ]
+    }
+  }
+}

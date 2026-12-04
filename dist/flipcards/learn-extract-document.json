@@ -1,0 +1,54 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "learn-extract-document",
+  "title": "Extract structured document fields",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Microsoft Learn",
+    "image": {
+      "url": "screenshots/learn-extract-document.png",
+      "alt": "Document extraction test panel"
+    }
+  },
+  "schema": {
+    "summary": "The Extract node turns a document into fields and tables downstream nodes can use.",
+    "steps": [
+      "Bind the document input from a trigger or prior connector output.",
+      "Create fields from a template, a sample document, or manual definitions.",
+      "Test the extractor and inspect the returned values before wiring them to an action."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/extract-node-workflow"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/extract-node-workflow",
+    "evidenceType": "learn-ui",
+    "limitations": "Microsoft node-test screenshot, not the complete workflow or proof of a downstream write.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b",
+      "images": [
+        {
+          "url": "screenshots/learn-extract-document.png",
+          "label": "Document extraction test panel",
+          "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/extract-node-workflow/extract-test-document.png",
+          "sha256": "f48ab6b50e15472617599d9567afcc5283e1d6f18ef9aee931ecb37df4f69e8b"
+        }
+      ]
+    }
+  }
+}

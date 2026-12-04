@@ -1,0 +1,70 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "ignite-2026-helpdesk",
+  "title": "Ignite help-desk email triage",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Ignite 2026 · BRK258",
+    "image": {
+      "url": "screenshots/ignite-2026-helpdesk.png",
+      "alt": "29:20 · Workflow canvas and branches"
+    }
+  },
+  "schema": {
+    "summary": "Joe Fernandez demonstrates agent-assisted mailbox routing on the Copilot Studio canvas.",
+    "steps": [
+      "Start from incoming messages in the Ignite help-desk mailbox.",
+      "Classify the message to choose a branch and hand off to the relevant specialist.",
+      "Inspect document extraction and approval steps in the demo; use the session recording to examine the detailed paths.",
+      "Review costs and Activity separately from the canvas."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Watch source",
+          "url": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Session and chapter list",
+          "url": "https://tech.hub.ms/all/videos/agentic-automation-how-copilot-studio-blends-workflows-and-agents-brk258"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s",
+    "evidenceType": "video-preview",
+    "limitations": "Microsoft demo. Saved 320 × 180 video preview frames show portions of the canvas, not a complete export or an independently verified run.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-04T00:52:32Z",
+      "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5",
+      "images": [
+        {
+          "url": "screenshots/ignite-2026-helpdesk.png",
+          "label": "29:20 · Workflow canvas and branches",
+          "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1760s",
+          "sha256": "20b903a881297729c6de8ff36757aa419d67bc2a431ad89df6bb98b01ed630d5"
+        },
+        {
+          "url": "screenshots/ignite-2026-helpdesk-2.png",
+          "label": "33:00 · Specialist agent and node settings",
+          "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1980s",
+          "sha256": "7e1feb3c10ea411141ac07cbd5f862273b17e9e227c869a9e11ec9e00e051bcf"
+        }
+      ]
+    },
+    "session": "BRK258"
+  }
+}

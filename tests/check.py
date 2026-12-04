@@ -25,7 +25,7 @@ cards=json.loads((root/"flipcards.json").read_text())
 validator=Draft7Validator(json.loads(Path("tests/flipcard-v0.1.schema.json").read_text()),format_checker=FormatChecker())
 page=Page()
 page.feed((root/"index.html").read_text())
-assert len(cards)==17 and len(page.controls)==34
+assert len(cards)==17+len(json.loads(Path("expansion.json").read_text())) and len(page.controls)==2*len(cards)
 assert all(a[1:] in page.ids for a in page.anchors)
 assert all(id in page.ids for id in page.controls)
 assert all((root/p).is_file() for p in page.local)
@@ -39,12 +39,22 @@ for card in cards:
         bytez=(root/card["design"]["image"]["url"]).read_bytes()
         assert bytez[:8]==bytes.fromhex("89504e470d0a1a0a")
         assert hashlib.sha256(bytez).hexdigest()==capture["sha256"]
-assert len([c for c in cards[9:] if c["metadata"]["evidenceType"]=="official-export-local-render"])==2
-assert len([c for c in cards[9:] if c["metadata"]["evidenceType"]=="microsoft-gallery-preview-screenshot"])==6
+assert len([c for c in cards[9:17] if c["metadata"]["evidenceType"]=="official-export-local-render"])==2
+assert len([c for c in cards[9:17] if c["metadata"]["evidenceType"]=="microsoft-gallery-preview-screenshot"])==6
 with zipfile.ZipFile(root/"workflows-02.zip") as z:
     assert len(z.namelist())==18 and z.testzip() is None
-    assert json.loads(z.read("flipcards.json"))==cards[9:]
-    for c in cards[9:]:
+    assert json.loads(z.read("flipcards.json"))==cards[9:17]
+    for c in cards[9:17]:
         img=c["design"]["image"]["url"]
         assert z.read(img)==(root/img).read_bytes()
-print("17 valid manifests and cards; local links, image hashes, alternate evidence labels and eight-workflow ZIP verified.")
+with zipfile.ZipFile(root/"workflow-library.zip") as z:
+    assert z.testzip() is None
+    assert json.loads(z.read("flipcards.json")) == cards
+    for c in cards:
+        img=c["design"]["image"]["url"]
+        assert z.read(img)==(root/img).read_bytes()
+        assert json.loads(z.read("flipcards/"+c["id"]+".json")) == c
+        for shot in c["metadata"].get("capture",{}).get("images",[]):
+            assert hashlib.sha256(z.read(shot["url"])).hexdigest()==shot["sha256"]
+    assert "MIT License" in z.read("microsoft-labs-license.txt").decode()
+print(f"{len(cards)} valid manifests and cards. Image hashes, local links, and both archives verified.")
