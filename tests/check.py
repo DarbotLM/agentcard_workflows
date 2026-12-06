@@ -85,3 +85,18 @@ for c,shot in batch_images:
     assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
 print("New batch: eight licensed, de-chromed captures with source hashes and OCR.")
 print(f"{len(cards)} valid manifests and cards. Image hashes, local links, and both archives verified.")
+hooks=[c for c in cards if c["metadata"].get("collection")=="december-06-hooks"]
+assert len(hooks)==2
+for c, size in zip(hooks, [(1135,270),(855,220)]):
+    m=c["metadata"]; shot,=m["capture"]["images"]
+    ref=(Path("original-screenshots")/Path(shot["url"]).name).read_bytes()
+    assert hashlib.sha1(f"blob {len(ref)}".encode()+bytes([0])+ref).hexdigest()==shot["sourceGitBlob"]
+    layer=json.loads((root / m["ocrLayers"][0]).read_text())
+    assert (layer["width"], layer["height"])==size
+    assert layer["crop"]==dict(left=0,top=0,right=size[0],bottom=size[1])
+    assert layer["ocr"]["isAvailable"] and layer["excludedChromePixels"]==[]
+    assert m["license"]=="MIT" and m["tags"]
+    assert layer["imageSha256"]==shot["sha256"]
+    assert hashlib.sha256(ref).hexdigest()==layer["originalSha256"]
+    assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
+print("Two Travel Policy hook cards: exact source blobs, canvas-only dimensions, tags and OCR verified.")

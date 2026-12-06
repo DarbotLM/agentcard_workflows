@@ -1,0 +1,314 @@
+{
+  "width": 855,
+  "height": 220,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "right": 855,
+    "bottom": 220
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 855,
+    "height": 220
+  },
+  "originalSha256": "e14efedfe70173f438857491d1753bff34e9e0e51c0c1f9e11e49a65b4b6aad2",
+  "imageSha256": "5e8bc20212295d4c1f49f5c51cfa104af5f85f1c1b8160aa863ad5add9cf6dfa",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "tool call\nan agent calls the flow\nApproved airline\ntool call\nElse",
+    "lines": [
+      {
+        "text": "tool call",
+        "words": [
+          {
+            "text": "tool",
+            "confidence": 0.9581,
+            "boundingBox": {
+              "topLeft": {
+                "x": 698.0,
+                "y": 39.0
+              },
+              "topRight": {
+                "x": 723.0,
+                "y": 39.0
+              },
+              "bottomRight": {
+                "x": 723.0,
+                "y": 49.0
+              },
+              "bottomLeft": {
+                "x": 698.0,
+                "y": 49.0
+              }
+            }
+          },
+          {
+            "text": "call",
+            "confidence": 0.9337,
+            "boundingBox": {
+              "topLeft": {
+                "x": 728.0,
+                "y": 39.0
+              },
+              "topRight": {
+                "x": 748.0,
+                "y": 39.0
+              },
+              "bottomRight": {
+                "x": 748.0,
+                "y": 49.0
+              },
+              "bottomLeft": {
+                "x": 728.0,
+                "y": 49.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "an agent calls the flow",
+        "words": [
+          {
+            "text": "an",
+            "confidence": 0.9269,
+            "boundingBox": {
+              "topLeft": {
+                "x": 112.0,
+                "y": 123.0
+              },
+              "topRight": {
+                "x": 126.0,
+                "y": 123.0
+              },
+              "bottomRight": {
+                "x": 126.0,
+                "y": 130.0
+              },
+              "bottomLeft": {
+                "x": 112.0,
+                "y": 130.0
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9269,
+            "boundingBox": {
+              "topLeft": {
+                "x": 131.0,
+                "y": 121.0
+              },
+              "topRight": {
+                "x": 167.0,
+                "y": 121.0
+              },
+              "bottomRight": {
+                "x": 167.0,
+                "y": 133.0
+              },
+              "bottomLeft": {
+                "x": 131.0,
+                "y": 133.0
+              }
+            }
+          },
+          {
+            "text": "calls",
+            "confidence": 0.9509,
+            "boundingBox": {
+              "topLeft": {
+                "x": 169.0,
+                "y": 111.0
+              },
+              "topRight": {
+                "x": 198.0,
+                "y": 111.0
+              },
+              "bottomRight": {
+                "x": 198.0,
+                "y": 137.0
+              },
+              "bottomLeft": {
+                "x": 169.0,
+                "y": 137.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9509,
+            "boundingBox": {
+              "topLeft": {
+                "x": 202.0,
+                "y": 120.0
+              },
+              "topRight": {
+                "x": 222.0,
+                "y": 120.0
+              },
+              "bottomRight": {
+                "x": 222.0,
+                "y": 130.0
+              },
+              "bottomLeft": {
+                "x": 202.0,
+                "y": 130.0
+              }
+            }
+          },
+          {
+            "text": "flow",
+            "confidence": 0.8388,
+            "boundingBox": {
+              "topLeft": {
+                "x": 227.0,
+                "y": 120.0
+              },
+              "topRight": {
+                "x": 253.0,
+                "y": 120.0
+              },
+              "bottomRight": {
+                "x": 253.0,
+                "y": 130.0
+              },
+              "bottomLeft": {
+                "x": 227.0,
+                "y": 130.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Approved airline",
+        "words": [
+          {
+            "text": "Approved",
+            "confidence": 0.9674,
+            "boundingBox": {
+              "topLeft": {
+                "x": 386.0,
+                "y": 124.0
+              },
+              "topRight": {
+                "x": 446.0,
+                "y": 124.0
+              },
+              "bottomRight": {
+                "x": 446.0,
+                "y": 137.0
+              },
+              "bottomLeft": {
+                "x": 386.0,
+                "y": 137.0
+              }
+            }
+          },
+          {
+            "text": "airline",
+            "confidence": 0.875,
+            "boundingBox": {
+              "topLeft": {
+                "x": 452.0,
+                "y": 124.0
+              },
+              "topRight": {
+                "x": 489.0,
+                "y": 124.0
+              },
+              "bottomRight": {
+                "x": 489.0,
+                "y": 134.0
+              },
+              "bottomLeft": {
+                "x": 452.0,
+                "y": 134.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "tool call",
+        "words": [
+          {
+            "text": "tool",
+            "confidence": 0.9572,
+            "boundingBox": {
+              "topLeft": {
+                "x": 701.0,
+                "y": 131.0
+              },
+              "topRight": {
+                "x": 725.0,
+                "y": 131.0
+              },
+              "bottomRight": {
+                "x": 725.0,
+                "y": 141.0
+              },
+              "bottomLeft": {
+                "x": 701.0,
+                "y": 141.0
+              }
+            }
+          },
+          {
+            "text": "call",
+            "confidence": 0.9081,
+            "boundingBox": {
+              "topLeft": {
+                "x": 731.0,
+                "y": 131.0
+              },
+              "topRight": {
+                "x": 750.0,
+                "y": 131.0
+              },
+              "bottomRight": {
+                "x": 750.0,
+                "y": 141.0
+              },
+              "bottomLeft": {
+                "x": 731.0,
+                "y": 141.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Else",
+        "words": [
+          {
+            "text": "Else",
+            "confidence": 0.9346,
+            "boundingBox": {
+              "topLeft": {
+                "x": 427.0,
+                "y": 172.0
+              },
+              "topRight": {
+                "x": 449.0,
+                "y": 172.0
+              },
+              "bottomRight": {
+                "x": 449.0,
+                "y": 182.0
+              },
+              "bottomLeft": {
+                "x": 427.0,
+                "y": 182.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

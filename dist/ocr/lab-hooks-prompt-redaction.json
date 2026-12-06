@@ -1,0 +1,363 @@
+{
+  "width": 1135,
+  "height": 270,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "right": 1135,
+    "bottom": 270
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1135,
+    "height": 270
+  },
+  "originalSha256": "5cc9508ff6d2ef53400e3df555e75cdb01feba42620474a5d4d061055d3fc3fe",
+  "imageSha256": "76d528eb23e07b536dade6a1bff32ee93b31e35880f8433d83f7a56c2090b083",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Return redacted prompt\nNo\nan agent calls the flow\nReturn original prompt\nContains\nOther",
+    "lines": [
+      {
+        "text": "Return redacted prompt",
+        "words": [
+          {
+            "text": "Return",
+            "confidence": 0.9648,
+            "boundingBox": {
+              "topLeft": {
+                "x": 946.0,
+                "y": 40.0
+              },
+              "topRight": {
+                "x": 987.0,
+                "y": 40.0
+              },
+              "bottomRight": {
+                "x": 987.0,
+                "y": 50.0
+              },
+              "bottomLeft": {
+                "x": 946.0,
+                "y": 50.0
+              }
+            }
+          },
+          {
+            "text": "redacted",
+            "confidence": 0.927,
+            "boundingBox": {
+              "topLeft": {
+                "x": 992.0,
+                "y": 40.0
+              },
+              "topRight": {
+                "x": 1046.0,
+                "y": 40.0
+              },
+              "bottomRight": {
+                "x": 1046.0,
+                "y": 50.0
+              },
+              "bottomLeft": {
+                "x": 992.0,
+                "y": 50.0
+              }
+            }
+          },
+          {
+            "text": "prompt",
+            "confidence": 0.9698,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1052.0,
+                "y": 41.0
+              },
+              "topRight": {
+                "x": 1098.0,
+                "y": 41.0
+              },
+              "bottomRight": {
+                "x": 1098.0,
+                "y": 53.0
+              },
+              "bottomLeft": {
+                "x": 1052.0,
+                "y": 53.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "No",
+        "words": [
+          {
+            "text": "No",
+            "confidence": 0.9436,
+            "boundingBox": {
+              "topLeft": {
+                "x": 420.0,
+                "y": 116.0
+              },
+              "topRight": {
+                "x": 433.0,
+                "y": 116.0
+              },
+              "bottomRight": {
+                "x": 433.0,
+                "y": 144.0
+              },
+              "bottomLeft": {
+                "x": 420.0,
+                "y": 144.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "an agent calls the flow",
+        "words": [
+          {
+            "text": "an",
+            "confidence": 0.915,
+            "boundingBox": {
+              "topLeft": {
+                "x": 112.0,
+                "y": 148.0
+              },
+              "topRight": {
+                "x": 127.0,
+                "y": 148.0
+              },
+              "bottomRight": {
+                "x": 127.0,
+                "y": 155.0
+              },
+              "bottomLeft": {
+                "x": 112.0,
+                "y": 155.0
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9187,
+            "boundingBox": {
+              "topLeft": {
+                "x": 132.0,
+                "y": 146.0
+              },
+              "topRight": {
+                "x": 167.0,
+                "y": 146.0
+              },
+              "bottomRight": {
+                "x": 167.0,
+                "y": 158.0
+              },
+              "bottomLeft": {
+                "x": 132.0,
+                "y": 158.0
+              }
+            }
+          },
+          {
+            "text": "calls",
+            "confidence": 0.9623,
+            "boundingBox": {
+              "topLeft": {
+                "x": 172.0,
+                "y": 145.0
+              },
+              "topRight": {
+                "x": 198.0,
+                "y": 145.0
+              },
+              "bottomRight": {
+                "x": 198.0,
+                "y": 155.0
+              },
+              "bottomLeft": {
+                "x": 172.0,
+                "y": 155.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9679,
+            "boundingBox": {
+              "topLeft": {
+                "x": 203.0,
+                "y": 145.0
+              },
+              "topRight": {
+                "x": 223.0,
+                "y": 145.0
+              },
+              "bottomRight": {
+                "x": 223.0,
+                "y": 155.0
+              },
+              "bottomLeft": {
+                "x": 203.0,
+                "y": 155.0
+              }
+            }
+          },
+          {
+            "text": "flow",
+            "confidence": 0.9472,
+            "boundingBox": {
+              "topLeft": {
+                "x": 227.0,
+                "y": 145.0
+              },
+              "topRight": {
+                "x": 254.0,
+                "y": 145.0
+              },
+              "bottomRight": {
+                "x": 254.0,
+                "y": 155.0
+              },
+              "bottomLeft": {
+                "x": 227.0,
+                "y": 155.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Return original prompt",
+        "words": [
+          {
+            "text": "Return",
+            "confidence": 0.9396,
+            "boundingBox": {
+              "topLeft": {
+                "x": 663.0,
+                "y": 145.0
+              },
+              "topRight": {
+                "x": 704.0,
+                "y": 145.0
+              },
+              "bottomRight": {
+                "x": 704.0,
+                "y": 155.0
+              },
+              "bottomLeft": {
+                "x": 663.0,
+                "y": 155.0
+              }
+            }
+          },
+          {
+            "text": "original",
+            "confidence": 0.9685,
+            "boundingBox": {
+              "topLeft": {
+                "x": 709.0,
+                "y": 145.0
+              },
+              "topRight": {
+                "x": 756.0,
+                "y": 145.0
+              },
+              "bottomRight": {
+                "x": 756.0,
+                "y": 158.0
+              },
+              "bottomLeft": {
+                "x": 709.0,
+                "y": 158.0
+              }
+            }
+          },
+          {
+            "text": "prompt",
+            "confidence": 0.9653,
+            "boundingBox": {
+              "topLeft": {
+                "x": 761.0,
+                "y": 146.0
+              },
+              "topRight": {
+                "x": 808.0,
+                "y": 146.0
+              },
+              "bottomRight": {
+                "x": 808.0,
+                "y": 158.0
+              },
+              "bottomLeft": {
+                "x": 761.0,
+                "y": 158.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Contains",
+        "words": [
+          {
+            "text": "Contains",
+            "confidence": 0.9693,
+            "boundingBox": {
+              "topLeft": {
+                "x": 401.0,
+                "y": 173.0
+              },
+              "topRight": {
+                "x": 455.0,
+                "y": 173.0
+              },
+              "bottomRight": {
+                "x": 455.0,
+                "y": 183.0
+              },
+              "bottomLeft": {
+                "x": 401.0,
+                "y": 183.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Other",
+        "words": [
+          {
+            "text": "Other",
+            "confidence": 0.9626,
+            "boundingBox": {
+              "topLeft": {
+                "x": 421.0,
+                "y": 221.0
+              },
+              "topRight": {
+                "x": 456.0,
+                "y": 221.0
+              },
+              "bottomRight": {
+                "x": 456.0,
+                "y": 231.0
+              },
+              "bottomLeft": {
+                "x": 421.0,
+                "y": 231.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

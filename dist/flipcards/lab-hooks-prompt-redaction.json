@@ -1,0 +1,85 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-hooks-prompt-redaction",
+  "title": "Travel policy: redact personal data before processing",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Governance",
+    "image": {
+      "url": "screenshots/lab-hooks-prompt-redaction.png",
+      "alt": "Designer: Classify → Redact PII → Return redacted prompt"
+    }
+  },
+  "schema": {
+    "summary": "The travel agent routes a submitted prompt through a classifier and replaces it only when the lab identifies personal data.",
+    "steps": [
+      "Invoke the workflow from the User prompt submitted hook.",
+      "Classify the input into No PII, Contains PII, or Other.",
+      "Connect No PII and Other explicitly to Return original prompt.",
+      "Connect Contains PII to the inline redactor and return its output as modifiedPrompt."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "See the source screenshot",
+          "url": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/",
+    "evidenceType": "lab-designer",
+    "limitations": "The canvas shows both return paths. Other passes through unchanged; the example does not establish comprehensive PII detection. Microsoft documents a skipped branch when relying on a generic connection rather than explicit category edges.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T21:30:00Z",
+      "sha256": "76d528eb23e07b536dade6a1bff32ee93b31e35880f8433d83f7a56c2090b083",
+      "images": [
+        {
+          "url": "screenshots/lab-hooks-prompt-redaction.png",
+          "label": "Designer: Classify → Redact PII → Return redacted prompt",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png",
+          "sourceGitBlob": "17e359ff08feda24af9d2f6daf4df96fe9ea173e",
+          "sha256": "76d528eb23e07b536dade6a1bff32ee93b31e35880f8433d83f7a56c2090b083"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "Classify",
+      "Redact PII",
+      "Return redacted prompt",
+      "Return original prompt"
+    ],
+    "tags": [
+      "User prompt submitted",
+      "Classify",
+      "personal data",
+      "PII",
+      "inline agent",
+      "modifiedPrompt",
+      "Microsoft Copilot harness"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt",
+    "collection": "december-06-hooks",
+    "ocrLayers": [
+      "ocr/lab-hooks-prompt-redaction.json"
+    ]
+  }
+}

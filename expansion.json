@@ -719,5 +719,100 @@
     "collection": "december-06",
     "license": "MIT",
     "licenseFile": "microsoft-agent-academy-license.txt"
+  },
+  {
+    "id": "lab-hooks-prompt-redaction",
+    "title": "Travel policy: redact personal data before processing",
+    "category": "Governance",
+    "evidenceType": "lab-designer",
+    "summary": "The travel agent routes a submitted prompt through a classifier and replaces it only when the lab identifies personal data.",
+    "steps": [
+      "Invoke the workflow from the User prompt submitted hook.",
+      "Classify the input into No PII, Contains PII, or Other.",
+      "Connect No PII and Other explicitly to Return original prompt.",
+      "Connect Contains PII to the inline redactor and return its output as modifiedPrompt."
+    ],
+    "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/",
+    "limitations": "The canvas shows both return paths. Other passes through unchanged; the example does not establish comprehensive PII detection. Microsoft documents a skipped branch when relying on a generic connection rather than explicit category edges.",
+    "tags": [
+      "User prompt submitted",
+      "Classify",
+      "personal data",
+      "PII",
+      "inline agent",
+      "modifiedPrompt",
+      "Microsoft Copilot harness"
+    ],
+    "visibleNodes": [
+      "Classify",
+      "Redact PII",
+      "Return redacted prompt",
+      "Return original prompt"
+    ],
+    "images": [
+      {
+        "url": "screenshots/lab-hooks-prompt-redaction.png",
+        "label": "Designer: Classify → Redact PII → Return redacted prompt",
+        "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png",
+        "sourceGitBlob": "17e359ff08feda24af9d2f6daf4df96fe9ea173e"
+      }
+    ],
+    "links": [
+      [
+        "See the source screenshot",
+        "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png"
+      ]
+    ],
+    "capturedAt": "2026-12-06T21:30:00Z",
+    "collection": "december-06-hooks",
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt"
+  },
+  {
+    "id": "lab-hooks-airline-allowlist",
+    "title": "Travel policy: check airline before simulated booking",
+    "category": "Governance",
+    "evidenceType": "lab-designer",
+    "summary": "The travel agent checks a proposed airline before calling its simulated booking tool.",
+    "steps": [
+      "Invoke the workflow from the Pre tool use hook.",
+      "Check the proposed airline against the approved list.",
+      "Return Allow tool call for the approved branch; return Deny tool call otherwise.",
+      "Compare the training traces for allowed and denied calls."
+    ],
+    "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/",
+    "limitations": "This is a simulated booking. Microsoft documents that a hook error, timeout, or unreadable result can let the tool proceed; enforce real booking policy in the backend, not only in this hook.",
+    "tags": [
+      "Pre tool use",
+      "If/Else",
+      "allowlist",
+      "tool call",
+      "travel policy",
+      "simulation",
+      "Microsoft Copilot harness"
+    ],
+    "visibleNodes": [
+      "Approved airline",
+      "Allow tool call",
+      "Deny tool call"
+    ],
+    "images": [
+      {
+        "url": "screenshots/lab-hooks-airline-allowlist.png",
+        "label": "Designer: Approved airline → Allow tool call → Deny tool call",
+        "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-pretool-workflow.png",
+        "sourceGitBlob": "273f65b9910f2ac55716e8c3c1bf83aba33515aa"
+      }
+    ],
+    "links": [
+      [
+        "See the source screenshot",
+        "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-pretool-workflow.png"
+      ]
+    ],
+    "capturedAt": "2026-12-06T21:30:00Z",
+    "collection": "december-06-hooks",
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt"
   }
 ]

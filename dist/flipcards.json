@@ -2439,5 +2439,174 @@
         "ocr/academy-classic-resume-trigger.json"
       ]
     }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "lab-hooks-prompt-redaction",
+    "title": "Travel policy: redact personal data before processing",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Governance",
+      "image": {
+        "url": "screenshots/lab-hooks-prompt-redaction.png",
+        "alt": "Designer: Classify → Redact PII → Return redacted prompt"
+      }
+    },
+    "schema": {
+      "summary": "The travel agent routes a submitted prompt through a classifier and replaces it only when the lab identifies personal data.",
+      "steps": [
+        "Invoke the workflow from the User prompt submitted hook.",
+        "Classify the input into No PII, Contains PII, or Other.",
+        "Connect No PII and Other explicitly to Return original prompt.",
+        "Connect Contains PII to the inline redactor and return its output as modifiedPrompt."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "See the source screenshot",
+            "url": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/",
+      "evidenceType": "lab-designer",
+      "limitations": "The canvas shows both return paths. Other passes through unchanged; the example does not establish comprehensive PII detection. Microsoft documents a skipped branch when relying on a generic connection rather than explicit category edges.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-06T21:30:00Z",
+        "sha256": "76d528eb23e07b536dade6a1bff32ee93b31e35880f8433d83f7a56c2090b083",
+        "images": [
+          {
+            "url": "screenshots/lab-hooks-prompt-redaction.png",
+            "label": "Designer: Classify → Redact PII → Return redacted prompt",
+            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png",
+            "sourceGitBlob": "17e359ff08feda24af9d2f6daf4df96fe9ea173e",
+            "sha256": "76d528eb23e07b536dade6a1bff32ee93b31e35880f8433d83f7a56c2090b083"
+          }
+        ]
+      },
+      "visibleNodes": [
+        "Classify",
+        "Redact PII",
+        "Return redacted prompt",
+        "Return original prompt"
+      ],
+      "tags": [
+        "User prompt submitted",
+        "Classify",
+        "personal data",
+        "PII",
+        "inline agent",
+        "modifiedPrompt",
+        "Microsoft Copilot harness"
+      ],
+      "license": "MIT",
+      "licenseFile": "microsoft-labs-license.txt",
+      "collection": "december-06-hooks",
+      "ocrLayers": [
+        "ocr/lab-hooks-prompt-redaction.json"
+      ]
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "lab-hooks-airline-allowlist",
+    "title": "Travel policy: check airline before simulated booking",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Governance",
+      "image": {
+        "url": "screenshots/lab-hooks-airline-allowlist.png",
+        "alt": "Designer: Approved airline → Allow tool call → Deny tool call"
+      }
+    },
+    "schema": {
+      "summary": "The travel agent checks a proposed airline before calling its simulated booking tool.",
+      "steps": [
+        "Invoke the workflow from the Pre tool use hook.",
+        "Check the proposed airline against the approved list.",
+        "Return Allow tool call for the approved branch; return Deny tool call otherwise.",
+        "Compare the training traces for allowed and denied calls."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "See the source screenshot",
+            "url": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-pretool-workflow.png"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/",
+      "evidenceType": "lab-designer",
+      "limitations": "This is a simulated booking. Microsoft documents that a hook error, timeout, or unreadable result can let the tool proceed; enforce real booking policy in the backend, not only in this hook.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-06T21:30:00Z",
+        "sha256": "5e8bc20212295d4c1f49f5c51cfa104af5f85f1c1b8160aa863ad5add9cf6dfa",
+        "images": [
+          {
+            "url": "screenshots/lab-hooks-airline-allowlist.png",
+            "label": "Designer: Approved airline → Allow tool call → Deny tool call",
+            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-pretool-workflow.png",
+            "sourceGitBlob": "273f65b9910f2ac55716e8c3c1bf83aba33515aa",
+            "sha256": "5e8bc20212295d4c1f49f5c51cfa104af5f85f1c1b8160aa863ad5add9cf6dfa"
+          }
+        ]
+      },
+      "visibleNodes": [
+        "Approved airline",
+        "Allow tool call",
+        "Deny tool call"
+      ],
+      "tags": [
+        "Pre tool use",
+        "If/Else",
+        "allowlist",
+        "tool call",
+        "travel policy",
+        "simulation",
+        "Microsoft Copilot harness"
+      ],
+      "license": "MIT",
+      "licenseFile": "microsoft-labs-license.txt",
+      "collection": "december-06-hooks",
+      "ocrLayers": [
+        "ocr/lab-hooks-airline-allowlist.json"
+      ]
+    }
   }
 ]

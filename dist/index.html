@@ -6,9 +6,9 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script><script src="workflow-ocr.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>38 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>40 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
-<section id="december-additions" aria-labelledby="december-title"><h2 class="batch-title" id="december-title">December 6 additions</h2><p class="batch-note">Follow two specialist order-desk branches and compare three stages or versions of resume intake. Each crop shows the connected workflow, not the surrounding app.</p><div class="gallery"><article class="card" id="lab-order-quote-specialist" data-origin="lab" aria-labelledby="lab-order-quote-specialist-title">
+<section id="december-additions" aria-labelledby="december-title"><h2 class="batch-title" id="december-title">December 6 additions</h2><p class="batch-note">Follow two specialist order-desk branches and compare three stages or versions of resume intake. Two Travel Policy cards show prompt redaction and an allow/deny decision before simulated booking. Every image shows connected workflow nodes.</p><div class="gallery"><article class="card" id="lab-order-quote-specialist" data-origin="lab" aria-labelledby="lab-order-quote-specialist-title">
 <div class="bar"><span>SALES OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="lab-order-quote-specialist-front lab-order-quote-specialist-back" aria-label="Flip Order desk: reusable price quote agent for schema and feedback">Flip card</button></div>
 <h2 id="lab-order-quote-specialist-title">Order desk: reusable price quote agent</h2>
 <div class="face front" id="lab-order-quote-specialist-front"><p>Send classified quote requests to a published specialist instead of adding quoting logic directly to the mailbox workflow.</p><a class="shot" href="screenshots/lab-price-quote-designer.png"><img loading="lazy" src="screenshots/lab-price-quote-designer.png" alt="Build: mailbox trigger, classification, and the Quote Request branch"></a><small>Microsoft training screenshot · Build: mailbox trigger, classification, and the Quote Request branch</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/lab-price-quote-designer.png">Build: mailbox trigger, classification, and the Quote Request branch</a> · <a href="screenshots/lab-price-quote-designer.png" download>Save PNG</a></li><li><a href="screenshots/lab-price-quote-activity.png">Activity: highlighted Quote Request path into the Agent node</a> · <a href="screenshots/lab-price-quote-activity.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a matching Outlook email and classify the body.</li><li><span>02</span>Route Quote Request to the published Price Quote Agent.</li><li><span>03</span>Pass sender and body as dynamic inputs. The specialist uses catalog knowledge, Dataverse account data, and mail tools.</li><li><span>04</span>Check the Activity path, then verify the delivered quote in the test mailbox separately.</li></ol><p class="note"><strong>Tags:</strong> Microsoft Copilot harness · Outlook · Classify · published agent · SharePoint · Dataverse MCP · quote request</p><p class="note">The designer shows the Agent node; the lab documents which published agent is selected. The Activity crop shows routing, not mail delivery. The sample has no explicit approval gate on this branch; use a review step before enabling real customer sends.</p><nav aria-label="Sources for Order desk: reusable price quote agent"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management">See the core order workflow</a></nav></div>
@@ -595,6 +595,233 @@
 <form class="comment-form">
 <label for="academy-classic-resume-agent-trigger-comment">Add a comment</label>
 <textarea id="academy-classic-resume-agent-trigger-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="lab-hooks-prompt-redaction" data-origin="lab" aria-labelledby="lab-hooks-prompt-redaction-title">
+<div class="bar"><span>GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="lab-hooks-prompt-redaction-front lab-hooks-prompt-redaction-back" aria-label="Flip Travel policy: redact personal data before processing for schema and feedback">Flip card</button></div>
+<h2 id="lab-hooks-prompt-redaction-title">Travel policy: redact personal data before processing</h2>
+<div class="face front" id="lab-hooks-prompt-redaction-front"><p>The travel agent routes a submitted prompt through a classifier and replaces it only when the lab identifies personal data.</p><a class="shot" href="screenshots/lab-hooks-prompt-redaction.png"><img loading="lazy" src="screenshots/lab-hooks-prompt-redaction.png" alt="Designer: Classify → Redact PII → Return redacted prompt"></a><small>Microsoft training screenshot · Designer: Classify → Redact PII → Return redacted prompt</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/lab-hooks-prompt-redaction.png">Designer: Classify → Redact PII → Return redacted prompt</a> · <a href="screenshots/lab-hooks-prompt-redaction.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Invoke the workflow from the User prompt submitted hook.</li><li><span>02</span>Classify the input into No PII, Contains PII, or Other.</li><li><span>03</span>Connect No PII and Other explicitly to Return original prompt.</li><li><span>04</span>Connect Contains PII to the inline redactor and return its output as modifiedPrompt.</li></ol><p class="note"><strong>Tags:</strong> User prompt submitted · Classify · personal data · PII · inline agent · modifiedPrompt · Microsoft Copilot harness</p><p class="note">The canvas shows both return paths. Other passes through unchanged; the example does not establish comprehensive PII detection. Microsoft documents a skipped branch when relying on a generic connection rather than explicit category edges.</p><nav aria-label="Sources for Travel policy: redact personal data before processing"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/">Open Microsoft source</a><a class="source" href="https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png">See the source screenshot</a></nav></div>
+<div class="face back" id="lab-hooks-prompt-redaction-back" hidden>
+<div class="rating" role="group" aria-label="Rate Travel policy: redact personal data before processing">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Designer: Classify → Redact PII → Return redacted prompt</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-hooks-prompt-redaction.png" alt="Designer: Classify → Redact PII → Return redacted prompt" width="1135" height="270"><svg class="ocr-overlay" viewBox="0 0 1135 270" aria-hidden="true"><rect x="946.0" y="40.0" width="41.0" height="10.0"/><rect x="992.0" y="40.0" width="54.0" height="10.0"/><rect x="1052.0" y="41.0" width="46.0" height="12.0"/><rect x="420.0" y="116.0" width="13.0" height="28.0"/><rect x="112.0" y="148.0" width="15.0" height="7.0"/><rect x="132.0" y="146.0" width="35.0" height="12.0"/><rect x="172.0" y="145.0" width="26.0" height="10.0"/><rect x="203.0" y="145.0" width="20.0" height="10.0"/><rect x="227.0" y="145.0" width="27.0" height="10.0"/><rect x="663.0" y="145.0" width="41.0" height="10.0"/><rect x="709.0" y="145.0" width="47.0" height="13.0"/><rect x="761.0" y="146.0" width="47.0" height="12.0"/><rect x="401.0" y="173.0" width="54.0" height="10.0"/><rect x="421.0" y="221.0" width="35.0" height="10.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (14)</option><option value="0">Return · 96%</option><option value="1">redacted · 93%</option><option value="2">prompt · 97%</option><option value="3">No · 94%</option><option value="4">an · 92%</option><option value="5">agent · 92%</option><option value="6">calls · 96%</option><option value="7">the · 97%</option><option value="8">flow · 95%</option><option value="9">Return · 94%</option><option value="10">original · 97%</option><option value="11">prompt · 97%</option><option value="12">Contains · 97%</option><option value="13">Other · 96%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-hooks-prompt-redaction.png">Open crop full size</a><a href="ocr/lab-hooks-prompt-redaction.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Travel policy: redact personal data before processing card details">
+<button type="button" id="lab-hooks-prompt-redaction-schema-tab" role="tab" aria-selected="true" aria-controls="lab-hooks-prompt-redaction-schema-panel">Schema</button>
+<button type="button" id="lab-hooks-prompt-redaction-comments-tab" role="tab" aria-selected="false" aria-controls="lab-hooks-prompt-redaction-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-hooks-prompt-redaction-schema-panel" role="tabpanel" aria-labelledby="lab-hooks-prompt-redaction-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-hooks-prompt-redaction.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Travel policy: redact personal data before processing">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;lab-hooks-prompt-redaction&quot;,
+  &quot;title&quot;: &quot;Travel policy: redact personal data before processing&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Governance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/lab-hooks-prompt-redaction.png&quot;,
+      &quot;alt&quot;: &quot;Designer: Classify → Redact PII → Return redacted prompt&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;The travel agent routes a submitted prompt through a classifier and replaces it only when the lab identifies personal data.&quot;,
+    &quot;steps&quot;: [
+      &quot;Invoke the workflow from the User prompt submitted hook.&quot;,
+      &quot;Classify the input into No PII, Contains PII, or Other.&quot;,
+      &quot;Connect No PII and Other explicitly to Return original prompt.&quot;,
+      &quot;Connect Contains PII to the inline redactor and return its output as modifiedPrompt.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the source screenshot&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;The canvas shows both return paths. Other passes through unchanged; the example does not establish comprehensive PII detection. Microsoft documents a skipped branch when relying on a generic connection rather than explicit category edges.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T21:30:00Z&quot;,
+      &quot;sha256&quot;: &quot;76d528eb23e07b536dade6a1bff32ee93b31e35880f8433d83f7a56c2090b083&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/lab-hooks-prompt-redaction.png&quot;,
+          &quot;label&quot;: &quot;Designer: Classify → Redact PII → Return redacted prompt&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/uc2-redaction-workflow.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;17e359ff08feda24af9d2f6daf4df96fe9ea173e&quot;,
+          &quot;sha256&quot;: &quot;76d528eb23e07b536dade6a1bff32ee93b31e35880f8433d83f7a56c2090b083&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;Classify&quot;,
+      &quot;Redact PII&quot;,
+      &quot;Return redacted prompt&quot;,
+      &quot;Return original prompt&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;User prompt submitted&quot;,
+      &quot;Classify&quot;,
+      &quot;personal data&quot;,
+      &quot;PII&quot;,
+      &quot;inline agent&quot;,
+      &quot;modifiedPrompt&quot;,
+      &quot;Microsoft Copilot harness&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-labs-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06-hooks&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/lab-hooks-prompt-redaction.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="lab-hooks-prompt-redaction-comments-panel" role="tabpanel" aria-labelledby="lab-hooks-prompt-redaction-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-hooks-prompt-redaction-comment">Add a comment</label>
+<textarea id="lab-hooks-prompt-redaction-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="lab-hooks-airline-allowlist" data-origin="lab" aria-labelledby="lab-hooks-airline-allowlist-title">
+<div class="bar"><span>GOVERNANCE</span><button type="button" aria-pressed="false" aria-controls="lab-hooks-airline-allowlist-front lab-hooks-airline-allowlist-back" aria-label="Flip Travel policy: check airline before simulated booking for schema and feedback">Flip card</button></div>
+<h2 id="lab-hooks-airline-allowlist-title">Travel policy: check airline before simulated booking</h2>
+<div class="face front" id="lab-hooks-airline-allowlist-front"><p>The travel agent checks a proposed airline before calling its simulated booking tool.</p><a class="shot" href="screenshots/lab-hooks-airline-allowlist.png"><img loading="lazy" src="screenshots/lab-hooks-airline-allowlist.png" alt="Designer: Approved airline → Allow tool call → Deny tool call"></a><small>Microsoft training screenshot · Designer: Approved airline → Allow tool call → Deny tool call</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/lab-hooks-airline-allowlist.png">Designer: Approved airline → Allow tool call → Deny tool call</a> · <a href="screenshots/lab-hooks-airline-allowlist.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Invoke the workflow from the Pre tool use hook.</li><li><span>02</span>Check the proposed airline against the approved list.</li><li><span>03</span>Return Allow tool call for the approved branch; return Deny tool call otherwise.</li><li><span>04</span>Compare the training traces for allowed and denied calls.</li></ol><p class="note"><strong>Tags:</strong> Pre tool use · If/Else · allowlist · tool call · travel policy · simulation · Microsoft Copilot harness</p><p class="note">This is a simulated booking. Microsoft documents that a hook error, timeout, or unreadable result can let the tool proceed; enforce real booking policy in the backend, not only in this hook.</p><nav aria-label="Sources for Travel policy: check airline before simulated booking"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/">Open Microsoft source</a><a class="source" href="https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-pretool-workflow.png">See the source screenshot</a></nav></div>
+<div class="face back" id="lab-hooks-airline-allowlist-back" hidden>
+<div class="rating" role="group" aria-label="Rate Travel policy: check airline before simulated booking">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Designer: Approved airline → Allow tool call → Deny tool call</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-hooks-airline-allowlist.png" alt="Designer: Approved airline → Allow tool call → Deny tool call" width="855" height="220"><svg class="ocr-overlay" viewBox="0 0 855 220" aria-hidden="true"><rect x="698.0" y="39.0" width="25.0" height="10.0"/><rect x="728.0" y="39.0" width="20.0" height="10.0"/><rect x="112.0" y="123.0" width="14.0" height="7.0"/><rect x="131.0" y="121.0" width="36.0" height="12.0"/><rect x="169.0" y="111.0" width="29.0" height="26.0"/><rect x="202.0" y="120.0" width="20.0" height="10.0"/><rect x="227.0" y="120.0" width="26.0" height="10.0"/><rect x="386.0" y="124.0" width="60.0" height="13.0"/><rect x="452.0" y="124.0" width="37.0" height="10.0"/><rect x="701.0" y="131.0" width="24.0" height="10.0"/><rect x="731.0" y="131.0" width="19.0" height="10.0"/><rect x="427.0" y="172.0" width="22.0" height="10.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (12)</option><option value="0">tool · 96%</option><option value="1">call · 93%</option><option value="2">an · 93%</option><option value="3">agent · 93%</option><option value="4">calls · 95%</option><option value="5">the · 95%</option><option value="6">flow · 84%</option><option value="7">Approved · 97%</option><option value="8">airline · 88%</option><option value="9">tool · 96%</option><option value="10">call · 91%</option><option value="11">Else · 93%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-hooks-airline-allowlist.png">Open crop full size</a><a href="ocr/lab-hooks-airline-allowlist.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Travel policy: check airline before simulated booking card details">
+<button type="button" id="lab-hooks-airline-allowlist-schema-tab" role="tab" aria-selected="true" aria-controls="lab-hooks-airline-allowlist-schema-panel">Schema</button>
+<button type="button" id="lab-hooks-airline-allowlist-comments-tab" role="tab" aria-selected="false" aria-controls="lab-hooks-airline-allowlist-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-hooks-airline-allowlist-schema-panel" role="tabpanel" aria-labelledby="lab-hooks-airline-allowlist-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-hooks-airline-allowlist.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Travel policy: check airline before simulated booking">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;lab-hooks-airline-allowlist&quot;,
+  &quot;title&quot;: &quot;Travel policy: check airline before simulated booking&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Governance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/lab-hooks-airline-allowlist.png&quot;,
+      &quot;alt&quot;: &quot;Designer: Approved airline → Allow tool call → Deny tool call&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;The travel agent checks a proposed airline before calling its simulated booking tool.&quot;,
+    &quot;steps&quot;: [
+      &quot;Invoke the workflow from the Pre tool use hook.&quot;,
+      &quot;Check the proposed airline against the approved list.&quot;,
+      &quot;Return Allow tool call for the approved branch; return Deny tool call otherwise.&quot;,
+      &quot;Compare the training traces for allowed and denied calls.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the source screenshot&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-pretool-workflow.png&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;This is a simulated booking. Microsoft documents that a hook error, timeout, or unreadable result can let the tool proceed; enforce real booking policy in the backend, not only in this hook.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T21:30:00Z&quot;,
+      &quot;sha256&quot;: &quot;5e8bc20212295d4c1f49f5c51cfa104af5f85f1c1b8160aa863ad5add9cf6dfa&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/lab-hooks-airline-allowlist.png&quot;,
+          &quot;label&quot;: &quot;Designer: Approved airline → Allow tool call → Deny tool call&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-pretool-workflow.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;273f65b9910f2ac55716e8c3c1bf83aba33515aa&quot;,
+          &quot;sha256&quot;: &quot;5e8bc20212295d4c1f49f5c51cfa104af5f85f1c1b8160aa863ad5add9cf6dfa&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;Approved airline&quot;,
+      &quot;Allow tool call&quot;,
+      &quot;Deny tool call&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;Pre tool use&quot;,
+      &quot;If/Else&quot;,
+      &quot;allowlist&quot;,
+      &quot;tool call&quot;,
+      &quot;travel policy&quot;,
+      &quot;simulation&quot;,
+      &quot;Microsoft Copilot harness&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-labs-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06-hooks&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/lab-hooks-airline-allowlist.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="lab-hooks-airline-allowlist-comments-panel" role="tabpanel" aria-labelledby="lab-hooks-airline-allowlist-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-hooks-airline-allowlist-comment">Add a comment</label>
+<textarea id="lab-hooks-airline-allowlist-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
 <button type="submit">Save comment</button>
 </form>
 <output class="comment-status" aria-live="polite"></output>

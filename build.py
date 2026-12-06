@@ -157,7 +157,7 @@ for r in new_cards:
     downloads=''.join(f'<li><a href="{e(i["url"])}">{e(i["label"])}</a> · <a href="{e(i["url"])}" download>Save PNG</a></li>' for i in assets)
     steps=''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(r["steps"],1))
     references=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for label,url in links)
-    bucket=december_cards if r.get("collection")=="december-06" else release_cards
+    bucket=december_cards if r.get("collection") in {"december-06","december-06-hooks"} else release_cards
     tags=" · ".join(r.get("tags",[]))
     tagged=f'<p class="note"><strong>Tags:</strong> {e(tags)}</p>' if tags else ""
     bucket.append(f'''<article class="card" id="{key}" data-origin="{origin}" aria-labelledby="{key}-title">
