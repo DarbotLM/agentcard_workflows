@@ -6,9 +6,9 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script><script src="workflow-ocr.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>40 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>44 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
-<section id="december-additions" aria-labelledby="december-title"><h2 class="batch-title" id="december-title">December 6 additions</h2><p class="batch-note">Follow two specialist order-desk branches and compare three stages or versions of resume intake. Two Travel Policy cards show prompt redaction and an allow/deny decision before simulated booking. Every image shows connected workflow nodes.</p><div class="gallery"><article class="card" id="lab-order-quote-specialist" data-origin="lab" aria-labelledby="lab-order-quote-specialist-title">
+<section id="december-additions" aria-labelledby="december-title"><h2 class="batch-title" id="december-title">December 6 additions</h2><p class="batch-note">Follow two specialist order-desk branches and compare three stages or versions of resume intake. Two Travel Policy cards show prompt redaction and an allow/deny decision before simulated booking. See also expense approvals, contract alerts, resume summaries, and interview document prep. Every image shows connected workflow nodes.</p><div class="gallery"><article class="card" id="lab-order-quote-specialist" data-origin="lab" aria-labelledby="lab-order-quote-specialist-title">
 <div class="bar"><span>SALES OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="lab-order-quote-specialist-front lab-order-quote-specialist-back" aria-label="Flip Order desk: reusable price quote agent for schema and feedback">Flip card</button></div>
 <h2 id="lab-order-quote-specialist-title">Order desk: reusable price quote agent</h2>
 <div class="face front" id="lab-order-quote-specialist-front"><p>Send classified quote requests to a published specialist instead of adding quoting logic directly to the mailbox workflow.</p><a class="shot" href="screenshots/lab-price-quote-designer.png"><img loading="lazy" src="screenshots/lab-price-quote-designer.png" alt="Build: mailbox trigger, classification, and the Quote Request branch"></a><small>Microsoft training screenshot · Build: mailbox trigger, classification, and the Quote Request branch</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/lab-price-quote-designer.png">Build: mailbox trigger, classification, and the Quote Request branch</a> · <a href="screenshots/lab-price-quote-designer.png" download>Save PNG</a></li><li><a href="screenshots/lab-price-quote-activity.png">Activity: highlighted Quote Request path into the Agent node</a> · <a href="screenshots/lab-price-quote-activity.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a matching Outlook email and classify the body.</li><li><span>02</span>Route Quote Request to the published Price Quote Agent.</li><li><span>03</span>Pass sender and body as dynamic inputs. The specialist uses catalog knowledge, Dataverse account data, and mail tools.</li><li><span>04</span>Check the Activity path, then verify the delivered quote in the test mailbox separately.</li></ol><p class="note"><strong>Tags:</strong> Microsoft Copilot harness · Outlook · Classify · published agent · SharePoint · Dataverse MCP · quote request</p><p class="note">The designer shows the Agent node; the lab documents which published agent is selected. The Activity crop shows routing, not mail delivery. The sample has no explicit approval gate on this branch; use a review step before enabling real customer sends.</p><nav aria-label="Sources for Order desk: reusable price quote agent"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management">See the core order workflow</a></nav></div>
@@ -822,6 +822,469 @@
 <form class="comment-form">
 <label for="lab-hooks-airline-allowlist-comment">Add a comment</label>
 <textarea id="lab-hooks-airline-allowlist-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="lab-expense-approval-flow" data-origin="lab" aria-labelledby="lab-expense-approval-flow-title">
+<div class="bar"><span>FINANCE</span><button type="button" aria-pressed="false" aria-controls="lab-expense-approval-flow-front lab-expense-approval-flow-back" aria-label="Flip Expense claims: acknowledge, assess, and escalate for schema and feedback">Flip card</button></div>
+<h2 id="lab-expense-approval-flow-title">Expense claims: acknowledge, assess, and escalate</h2>
+<div class="face front" id="lab-expense-approval-flow-front"><p>An employee gets an early acknowledgment while the expense flow continues into policy assessment and, when needed, human review.</p><a class="shot" href="screenshots/lab-expense-approval-flow.png"><img loading="lazy" src="screenshots/lab-expense-approval-flow.png" alt="Designer: agent trigger through early response and multistage approval"></a><small>Microsoft training screenshot · Designer: agent trigger through early response and multistage approval</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/lab-expense-approval-flow.png">Designer: agent trigger through early response and multistage approval</a> · <a href="screenshots/lab-expense-approval-flow.png" download>Save PNG</a></li><li><a href="screenshots/lab-expense-manual-stage.png">Nested approval: AI stage, amount greater than 300, manual stage</a> · <a href="screenshots/lab-expense-manual-stage.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Accept a claim from the agent and read the uploaded receipt from SharePoint.</li><li><span>02</span>Parse receipt metadata and respond to the agent before waiting for approval.</li><li><span>03</span>Run the AI approval stage against the reimbursement policy.</li><li><span>04</span>If the AI stage approves and the amount exceeds EUR 300, route to manual review.</li><li><span>05</span>Use the separate follow-up agent step to notify the employee of the decision, as documented in the lab.</li></ol><p class="note"><strong>Tags:</strong> expense reimbursement · SharePoint · Parse JSON · early response · multistage approval · human review · EUR 300</p><p class="note">The screenshots show the designer and nested approval stages, not a completed decision. The initial response is not approval. The Outlook notification is documented in the lab and not visible in either crop.</p><nav aria-label="Sources for Expense claims: acknowledge, assess, and escalate"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/">Open Microsoft source</a></nav></div>
+<div class="face back" id="lab-expense-approval-flow-back" hidden>
+<div class="rating" role="group" aria-label="Rate Expense claims: acknowledge, assess, and escalate">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Designer: agent trigger through early response and multistage approval</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-expense-approval-flow.png" alt="Designer: agent trigger through early response and multistage approval" width="589" height="1117"><svg class="ocr-overlay" viewBox="0 0 589 1117" aria-hidden="true"><rect x="78.0" y="38.5" width="31.0" height="18.5"/><rect x="115.0" y="38.5" width="14.0" height="18.5"/><rect x="135.0" y="38.5" width="32.5" height="18.5"/><rect x="172.0" y="38.5" width="28.0" height="18.5"/><rect x="205.5" y="38.5" width="17.5" height="18.5"/><rect x="227.5" y="38.5" width="28.0" height="18.5"/><rect x="78.0" y="152.5" width="19.0" height="19.0"/><rect x="103.0" y="152.5" width="22.5" height="19.0"/><rect x="130.0" y="152.5" width="45.0" height="19.0"/><rect x="78.5" y="379.5" width="48.0" height="18.5"/><rect x="132.0" y="379.5" width="13.0" height="18.5"/><rect x="150.5" y="379.5" width="19.0" height="18.5"/><rect x="175.5" y="379.5" width="36.0" height="18.5"/><rect x="42.0" y="496.5" width="16.5" height="7.5"/><rect x="80.5" y="495.5" width="23.5" height="11.0"/><rect x="118.0" y="495.5" width="64.0" height="14.5"/><rect x="185.0" y="495.5" width="52.5" height="14.0"/><rect x="242.0" y="495.5" width="55.0" height="14.0"/><rect x="23.0" y="540.0" width="53.0" height="14.0"/><rect x="80.5" y="540.0" width="43.5" height="11.0"/><rect x="24.0" y="600.5" width="47.0" height="14.0"/><rect x="75.0" y="600.5" width="92.0" height="11.0"/><rect x="170.5" y="600.5" width="33.5" height="14.5"/><rect x="24.0" y="661.5" width="35.0" height="11.0"/><rect x="61.0" y="684.5" width="24.5" height="20.5"/><rect x="23.0" y="722.5" width="85.0" height="11.0"/><rect x="60.5" y="808.0" width="51.0" height="16.0"/><rect x="23.5" y="904.0" width="61.0" height="14.0"/><rect x="60.5" y="928.5" width="60.5" height="16.0"/><rect x="62.5" y="987.5" width="38.5" height="20.0"/><rect x="24.0" y="1025.0" width="42.5" height="10.5"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (31)</option><option value="0">When · 97%</option><option value="1">an · 95%</option><option value="2">agent · 96%</option><option value="3">calls · 96%</option><option value="4">the · 96%</option><option value="5">flow · 96%</option><option value="6">Get · 97%</option><option value="7">file · 96%</option><option value="8">content · 96%</option><option value="9">Respond · 96%</option><option value="10">to · 97%</option><option value="11">the · 97%</option><option value="12">agent · 97%</option><option value="13">(4 · 92%</option><option value="14">Run · 97%</option><option value="15">multistage · 97%</option><option value="16">approval · 97%</option><option value="17">(preview) · 96%</option><option value="18">Approval · 97%</option><option value="19">Process · 77%</option><option value="20">Expense · 97%</option><option value="21">Reimbursement · 96%</option><option value="22">Policy · 92%</option><option value="23">Date* · 89%</option><option value="24">Date · 84%</option><option value="25">AmountAsText · 77%</option><option value="26">Reason · 93%</option><option value="27">Category · 77%</option><option value="28">Category · 95%</option><option value="29">Amount · 93%</option><option value="30">Name* · 84%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-expense-approval-flow.png">Open crop full size</a><a href="ocr/lab-expense-approval-flow.json" download>Download OCR JSON</a></nav></details><details class="ocr-capture"><summary>Nested approval: AI stage, amount greater than 300, manual stage</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-expense-manual-stage.png" alt="Nested approval: AI stage, amount greater than 300, manual stage" width="327" height="298"><svg class="ocr-overlay" viewBox="0 0 327 298" aria-hidden="true"><rect x="69.0" y="37.5" width="30.0" height="11.5"/><rect x="102.5" y="37.5" width="13.5" height="11.0"/><rect x="121.0" y="38.0" width="36.0" height="14.0"/><rect x="80.0" y="145.5" width="7.0" height="10.0"/><rect x="90.0" y="146.5" width="45.0" height="9.5"/><rect x="139.5" y="146.5" width="8.0" height="9.5"/><rect x="151.0" y="147.0" width="40.5" height="12.0"/><rect x="194.5" y="145.5" width="25.0" height="10.5"/><rect x="223.5" y="146.0" width="20.0" height="10.0"/><rect x="44.5" y="252.5" width="9.5" height="10.5"/><rect x="69.5" y="253.0" width="29.5" height="11.5"/><rect x="103.5" y="252.5" width="48.5" height="12.0"/><rect x="156.5" y="253.5" width="36.0" height="14.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (13)</option><option value="0">New · 97%</option><option value="1">Al · 93%</option><option value="2">stage · 97%</option><option value="3">If · 73%</option><option value="4">Amount · 97%</option><option value="5">Is · 95%</option><option value="6">greater · 97%</option><option value="7">than · 97%</option><option value="8">300 · 96%</option><option value="9">2. · 83%</option><option value="10">New · 83%</option><option value="11">manual · 96%</option><option value="12">stage · 97%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-expense-manual-stage.png">Open crop full size</a><a href="ocr/lab-expense-manual-stage.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Expense claims: acknowledge, assess, and escalate card details">
+<button type="button" id="lab-expense-approval-flow-schema-tab" role="tab" aria-selected="true" aria-controls="lab-expense-approval-flow-schema-panel">Schema</button>
+<button type="button" id="lab-expense-approval-flow-comments-tab" role="tab" aria-selected="false" aria-controls="lab-expense-approval-flow-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-expense-approval-flow-schema-panel" role="tabpanel" aria-labelledby="lab-expense-approval-flow-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-expense-approval-flow.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Expense claims: acknowledge, assess, and escalate">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;lab-expense-approval-flow&quot;,
+  &quot;title&quot;: &quot;Expense claims: acknowledge, assess, and escalate&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Finance&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/lab-expense-approval-flow.png&quot;,
+      &quot;alt&quot;: &quot;Designer: agent trigger through early response and multistage approval&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;An employee gets an early acknowledgment while the expense flow continues into policy assessment and, when needed, human review.&quot;,
+    &quot;steps&quot;: [
+      &quot;Accept a claim from the agent and read the uploaded receipt from SharePoint.&quot;,
+      &quot;Parse receipt metadata and respond to the agent before waiting for approval.&quot;,
+      &quot;Run the AI approval stage against the reimbursement policy.&quot;,
+      &quot;If the AI stage approves and the amount exceeds EUR 300, route to manual review.&quot;,
+      &quot;Use the separate follow-up agent step to notify the employee of the decision, as documented in the lab.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;The screenshots show the designer and nested approval stages, not a completed decision. The initial response is not approval. The Outlook notification is documented in the lab and not visible in either crop.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T23:22:43Z&quot;,
+      &quot;sha256&quot;: &quot;15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/lab-expense-approval-flow.png&quot;,
+          &quot;label&quot;: &quot;Designer: agent trigger through early response and multistage approval&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/agent-flow-designer.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;2c7e62abe89e8348255a880fbd9eae8f805aa773&quot;,
+          &quot;sha256&quot;: &quot;15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/lab-expense-manual-stage.png&quot;,
+          &quot;label&quot;: &quot;Nested approval: AI stage, amount greater than 300, manual stage&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/run-a-multistage-approval-manual-stage.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;b2895ae80cc283e1cdc2cf2e004ccd048d6c76e1&quot;,
+          &quot;sha256&quot;: &quot;5f043585253f7f4a3463e631b1238f04d36a242c9288d54b049e939f42c7b972&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;When an agent calls the flow&quot;,
+      &quot;Get file content&quot;,
+      &quot;Parse JSON&quot;,
+      &quot;Respond to the agent&quot;,
+      &quot;Run a multistage approval&quot;,
+      &quot;AI stage&quot;,
+      &quot;Amount greater than 300&quot;,
+      &quot;Manual stage&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;expense reimbursement&quot;,
+      &quot;SharePoint&quot;,
+      &quot;Parse JSON&quot;,
+      &quot;early response&quot;,
+      &quot;multistage approval&quot;,
+      &quot;human review&quot;,
+      &quot;EUR 300&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-labs-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06-operations&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/lab-expense-approval-flow.json&quot;,
+      &quot;ocr/lab-expense-manual-stage.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="lab-expense-approval-flow-comments-panel" role="tabpanel" aria-labelledby="lab-expense-approval-flow-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-expense-approval-flow-comment">Add a comment</label>
+<textarea id="lab-expense-approval-flow-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="lab-contract-blob-alert" data-origin="lab" aria-labelledby="lab-contract-blob-alert-title">
+<div class="bar"><span>OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="lab-contract-blob-alert-front lab-contract-blob-alert-back" aria-label="Flip Contract alerts: Azure Blob change to Teams for schema and feedback">Flip card</button></div>
+<h2 id="lab-contract-blob-alert-title">Contract alerts: Azure Blob change to Teams</h2>
+<div class="face front" id="lab-contract-blob-alert-front"><p>Contract operations can receive a Teams alert when a document is added to or modified in Azure Blob Storage.</p><a class="shot" href="screenshots/lab-contract-blob-alert.png"><img loading="lazy" src="screenshots/lab-contract-blob-alert.png" alt="Designer: blob event, contract extraction, prompt and Teams action"></a><small>Microsoft training screenshot · Designer: blob event, contract extraction, prompt and Teams action</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/lab-contract-blob-alert.png">Designer: blob event, contract extraction, prompt and Teams action</a> · <a href="screenshots/lab-contract-blob-alert.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a new or modified blob and retrieve its content.</li><li><span>02</span>Extract contract information and pass it through the prompt node.</li><li><span>03</span>Post the notification to a Teams chat or channel.</li></ol><p class="note"><strong>Tags:</strong> Azure Blob Storage · storage event · contract extraction · Run a prompt · Microsoft Teams · notification</p><p class="note">This is a connector-triggered designer reference, not a verified Teams delivery. The canvas shows no deduplication step and the trigger also runs on edits. The training recipient pane is omitted.</p><nav aria-label="Sources for Contract alerts: Azure Blob change to Teams"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications">Open Microsoft source</a></nav></div>
+<div class="face back" id="lab-contract-blob-alert-back" hidden>
+<div class="rating" role="group" aria-label="Rate Contract alerts: Azure Blob change to Teams">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Designer: blob event, contract extraction, prompt and Teams action</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-contract-blob-alert.png" alt="Designer: blob event, contract extraction, prompt and Teams action" width="190" height="439"><svg class="ocr-overlay" viewBox="0 0 190 439" aria-hidden="true"><rect x="66.0" y="15.0" width="69.0" height="8.0"/><rect x="102.5" y="15.0" width="19.0" height="8.0"/><rect x="125.0" y="13.0" width="11.5" height="15.0"/><rect x="66.0" y="29.5" width="86.0" height="8.0"/><rect x="97.5" y="27.5" width="10.5" height="15.0"/><rect x="112.5" y="29.5" width="39.5" height="8.0"/><rect x="66.0" y="44.0" width="51.0" height="10.0"/><rect x="119.5" y="44.0" width="23.5" height="10.0"/><rect x="66.0" y="58.5" width="19.0" height="9.0"/><rect x="64.5" y="202.0" width="33.0" height="23.0"/><rect x="100.5" y="202.0" width="56.0" height="23.0"/><rect x="66.0" y="227.0" width="22.0" height="8.0"/><rect x="91.0" y="227.0" width="40.0" height="8.0"/><rect x="64.5" y="378.5" width="22.0" height="14.5"/><rect x="91.0" y="378.5" width="34.0" height="14.5"/><rect x="129.5" y="378.5" width="10.0" height="14.5"/><rect x="66.0" y="395.0" width="71.0" height="8.0"/><rect x="89.0" y="393.0" width="9.0" height="15.0"/><rect x="102.5" y="395.0" width="34.5" height="8.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (19)</option><option value="0">When · 96%</option><option value="1">blob · 96%</option><option value="2">is · 96%</option><option value="3">added · 96%</option><option value="4">or · 96%</option><option value="5">modified · 96%</option><option value="6">(properties · 94%</option><option value="7">only) · 96%</option><option value="8">(v2) · 95%</option><option value="9">Extract · 97%</option><option value="10">information · 97%</option><option value="11">from · 97%</option><option value="12">Contract · 96%</option><option value="13">Post · 97%</option><option value="14">message · 97%</option><option value="15">in · 87%</option><option value="16">chat · 93%</option><option value="17">or · 96%</option><option value="18">channel · 94%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-contract-blob-alert.png">Open crop full size</a><a href="ocr/lab-contract-blob-alert.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Contract alerts: Azure Blob change to Teams card details">
+<button type="button" id="lab-contract-blob-alert-schema-tab" role="tab" aria-selected="true" aria-controls="lab-contract-blob-alert-schema-panel">Schema</button>
+<button type="button" id="lab-contract-blob-alert-comments-tab" role="tab" aria-selected="false" aria-controls="lab-contract-blob-alert-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-contract-blob-alert-schema-panel" role="tabpanel" aria-labelledby="lab-contract-blob-alert-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-contract-blob-alert.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Contract alerts: Azure Blob change to Teams">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;lab-contract-blob-alert&quot;,
+  &quot;title&quot;: &quot;Contract alerts: Azure Blob change to Teams&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Operations&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/lab-contract-blob-alert.png&quot;,
+      &quot;alt&quot;: &quot;Designer: blob event, contract extraction, prompt and Teams action&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Contract operations can receive a Teams alert when a document is added to or modified in Azure Blob Storage.&quot;,
+    &quot;steps&quot;: [
+      &quot;Trigger on a new or modified blob and retrieve its content.&quot;,
+      &quot;Extract contract information and pass it through the prompt node.&quot;,
+      &quot;Post the notification to a Teams chat or channel.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;This is a connector-triggered designer reference, not a verified Teams delivery. The canvas shows no deduplication step and the trigger also runs on edits. The training recipient pane is omitted.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T23:22:43Z&quot;,
+      &quot;sha256&quot;: &quot;d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/lab-contract-blob-alert.png&quot;,
+          &quot;label&quot;: &quot;Designer: blob event, contract extraction, prompt and Teams action&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/contract-alerts-azure-ai/images/2a15.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;0358a68cb686f309b9cd221067bee492fdd95246&quot;,
+          &quot;sha256&quot;: &quot;d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;When a blob is added or modified&quot;,
+      &quot;Get blob content&quot;,
+      &quot;Extract information from Contract&quot;,
+      &quot;Run a prompt&quot;,
+      &quot;Post message in a chat or channel&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;Azure Blob Storage&quot;,
+      &quot;storage event&quot;,
+      &quot;contract extraction&quot;,
+      &quot;Run a prompt&quot;,
+      &quot;Microsoft Teams&quot;,
+      &quot;notification&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-labs-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06-operations&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/lab-contract-blob-alert.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="lab-contract-blob-alert-comments-panel" role="tabpanel" aria-labelledby="lab-contract-blob-alert-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-contract-blob-alert-comment">Add a comment</label>
+<textarea id="lab-contract-blob-alert-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="academy-resume-summary-candidate" data-origin="lab" aria-labelledby="academy-resume-summary-candidate-title">
+<div class="bar"><span>HR</span><button type="button" aria-pressed="false" aria-controls="academy-resume-summary-candidate-front academy-resume-summary-candidate-back" aria-label="Flip Recruiting: summarize a resume and link a candidate for schema and feedback">Flip card</button></div>
+<h2 id="academy-resume-summary-candidate-title">Recruiting: summarize a resume and link a candidate</h2>
+<div class="face front" id="academy-resume-summary-candidate-front"><p>A recruiter can summarize an uploaded resume and associate it with a new or existing Dataverse candidate.</p><a class="shot" href="screenshots/academy-resume-summary-candidate.png"><img loading="lazy" src="screenshots/academy-resume-summary-candidate.png" alt="Classic designer: summarize, look up, create only on zero matches, then update"></a><small>Microsoft training screenshot · Classic designer: summarize, look up, create only on zero matches, then update</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/academy-resume-summary-candidate.png">Classic designer: summarize, look up, create only on zero matches, then update</a> · <a href="screenshots/academy-resume-summary-candidate.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Load the resume record and download its attachment from Dataverse.</li><li><span>02</span>Summarize the resume and extract candidate fields.</li><li><span>03</span>Look up a candidate using the extracted email. Create a candidate only when the lookup returns no rows.</li><li><span>04</span>Update the resume after either branch and respond to the calling agent.</li></ol><p class="note"><strong>Tags:</strong> standard harness · Dataverse · multimodal prompt · resume summary · candidate lookup · lookup before create</p><p class="note">The classic Agent Flow canvas shows lookup-before-create, not protection against simultaneous runs. Dataverse uniqueness and execution in your tenant were not verified.</p><nav aria-label="Sources for Recruiting: summarize a resume and link a candidate"><a class="source" href="https://microsoft.github.io/agent-academy/operative/07-multimodal-prompts/">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-classic-resume-agent-trigger">See the classic intake design</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-interview-doc-prep">See the interview document design</a></nav></div>
+<div class="face back" id="academy-resume-summary-candidate-back" hidden>
+<div class="rating" role="group" aria-label="Rate Recruiting: summarize a resume and link a candidate">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Classic designer: summarize, look up, create only on zero matches, then update</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/academy-resume-summary-candidate.png" alt="Classic designer: summarize, look up, create only on zero matches, then update" width="782" height="830"><svg class="ocr-overlay" viewBox="0 0 782 830" aria-hidden="true"><rect x="255.0" y="22.0" width="21.5" height="16.0"/><rect x="280.0" y="22.0" width="8.5" height="16.0"/><rect x="291.0" y="22.0" width="20.0" height="16.0"/><rect x="315.0" y="22.0" width="15.0" height="16.0"/><rect x="333.5" y="22.0" width="9.5" height="16.0"/><rect x="347.0" y="22.0" width="17.5" height="16.0"/><rect x="255.0" y="94.0" width="14.0" height="12.0"/><rect x="273.0" y="94.0" width="25.0" height="12.0"/><rect x="303.0" y="94.0" width="25.0" height="12.0"/><rect x="255.0" y="163.0" width="38.0" height="12.0"/><rect x="298.0" y="163.0" width="29.0" height="12.0"/><rect x="255.0" y="298.0" width="13.5" height="16.0"/><rect x="272.0" y="298.0" width="28.5" height="16.0"/><rect x="225.0" y="410.0" width="28.0" height="16.0"/><rect x="257.0" y="410.0" width="9.5" height="16.0"/><rect x="270.0" y="410.0" width="22.0" height="16.0"/><rect x="295.5" y="416.0" width="6.0" height="5.0"/><rect x="306.0" y="410.0" width="28.5" height="16.0"/><rect x="338.0" y="410.0" width="11.0" height="16.0"/><rect x="353.0" y="410.0" width="20.0" height="16.0"/><rect x="377.0" y="410.0" width="9.5" height="16.0"/><rect x="390.0" y="410.0" width="28.5" height="16.0"/><rect x="422.0" y="410.0" width="7.0" height="16.0"/><rect x="433.0" y="410.0" width="12.0" height="16.0"/><rect x="232.0" y="442.0" width="17.0" height="6.0"/><rect x="385.0" y="459.0" width="36.5" height="8.0"/><rect x="301.0" y="472.5" width="14.5" height="15.5"/><rect x="570.0" y="545.0" width="26.0" height="6.0"/><rect x="257.0" y="708.0" width="26.0" height="16.0"/><rect x="287.0" y="708.0" width="29.5" height="16.0"/><rect x="290.5" y="777.0" width="7.0" height="19.0"/><rect x="301.5" y="777.0" width="11.5" height="19.0"/><rect x="316.0" y="777.0" width="21.0" height="19.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (33)</option><option value="0">When · 96%</option><option value="1">an · 94%</option><option value="2">agent · 94%</option><option value="3">calls · 93%</option><option value="4">the · 97%</option><option value="5">flow · 96%</option><option value="6">Get · 96%</option><option value="7">Resume · 96%</option><option value="8">Record · 96%</option><option value="9">Download · 73%</option><option value="10">Resume · 95%</option><option value="11">Get · 96%</option><option value="12">Existing · 97%</option><option value="13">Provide · 97%</option><option value="14">the · 97%</option><option value="15">values · 93%</option><option value="16">to · 97%</option><option value="17">compare · 97%</option><option value="18">and · 96%</option><option value="19">select · 96%</option><option value="20">the · 97%</option><option value="21">operator · 85%</option><option value="22">to · 96%</option><option value="23">use. · 95%</option><option value="24">AND · 90%</option><option value="25">isequalto · 82%</option><option value="26">New · 89%</option><option value="27">Actions · 88%</option><option value="28">Update · 96%</option><option value="29">Resume · 95%</option><option value="30">to · 96%</option><option value="31">the · 87%</option><option value="32">agent · 87%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/academy-resume-summary-candidate.png">Open crop full size</a><a href="ocr/academy-resume-summary-candidate.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Recruiting: summarize a resume and link a candidate card details">
+<button type="button" id="academy-resume-summary-candidate-schema-tab" role="tab" aria-selected="true" aria-controls="academy-resume-summary-candidate-schema-panel">Schema</button>
+<button type="button" id="academy-resume-summary-candidate-comments-tab" role="tab" aria-selected="false" aria-controls="academy-resume-summary-candidate-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="academy-resume-summary-candidate-schema-panel" role="tabpanel" aria-labelledby="academy-resume-summary-candidate-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/academy-resume-summary-candidate.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Recruiting: summarize a resume and link a candidate">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;academy-resume-summary-candidate&quot;,
+  &quot;title&quot;: &quot;Recruiting: summarize a resume and link a candidate&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/academy-resume-summary-candidate.png&quot;,
+      &quot;alt&quot;: &quot;Classic designer: summarize, look up, create only on zero matches, then update&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;A recruiter can summarize an uploaded resume and associate it with a new or existing Dataverse candidate.&quot;,
+    &quot;steps&quot;: [
+      &quot;Load the resume record and download its attachment from Dataverse.&quot;,
+      &quot;Summarize the resume and extract candidate fields.&quot;,
+      &quot;Look up a candidate using the extracted email. Create a candidate only when the lookup returns no rows.&quot;,
+      &quot;Update the resume after either branch and respond to the calling agent.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/agent-academy/operative/07-multimodal-prompts/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the classic intake design&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-classic-resume-agent-trigger&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-3&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the interview document design&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-interview-doc-prep&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/agent-academy/operative/07-multimodal-prompts/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;The classic Agent Flow canvas shows lookup-before-create, not protection against simultaneous runs. Dataverse uniqueness and execution in your tenant were not verified.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T23:22:43Z&quot;,
+      &quot;sha256&quot;: &quot;8c52e80df458103543e82d87e3eeef12629e643d4d777aa7b337465a29ef3f42&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/academy-resume-summary-candidate.png&quot;,
+          &quot;label&quot;: &quot;Classic designer: summarize, look up, create only on zero matches, then update&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/main/docs/operative/07-multimodal-prompts/assets/7-summarize-resume-9.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;59700ce95897b7b700c61939f05015cc24107710&quot;,
+          &quot;sha256&quot;: &quot;8c52e80df458103543e82d87e3eeef12629e643d4d777aa7b337465a29ef3f42&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;Get Resume Record&quot;,
+      &quot;Download Resume&quot;,
+      &quot;Summarize Resume&quot;,
+      &quot;Get Existing Candidate&quot;,
+      &quot;Condition&quot;,
+      &quot;Add a New Candidate&quot;,
+      &quot;Update Resume&quot;,
+      &quot;Respond to the agent&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;standard harness&quot;,
+      &quot;Dataverse&quot;,
+      &quot;multimodal prompt&quot;,
+      &quot;resume summary&quot;,
+      &quot;candidate lookup&quot;,
+      &quot;lookup before create&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-agent-academy-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06-operations&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/academy-resume-summary-candidate.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="academy-resume-summary-candidate-comments-panel" role="tabpanel" aria-labelledby="academy-resume-summary-candidate-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="academy-resume-summary-candidate-comment">Add a comment</label>
+<textarea id="academy-resume-summary-candidate-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="academy-interview-doc-prep" data-origin="lab" aria-labelledby="academy-interview-doc-prep-title">
+<div class="bar"><span>HR</span><button type="button" aria-pressed="false" aria-controls="academy-interview-doc-prep-front academy-interview-doc-prep-back" aria-label="Flip Recruiting: return interview questions as a Word file for schema and feedback">Flip card</button></div>
+<h2 id="academy-interview-doc-prep-title">Recruiting: return interview questions as a Word file</h2>
+<div class="face front" id="academy-interview-doc-prep-front"><p>The Doc Prep agent flow returns a draft interview question document for a specific application.</p><a class="shot" href="screenshots/academy-interview-doc-prep.png"><img loading="lazy" src="screenshots/academy-interview-doc-prep.png" alt="Doc Prep designer: trigger, prompt, and typed InterviewFile response"></a><small>Microsoft training screenshot · Doc Prep designer: trigger, prompt, and typed InterviewFile response</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/academy-interview-doc-prep.png">Doc Prep designer: trigger, prompt, and typed InterviewFile response</a> · <a href="screenshots/academy-interview-doc-prep.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Pass an application number when the agent calls the flow.</li><li><span>02</span>Ground the prompt in the relevant candidate, resume, job and evaluation data in Dataverse.</li><li><span>03</span>Populate the Word template and respond with the binary InterviewFile output.</li><li><span>04</span>In the separate lab topic, attach that returned file for the recruiter.</li></ol><p class="note"><strong>Tags:</strong> standard harness · Dataverse · ApplicationNumber · InterviewFile · Word template · binary file · recruiter</p><p class="note">The canvas shows the typed file response. Prompt grounding and template behavior are described in the lab, and the topic that attaches the file is not in the crop. This exercise was not run in your tenant.</p><nav aria-label="Sources for Recruiting: return interview questions as a Word file"><a class="source" href="https://microsoft.github.io/agent-academy/operative/09-document-generation/">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-resume-summary-candidate">See the resume summary design</a></nav></div>
+<div class="face back" id="academy-interview-doc-prep-back" hidden>
+<div class="rating" role="group" aria-label="Rate Recruiting: return interview questions as a Word file">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Doc Prep designer: trigger, prompt, and typed InterviewFile response</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/academy-interview-doc-prep.png" alt="Doc Prep designer: trigger, prompt, and typed InterviewFile response" width="645" height="540"><svg class="ocr-overlay" viewBox="0 0 645 540" aria-hidden="true"><rect x="97.0" y="51.0" width="37.0" height="11.5"/><rect x="138.5" y="54.5" width="15.0" height="8.0"/><rect x="157.5" y="52.5" width="36.5" height="13.0"/><rect x="198.0" y="51.0" width="27.0" height="11.5"/><rect x="228.5" y="51.0" width="21.0" height="11.5"/><rect x="253.0" y="51.0" width="28.0" height="11.5"/><rect x="97.5" y="171.5" width="24.5" height="11.0"/><rect x="137.5" y="172.5" width="47.5" height="13.0"/><rect x="97.5" y="291.0" width="54.0" height="14.5"/><rect x="156.0" y="292.5" width="13.0" height="10.0"/><rect x="173.0" y="291.0" width="21.0" height="11.5"/><rect x="198.0" y="292.5" width="36.0" height="13.0"/><rect x="87.0" y="341.5" width="76.0" height="18.5"/><rect x="96.0" y="388.0" width="31.0" height="10.5"/><rect x="142.0" y="387.5" width="68.0" height="14.0"/><rect x="214.5" y="387.0" width="12.5" height="11.5"/><rect x="231.0" y="387.5" width="19.0" height="11.0"/><rect x="255.0" y="389.0" width="41.0" height="12.5"/><rect x="76.0" y="438.0" width="25.5" height="11.5"/><rect x="106.0" y="441.5" width="15.0" height="8.0"/><rect x="126.0" y="440.0" width="43.0" height="12.5"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (21)</option><option value="0">When · 97%</option><option value="1">an · 97%</option><option value="2">agent · 96%</option><option value="3">calls · 97%</option><option value="4">the · 96%</option><option value="5">flow · 97%</option><option value="6">Run · 95%</option><option value="7">prompt · 96%</option><option value="8">Respond · 97%</option><option value="9">to · 97%</option><option value="10">the · 97%</option><option value="11">agent · 96%</option><option value="12">InterviewFile · 91%</option><option value="13">Enter · 97%</option><option value="14">description · 97%</option><option value="15">of · 97%</option><option value="16">the · 97%</option><option value="17">output · 97%</option><option value="18">Add · 90%</option><option value="19">an · 95%</option><option value="20">output · 95%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/academy-interview-doc-prep.png">Open crop full size</a><a href="ocr/academy-interview-doc-prep.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Recruiting: return interview questions as a Word file card details">
+<button type="button" id="academy-interview-doc-prep-schema-tab" role="tab" aria-selected="true" aria-controls="academy-interview-doc-prep-schema-panel">Schema</button>
+<button type="button" id="academy-interview-doc-prep-comments-tab" role="tab" aria-selected="false" aria-controls="academy-interview-doc-prep-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="academy-interview-doc-prep-schema-panel" role="tabpanel" aria-labelledby="academy-interview-doc-prep-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/academy-interview-doc-prep.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Recruiting: return interview questions as a Word file">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;academy-interview-doc-prep&quot;,
+  &quot;title&quot;: &quot;Recruiting: return interview questions as a Word file&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/academy-interview-doc-prep.png&quot;,
+      &quot;alt&quot;: &quot;Doc Prep designer: trigger, prompt, and typed InterviewFile response&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;The Doc Prep agent flow returns a draft interview question document for a specific application.&quot;,
+    &quot;steps&quot;: [
+      &quot;Pass an application number when the agent calls the flow.&quot;,
+      &quot;Ground the prompt in the relevant candidate, resume, job and evaluation data in Dataverse.&quot;,
+      &quot;Populate the Word template and respond with the binary InterviewFile output.&quot;,
+      &quot;In the separate lab topic, attach that returned file for the recruiter.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/agent-academy/operative/09-document-generation/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the resume summary design&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-resume-summary-candidate&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/agent-academy/operative/09-document-generation/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;The canvas shows the typed file response. Prompt grounding and template behavior are described in the lab, and the topic that attaches the file is not in the crop. This exercise was not run in your tenant.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T23:22:43Z&quot;,
+      &quot;sha256&quot;: &quot;a5c58a38dc973939fa0eb4d11107b003158bc04adc8507ce2bd651d0aee3cb3c&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/academy-interview-doc-prep.png&quot;,
+          &quot;label&quot;: &quot;Doc Prep designer: trigger, prompt, and typed InterviewFile response&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/main/docs/operative/09-document-generation/assets/PublishFlowBtn.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;ceee9571cee76f07b78a94bd5ecd8eabe2fa2a27&quot;,
+          &quot;sha256&quot;: &quot;a5c58a38dc973939fa0eb4d11107b003158bc04adc8507ce2bd651d0aee3cb3c&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;When an agent calls the flow&quot;,
+      &quot;Run a prompt&quot;,
+      &quot;Respond to the agent&quot;,
+      &quot;InterviewFile&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;standard harness&quot;,
+      &quot;Dataverse&quot;,
+      &quot;ApplicationNumber&quot;,
+      &quot;InterviewFile&quot;,
+      &quot;Word template&quot;,
+      &quot;binary file&quot;,
+      &quot;recruiter&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-agent-academy-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06-operations&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/academy-interview-doc-prep.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="academy-interview-doc-prep-comments-panel" role="tabpanel" aria-labelledby="academy-interview-doc-prep-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="academy-interview-doc-prep-comment">Add a comment</label>
+<textarea id="academy-interview-doc-prep-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
 <button type="submit">Save comment</button>
 </form>
 <output class="comment-status" aria-live="polite"></output>

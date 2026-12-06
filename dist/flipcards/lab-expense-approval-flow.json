@@ -1,0 +1,90 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-expense-approval-flow",
+  "title": "Expense claims: acknowledge, assess, and escalate",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Finance",
+    "image": {
+      "url": "screenshots/lab-expense-approval-flow.png",
+      "alt": "Designer: agent trigger through early response and multistage approval"
+    }
+  },
+  "schema": {
+    "summary": "An employee gets an early acknowledgment while the expense flow continues into policy assessment and, when needed, human review.",
+    "steps": [
+      "Accept a claim from the agent and read the uploaded receipt from SharePoint.",
+      "Parse receipt metadata and respond to the agent before waiting for approval.",
+      "Run the AI approval stage against the reimbursement policy.",
+      "If the AI stage approves and the amount exceeds EUR 300, route to manual review.",
+      "Use the separate follow-up agent step to notify the employee of the decision, as documented in the lab."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/",
+    "evidenceType": "lab-designer",
+    "limitations": "The screenshots show the designer and nested approval stages, not a completed decision. The initial response is not approval. The Outlook notification is documented in the lab and not visible in either crop.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T23:22:43Z",
+      "sha256": "15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7",
+      "images": [
+        {
+          "url": "screenshots/lab-expense-approval-flow.png",
+          "label": "Designer: agent trigger through early response and multistage approval",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/agent-flow-designer.png",
+          "sourceGitBlob": "2c7e62abe89e8348255a880fbd9eae8f805aa773",
+          "sha256": "15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7"
+        },
+        {
+          "url": "screenshots/lab-expense-manual-stage.png",
+          "label": "Nested approval: AI stage, amount greater than 300, manual stage",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/run-a-multistage-approval-manual-stage.png",
+          "sourceGitBlob": "b2895ae80cc283e1cdc2cf2e004ccd048d6c76e1",
+          "sha256": "5f043585253f7f4a3463e631b1238f04d36a242c9288d54b049e939f42c7b972"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Get file content",
+      "Parse JSON",
+      "Respond to the agent",
+      "Run a multistage approval",
+      "AI stage",
+      "Amount greater than 300",
+      "Manual stage"
+    ],
+    "tags": [
+      "expense reimbursement",
+      "SharePoint",
+      "Parse JSON",
+      "early response",
+      "multistage approval",
+      "human review",
+      "EUR 300"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt",
+    "collection": "december-06-operations",
+    "ocrLayers": [
+      "ocr/lab-expense-approval-flow.json",
+      "ocr/lab-expense-manual-stage.json"
+    ]
+  }
+}

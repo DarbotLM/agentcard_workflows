@@ -2608,5 +2608,352 @@
         "ocr/lab-hooks-airline-allowlist.json"
       ]
     }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "lab-expense-approval-flow",
+    "title": "Expense claims: acknowledge, assess, and escalate",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Finance",
+      "image": {
+        "url": "screenshots/lab-expense-approval-flow.png",
+        "alt": "Designer: agent trigger through early response and multistage approval"
+      }
+    },
+    "schema": {
+      "summary": "An employee gets an early acknowledgment while the expense flow continues into policy assessment and, when needed, human review.",
+      "steps": [
+        "Accept a claim from the agent and read the uploaded receipt from SharePoint.",
+        "Parse receipt metadata and respond to the agent before waiting for approval.",
+        "Run the AI approval stage against the reimbursement policy.",
+        "If the AI stage approves and the amount exceeds EUR 300, route to manual review.",
+        "Use the separate follow-up agent step to notify the employee of the decision, as documented in the lab."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/",
+      "evidenceType": "lab-designer",
+      "limitations": "The screenshots show the designer and nested approval stages, not a completed decision. The initial response is not approval. The Outlook notification is documented in the lab and not visible in either crop.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-06T23:22:43Z",
+        "sha256": "15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7",
+        "images": [
+          {
+            "url": "screenshots/lab-expense-approval-flow.png",
+            "label": "Designer: agent trigger through early response and multistage approval",
+            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/agent-flow-designer.png",
+            "sourceGitBlob": "2c7e62abe89e8348255a880fbd9eae8f805aa773",
+            "sha256": "15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7"
+          },
+          {
+            "url": "screenshots/lab-expense-manual-stage.png",
+            "label": "Nested approval: AI stage, amount greater than 300, manual stage",
+            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/run-a-multistage-approval-manual-stage.png",
+            "sourceGitBlob": "b2895ae80cc283e1cdc2cf2e004ccd048d6c76e1",
+            "sha256": "5f043585253f7f4a3463e631b1238f04d36a242c9288d54b049e939f42c7b972"
+          }
+        ]
+      },
+      "visibleNodes": [
+        "When an agent calls the flow",
+        "Get file content",
+        "Parse JSON",
+        "Respond to the agent",
+        "Run a multistage approval",
+        "AI stage",
+        "Amount greater than 300",
+        "Manual stage"
+      ],
+      "tags": [
+        "expense reimbursement",
+        "SharePoint",
+        "Parse JSON",
+        "early response",
+        "multistage approval",
+        "human review",
+        "EUR 300"
+      ],
+      "license": "MIT",
+      "licenseFile": "microsoft-labs-license.txt",
+      "collection": "december-06-operations",
+      "ocrLayers": [
+        "ocr/lab-expense-approval-flow.json",
+        "ocr/lab-expense-manual-stage.json"
+      ]
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "lab-contract-blob-alert",
+    "title": "Contract alerts: Azure Blob change to Teams",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "Operations",
+      "image": {
+        "url": "screenshots/lab-contract-blob-alert.png",
+        "alt": "Designer: blob event, contract extraction, prompt and Teams action"
+      }
+    },
+    "schema": {
+      "summary": "Contract operations can receive a Teams alert when a document is added to or modified in Azure Blob Storage.",
+      "steps": [
+        "Trigger on a new or modified blob and retrieve its content.",
+        "Extract contract information and pass it through the prompt node.",
+        "Post the notification to a Teams chat or channel."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications",
+      "evidenceType": "lab-designer",
+      "limitations": "This is a connector-triggered designer reference, not a verified Teams delivery. The canvas shows no deduplication step and the trigger also runs on edits. The training recipient pane is omitted.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-06T23:22:43Z",
+        "sha256": "d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54",
+        "images": [
+          {
+            "url": "screenshots/lab-contract-blob-alert.png",
+            "label": "Designer: blob event, contract extraction, prompt and Teams action",
+            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/contract-alerts-azure-ai/images/2a15.png",
+            "sourceGitBlob": "0358a68cb686f309b9cd221067bee492fdd95246",
+            "sha256": "d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54"
+          }
+        ]
+      },
+      "visibleNodes": [
+        "When a blob is added or modified",
+        "Get blob content",
+        "Extract information from Contract",
+        "Run a prompt",
+        "Post message in a chat or channel"
+      ],
+      "tags": [
+        "Azure Blob Storage",
+        "storage event",
+        "contract extraction",
+        "Run a prompt",
+        "Microsoft Teams",
+        "notification"
+      ],
+      "license": "MIT",
+      "licenseFile": "microsoft-labs-license.txt",
+      "collection": "december-06-operations",
+      "ocrLayers": [
+        "ocr/lab-contract-blob-alert.json"
+      ]
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "academy-resume-summary-candidate",
+    "title": "Recruiting: summarize a resume and link a candidate",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "HR",
+      "image": {
+        "url": "screenshots/academy-resume-summary-candidate.png",
+        "alt": "Classic designer: summarize, look up, create only on zero matches, then update"
+      }
+    },
+    "schema": {
+      "summary": "A recruiter can summarize an uploaded resume and associate it with a new or existing Dataverse candidate.",
+      "steps": [
+        "Load the resume record and download its attachment from Dataverse.",
+        "Summarize the resume and extract candidate fields.",
+        "Look up a candidate using the extracted email. Create a candidate only when the lookup returns no rows.",
+        "Update the resume after either branch and respond to the calling agent."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/agent-academy/operative/07-multimodal-prompts/"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "See the classic intake design",
+            "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-classic-resume-agent-trigger"
+          }
+        },
+        {
+          "id": "source-3",
+          "type": "openUrl",
+          "data": {
+            "label": "See the interview document design",
+            "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-interview-doc-prep"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/agent-academy/operative/07-multimodal-prompts/",
+      "evidenceType": "lab-designer",
+      "limitations": "The classic Agent Flow canvas shows lookup-before-create, not protection against simultaneous runs. Dataverse uniqueness and execution in your tenant were not verified.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-06T23:22:43Z",
+        "sha256": "8c52e80df458103543e82d87e3eeef12629e643d4d777aa7b337465a29ef3f42",
+        "images": [
+          {
+            "url": "screenshots/academy-resume-summary-candidate.png",
+            "label": "Classic designer: summarize, look up, create only on zero matches, then update",
+            "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative/07-multimodal-prompts/assets/7-summarize-resume-9.png",
+            "sourceGitBlob": "59700ce95897b7b700c61939f05015cc24107710",
+            "sha256": "8c52e80df458103543e82d87e3eeef12629e643d4d777aa7b337465a29ef3f42"
+          }
+        ]
+      },
+      "visibleNodes": [
+        "Get Resume Record",
+        "Download Resume",
+        "Summarize Resume",
+        "Get Existing Candidate",
+        "Condition",
+        "Add a New Candidate",
+        "Update Resume",
+        "Respond to the agent"
+      ],
+      "tags": [
+        "standard harness",
+        "Dataverse",
+        "multimodal prompt",
+        "resume summary",
+        "candidate lookup",
+        "lookup before create"
+      ],
+      "license": "MIT",
+      "licenseFile": "microsoft-agent-academy-license.txt",
+      "collection": "december-06-operations",
+      "ocrLayers": [
+        "ocr/academy-resume-summary-candidate.json"
+      ]
+    }
+  },
+  {
+    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+    "version": "0.1",
+    "id": "academy-interview-doc-prep",
+    "title": "Recruiting: return interview questions as a Word file",
+    "design": {
+      "theme": "terminal-grid",
+      "category": "HR",
+      "image": {
+        "url": "screenshots/academy-interview-doc-prep.png",
+        "alt": "Doc Prep designer: trigger, prompt, and typed InterviewFile response"
+      }
+    },
+    "schema": {
+      "summary": "The Doc Prep agent flow returns a draft interview question document for a specific application.",
+      "steps": [
+        "Pass an application number when the agent calls the flow.",
+        "Ground the prompt in the relevant candidate, resume, job and evaluation data in Dataverse.",
+        "Populate the Word template and respond with the binary InterviewFile output.",
+        "In the separate lab topic, attach that returned file for the recruiter."
+      ]
+    },
+    "workflow": {
+      "onFlip": "show-manifest",
+      "actions": [
+        {
+          "id": "source-1",
+          "type": "openUrl",
+          "data": {
+            "label": "Open Microsoft source",
+            "url": "https://microsoft.github.io/agent-academy/operative/09-document-generation/"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "See the resume summary design",
+            "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-resume-summary-candidate"
+          }
+        }
+      ]
+    },
+    "metadata": {
+      "publisher": "Microsoft",
+      "source": "https://microsoft.github.io/agent-academy/operative/09-document-generation/",
+      "evidenceType": "lab-designer",
+      "limitations": "The canvas shows the typed file response. Prompt grounding and template behavior are described in the lab, and the topic that attaches the file is not in the crop. This exercise was not run in your tenant.",
+      "executed": false,
+      "capture": {
+        "capturedAt": "2026-12-06T23:22:43Z",
+        "sha256": "a5c58a38dc973939fa0eb4d11107b003158bc04adc8507ce2bd651d0aee3cb3c",
+        "images": [
+          {
+            "url": "screenshots/academy-interview-doc-prep.png",
+            "label": "Doc Prep designer: trigger, prompt, and typed InterviewFile response",
+            "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative/09-document-generation/assets/PublishFlowBtn.png",
+            "sourceGitBlob": "ceee9571cee76f07b78a94bd5ecd8eabe2fa2a27",
+            "sha256": "a5c58a38dc973939fa0eb4d11107b003158bc04adc8507ce2bd651d0aee3cb3c"
+          }
+        ]
+      },
+      "visibleNodes": [
+        "When an agent calls the flow",
+        "Run a prompt",
+        "Respond to the agent",
+        "InterviewFile"
+      ],
+      "tags": [
+        "standard harness",
+        "Dataverse",
+        "ApplicationNumber",
+        "InterviewFile",
+        "Word template",
+        "binary file",
+        "recruiter"
+      ],
+      "license": "MIT",
+      "licenseFile": "microsoft-agent-academy-license.txt",
+      "collection": "december-06-operations",
+      "ocrLayers": [
+        "ocr/academy-interview-doc-prep.json"
+      ]
+    }
   }
 ]

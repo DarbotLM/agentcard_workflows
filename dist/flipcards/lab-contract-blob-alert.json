@@ -1,0 +1,76 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-contract-blob-alert",
+  "title": "Contract alerts: Azure Blob change to Teams",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Operations",
+    "image": {
+      "url": "screenshots/lab-contract-blob-alert.png",
+      "alt": "Designer: blob event, contract extraction, prompt and Teams action"
+    }
+  },
+  "schema": {
+    "summary": "Contract operations can receive a Teams alert when a document is added to or modified in Azure Blob Storage.",
+    "steps": [
+      "Trigger on a new or modified blob and retrieve its content.",
+      "Extract contract information and pass it through the prompt node.",
+      "Post the notification to a Teams chat or channel."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications",
+    "evidenceType": "lab-designer",
+    "limitations": "This is a connector-triggered designer reference, not a verified Teams delivery. The canvas shows no deduplication step and the trigger also runs on edits. The training recipient pane is omitted.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T23:22:43Z",
+      "sha256": "d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54",
+      "images": [
+        {
+          "url": "screenshots/lab-contract-blob-alert.png",
+          "label": "Designer: blob event, contract extraction, prompt and Teams action",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/contract-alerts-azure-ai/images/2a15.png",
+          "sourceGitBlob": "0358a68cb686f309b9cd221067bee492fdd95246",
+          "sha256": "d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "When a blob is added or modified",
+      "Get blob content",
+      "Extract information from Contract",
+      "Run a prompt",
+      "Post message in a chat or channel"
+    ],
+    "tags": [
+      "Azure Blob Storage",
+      "storage event",
+      "contract extraction",
+      "Run a prompt",
+      "Microsoft Teams",
+      "notification"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt",
+    "collection": "december-06-operations",
+    "ocrLayers": [
+      "ocr/lab-contract-blob-alert.json"
+    ]
+  }
+}

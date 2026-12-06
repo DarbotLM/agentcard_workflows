@@ -100,3 +100,27 @@ for c, size in zip(hooks, [(1135,270),(855,220)]):
     assert hashlib.sha256(ref).hexdigest()==layer["originalSha256"]
     assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
 print("Two Travel Policy hook cards: exact source blobs, canvas-only dimensions, tags and OCR verified.")
+
+ops=[c for c in cards if c["metadata"].get("collection")=="december-06-operations"]
+assert len(ops)==4
+ops_layers=0
+for c in ops:
+    m=c["metadata"]
+    assert m["tags"] and m["license"]=="MIT" and (root/m["licenseFile"]).is_file()
+    for shot,path in zip(m["capture"]["images"],m["ocrLayers"],strict=True):
+        ops_layers+=1
+        raw=(Path("original-screenshots")/Path(shot["url"]).name).read_bytes()
+        assert hashlib.sha1(f"blob {len(raw)}".encode()+bytes([0])+raw).hexdigest()==shot["sourceGitBlob"]
+        layer=json.loads((root/path).read_text())
+        png=(root/shot["url"]).read_bytes()
+        assert struct.unpack(">II",png[16:24])==(layer["width"],layer["height"])
+        assert layer["ocr"]["isAvailable"] and layer["imageSha256"]==shot["sha256"]
+        assert hashlib.sha256(raw).hexdigest()==layer["originalSha256"]
+        assert all(k not in png for k in (b"tEXt",b"zTXt",b"iTXt"))
+        assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
+        if "interview-doc" in path:
+            assert "InterviewFile" in layer["ocr"]["text"]
+assert ops_layers==5
+with zipfile.ZipFile(root/"workflow-library.zip") as z:
+    assert not any("original-screenshots" in n for n in z.namelist())
+print("Operations batch: four distinct cards, five source-verified crops and OCR layers.")
