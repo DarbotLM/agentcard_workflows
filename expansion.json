@@ -462,5 +462,262 @@
       ]
     ],
     "capturedAt": "2026-12-04T15:23:08Z"
+  },
+  {
+    "id": "lab-order-quote-specialist",
+    "title": "Order desk: reusable price quote agent",
+    "category": "Sales Operations",
+    "evidenceType": "lab-designer",
+    "summary": "Send classified quote requests to a published specialist instead of adding quoting logic directly to the mailbox workflow.",
+    "steps": [
+      "Trigger on a matching Outlook email and classify the body.",
+      "Route Quote Request to the published Price Quote Agent.",
+      "Pass sender and body as dynamic inputs. The specialist uses catalog knowledge, Dataverse account data, and mail tools.",
+      "Check the Activity path, then verify the delivered quote in the test mailbox separately."
+    ],
+    "source": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow",
+    "limitations": "The designer shows the Agent node; the lab documents which published agent is selected. The Activity crop shows routing, not mail delivery. The sample has no explicit approval gate on this branch; use a review step before enabling real customer sends.",
+    "tags": [
+      "Microsoft Copilot harness",
+      "Outlook",
+      "Classify",
+      "published agent",
+      "SharePoint",
+      "Dataverse MCP",
+      "quote request"
+    ],
+    "visibleNodes": [
+      "When a new email arrives",
+      "Classify",
+      "Quote Request",
+      "Agent"
+    ],
+    "images": [
+      {
+        "url": "screenshots/lab-price-quote-designer.png",
+        "label": "Build: mailbox trigger, classification, and the Quote Request branch",
+        "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/quote-request-workflow-published.png",
+        "sourceGitBlob": "f276d76d4cd357908242db7e69fdb9752f043815"
+      },
+      {
+        "url": "screenshots/lab-price-quote-activity.png",
+        "label": "Activity: highlighted Quote Request path into the Agent node",
+        "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/quote-request-activity-path.png",
+        "sourceGitBlob": "fe9ad031f15078f531e4a84079b434dd31e11076"
+      }
+    ],
+    "links": [
+      [
+        "See the core order workflow",
+        "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management"
+      ]
+    ],
+    "capturedAt": "2026-12-06T20:49:32.355Z",
+    "collection": "december-06",
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt"
+  },
+  {
+    "id": "lab-order-supplier-delay",
+    "title": "Order desk: supplier delay to inventory task",
+    "category": "Supply Chain",
+    "evidenceType": "lab-run",
+    "summary": "Route a supplier delay to an inventory agent that checks stock and creates a follow-up task in Dataverse.",
+    "steps": [
+      "Use the Supplier Delay output from email classification.",
+      "Pass the email body and review deadline to Inventory Task Agent.",
+      "Use the Warehouse MCP connector to check inventory and the Dataverse MCP connector to create a follow-up task.",
+      "Return structured SKU, stock, and risk; verify the resulting task separately from the run status."
+    ],
+    "source": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-build-an-inline-agent-for-inventory-management",
+    "limitations": "This is a distinct branch of the same Microsoft lab workflow. Warehouse MCP supplies mock inventory for the lab. The crop shows routing and Activity nodes, not tool payloads or the created record.",
+    "tags": [
+      "Microsoft Copilot harness",
+      "supplier delay",
+      "inventory",
+      "warehouse MCP",
+      "Dataverse task",
+      "structured output"
+    ],
+    "visibleNodes": [
+      "Classify",
+      "Supplier Delay",
+      "Inventory Task Agent"
+    ],
+    "images": [
+      {
+        "url": "screenshots/lab-supplier-delay-activity.png",
+        "label": "Activity: Supplier Delay routes to the Inventory Task Agent",
+        "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/supplier-delay-activity-path.png",
+        "sourceGitBlob": "d29d251cbdb99d9ad84117b0f64a37e8d808f563"
+      }
+    ],
+    "links": [
+      [
+        "See the core order workflow",
+        "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management"
+      ]
+    ],
+    "capturedAt": "2026-12-06T20:49:32.355Z",
+    "collection": "december-06",
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt"
+  },
+  {
+    "id": "academy-resume-filing",
+    "title": "Resume intake: PDF filing and attachment",
+    "category": "HR",
+    "evidenceType": "lab-run",
+    "summary": "File incoming application PDFs in Dataverse and collect the record references for later workflow steps.",
+    "steps": [
+      "Start a list of processed resumes when the Outlook trigger fires.",
+      "Classify the message and enter the Application branch.",
+      "Loop through attachments and file PDFs as resume rows.",
+      "Attach the PDF as a linked Dataverse Note and accumulate each resume number, Note ID, and filename for later steps."
+    ],
+    "source": "https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/",
+    "limitations": "This earlier Agent Academy mission shows the filing path before human oversight is added in Mission 09. The second crop shows successful filing steps in Microsoft’s training Activity, not a run in your environment.",
+    "tags": [
+      "Microsoft Copilot harness",
+      "PDF guard",
+      "Dataverse Notes",
+      "Outlook",
+      "attachment loop",
+      "ProcessedResumes",
+      "Agent Academy Mission 07"
+    ],
+    "visibleNodes": [
+      "When a new email arrives",
+      "Start the resume list",
+      "Sort the email",
+      "File resume in Dataverse",
+      "Attach the resume as a note",
+      "Remember this resume"
+    ],
+    "images": [
+      {
+        "url": "screenshots/academy-resume-filing-build.png",
+        "label": "Build: incoming mail, resume list variable, and classification",
+        "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/07-workflow-trigger/assets/m07-7-6-3-workflow-published.png",
+        "sourceGitBlob": "3088cd971fa1a93327a03ebfdcc4f19c4e1a0a3a"
+      },
+      {
+        "url": "screenshots/academy-resume-filing-activity.png",
+        "label": "Activity: file the resume, attach the note, remember the resume",
+        "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/07-workflow-trigger/assets/m07-7-6-8-filing-run-succeeded.png",
+        "sourceGitBlob": "c34c86b8beb3b27d39433cb40b44b63746ba1013"
+      }
+    ],
+    "links": [
+      [
+        "Compare the human-review extension",
+        "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-autonomous-resume-intake"
+      ]
+    ],
+    "capturedAt": "2026-12-06T20:49:32.355Z",
+    "collection": "december-06",
+    "license": "MIT",
+    "licenseFile": "microsoft-agent-academy-license.txt"
+  },
+  {
+    "id": "academy-resume-recruiter-handoff",
+    "title": "Resume intake: match, hand off, notify in Teams",
+    "category": "HR",
+    "evidenceType": "lab-designer",
+    "summary": "Extend resume filing with an inline role-matching agent, a published Hiring Agent, and a recruiter notification in Teams.",
+    "steps": [
+      "Read the processed resume references from the earlier filing steps.",
+      "Use the inline Match to an open role agent to read the PDF and identify a role.",
+      "Hand off to the published Hiring Agent to process the match.",
+      "Post a recruiter Adaptive Card using the Microsoft Teams action."
+    ],
+    "source": "https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/",
+    "limitations": "The Build capture shows the three downstream nodes. The Activity crop excludes recipient, message ID and other run details; it does not independently verify delivery. This extends the earlier filing example rather than replacing its separate human-review module.",
+    "tags": [
+      "Microsoft Copilot harness",
+      "inline agent",
+      "published agent",
+      "Hiring Agent",
+      "Microsoft Teams",
+      "Adaptive Card",
+      "Agent Academy Mission 08"
+    ],
+    "visibleNodes": [
+      "Match to an open role",
+      "Hand off to the Hiring Agent",
+      "Notify the recruiter in Teams"
+    ],
+    "images": [
+      {
+        "url": "screenshots/academy-recruiter-handoff-build.png",
+        "label": "Build: role matching, Hiring Agent handoff, and Teams notification",
+        "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/08-workflow-agents/assets/m08-8-4-9-node-setup-complete.png",
+        "sourceGitBlob": "de28554708a31cef8993a68507801e7f590d249a"
+      },
+      {
+        "url": "screenshots/academy-recruiter-handoff-activity.png",
+        "label": "Activity: filing feeds the role-match, Hiring Agent, and Teams steps",
+        "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/08-workflow-agents/assets/m08-8-4-11-teams-card-run-succeeded.png",
+        "sourceGitBlob": "a894b00c64fd28d106111fa313ec940388b41493"
+      }
+    ],
+    "links": [
+      [
+        "See the prior resume-filing workflow",
+        "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing"
+      ]
+    ],
+    "capturedAt": "2026-12-06T20:49:32.355Z",
+    "collection": "december-06",
+    "license": "MIT",
+    "licenseFile": "microsoft-agent-academy-license.txt"
+  },
+  {
+    "id": "academy-classic-resume-agent-trigger",
+    "title": "Classic resume intake: file, upload, invoke agent",
+    "category": "HR",
+    "evidenceType": "lab-designer",
+    "summary": "Compare the standard-harness implementation: a Power Automate event flow prepares the resume and passes its record data to a Copilot Studio agent.",
+    "steps": [
+      "Trigger the cloud flow when an applicant email arrives and iterate attachments.",
+      "Convert the message body to text.",
+      "Create the Dataverse resume row and upload the resume file.",
+      "Send the resulting resume fields to the Hiring Agent for further processing."
+    ],
+    "source": "https://microsoft.github.io/agent-academy/operative/04-automate-triggers/",
+    "limitations": "This is the classic Power Automate designer used by the Copilot Studio standard-harness lab, not the newer Workflows canvas. The crop shows the connected action sequence, not the trigger filters or the downstream Teams delivery.",
+    "tags": [
+      "standard harness",
+      "Power Automate",
+      "event trigger",
+      "Outlook",
+      "Dataverse",
+      "Hiring Agent",
+      "Agent Academy Classic"
+    ],
+    "visibleNodes": [
+      "Html to text",
+      "Add a new Resume row",
+      "Upload Resume File",
+      "Sends a prompt to the specified copilot for processing"
+    ],
+    "images": [
+      {
+        "url": "screenshots/academy-classic-resume-trigger.png",
+        "label": "Classic designer: convert email, create resume row, upload file, and call the agent",
+        "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative/04-automate-triggers/assets/03_saveTriggerFlow.png",
+        "sourceGitBlob": "b2b087292a9cf2dba96eca95cdd2633d884c7725"
+      }
+    ],
+    "links": [
+      [
+        "Compare the newer Copilot Studio workflow",
+        "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing"
+      ]
+    ],
+    "capturedAt": "2026-12-06T20:49:32.355Z",
+    "collection": "december-06",
+    "license": "MIT",
+    "licenseFile": "microsoft-agent-academy-license.txt"
   }
 ]

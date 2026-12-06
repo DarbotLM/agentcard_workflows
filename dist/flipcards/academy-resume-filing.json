@@ -1,0 +1,95 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "academy-resume-filing",
+  "title": "Resume intake: PDF filing and attachment",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "HR",
+    "image": {
+      "url": "screenshots/academy-resume-filing-build.png",
+      "alt": "Build: incoming mail, resume list variable, and classification"
+    }
+  },
+  "schema": {
+    "summary": "File incoming application PDFs in Dataverse and collect the record references for later workflow steps.",
+    "steps": [
+      "Start a list of processed resumes when the Outlook trigger fires.",
+      "Classify the message and enter the Application branch.",
+      "Loop through attachments and file PDFs as resume rows.",
+      "Attach the PDF as a linked Dataverse Note and accumulate each resume number, Note ID, and filename for later steps."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Compare the human-review extension",
+          "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-autonomous-resume-intake"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/",
+    "evidenceType": "lab-run",
+    "limitations": "This earlier Agent Academy mission shows the filing path before human oversight is added in Mission 09. The second crop shows successful filing steps in Microsoft’s training Activity, not a run in your environment.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T20:49:32.355Z",
+      "sha256": "b268a1d58c4acfe66952d0348fe3ac03013a57fab63ab35bafc863f74198239c",
+      "images": [
+        {
+          "url": "screenshots/academy-resume-filing-build.png",
+          "label": "Build: incoming mail, resume list variable, and classification",
+          "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/07-workflow-trigger/assets/m07-7-6-3-workflow-published.png",
+          "sourceGitBlob": "3088cd971fa1a93327a03ebfdcc4f19c4e1a0a3a",
+          "sha256": "b268a1d58c4acfe66952d0348fe3ac03013a57fab63ab35bafc863f74198239c"
+        },
+        {
+          "url": "screenshots/academy-resume-filing-activity.png",
+          "label": "Activity: file the resume, attach the note, remember the resume",
+          "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/07-workflow-trigger/assets/m07-7-6-8-filing-run-succeeded.png",
+          "sourceGitBlob": "c34c86b8beb3b27d39433cb40b44b63746ba1013",
+          "sha256": "c37abc931f4d8d596708c45c0b9e0c891c574c83de2b57ab9ccc68d253fa7228"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "When a new email arrives",
+      "Start the resume list",
+      "Sort the email",
+      "File resume in Dataverse",
+      "Attach the resume as a note",
+      "Remember this resume"
+    ],
+    "tags": [
+      "Microsoft Copilot harness",
+      "PDF guard",
+      "Dataverse Notes",
+      "Outlook",
+      "attachment loop",
+      "ProcessedResumes",
+      "Agent Academy Mission 07"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-agent-academy-license.txt",
+    "collection": "december-06",
+    "ocrLayers": [
+      "ocr/academy-resume-filing-build.json",
+      "ocr/academy-resume-filing-activity.json"
+    ]
+  }
+}

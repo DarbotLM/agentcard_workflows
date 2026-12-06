@@ -1,4 +1,4 @@
-import hashlib, json, zipfile
+import hashlib, json, zipfile, re, struct
 from pathlib import Path
 from html.parser import HTMLParser
 from jsonschema import Draft7Validator, FormatChecker
@@ -59,4 +59,29 @@ with zipfile.ZipFile(root/"workflow-library.zip") as z:
         for layer in c["metadata"]["ocrLayers"]:
             assert z.read(layer)==(root/layer).read_bytes()
     assert "MIT License" in z.read("microsoft-labs-license.txt").decode()
+coverage=Page()
+coverage.feed((root/"coverage.html").read_text())
+for target in coverage.local:
+    filename, _, anchor=target.partition("#")
+    assert (root/filename).is_file()
+    if filename=="index.html" and anchor:
+        assert anchor in page.ids
+batch=[c for c in cards if c["metadata"].get("collection")=="december-06"]
+assert len(batch)==5
+batch_images=[(c,shot) for c in batch for shot in c["metadata"]["capture"]["images"]]
+assert len(batch_images)==8
+for c,shot in batch_images:
+    name=Path(shot["url"]).name
+    raw=(Path("original-screenshots")/name).read_bytes()
+    assert hashlib.sha1(f"blob {len(raw)}".encode()+bytes([0])+raw).hexdigest()==shot["sourceGitBlob"]
+    layer=json.loads((root/"ocr"/(Path(name).stem+".json")).read_text())
+    assert layer["ocr"]["isAvailable"] and hashlib.sha256(raw).hexdigest()==layer["originalSha256"]
+    assert layer["sourceSize"]["width"]>layer["width"] and layer["sourceSize"]["height"]>layer["height"]
+    png=(root/shot["url"]).read_bytes()
+    assert struct.unpack(">II",png[16:24])==(layer["width"],layer["height"])
+    assert all(k not in png for k in (b"tEXt",b"zTXt",b"iTXt"))
+    assert c["metadata"]["tags"] and c["metadata"]["license"]=="MIT"
+    assert (root/c["metadata"]["licenseFile"]).is_file()
+    assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
+print("New batch: eight licensed, de-chromed captures with source hashes and OCR.")
 print(f"{len(cards)} valid manifests and cards. Image hashes, local links, and both archives verified.")

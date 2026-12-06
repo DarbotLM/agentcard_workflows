@@ -128,6 +128,7 @@ labels={
 }
 assert len({r["id"] for r in new_cards}|{r[0] for r in rows}) == len(rows)+len(new_cards)
 release_cards=[]
+december_cards=[]
 for r in new_cards:
     key=r["id"]; title=r["title"]; group=r["category"]
     origin,badge=labels[r["evidenceType"]]
@@ -145,7 +146,7 @@ for r in new_cards:
         "workflow":{"onFlip":"show-manifest","actions":[{"id":f"source-{i}","type":"openUrl","data":{"label":label,"url":url}} for i,(label,url) in enumerate(links,1)]},
         "metadata":{"publisher":"Microsoft","source":r["source"],"evidenceType":r["evidenceType"],"limitations":r["limitations"],"executed":False,
                     "capture":{"capturedAt":r["capturedAt"],"sha256":assets[0]["sha256"],"images":assets},
-                    **{k:r[k] for k in ("session","alternateSession","publicationDate","visibleNodes") if k in r}}
+                    **{k:r[k] for k in ("session","alternateSession","publicationDate","visibleNodes","tags","license","licenseFile","collection") if k in r}}
     }
     doc["metadata"]["ocrLayers"]=[layer_path(img["url"]) for img in assets]
     data=json.dumps(doc,ensure_ascii=False,indent=2)
@@ -156,14 +157,17 @@ for r in new_cards:
     downloads=''.join(f'<li><a href="{e(i["url"])}">{e(i["label"])}</a> · <a href="{e(i["url"])}" download>Save PNG</a></li>' for i in assets)
     steps=''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(r["steps"],1))
     references=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for label,url in links)
-    release_cards.append(f'''<article class="card" id="{key}" data-origin="{origin}" aria-labelledby="{key}-title">
+    bucket=december_cards if r.get("collection")=="december-06" else release_cards
+    tags=" · ".join(r.get("tags",[]))
+    tagged=f'<p class="note"><strong>Tags:</strong> {e(tags)}</p>' if tags else ""
+    bucket.append(f'''<article class="card" id="{key}" data-origin="{origin}" aria-labelledby="{key}-title">
 <div class="bar"><span>{e(group.upper())}</span><button type="button" aria-pressed="false" aria-controls="{key}-front {key}-back" aria-label="Flip {e(title)} for schema and feedback">Flip card</button></div>
 <h2 id="{key}-title">{e(title)}</h2>
-<div class="face front" id="{key}-front"><p>{e(r["summary"])}</p>{figures}<details><summary>Open or save captures ({len(assets)})</summary><ul>{downloads}</ul></details><ol class="flow" aria-label="Workflow steps">{steps}</ol><p class="note">{e(r["limitations"])}</p><nav aria-label="Sources for {e(title)}">{references}</nav></div>
+<div class="face front" id="{key}-front"><p>{e(r["summary"])}</p>{figures}<details><summary>Open or save captures ({len(assets)})</summary><ul>{downloads}</ul></details><ol class="flow" aria-label="Workflow steps">{steps}</ol>{tagged}<p class="note">{e(r["limitations"])}</p><nav aria-label="Sources for {e(title)}">{references}</nav></div>
 {back_face(key,title,data,assets)}
 </article>''')
 (P/"flipcards.json").write_text(json.dumps(manifests,ensure_ascii=False,indent=2)+"\n")
-(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)))
+(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)).replace("<!-- DECEMBER CARDS -->","\n".join(december_cards)))
 
 batch=manifests[9:17]
 readme="""Copilot Studio Workflow Flipcards · Batch 02

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-order-supplier-delay",
+  "title": "Order desk: supplier delay to inventory task",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Supply Chain",
+    "image": {
+      "url": "screenshots/lab-supplier-delay-activity.png",
+      "alt": "Activity: Supplier Delay routes to the Inventory Task Agent"
+    }
+  },
+  "schema": {
+    "summary": "Route a supplier delay to an inventory agent that checks stock and creates a follow-up task in Dataverse.",
+    "steps": [
+      "Use the Supplier Delay output from email classification.",
+      "Pass the email body and review deadline to Inventory Task Agent.",
+      "Use the Warehouse MCP connector to check inventory and the Dataverse MCP connector to create a follow-up task.",
+      "Return structured SKU, stock, and risk; verify the resulting task separately from the run status."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-build-an-inline-agent-for-inventory-management"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "See the core order workflow",
+          "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-build-an-inline-agent-for-inventory-management",
+    "evidenceType": "lab-run",
+    "limitations": "This is a distinct branch of the same Microsoft lab workflow. Warehouse MCP supplies mock inventory for the lab. The crop shows routing and Activity nodes, not tool payloads or the created record.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T20:49:32.355Z",
+      "sha256": "96bd400cbdde854750a7010cf4d65f8123349ec40ba4ddf1df5be253eaf8958a",
+      "images": [
+        {
+          "url": "screenshots/lab-supplier-delay-activity.png",
+          "label": "Activity: Supplier Delay routes to the Inventory Task Agent",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/supplier-delay-activity-path.png",
+          "sourceGitBlob": "d29d251cbdb99d9ad84117b0f64a37e8d808f563",
+          "sha256": "96bd400cbdde854750a7010cf4d65f8123349ec40ba4ddf1df5be253eaf8958a"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "Classify",
+      "Supplier Delay",
+      "Inventory Task Agent"
+    ],
+    "tags": [
+      "Microsoft Copilot harness",
+      "supplier delay",
+      "inventory",
+      "warehouse MCP",
+      "Dataverse task",
+      "structured output"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt",
+    "collection": "december-06",
+    "ocrLayers": [
+      "ocr/lab-supplier-delay-activity.json"
+    ]
+  }
+}

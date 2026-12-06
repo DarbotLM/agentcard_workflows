@@ -1,0 +1,331 @@
+{
+  "width": 1253,
+  "height": 660,
+  "crop": {
+    "left": 651,
+    "top": 359,
+    "right": 1904,
+    "bottom": 1019
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "083659b94c055f9e3d695edbcb6f1a9777ea8bf2b6daeb709fbdc3d0e949c1e6",
+  "imageSha256": "c37abc931f4d8d596708c45c0b9e0c891c574c83de2b57ab9ccc68d253fa7228",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "File resume in Dataverse\nAttach the resume as note\n0s\nRemember this resume",
+    "lines": [
+      {
+        "text": "File resume in Dataverse",
+        "words": [
+          {
+            "text": "File",
+            "confidence": 0.9696,
+            "boundingBox": {
+              "topLeft": {
+                "x": 585.0,
+                "y": 138.0
+              },
+              "topRight": {
+                "x": 620.0,
+                "y": 138.0
+              },
+              "bottomRight": {
+                "x": 620.0,
+                "y": 156.0
+              },
+              "bottomLeft": {
+                "x": 585.0,
+                "y": 156.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9653,
+            "boundingBox": {
+              "topLeft": {
+                "x": 629.0,
+                "y": 144.0
+              },
+              "topRight": {
+                "x": 707.0,
+                "y": 144.0
+              },
+              "bottomRight": {
+                "x": 707.0,
+                "y": 156.0
+              },
+              "bottomLeft": {
+                "x": 629.0,
+                "y": 156.0
+              }
+            }
+          },
+          {
+            "text": "in",
+            "confidence": 0.9329,
+            "boundingBox": {
+              "topLeft": {
+                "x": 716.0,
+                "y": 139.0
+              },
+              "topRight": {
+                "x": 733.0,
+                "y": 139.0
+              },
+              "bottomRight": {
+                "x": 733.0,
+                "y": 156.0
+              },
+              "bottomLeft": {
+                "x": 716.0,
+                "y": 156.0
+              }
+            }
+          },
+          {
+            "text": "Dataverse",
+            "confidence": 0.9293,
+            "boundingBox": {
+              "topLeft": {
+                "x": 743.0,
+                "y": 139.0
+              },
+              "topRight": {
+                "x": 850.0,
+                "y": 139.0
+              },
+              "bottomRight": {
+                "x": 850.0,
+                "y": 156.0
+              },
+              "bottomLeft": {
+                "x": 743.0,
+                "y": 156.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Attach the resume as note",
+        "words": [
+          {
+            "text": "Attach",
+            "confidence": 0.9682,
+            "boundingBox": {
+              "topLeft": {
+                "x": 618.0,
+                "y": 335.0
+              },
+              "topRight": {
+                "x": 688.0,
+                "y": 335.0
+              },
+              "bottomRight": {
+                "x": 688.0,
+                "y": 353.0
+              },
+              "bottomLeft": {
+                "x": 618.0,
+                "y": 353.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9652,
+            "boundingBox": {
+              "topLeft": {
+                "x": 696.0,
+                "y": 335.0
+              },
+              "topRight": {
+                "x": 731.0,
+                "y": 335.0
+              },
+              "bottomRight": {
+                "x": 731.0,
+                "y": 353.0
+              },
+              "bottomLeft": {
+                "x": 696.0,
+                "y": 353.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9593,
+            "boundingBox": {
+              "topLeft": {
+                "x": 740.0,
+                "y": 341.0
+              },
+              "topRight": {
+                "x": 818.0,
+                "y": 341.0
+              },
+              "bottomRight": {
+                "x": 818.0,
+                "y": 353.0
+              },
+              "bottomLeft": {
+                "x": 740.0,
+                "y": 353.0
+              }
+            }
+          },
+          {
+            "text": "as",
+            "confidence": 0.9593,
+            "boundingBox": {
+              "topLeft": {
+                "x": 827.0,
+                "y": 341.0
+              },
+              "topRight": {
+                "x": 848.0,
+                "y": 341.0
+              },
+              "bottomRight": {
+                "x": 848.0,
+                "y": 353.0
+              },
+              "bottomLeft": {
+                "x": 827.0,
+                "y": 353.0
+              }
+            }
+          },
+          {
+            "text": "note",
+            "confidence": 0.9658,
+            "boundingBox": {
+              "topLeft": {
+                "x": 876.0,
+                "y": 338.0
+              },
+              "topRight": {
+                "x": 924.0,
+                "y": 338.0
+              },
+              "bottomRight": {
+                "x": 924.0,
+                "y": 353.0
+              },
+              "bottomLeft": {
+                "x": 876.0,
+                "y": 353.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "0s",
+        "words": [
+          {
+            "text": "0s",
+            "confidence": 0.9113,
+            "boundingBox": {
+              "topLeft": {
+                "x": 660.0,
+                "y": 374.0
+              },
+              "topRight": {
+                "x": 688.0,
+                "y": 374.0
+              },
+              "bottomRight": {
+                "x": 688.0,
+                "y": 399.0
+              },
+              "bottomLeft": {
+                "x": 660.0,
+                "y": 399.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Remember this resume",
+        "words": [
+          {
+            "text": "Remember",
+            "confidence": 0.9651,
+            "boundingBox": {
+              "topLeft": {
+                "x": 654.0,
+                "y": 533.0
+              },
+              "topRight": {
+                "x": 772.0,
+                "y": 533.0
+              },
+              "bottomRight": {
+                "x": 772.0,
+                "y": 551.0
+              },
+              "bottomLeft": {
+                "x": 654.0,
+                "y": 551.0
+              }
+            }
+          },
+          {
+            "text": "this",
+            "confidence": 0.9605,
+            "boundingBox": {
+              "topLeft": {
+                "x": 779.0,
+                "y": 533.0
+              },
+              "topRight": {
+                "x": 818.0,
+                "y": 533.0
+              },
+              "bottomRight": {
+                "x": 818.0,
+                "y": 551.0
+              },
+              "bottomLeft": {
+                "x": 779.0,
+                "y": 551.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9678,
+            "boundingBox": {
+              "topLeft": {
+                "x": 827.0,
+                "y": 539.0
+              },
+              "topRight": {
+                "x": 905.0,
+                "y": 539.0
+              },
+              "bottomRight": {
+                "x": 905.0,
+                "y": 551.0
+              },
+              "bottomLeft": {
+                "x": 827.0,
+                "y": 551.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

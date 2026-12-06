@@ -1,0 +1,92 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "academy-resume-recruiter-handoff",
+  "title": "Resume intake: match, hand off, notify in Teams",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "HR",
+    "image": {
+      "url": "screenshots/academy-recruiter-handoff-build.png",
+      "alt": "Build: role matching, Hiring Agent handoff, and Teams notification"
+    }
+  },
+  "schema": {
+    "summary": "Extend resume filing with an inline role-matching agent, a published Hiring Agent, and a recruiter notification in Teams.",
+    "steps": [
+      "Read the processed resume references from the earlier filing steps.",
+      "Use the inline Match to an open role agent to read the PDF and identify a role.",
+      "Hand off to the published Hiring Agent to process the match.",
+      "Post a recruiter Adaptive Card using the Microsoft Teams action."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "See the prior resume-filing workflow",
+          "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/",
+    "evidenceType": "lab-designer",
+    "limitations": "The Build capture shows the three downstream nodes. The Activity crop excludes recipient, message ID and other run details; it does not independently verify delivery. This extends the earlier filing example rather than replacing its separate human-review module.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T20:49:32.355Z",
+      "sha256": "d85bfd9bb3a3784d71c9d91b1388425293df0d50345d4f96988ae0020f24ce97",
+      "images": [
+        {
+          "url": "screenshots/academy-recruiter-handoff-build.png",
+          "label": "Build: role matching, Hiring Agent handoff, and Teams notification",
+          "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/08-workflow-agents/assets/m08-8-4-9-node-setup-complete.png",
+          "sourceGitBlob": "de28554708a31cef8993a68507801e7f590d249a",
+          "sha256": "d85bfd9bb3a3784d71c9d91b1388425293df0d50345d4f96988ae0020f24ce97"
+        },
+        {
+          "url": "screenshots/academy-recruiter-handoff-activity.png",
+          "label": "Activity: filing feeds the role-match, Hiring Agent, and Teams steps",
+          "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/08-workflow-agents/assets/m08-8-4-11-teams-card-run-succeeded.png",
+          "sourceGitBlob": "a894b00c64fd28d106111fa313ec940388b41493",
+          "sha256": "25cdfc9f329f859b4006363714e0758941acf896aa8e25c482f149ae2662f308"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "Match to an open role",
+      "Hand off to the Hiring Agent",
+      "Notify the recruiter in Teams"
+    ],
+    "tags": [
+      "Microsoft Copilot harness",
+      "inline agent",
+      "published agent",
+      "Hiring Agent",
+      "Microsoft Teams",
+      "Adaptive Card",
+      "Agent Academy Mission 08"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-agent-academy-license.txt",
+    "collection": "december-06",
+    "ocrLayers": [
+      "ocr/academy-recruiter-handoff-build.json",
+      "ocr/academy-recruiter-handoff-activity.json"
+    ]
+  }
+}

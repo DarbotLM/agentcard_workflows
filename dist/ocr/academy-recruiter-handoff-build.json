@@ -1,0 +1,392 @@
+{
+  "width": 1263,
+  "height": 710,
+  "crop": {
+    "left": 297,
+    "top": 156,
+    "right": 1560,
+    "bottom": 866
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "39906e1aef57f6c474d599b5780774477763574b1ad090bbc0f548355040a805",
+  "imageSha256": "d85bfd9bb3a3784d71c9d91b1388425293df0d50345d4f96988ae0020f24ce97",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Match to an open role\nHand off to the Hiring Agent\nNotify the recruiter in Teams",
+    "lines": [
+      {
+        "text": "Match to an open role",
+        "words": [
+          {
+            "text": "Match",
+            "confidence": 0.9612,
+            "boundingBox": {
+              "topLeft": {
+                "x": 536.0,
+                "y": 119.0
+              },
+              "topRight": {
+                "x": 602.0,
+                "y": 119.0
+              },
+              "bottomRight": {
+                "x": 602.0,
+                "y": 137.0
+              },
+              "bottomLeft": {
+                "x": 536.0,
+                "y": 137.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9612,
+            "boundingBox": {
+              "topLeft": {
+                "x": 611.0,
+                "y": 122.0
+              },
+              "topRight": {
+                "x": 632.0,
+                "y": 122.0
+              },
+              "bottomRight": {
+                "x": 632.0,
+                "y": 137.0
+              },
+              "bottomLeft": {
+                "x": 611.0,
+                "y": 137.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9647,
+            "boundingBox": {
+              "topLeft": {
+                "x": 641.0,
+                "y": 125.0
+              },
+              "topRight": {
+                "x": 665.0,
+                "y": 125.0
+              },
+              "bottomRight": {
+                "x": 665.0,
+                "y": 137.0
+              },
+              "bottomLeft": {
+                "x": 641.0,
+                "y": 137.0
+              }
+            }
+          },
+          {
+            "text": "open",
+            "confidence": 0.9647,
+            "boundingBox": {
+              "topLeft": {
+                "x": 674.0,
+                "y": 125.0
+              },
+              "topRight": {
+                "x": 728.0,
+                "y": 125.0
+              },
+              "bottomRight": {
+                "x": 728.0,
+                "y": 143.0
+              },
+              "bottomLeft": {
+                "x": 674.0,
+                "y": 143.0
+              }
+            }
+          },
+          {
+            "text": "role",
+            "confidence": 0.9647,
+            "boundingBox": {
+              "topLeft": {
+                "x": 738.0,
+                "y": 119.0
+              },
+              "topRight": {
+                "x": 778.0,
+                "y": 119.0
+              },
+              "bottomRight": {
+                "x": 778.0,
+                "y": 137.0
+              },
+              "bottomLeft": {
+                "x": 738.0,
+                "y": 137.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Hand off to the Hiring Agent",
+        "words": [
+          {
+            "text": "Hand",
+            "confidence": 0.9699,
+            "boundingBox": {
+              "topLeft": {
+                "x": 571.0,
+                "y": 316.0
+              },
+              "topRight": {
+                "x": 627.0,
+                "y": 316.0
+              },
+              "bottomRight": {
+                "x": 627.0,
+                "y": 334.0
+              },
+              "bottomLeft": {
+                "x": 571.0,
+                "y": 334.0
+              }
+            }
+          },
+          {
+            "text": "off",
+            "confidence": 0.9562,
+            "boundingBox": {
+              "topLeft": {
+                "x": 636.0,
+                "y": 316.0
+              },
+              "topRight": {
+                "x": 666.0,
+                "y": 316.0
+              },
+              "bottomRight": {
+                "x": 666.0,
+                "y": 334.0
+              },
+              "bottomLeft": {
+                "x": 636.0,
+                "y": 334.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9562,
+            "boundingBox": {
+              "topLeft": {
+                "x": 673.0,
+                "y": 319.0
+              },
+              "topRight": {
+                "x": 694.0,
+                "y": 319.0
+              },
+              "bottomRight": {
+                "x": 694.0,
+                "y": 334.0
+              },
+              "bottomLeft": {
+                "x": 673.0,
+                "y": 334.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9698,
+            "boundingBox": {
+              "topLeft": {
+                "x": 702.0,
+                "y": 316.0
+              },
+              "topRight": {
+                "x": 737.0,
+                "y": 316.0
+              },
+              "bottomRight": {
+                "x": 737.0,
+                "y": 334.0
+              },
+              "bottomLeft": {
+                "x": 702.0,
+                "y": 334.0
+              }
+            }
+          },
+          {
+            "text": "Hiring",
+            "confidence": 0.964,
+            "boundingBox": {
+              "topLeft": {
+                "x": 746.0,
+                "y": 317.0
+              },
+              "topRight": {
+                "x": 811.0,
+                "y": 317.0
+              },
+              "bottomRight": {
+                "x": 811.0,
+                "y": 340.0
+              },
+              "bottomLeft": {
+                "x": 746.0,
+                "y": 340.0
+              }
+            }
+          },
+          {
+            "text": "Agent",
+            "confidence": 0.9181,
+            "boundingBox": {
+              "topLeft": {
+                "x": 819.0,
+                "y": 317.0
+              },
+              "topRight": {
+                "x": 885.0,
+                "y": 317.0
+              },
+              "bottomRight": {
+                "x": 885.0,
+                "y": 340.0
+              },
+              "bottomLeft": {
+                "x": 819.0,
+                "y": 340.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Notify the recruiter in Teams",
+        "words": [
+          {
+            "text": "Notify",
+            "confidence": 0.9581,
+            "boundingBox": {
+              "topLeft": {
+                "x": 606.0,
+                "y": 514.0
+              },
+              "topRight": {
+                "x": 673.0,
+                "y": 514.0
+              },
+              "bottomRight": {
+                "x": 673.0,
+                "y": 538.0
+              },
+              "bottomLeft": {
+                "x": 606.0,
+                "y": 538.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9698,
+            "boundingBox": {
+              "topLeft": {
+                "x": 680.0,
+                "y": 514.0
+              },
+              "topRight": {
+                "x": 715.0,
+                "y": 514.0
+              },
+              "bottomRight": {
+                "x": 715.0,
+                "y": 532.0
+              },
+              "bottomLeft": {
+                "x": 680.0,
+                "y": 532.0
+              }
+            }
+          },
+          {
+            "text": "recruiter",
+            "confidence": 0.9652,
+            "boundingBox": {
+              "topLeft": {
+                "x": 724.0,
+                "y": 515.0
+              },
+              "topRight": {
+                "x": 815.0,
+                "y": 515.0
+              },
+              "bottomRight": {
+                "x": 815.0,
+                "y": 532.0
+              },
+              "bottomLeft": {
+                "x": 724.0,
+                "y": 532.0
+              }
+            }
+          },
+          {
+            "text": "in",
+            "confidence": 0.9613,
+            "boundingBox": {
+              "topLeft": {
+                "x": 823.0,
+                "y": 515.0
+              },
+              "topRight": {
+                "x": 841.0,
+                "y": 515.0
+              },
+              "bottomRight": {
+                "x": 841.0,
+                "y": 532.0
+              },
+              "bottomLeft": {
+                "x": 823.0,
+                "y": 532.0
+              }
+            }
+          },
+          {
+            "text": "Teams",
+            "confidence": 0.9602,
+            "boundingBox": {
+              "topLeft": {
+                "x": 849.0,
+                "y": 515.0
+              },
+              "topRight": {
+                "x": 917.0,
+                "y": 515.0
+              },
+              "bottomRight": {
+                "x": 917.0,
+                "y": 532.0
+              },
+              "bottomLeft": {
+                "x": 849.0,
+                "y": 532.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

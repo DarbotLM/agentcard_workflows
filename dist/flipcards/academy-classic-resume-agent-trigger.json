@@ -1,0 +1,85 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "academy-classic-resume-agent-trigger",
+  "title": "Classic resume intake: file, upload, invoke agent",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "HR",
+    "image": {
+      "url": "screenshots/academy-classic-resume-trigger.png",
+      "alt": "Classic designer: convert email, create resume row, upload file, and call the agent"
+    }
+  },
+  "schema": {
+    "summary": "Compare the standard-harness implementation: a Power Automate event flow prepares the resume and passes its record data to a Copilot Studio agent.",
+    "steps": [
+      "Trigger the cloud flow when an applicant email arrives and iterate attachments.",
+      "Convert the message body to text.",
+      "Create the Dataverse resume row and upload the resume file.",
+      "Send the resulting resume fields to the Hiring Agent for further processing."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/agent-academy/operative/04-automate-triggers/"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Compare the newer Copilot Studio workflow",
+          "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/agent-academy/operative/04-automate-triggers/",
+    "evidenceType": "lab-designer",
+    "limitations": "This is the classic Power Automate designer used by the Copilot Studio standard-harness lab, not the newer Workflows canvas. The crop shows the connected action sequence, not the trigger filters or the downstream Teams delivery.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T20:49:32.355Z",
+      "sha256": "cc0f7c6f05083fd8251b296116de891ebbe8999a1a83435b30e47375b4d5a0ba",
+      "images": [
+        {
+          "url": "screenshots/academy-classic-resume-trigger.png",
+          "label": "Classic designer: convert email, create resume row, upload file, and call the agent",
+          "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative/04-automate-triggers/assets/03_saveTriggerFlow.png",
+          "sourceGitBlob": "b2b087292a9cf2dba96eca95cdd2633d884c7725",
+          "sha256": "cc0f7c6f05083fd8251b296116de891ebbe8999a1a83435b30e47375b4d5a0ba"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "Html to text",
+      "Add a new Resume row",
+      "Upload Resume File",
+      "Sends a prompt to the specified copilot for processing"
+    ],
+    "tags": [
+      "standard harness",
+      "Power Automate",
+      "event trigger",
+      "Outlook",
+      "Dataverse",
+      "Hiring Agent",
+      "Agent Academy Classic"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-agent-academy-license.txt",
+    "collection": "december-06",
+    "ocrLayers": [
+      "ocr/academy-classic-resume-trigger.json"
+    ]
+  }
+}

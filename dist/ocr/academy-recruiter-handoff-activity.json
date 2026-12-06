@@ -1,0 +1,441 @@
+{
+  "width": 654,
+  "height": 272,
+  "crop": {
+    "left": 656,
+    "top": 433,
+    "right": 1310,
+    "bottom": 705
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "27871ba86c19d5cace3e6c157fa95d2f7c28825e602f5dfa0d66c9d6bd69b221",
+  "imageSha256": "25cdfc9f329f859b4006363714e0758941acf896aa8e25c482f149ae2662f308",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "File resume in\nMatch to an open role\nAttach the resume as note\noff to the Hiring Agent",
+    "lines": [
+      {
+        "text": "File resume in",
+        "words": [
+          {
+            "text": "File",
+            "confidence": 0.9574,
+            "boundingBox": {
+              "topLeft": {
+                "x": 77.0,
+                "y": 50.0
+              },
+              "topRight": {
+                "x": 91.5,
+                "y": 50.0
+              },
+              "bottomRight": {
+                "x": 91.5,
+                "y": 63.0
+              },
+              "bottomLeft": {
+                "x": 77.0,
+                "y": 63.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.906,
+            "boundingBox": {
+              "topLeft": {
+                "x": 93.0,
+                "y": 52.0
+              },
+              "topRight": {
+                "x": 164.0,
+                "y": 52.0
+              },
+              "bottomRight": {
+                "x": 164.0,
+                "y": 59.0
+              },
+              "bottomLeft": {
+                "x": 93.0,
+                "y": 59.0
+              }
+            }
+          },
+          {
+            "text": "in",
+            "confidence": 0.9322,
+            "boundingBox": {
+              "topLeft": {
+                "x": 119.0,
+                "y": 50.0
+              },
+              "topRight": {
+                "x": 127.0,
+                "y": 50.0
+              },
+              "bottomRight": {
+                "x": 127.0,
+                "y": 63.0
+              },
+              "bottomLeft": {
+                "x": 119.0,
+                "y": 63.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Match to an open role",
+        "words": [
+          {
+            "text": "Match",
+            "confidence": 0.9417,
+            "boundingBox": {
+              "topLeft": {
+                "x": 420.5,
+                "y": 78.0
+              },
+              "topRight": {
+                "x": 497.5,
+                "y": 78.0
+              },
+              "bottomRight": {
+                "x": 497.5,
+                "y": 86.0
+              },
+              "bottomLeft": {
+                "x": 420.5,
+                "y": 86.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.967,
+            "boundingBox": {
+              "topLeft": {
+                "x": 443.5,
+                "y": 73.0
+              },
+              "topRight": {
+                "x": 450.5,
+                "y": 73.0
+              },
+              "bottomRight": {
+                "x": 450.5,
+                "y": 89.0
+              },
+              "bottomLeft": {
+                "x": 443.5,
+                "y": 89.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.944,
+            "boundingBox": {
+              "topLeft": {
+                "x": 454.5,
+                "y": 73.0
+              },
+              "topRight": {
+                "x": 461.5,
+                "y": 73.0
+              },
+              "bottomRight": {
+                "x": 461.5,
+                "y": 89.0
+              },
+              "bottomLeft": {
+                "x": 454.5,
+                "y": 89.0
+              }
+            }
+          },
+          {
+            "text": "open",
+            "confidence": 0.9228,
+            "boundingBox": {
+              "topLeft": {
+                "x": 465.0,
+                "y": 73.0
+              },
+              "topRight": {
+                "x": 480.0,
+                "y": 73.0
+              },
+              "bottomRight": {
+                "x": 480.0,
+                "y": 89.0
+              },
+              "bottomLeft": {
+                "x": 465.0,
+                "y": 89.0
+              }
+            }
+          },
+          {
+            "text": "role",
+            "confidence": 0.8975,
+            "boundingBox": {
+              "topLeft": {
+                "x": 483.5,
+                "y": 73.0
+              },
+              "topRight": {
+                "x": 498.5,
+                "y": 73.0
+              },
+              "bottomRight": {
+                "x": 498.5,
+                "y": 89.0
+              },
+              "bottomLeft": {
+                "x": 483.5,
+                "y": 89.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Attach the resume as note",
+        "words": [
+          {
+            "text": "Attach",
+            "confidence": 0.8059,
+            "boundingBox": {
+              "topLeft": {
+                "x": 88.0,
+                "y": 112.5
+              },
+              "topRight": {
+                "x": 111.5,
+                "y": 112.5
+              },
+              "bottomRight": {
+                "x": 111.5,
+                "y": 126.5
+              },
+              "bottomLeft": {
+                "x": 88.0,
+                "y": 126.5
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.97,
+            "boundingBox": {
+              "topLeft": {
+                "x": 114.5,
+                "y": 112.5
+              },
+              "topRight": {
+                "x": 125.5,
+                "y": 112.5
+              },
+              "bottomRight": {
+                "x": 125.5,
+                "y": 126.5
+              },
+              "bottomLeft": {
+                "x": 114.5,
+                "y": 126.5
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9626,
+            "boundingBox": {
+              "topLeft": {
+                "x": 128.5,
+                "y": 112.5
+              },
+              "topRight": {
+                "x": 152.5,
+                "y": 112.5
+              },
+              "bottomRight": {
+                "x": 152.5,
+                "y": 126.5
+              },
+              "bottomLeft": {
+                "x": 128.5,
+                "y": 126.5
+              }
+            }
+          },
+          {
+            "text": "as",
+            "confidence": 0.9383,
+            "boundingBox": {
+              "topLeft": {
+                "x": 155.5,
+                "y": 112.5
+              },
+              "topRight": {
+                "x": 163.0,
+                "y": 112.5
+              },
+              "bottomRight": {
+                "x": 163.0,
+                "y": 126.5
+              },
+              "bottomLeft": {
+                "x": 155.5,
+                "y": 126.5
+              }
+            }
+          },
+          {
+            "text": "note",
+            "confidence": 0.9646,
+            "boundingBox": {
+              "topLeft": {
+                "x": 173.0,
+                "y": 112.5
+              },
+              "topRight": {
+                "x": 188.5,
+                "y": 112.5
+              },
+              "bottomRight": {
+                "x": 188.5,
+                "y": 126.5
+              },
+              "bottomLeft": {
+                "x": 173.0,
+                "y": 126.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "off to the Hiring Agent",
+        "words": [
+          {
+            "text": "off",
+            "confidence": 0.9494,
+            "boundingBox": {
+              "topLeft": {
+                "x": 450.5,
+                "y": 135.0
+              },
+              "topRight": {
+                "x": 461.5,
+                "y": 135.0
+              },
+              "bottomRight": {
+                "x": 461.5,
+                "y": 151.0
+              },
+              "bottomLeft": {
+                "x": 450.5,
+                "y": 151.0
+              }
+            }
+          },
+          {
+            "text": "to",
+            "confidence": 0.9494,
+            "boundingBox": {
+              "topLeft": {
+                "x": 464.0,
+                "y": 135.0
+              },
+              "topRight": {
+                "x": 471.0,
+                "y": 135.0
+              },
+              "bottomRight": {
+                "x": 471.0,
+                "y": 151.0
+              },
+              "bottomLeft": {
+                "x": 464.0,
+                "y": 151.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9642,
+            "boundingBox": {
+              "topLeft": {
+                "x": 473.5,
+                "y": 135.0
+              },
+              "topRight": {
+                "x": 484.5,
+                "y": 135.0
+              },
+              "bottomRight": {
+                "x": 484.5,
+                "y": 151.0
+              },
+              "bottomLeft": {
+                "x": 473.5,
+                "y": 151.0
+              }
+            }
+          },
+          {
+            "text": "Hiring",
+            "confidence": 0.9592,
+            "boundingBox": {
+              "topLeft": {
+                "x": 487.0,
+                "y": 135.0
+              },
+              "topRight": {
+                "x": 508.5,
+                "y": 135.0
+              },
+              "bottomRight": {
+                "x": 508.5,
+                "y": 151.0
+              },
+              "bottomLeft": {
+                "x": 487.0,
+                "y": 151.0
+              }
+            }
+          },
+          {
+            "text": "Agent",
+            "confidence": 0.9655,
+            "boundingBox": {
+              "topLeft": {
+                "x": 512.0,
+                "y": 135.0
+              },
+              "topRight": {
+                "x": 532.5,
+                "y": 135.0
+              },
+              "bottomRight": {
+                "x": 532.5,
+                "y": 151.0
+              },
+              "bottomLeft": {
+                "x": 512.0,
+                "y": 151.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

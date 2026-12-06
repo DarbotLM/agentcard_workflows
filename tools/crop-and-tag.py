@@ -76,5 +76,9 @@ def handle(entry):
     (ocr/(Path(name).stem+'.json')).write_text(json.dumps(details,indent=2,ensure_ascii=False)+'\n')
     return name,sum(len(l['words']) for l in rows)
 os.environ.setdefault('OMP_THREAD_LIMIT','1')
+selected=set(sys.argv[1:])
+if selected-spec.keys():
+    sys.exit('Unknown screenshot names: '+', '.join(sorted(selected-spec.keys())))
+entries=[(name, box) for name,box in sorted(spec.items()) if not selected or name in selected]
 with ThreadPoolExecutor(max_workers=4) as pool:
-    for name,count in pool.map(handle,sorted(spec.items())): print(count,name)
+    for name,count in pool.map(handle,entries): print(count,name)

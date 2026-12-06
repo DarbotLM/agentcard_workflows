@@ -11,6 +11,12 @@
     1750,
     660
   ],
+  "academy-classic-resume-trigger.png": [
+    1347,
+    175,
+    1910,
+    1218
+  ],
   "academy-m09-9-2-4-branch-structure.png": [
     247,
     76,
@@ -28,6 +34,30 @@
     192,
     1919,
     980
+  ],
+  "academy-recruiter-handoff-activity.png": [
+    656,
+    433,
+    1310,
+    705
+  ],
+  "academy-recruiter-handoff-build.png": [
+    297,
+    156,
+    1560,
+    866
+  ],
+  "academy-resume-filing-activity.png": [
+    651,
+    359,
+    1904,
+    1019
+  ],
+  "academy-resume-filing-build.png": [
+    358,
+    121,
+    1911,
+    842
   ],
   "accountant-document-intake.png": [
     176,
@@ -143,11 +173,29 @@
     875,
     160
   ],
+  "lab-price-quote-activity.png": [
+    1200,
+    775,
+    2180,
+    1440
+  ],
+  "lab-price-quote-designer.png": [
+    747,
+    742,
+    3100,
+    1460
+  ],
   "lab-skill-rfp-draft.png": [
     226,
     622,
     1086,
     960
+  ],
+  "lab-supplier-delay-activity.png": [
+    972,
+    169,
+    2125,
+    964
   ],
   "lab-todo-time-block.png": [
     282,

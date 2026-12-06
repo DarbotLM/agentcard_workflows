@@ -6,8 +6,601 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script><script src="workflow-ocr.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>33 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Explore workflow captures from Microsoft Ignite, Microsoft Mechanics, Labs, Learn, and the Copilot Studio Gallery. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>38 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
+<section id="december-additions" aria-labelledby="december-title"><h2 class="batch-title" id="december-title">December 6 additions</h2><p class="batch-note">Follow two specialist order-desk branches and compare three stages or versions of resume intake. Each crop shows the connected workflow, not the surrounding app.</p><div class="gallery"><article class="card" id="lab-order-quote-specialist" data-origin="lab" aria-labelledby="lab-order-quote-specialist-title">
+<div class="bar"><span>SALES OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="lab-order-quote-specialist-front lab-order-quote-specialist-back" aria-label="Flip Order desk: reusable price quote agent for schema and feedback">Flip card</button></div>
+<h2 id="lab-order-quote-specialist-title">Order desk: reusable price quote agent</h2>
+<div class="face front" id="lab-order-quote-specialist-front"><p>Send classified quote requests to a published specialist instead of adding quoting logic directly to the mailbox workflow.</p><a class="shot" href="screenshots/lab-price-quote-designer.png"><img loading="lazy" src="screenshots/lab-price-quote-designer.png" alt="Build: mailbox trigger, classification, and the Quote Request branch"></a><small>Microsoft training screenshot · Build: mailbox trigger, classification, and the Quote Request branch</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/lab-price-quote-designer.png">Build: mailbox trigger, classification, and the Quote Request branch</a> · <a href="screenshots/lab-price-quote-designer.png" download>Save PNG</a></li><li><a href="screenshots/lab-price-quote-activity.png">Activity: highlighted Quote Request path into the Agent node</a> · <a href="screenshots/lab-price-quote-activity.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger on a matching Outlook email and classify the body.</li><li><span>02</span>Route Quote Request to the published Price Quote Agent.</li><li><span>03</span>Pass sender and body as dynamic inputs. The specialist uses catalog knowledge, Dataverse account data, and mail tools.</li><li><span>04</span>Check the Activity path, then verify the delivered quote in the test mailbox separately.</li></ol><p class="note"><strong>Tags:</strong> Microsoft Copilot harness · Outlook · Classify · published agent · SharePoint · Dataverse MCP · quote request</p><p class="note">The designer shows the Agent node; the lab documents which published agent is selected. The Activity crop shows routing, not mail delivery. The sample has no explicit approval gate on this branch; use a review step before enabling real customer sends.</p><nav aria-label="Sources for Order desk: reusable price quote agent"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management">See the core order workflow</a></nav></div>
+<div class="face back" id="lab-order-quote-specialist-back" hidden>
+<div class="rating" role="group" aria-label="Rate Order desk: reusable price quote agent">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Build: mailbox trigger, classification, and the Quote Request branch</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-price-quote-designer.png" alt="Build: mailbox trigger, classification, and the Quote Request branch" width="2353" height="718"><svg class="ocr-overlay" viewBox="0 0 2353 718" aria-hidden="true"><rect x="1085.0" y="118.0" width="56.0" height="20.0"/><rect x="611.0" y="211.0" width="74.0" height="29.0"/><rect x="149.0" y="222.0" width="53.0" height="16.0"/><rect x="227.0" y="227.0" width="37.0" height="11.0"/><rect x="270.0" y="222.0" width="49.0" height="16.0"/><rect x="327.0" y="223.0" width="61.0" height="15.0"/><rect x="1086.0" y="284.0" width="89.0" height="20.0"/><rect x="1181.0" y="283.0" width="40.0" height="16.0"/><rect x="1226.0" y="284.0" width="57.0" height="20.0"/><rect x="635.0" y="307.0" width="57.0" height="17.0"/><rect x="700.0" y="307.0" width="73.0" height="20.0"/><rect x="637.0" y="377.0" width="76.0" height="21.0"/><rect x="721.0" y="377.0" width="50.0" height="21.0"/><rect x="623.0" y="449.0" width="90.0" height="15.0"/><rect x="720.0" y="449.0" width="65.0" height="20.0"/><rect x="1085.0" y="446.0" width="68.0" height="21.0"/><rect x="1554.0" y="447.0" width="66.0" height="15.0"/><rect x="1628.0" y="447.0" width="59.0" height="15.0"/><rect x="2021.0" y="439.0" width="55.0" height="18.0"/><rect x="678.0" y="519.0" width="52.0" height="16.0"/><rect x="2103.0" y="529.0" width="12.0" height="16.0"/><rect x="2092.0" y="600.0" width="33.0" height="16.0"/><rect x="1085.0" y="608.0" width="69.0" height="30.0"/><rect x="1163.0" y="608.0" width="47.0" height="30.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (24)</option><option value="0">Agent · 97%</option><option value="1">Classify · 95%</option><option value="2">When · 97%</option><option value="3">new · 97%</option><option value="4">email · 93%</option><option value="5">arrives · 92%</option><option value="6">Inventory · 97%</option><option value="7">Task · 97%</option><option value="8">Agent · 96%</option><option value="9">Quote · 97%</option><option value="10">Request · 96%</option><option value="11">Supplier · 97%</option><option value="12">Delay · 97%</option><option value="13">Customer · 97%</option><option value="14">Inquiry · 96%</option><option value="15">Copilot · 93%</option><option value="16">Human · 87%</option><option value="17">review · 92%</option><option value="18">If/Else · 90%</option><option value="19">Other · 97%</option><option value="20">If · 89%</option><option value="21">Else · 97%</option><option value="22">Archive · 96%</option><option value="23">email · 97%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-price-quote-designer.png">Open crop full size</a><a href="ocr/lab-price-quote-designer.json" download>Download OCR JSON</a></nav></details><details class="ocr-capture"><summary>Activity: highlighted Quote Request path into the Agent node</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-price-quote-activity.png" alt="Activity: highlighted Quote Request path into the Agent node" width="980" height="665"><svg class="ocr-overlay" viewBox="0 0 980 665" aria-hidden="true"><rect x="632.0" y="64.0" width="56.0" height="20.0"/><rect x="674.0" y="93.0" width="45.0" height="29.0"/><rect x="162.0" y="173.0" width="70.0" height="21.0"/><rect x="205.0" y="208.0" width="55.0" height="13.0"/><rect x="633.0" y="230.0" width="89.0" height="20.0"/><rect x="728.0" y="229.0" width="40.0" height="16.0"/><rect x="773.0" y="230.0" width="57.0" height="20.0"/><rect x="675.0" y="267.0" width="64.0" height="17.0"/><rect x="757.0" y="267.0" width="17.0" height="13.0"/><rect x="184.0" y="365.0" width="76.0" height="21.0"/><rect x="268.0" y="365.0" width="50.0" height="21.0"/><rect x="632.0" y="393.0" width="68.0" height="21.0"/><rect x="675.0" y="430.0" width="64.0" height="17.0"/><rect x="170.0" y="437.0" width="90.0" height="15.0"/><rect x="267.0" y="437.0" width="65.0" height="20.0"/><rect x="225.0" y="507.0" width="52.0" height="16.0"/><rect x="632.0" y="559.0" width="69.0" height="16.0"/><rect x="708.0" y="559.0" width="49.0" height="16.0"/><rect x="675.0" y="596.0" width="99.0" height="17.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (19)</option><option value="0">Agent · 97%</option><option value="1">1m5s · 86%</option><option value="2">Classify · 95%</option><option value="3">1m23s · 74%</option><option value="4">Inventory · 97%</option><option value="5">Task · 97%</option><option value="6">Agent · 96%</option><option value="7">Skipped · 93%</option><option value="8">Os · 82%</option><option value="9">Supplier · 97%</option><option value="10">Delay · 97%</option><option value="11">Copilot · 93%</option><option value="12">Skipped · 93%</option><option value="13">Customer · 97%</option><option value="14">Inquiry · 95%</option><option value="15">Other · 97%</option><option value="16">Archive · 96%</option><option value="17">email · 97%</option><option value="18">Skipped · 93%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-price-quote-activity.png">Open crop full size</a><a href="ocr/lab-price-quote-activity.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Order desk: reusable price quote agent card details">
+<button type="button" id="lab-order-quote-specialist-schema-tab" role="tab" aria-selected="true" aria-controls="lab-order-quote-specialist-schema-panel">Schema</button>
+<button type="button" id="lab-order-quote-specialist-comments-tab" role="tab" aria-selected="false" aria-controls="lab-order-quote-specialist-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-order-quote-specialist-schema-panel" role="tabpanel" aria-labelledby="lab-order-quote-specialist-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-order-quote-specialist.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Order desk: reusable price quote agent">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;lab-order-quote-specialist&quot;,
+  &quot;title&quot;: &quot;Order desk: reusable price quote agent&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Sales Operations&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/lab-price-quote-designer.png&quot;,
+      &quot;alt&quot;: &quot;Build: mailbox trigger, classification, and the Quote Request branch&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Send classified quote requests to a published specialist instead of adding quoting logic directly to the mailbox workflow.&quot;,
+    &quot;steps&quot;: [
+      &quot;Trigger on a matching Outlook email and classify the body.&quot;,
+      &quot;Route Quote Request to the published Price Quote Agent.&quot;,
+      &quot;Pass sender and body as dynamic inputs. The specialist uses catalog knowledge, Dataverse account data, and mail tools.&quot;,
+      &quot;Check the Activity path, then verify the delivered quote in the test mailbox separately.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the core order workflow&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;The designer shows the Agent node; the lab documents which published agent is selected. The Activity crop shows routing, not mail delivery. The sample has no explicit approval gate on this branch; use a review step before enabling real customer sends.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T20:49:32.355Z&quot;,
+      &quot;sha256&quot;: &quot;6113b16f18dee7d17b9ad037e36a69383ae8b5e05774189fdaa9e7051b143377&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/lab-price-quote-designer.png&quot;,
+          &quot;label&quot;: &quot;Build: mailbox trigger, classification, and the Quote Request branch&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/quote-request-workflow-published.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;f276d76d4cd357908242db7e69fdb9752f043815&quot;,
+          &quot;sha256&quot;: &quot;6113b16f18dee7d17b9ad037e36a69383ae8b5e05774189fdaa9e7051b143377&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/lab-price-quote-activity.png&quot;,
+          &quot;label&quot;: &quot;Activity: highlighted Quote Request path into the Agent node&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/quote-request-activity-path.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;fe9ad031f15078f531e4a84079b434dd31e11076&quot;,
+          &quot;sha256&quot;: &quot;779cafc9e5668bb9c8f98342585b22321b5c0832235dbf188903937051d746ba&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;When a new email arrives&quot;,
+      &quot;Classify&quot;,
+      &quot;Quote Request&quot;,
+      &quot;Agent&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;Microsoft Copilot harness&quot;,
+      &quot;Outlook&quot;,
+      &quot;Classify&quot;,
+      &quot;published agent&quot;,
+      &quot;SharePoint&quot;,
+      &quot;Dataverse MCP&quot;,
+      &quot;quote request&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-labs-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/lab-price-quote-designer.json&quot;,
+      &quot;ocr/lab-price-quote-activity.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="lab-order-quote-specialist-comments-panel" role="tabpanel" aria-labelledby="lab-order-quote-specialist-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-order-quote-specialist-comment">Add a comment</label>
+<textarea id="lab-order-quote-specialist-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="lab-order-supplier-delay" data-origin="lab" aria-labelledby="lab-order-supplier-delay-title">
+<div class="bar"><span>SUPPLY CHAIN</span><button type="button" aria-pressed="false" aria-controls="lab-order-supplier-delay-front lab-order-supplier-delay-back" aria-label="Flip Order desk: supplier delay to inventory task for schema and feedback">Flip card</button></div>
+<h2 id="lab-order-supplier-delay-title">Order desk: supplier delay to inventory task</h2>
+<div class="face front" id="lab-order-supplier-delay-front"><p>Route a supplier delay to an inventory agent that checks stock and creates a follow-up task in Dataverse.</p><a class="shot" href="screenshots/lab-supplier-delay-activity.png"><img loading="lazy" src="screenshots/lab-supplier-delay-activity.png" alt="Activity: Supplier Delay routes to the Inventory Task Agent"></a><small>Microsoft training run capture · Activity: Supplier Delay routes to the Inventory Task Agent</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/lab-supplier-delay-activity.png">Activity: Supplier Delay routes to the Inventory Task Agent</a> · <a href="screenshots/lab-supplier-delay-activity.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Use the Supplier Delay output from email classification.</li><li><span>02</span>Pass the email body and review deadline to Inventory Task Agent.</li><li><span>03</span>Use the Warehouse MCP connector to check inventory and the Dataverse MCP connector to create a follow-up task.</li><li><span>04</span>Return structured SKU, stock, and risk; verify the resulting task separately from the run status.</li></ol><p class="note"><strong>Tags:</strong> Microsoft Copilot harness · supplier delay · inventory · warehouse MCP · Dataverse task · structured output</p><p class="note">This is a distinct branch of the same Microsoft lab workflow. Warehouse MCP supplies mock inventory for the lab. The crop shows routing and Activity nodes, not tool payloads or the created record.</p><nav aria-label="Sources for Order desk: supplier delay to inventory task"><a class="source" href="https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-build-an-inline-agent-for-inventory-management">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management">See the core order workflow</a></nav></div>
+<div class="face back" id="lab-order-supplier-delay-back" hidden>
+<div class="rating" role="group" aria-label="Rate Order desk: supplier delay to inventory task">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Activity: Supplier Delay routes to the Inventory Task Agent</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/lab-supplier-delay-activity.png" alt="Activity: Supplier Delay routes to the Inventory Task Agent" width="1153" height="795"><svg class="ocr-overlay" viewBox="0 0 1153 795" aria-hidden="true"><rect x="721.0" y="56.0" width="68.0" height="24.0"/><rect x="773.0" y="100.0" width="76.0" height="21.0"/><rect x="160.0" y="187.0" width="84.0" height="25.0"/><rect x="211.0" y="230.0" width="61.0" height="15.0"/><rect x="723.0" y="255.0" width="106.0" height="24.0"/><rect x="836.0" y="254.0" width="48.0" height="19.0"/><rect x="891.0" y="255.0" width="68.0" height="24.0"/><rect x="773.0" y="299.0" width="61.0" height="16.0"/><rect x="183.0" y="332.0" width="68.0" height="21.0"/><rect x="261.0" y="332.0" width="87.0" height="24.0"/><rect x="439.0" y="286.0" width="165.0" height="147.0"/><rect x="722.0" y="450.0" width="81.0" height="25.0"/><rect x="773.0" y="495.0" width="76.0" height="21.0"/><rect x="872.0" y="496.0" width="20.0" height="15.0"/><rect x="169.0" y="502.0" width="108.0" height="18.0"/><rect x="285.0" y="502.0" width="77.0" height="24.0"/><rect x="234.0" y="586.0" width="63.0" height="19.0"/><rect x="721.0" y="649.0" width="84.0" height="19.0"/><rect x="813.0" y="649.0" width="58.0" height="19.0"/><rect x="773.0" y="693.0" width="76.0" height="21.0"/><rect x="872.0" y="694.0" width="20.0" height="15.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (21)</option><option value="0">Agent · 96%</option><option value="1">Skipped · 96%</option><option value="2">Classify · 97%</option><option value="3">45.57s · 85%</option><option value="4">Inventory · 97%</option><option value="5">Task · 96%</option><option value="6">Agent · 97%</option><option value="7">27.99s · 89%</option><option value="8">Quote · 97%</option><option value="9">Request · 97%</option><option value="10">We · 74%</option><option value="11">Copilot · 92%</option><option value="12">Skipped · 97%</option><option value="13">0s · 78%</option><option value="14">Customer · 96%</option><option value="15">Inquiry · 96%</option><option value="16">Other · 97%</option><option value="17">Archive · 97%</option><option value="18">email · 97%</option><option value="19">Skipped · 93%</option><option value="20">0s · 84%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/lab-supplier-delay-activity.png">Open crop full size</a><a href="ocr/lab-supplier-delay-activity.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Order desk: supplier delay to inventory task card details">
+<button type="button" id="lab-order-supplier-delay-schema-tab" role="tab" aria-selected="true" aria-controls="lab-order-supplier-delay-schema-panel">Schema</button>
+<button type="button" id="lab-order-supplier-delay-comments-tab" role="tab" aria-selected="false" aria-controls="lab-order-supplier-delay-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="lab-order-supplier-delay-schema-panel" role="tabpanel" aria-labelledby="lab-order-supplier-delay-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/lab-order-supplier-delay.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Order desk: supplier delay to inventory task">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;lab-order-supplier-delay&quot;,
+  &quot;title&quot;: &quot;Order desk: supplier delay to inventory task&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Supply Chain&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/lab-supplier-delay-activity.png&quot;,
+      &quot;alt&quot;: &quot;Activity: Supplier Delay routes to the Inventory Task Agent&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Route a supplier delay to an inventory agent that checks stock and creates a follow-up task in Dataverse.&quot;,
+    &quot;steps&quot;: [
+      &quot;Use the Supplier Delay output from email classification.&quot;,
+      &quot;Pass the email body and review deadline to Inventory Task Agent.&quot;,
+      &quot;Use the Warehouse MCP connector to check inventory and the Dataverse MCP connector to create a follow-up task.&quot;,
+      &quot;Return structured SKU, stock, and risk; verify the resulting task separately from the run status.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-build-an-inline-agent-for-inventory-management&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the core order workflow&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-build-an-inline-agent-for-inventory-management&quot;,
+    &quot;evidenceType&quot;: &quot;lab-run&quot;,
+    &quot;limitations&quot;: &quot;This is a distinct branch of the same Microsoft lab workflow. Warehouse MCP supplies mock inventory for the lab. The crop shows routing and Activity nodes, not tool payloads or the created record.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T20:49:32.355Z&quot;,
+      &quot;sha256&quot;: &quot;96bd400cbdde854750a7010cf4d65f8123349ec40ba4ddf1df5be253eaf8958a&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/lab-supplier-delay-activity.png&quot;,
+          &quot;label&quot;: &quot;Activity: Supplier Delay routes to the Inventory Task Agent&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/supplier-delay-activity-path.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;d29d251cbdb99d9ad84117b0f64a37e8d808f563&quot;,
+          &quot;sha256&quot;: &quot;96bd400cbdde854750a7010cf4d65f8123349ec40ba4ddf1df5be253eaf8958a&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;Classify&quot;,
+      &quot;Supplier Delay&quot;,
+      &quot;Inventory Task Agent&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;Microsoft Copilot harness&quot;,
+      &quot;supplier delay&quot;,
+      &quot;inventory&quot;,
+      &quot;warehouse MCP&quot;,
+      &quot;Dataverse task&quot;,
+      &quot;structured output&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-labs-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/lab-supplier-delay-activity.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="lab-order-supplier-delay-comments-panel" role="tabpanel" aria-labelledby="lab-order-supplier-delay-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="lab-order-supplier-delay-comment">Add a comment</label>
+<textarea id="lab-order-supplier-delay-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="academy-resume-filing" data-origin="lab" aria-labelledby="academy-resume-filing-title">
+<div class="bar"><span>HR</span><button type="button" aria-pressed="false" aria-controls="academy-resume-filing-front academy-resume-filing-back" aria-label="Flip Resume intake: PDF filing and attachment for schema and feedback">Flip card</button></div>
+<h2 id="academy-resume-filing-title">Resume intake: PDF filing and attachment</h2>
+<div class="face front" id="academy-resume-filing-front"><p>File incoming application PDFs in Dataverse and collect the record references for later workflow steps.</p><a class="shot" href="screenshots/academy-resume-filing-build.png"><img loading="lazy" src="screenshots/academy-resume-filing-build.png" alt="Build: incoming mail, resume list variable, and classification"></a><small>Microsoft training run capture · Build: incoming mail, resume list variable, and classification</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/academy-resume-filing-build.png">Build: incoming mail, resume list variable, and classification</a> · <a href="screenshots/academy-resume-filing-build.png" download>Save PNG</a></li><li><a href="screenshots/academy-resume-filing-activity.png">Activity: file the resume, attach the note, remember the resume</a> · <a href="screenshots/academy-resume-filing-activity.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Start a list of processed resumes when the Outlook trigger fires.</li><li><span>02</span>Classify the message and enter the Application branch.</li><li><span>03</span>Loop through attachments and file PDFs as resume rows.</li><li><span>04</span>Attach the PDF as a linked Dataverse Note and accumulate each resume number, Note ID, and filename for later steps.</li></ol><p class="note"><strong>Tags:</strong> Microsoft Copilot harness · PDF guard · Dataverse Notes · Outlook · attachment loop · ProcessedResumes · Agent Academy Mission 07</p><p class="note">This earlier Agent Academy mission shows the filing path before human oversight is added in Mission 09. The second crop shows successful filing steps in Microsoft’s training Activity, not a run in your environment.</p><nav aria-label="Sources for Resume intake: PDF filing and attachment"><a class="source" href="https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-autonomous-resume-intake">Compare the human-review extension</a></nav></div>
+<div class="face back" id="academy-resume-filing-back" hidden>
+<div class="rating" role="group" aria-label="Rate Resume intake: PDF filing and attachment">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Build: incoming mail, resume list variable, and classification</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/academy-resume-filing-build.png" alt="Build: incoming mail, resume list variable, and classification" width="1553" height="721"><svg class="ocr-overlay" viewBox="0 0 1553 721" aria-hidden="true"><rect x="821.0" y="79.0" width="38.0" height="31.0"/><rect x="890.0" y="86.0" width="51.0" height="17.0"/><rect x="948.0" y="85.0" width="35.0" height="18.0"/><rect x="992.0" y="91.0" width="78.0" height="12.0"/><rect x="1080.0" y="85.0" width="29.0" height="18.0"/><rect x="923.0" y="275.0" width="45.0" height="17.0"/><rect x="975.0" y="274.0" width="35.0" height="18.0"/><rect x="1018.0" y="274.0" width="57.0" height="18.0"/><rect x="161.0" y="353.0" width="63.0" height="18.0"/><rect x="253.0" y="359.0" width="43.0" height="12.0"/><rect x="964.0" y="378.0" width="122.0" height="24.0"/><rect x="961.0" y="460.0" width="130.0" height="18.0"/><rect x="1001.0" y="542.0" width="49.0" height="18.0"/><rect x="996.0" y="622.0" width="61.0" height="18.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (14)</option><option value="0">{x} · 97%</option><option value="1">Start · 96%</option><option value="2">the · 96%</option><option value="3">resume · 96%</option><option value="4">list · 96%</option><option value="5">Sort · 96%</option><option value="6">the · 96%</option><option value="7">email · 97%</option><option value="8">When · 96%</option><option value="9">new · 97%</option><option value="10">Application · 96%</option><option value="11">OutOfOffice · 90%</option><option value="12">Junk · 91%</option><option value="13">Other · 97%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/academy-resume-filing-build.png">Open crop full size</a><a href="ocr/academy-resume-filing-build.json" download>Download OCR JSON</a></nav></details><details class="ocr-capture"><summary>Activity: file the resume, attach the note, remember the resume</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/academy-resume-filing-activity.png" alt="Activity: file the resume, attach the note, remember the resume" width="1253" height="660"><svg class="ocr-overlay" viewBox="0 0 1253 660" aria-hidden="true"><rect x="585.0" y="138.0" width="35.0" height="18.0"/><rect x="629.0" y="144.0" width="78.0" height="12.0"/><rect x="716.0" y="139.0" width="17.0" height="17.0"/><rect x="743.0" y="139.0" width="107.0" height="17.0"/><rect x="618.0" y="335.0" width="70.0" height="18.0"/><rect x="696.0" y="335.0" width="35.0" height="18.0"/><rect x="740.0" y="341.0" width="78.0" height="12.0"/><rect x="827.0" y="341.0" width="21.0" height="12.0"/><rect x="876.0" y="338.0" width="48.0" height="15.0"/><rect x="660.0" y="374.0" width="28.0" height="25.0"/><rect x="654.0" y="533.0" width="118.0" height="18.0"/><rect x="779.0" y="533.0" width="39.0" height="18.0"/><rect x="827.0" y="539.0" width="78.0" height="12.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (13)</option><option value="0">File · 97%</option><option value="1">resume · 97%</option><option value="2">in · 93%</option><option value="3">Dataverse · 93%</option><option value="4">Attach · 97%</option><option value="5">the · 97%</option><option value="6">resume · 96%</option><option value="7">as · 96%</option><option value="8">note · 97%</option><option value="9">0s · 91%</option><option value="10">Remember · 97%</option><option value="11">this · 96%</option><option value="12">resume · 97%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/academy-resume-filing-activity.png">Open crop full size</a><a href="ocr/academy-resume-filing-activity.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Resume intake: PDF filing and attachment card details">
+<button type="button" id="academy-resume-filing-schema-tab" role="tab" aria-selected="true" aria-controls="academy-resume-filing-schema-panel">Schema</button>
+<button type="button" id="academy-resume-filing-comments-tab" role="tab" aria-selected="false" aria-controls="academy-resume-filing-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="academy-resume-filing-schema-panel" role="tabpanel" aria-labelledby="academy-resume-filing-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/academy-resume-filing.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Resume intake: PDF filing and attachment">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;academy-resume-filing&quot;,
+  &quot;title&quot;: &quot;Resume intake: PDF filing and attachment&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/academy-resume-filing-build.png&quot;,
+      &quot;alt&quot;: &quot;Build: incoming mail, resume list variable, and classification&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;File incoming application PDFs in Dataverse and collect the record references for later workflow steps.&quot;,
+    &quot;steps&quot;: [
+      &quot;Start a list of processed resumes when the Outlook trigger fires.&quot;,
+      &quot;Classify the message and enter the Application branch.&quot;,
+      &quot;Loop through attachments and file PDFs as resume rows.&quot;,
+      &quot;Attach the PDF as a linked Dataverse Note and accumulate each resume number, Note ID, and filename for later steps.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Compare the human-review extension&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-autonomous-resume-intake&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-run&quot;,
+    &quot;limitations&quot;: &quot;This earlier Agent Academy mission shows the filing path before human oversight is added in Mission 09. The second crop shows successful filing steps in Microsoft’s training Activity, not a run in your environment.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T20:49:32.355Z&quot;,
+      &quot;sha256&quot;: &quot;b268a1d58c4acfe66952d0348fe3ac03013a57fab63ab35bafc863f74198239c&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/academy-resume-filing-build.png&quot;,
+          &quot;label&quot;: &quot;Build: incoming mail, resume list variable, and classification&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/07-workflow-trigger/assets/m07-7-6-3-workflow-published.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;3088cd971fa1a93327a03ebfdcc4f19c4e1a0a3a&quot;,
+          &quot;sha256&quot;: &quot;b268a1d58c4acfe66952d0348fe3ac03013a57fab63ab35bafc863f74198239c&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/academy-resume-filing-activity.png&quot;,
+          &quot;label&quot;: &quot;Activity: file the resume, attach the note, remember the resume&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/07-workflow-trigger/assets/m07-7-6-8-filing-run-succeeded.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;c34c86b8beb3b27d39433cb40b44b63746ba1013&quot;,
+          &quot;sha256&quot;: &quot;c37abc931f4d8d596708c45c0b9e0c891c574c83de2b57ab9ccc68d253fa7228&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;When a new email arrives&quot;,
+      &quot;Start the resume list&quot;,
+      &quot;Sort the email&quot;,
+      &quot;File resume in Dataverse&quot;,
+      &quot;Attach the resume as a note&quot;,
+      &quot;Remember this resume&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;Microsoft Copilot harness&quot;,
+      &quot;PDF guard&quot;,
+      &quot;Dataverse Notes&quot;,
+      &quot;Outlook&quot;,
+      &quot;attachment loop&quot;,
+      &quot;ProcessedResumes&quot;,
+      &quot;Agent Academy Mission 07&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-agent-academy-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/academy-resume-filing-build.json&quot;,
+      &quot;ocr/academy-resume-filing-activity.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="academy-resume-filing-comments-panel" role="tabpanel" aria-labelledby="academy-resume-filing-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="academy-resume-filing-comment">Add a comment</label>
+<textarea id="academy-resume-filing-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="academy-resume-recruiter-handoff" data-origin="lab" aria-labelledby="academy-resume-recruiter-handoff-title">
+<div class="bar"><span>HR</span><button type="button" aria-pressed="false" aria-controls="academy-resume-recruiter-handoff-front academy-resume-recruiter-handoff-back" aria-label="Flip Resume intake: match, hand off, notify in Teams for schema and feedback">Flip card</button></div>
+<h2 id="academy-resume-recruiter-handoff-title">Resume intake: match, hand off, notify in Teams</h2>
+<div class="face front" id="academy-resume-recruiter-handoff-front"><p>Extend resume filing with an inline role-matching agent, a published Hiring Agent, and a recruiter notification in Teams.</p><a class="shot" href="screenshots/academy-recruiter-handoff-build.png"><img loading="lazy" src="screenshots/academy-recruiter-handoff-build.png" alt="Build: role matching, Hiring Agent handoff, and Teams notification"></a><small>Microsoft training screenshot · Build: role matching, Hiring Agent handoff, and Teams notification</small><details><summary>Open or save captures (2)</summary><ul><li><a href="screenshots/academy-recruiter-handoff-build.png">Build: role matching, Hiring Agent handoff, and Teams notification</a> · <a href="screenshots/academy-recruiter-handoff-build.png" download>Save PNG</a></li><li><a href="screenshots/academy-recruiter-handoff-activity.png">Activity: filing feeds the role-match, Hiring Agent, and Teams steps</a> · <a href="screenshots/academy-recruiter-handoff-activity.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Read the processed resume references from the earlier filing steps.</li><li><span>02</span>Use the inline Match to an open role agent to read the PDF and identify a role.</li><li><span>03</span>Hand off to the published Hiring Agent to process the match.</li><li><span>04</span>Post a recruiter Adaptive Card using the Microsoft Teams action.</li></ol><p class="note"><strong>Tags:</strong> Microsoft Copilot harness · inline agent · published agent · Hiring Agent · Microsoft Teams · Adaptive Card · Agent Academy Mission 08</p><p class="note">The Build capture shows the three downstream nodes. The Activity crop excludes recipient, message ID and other run details; it does not independently verify delivery. This extends the earlier filing example rather than replacing its separate human-review module.</p><nav aria-label="Sources for Resume intake: match, hand off, notify in Teams"><a class="source" href="https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing">See the prior resume-filing workflow</a></nav></div>
+<div class="face back" id="academy-resume-recruiter-handoff-back" hidden>
+<div class="rating" role="group" aria-label="Rate Resume intake: match, hand off, notify in Teams">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Build: role matching, Hiring Agent handoff, and Teams notification</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/academy-recruiter-handoff-build.png" alt="Build: role matching, Hiring Agent handoff, and Teams notification" width="1263" height="710"><svg class="ocr-overlay" viewBox="0 0 1263 710" aria-hidden="true"><rect x="536.0" y="119.0" width="66.0" height="18.0"/><rect x="611.0" y="122.0" width="21.0" height="15.0"/><rect x="641.0" y="125.0" width="24.0" height="12.0"/><rect x="674.0" y="125.0" width="54.0" height="18.0"/><rect x="738.0" y="119.0" width="40.0" height="18.0"/><rect x="571.0" y="316.0" width="56.0" height="18.0"/><rect x="636.0" y="316.0" width="30.0" height="18.0"/><rect x="673.0" y="319.0" width="21.0" height="15.0"/><rect x="702.0" y="316.0" width="35.0" height="18.0"/><rect x="746.0" y="317.0" width="65.0" height="23.0"/><rect x="819.0" y="317.0" width="66.0" height="23.0"/><rect x="606.0" y="514.0" width="67.0" height="24.0"/><rect x="680.0" y="514.0" width="35.0" height="18.0"/><rect x="724.0" y="515.0" width="91.0" height="17.0"/><rect x="823.0" y="515.0" width="18.0" height="17.0"/><rect x="849.0" y="515.0" width="68.0" height="17.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (16)</option><option value="0">Match · 96%</option><option value="1">to · 96%</option><option value="2">an · 96%</option><option value="3">open · 96%</option><option value="4">role · 96%</option><option value="5">Hand · 97%</option><option value="6">off · 96%</option><option value="7">to · 96%</option><option value="8">the · 97%</option><option value="9">Hiring · 96%</option><option value="10">Agent · 92%</option><option value="11">Notify · 96%</option><option value="12">the · 97%</option><option value="13">recruiter · 97%</option><option value="14">in · 96%</option><option value="15">Teams · 96%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/academy-recruiter-handoff-build.png">Open crop full size</a><a href="ocr/academy-recruiter-handoff-build.json" download>Download OCR JSON</a></nav></details><details class="ocr-capture"><summary>Activity: filing feeds the role-match, Hiring Agent, and Teams steps</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/academy-recruiter-handoff-activity.png" alt="Activity: filing feeds the role-match, Hiring Agent, and Teams steps" width="654" height="272"><svg class="ocr-overlay" viewBox="0 0 654 272" aria-hidden="true"><rect x="77.0" y="50.0" width="14.5" height="13.0"/><rect x="93.0" y="52.0" width="71.0" height="7.0"/><rect x="119.0" y="50.0" width="8.0" height="13.0"/><rect x="420.5" y="78.0" width="77.0" height="8.0"/><rect x="443.5" y="73.0" width="7.0" height="16.0"/><rect x="454.5" y="73.0" width="7.0" height="16.0"/><rect x="465.0" y="73.0" width="15.0" height="16.0"/><rect x="483.5" y="73.0" width="15.0" height="16.0"/><rect x="88.0" y="112.5" width="23.5" height="14.0"/><rect x="114.5" y="112.5" width="11.0" height="14.0"/><rect x="128.5" y="112.5" width="24.0" height="14.0"/><rect x="155.5" y="112.5" width="7.5" height="14.0"/><rect x="173.0" y="112.5" width="15.5" height="14.0"/><rect x="450.5" y="135.0" width="11.0" height="16.0"/><rect x="464.0" y="135.0" width="7.0" height="16.0"/><rect x="473.5" y="135.0" width="11.0" height="16.0"/><rect x="487.0" y="135.0" width="21.5" height="16.0"/><rect x="512.0" y="135.0" width="20.5" height="16.0"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (18)</option><option value="0">File · 96%</option><option value="1">resume · 91%</option><option value="2">in · 93%</option><option value="3">Match · 94%</option><option value="4">to · 97%</option><option value="5">an · 94%</option><option value="6">open · 92%</option><option value="7">role · 90%</option><option value="8">Attach · 81%</option><option value="9">the · 97%</option><option value="10">resume · 96%</option><option value="11">as · 94%</option><option value="12">note · 96%</option><option value="13">off · 95%</option><option value="14">to · 95%</option><option value="15">the · 96%</option><option value="16">Hiring · 96%</option><option value="17">Agent · 97%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/academy-recruiter-handoff-activity.png">Open crop full size</a><a href="ocr/academy-recruiter-handoff-activity.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Resume intake: match, hand off, notify in Teams card details">
+<button type="button" id="academy-resume-recruiter-handoff-schema-tab" role="tab" aria-selected="true" aria-controls="academy-resume-recruiter-handoff-schema-panel">Schema</button>
+<button type="button" id="academy-resume-recruiter-handoff-comments-tab" role="tab" aria-selected="false" aria-controls="academy-resume-recruiter-handoff-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="academy-resume-recruiter-handoff-schema-panel" role="tabpanel" aria-labelledby="academy-resume-recruiter-handoff-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/academy-resume-recruiter-handoff.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Resume intake: match, hand off, notify in Teams">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;academy-resume-recruiter-handoff&quot;,
+  &quot;title&quot;: &quot;Resume intake: match, hand off, notify in Teams&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/academy-recruiter-handoff-build.png&quot;,
+      &quot;alt&quot;: &quot;Build: role matching, Hiring Agent handoff, and Teams notification&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Extend resume filing with an inline role-matching agent, a published Hiring Agent, and a recruiter notification in Teams.&quot;,
+    &quot;steps&quot;: [
+      &quot;Read the processed resume references from the earlier filing steps.&quot;,
+      &quot;Use the inline Match to an open role agent to read the PDF and identify a role.&quot;,
+      &quot;Hand off to the published Hiring Agent to process the match.&quot;,
+      &quot;Post a recruiter Adaptive Card using the Microsoft Teams action.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;See the prior resume-filing workflow&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;The Build capture shows the three downstream nodes. The Activity crop excludes recipient, message ID and other run details; it does not independently verify delivery. This extends the earlier filing example rather than replacing its separate human-review module.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T20:49:32.355Z&quot;,
+      &quot;sha256&quot;: &quot;d85bfd9bb3a3784d71c9d91b1388425293df0d50345d4f96988ae0020f24ce97&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/academy-recruiter-handoff-build.png&quot;,
+          &quot;label&quot;: &quot;Build: role matching, Hiring Agent handoff, and Teams notification&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/08-workflow-agents/assets/m08-8-4-9-node-setup-complete.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;de28554708a31cef8993a68507801e7f590d249a&quot;,
+          &quot;sha256&quot;: &quot;d85bfd9bb3a3784d71c9d91b1388425293df0d50345d4f96988ae0020f24ce97&quot;
+        },
+        {
+          &quot;url&quot;: &quot;screenshots/academy-recruiter-handoff-activity.png&quot;,
+          &quot;label&quot;: &quot;Activity: filing feeds the role-match, Hiring Agent, and Teams steps&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/main/docs/operative-nextgen/08-workflow-agents/assets/m08-8-4-11-teams-card-run-succeeded.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;a894b00c64fd28d106111fa313ec940388b41493&quot;,
+          &quot;sha256&quot;: &quot;25cdfc9f329f859b4006363714e0758941acf896aa8e25c482f149ae2662f308&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;Match to an open role&quot;,
+      &quot;Hand off to the Hiring Agent&quot;,
+      &quot;Notify the recruiter in Teams&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;Microsoft Copilot harness&quot;,
+      &quot;inline agent&quot;,
+      &quot;published agent&quot;,
+      &quot;Hiring Agent&quot;,
+      &quot;Microsoft Teams&quot;,
+      &quot;Adaptive Card&quot;,
+      &quot;Agent Academy Mission 08&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-agent-academy-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/academy-recruiter-handoff-build.json&quot;,
+      &quot;ocr/academy-recruiter-handoff-activity.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="academy-resume-recruiter-handoff-comments-panel" role="tabpanel" aria-labelledby="academy-resume-recruiter-handoff-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="academy-resume-recruiter-handoff-comment">Add a comment</label>
+<textarea id="academy-resume-recruiter-handoff-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="academy-classic-resume-agent-trigger" data-origin="lab" aria-labelledby="academy-classic-resume-agent-trigger-title">
+<div class="bar"><span>HR</span><button type="button" aria-pressed="false" aria-controls="academy-classic-resume-agent-trigger-front academy-classic-resume-agent-trigger-back" aria-label="Flip Classic resume intake: file, upload, invoke agent for schema and feedback">Flip card</button></div>
+<h2 id="academy-classic-resume-agent-trigger-title">Classic resume intake: file, upload, invoke agent</h2>
+<div class="face front" id="academy-classic-resume-agent-trigger-front"><p>Compare the standard-harness implementation: a Power Automate event flow prepares the resume and passes its record data to a Copilot Studio agent.</p><a class="shot" href="screenshots/academy-classic-resume-trigger.png"><img loading="lazy" src="screenshots/academy-classic-resume-trigger.png" alt="Classic designer: convert email, create resume row, upload file, and call the agent"></a><small>Microsoft training screenshot · Classic designer: convert email, create resume row, upload file, and call the agent</small><details><summary>Open or save captures (1)</summary><ul><li><a href="screenshots/academy-classic-resume-trigger.png">Classic designer: convert email, create resume row, upload file, and call the agent</a> · <a href="screenshots/academy-classic-resume-trigger.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Trigger the cloud flow when an applicant email arrives and iterate attachments.</li><li><span>02</span>Convert the message body to text.</li><li><span>03</span>Create the Dataverse resume row and upload the resume file.</li><li><span>04</span>Send the resulting resume fields to the Hiring Agent for further processing.</li></ol><p class="note"><strong>Tags:</strong> standard harness · Power Automate · event trigger · Outlook · Dataverse · Hiring Agent · Agent Academy Classic</p><p class="note">This is the classic Power Automate designer used by the Copilot Studio standard-harness lab, not the newer Workflows canvas. The crop shows the connected action sequence, not the trigger filters or the downstream Teams delivery.</p><nav aria-label="Sources for Classic resume intake: file, upload, invoke agent"><a class="source" href="https://microsoft.github.io/agent-academy/operative/04-automate-triggers/">Open Microsoft source</a><a class="source" href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing">Compare the newer Copilot Studio workflow</a></nav></div>
+<div class="face back" id="academy-classic-resume-agent-trigger-back" hidden>
+<div class="rating" role="group" aria-label="Rate Classic resume intake: file, upload, invoke agent">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Classic designer: convert email, create resume row, upload file, and call the agent</summary><div class="ocr-plot"><input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes"><span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="screenshots/academy-classic-resume-trigger.png" alt="Classic designer: convert email, create resume row, upload file, and call the agent" width="563" height="1043"><svg class="ocr-overlay" viewBox="0 0 563 1043" aria-hidden="true"><rect x="203.0" y="93.0" width="59.0" height="21.5"/><rect x="272.0" y="96.0" width="25.0" height="18.5"/><rect x="306.5" y="96.0" width="48.0" height="18.5"/><rect x="201.0" y="305.0" width="51.0" height="21.5"/><rect x="285.0" y="311.5" width="50.5" height="15.0"/><rect x="346.0" y="306.0" width="96.5" height="20.5"/><rect x="203.0" y="351.5" width="45.5" height="15.0"/><rect x="203.0" y="557.0" width="88.0" height="28.0"/><rect x="303.0" y="558.0" width="96.5" height="20.5"/><rect x="410.0" y="557.0" width="40.5" height="21.5"/><rect x="202.0" y="769.0" width="73.5" height="21.5"/><rect x="308.0" y="772.0" width="93.5" height="25.0"/><rect x="410.0" y="772.0" width="25.0" height="18.5"/><rect x="201.5" y="809.0" width="40.0" height="21.5"/><rect x="251.0" y="809.0" width="110.0" height="28.0"/><rect x="372.0" y="809.0" width="86.5" height="28.0"/><rect x="201.5" y="849.0" width="36.5" height="21.5"/><rect x="247.0" y="849.5" width="133.0" height="27.5"/></svg></div></div></div><label class="ocr-choice">Highlight a tag <select><option value="">All detected words (18)</option><option value="0">Html · 96%</option><option value="1">to · 96%</option><option value="2">text · 97%</option><option value="3">Add · 95%</option><option value="4">new · 93%</option><option value="5">Resume · 96%</option><option value="6">row · 97%</option><option value="7">Upload · 96%</option><option value="8">Resume · 96%</option><option value="9">File · 97%</option><option value="10">Sends · 96%</option><option value="11">prompt · 95%</option><option value="12">to · 97%</option><option value="13">the · 97%</option><option value="14">specified · 96%</option><option value="15">copilot · 96%</option><option value="16">for · 97%</option><option value="17">processing · 97%</option></select></label><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">OCR tags are suggestions. Check the screenshot before relying on them.</p><nav aria-label="Workflow capture files"><a href="screenshots/academy-classic-resume-trigger.png">Open crop full size</a><a href="ocr/academy-classic-resume-trigger.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Classic resume intake: file, upload, invoke agent card details">
+<button type="button" id="academy-classic-resume-agent-trigger-schema-tab" role="tab" aria-selected="true" aria-controls="academy-classic-resume-agent-trigger-schema-panel">Schema</button>
+<button type="button" id="academy-classic-resume-agent-trigger-comments-tab" role="tab" aria-selected="false" aria-controls="academy-classic-resume-agent-trigger-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="academy-classic-resume-agent-trigger-schema-panel" role="tabpanel" aria-labelledby="academy-classic-resume-agent-trigger-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/academy-classic-resume-agent-trigger.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Classic resume intake: file, upload, invoke agent">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;academy-classic-resume-agent-trigger&quot;,
+  &quot;title&quot;: &quot;Classic resume intake: file, upload, invoke agent&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;HR&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/academy-classic-resume-trigger.png&quot;,
+      &quot;alt&quot;: &quot;Classic designer: convert email, create resume row, upload file, and call the agent&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Compare the standard-harness implementation: a Power Automate event flow prepares the resume and passes its record data to a Copilot Studio agent.&quot;,
+    &quot;steps&quot;: [
+      &quot;Trigger the cloud flow when an applicant email arrives and iterate attachments.&quot;,
+      &quot;Convert the message body to text.&quot;,
+      &quot;Create the Dataverse resume row and upload the resume file.&quot;,
+      &quot;Send the resulting resume fields to the Hiring Agent for further processing.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://microsoft.github.io/agent-academy/operative/04-automate-triggers/&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Compare the newer Copilot Studio workflow&quot;,
+          &quot;url&quot;: &quot;https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft&quot;,
+    &quot;source&quot;: &quot;https://microsoft.github.io/agent-academy/operative/04-automate-triggers/&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;This is the classic Power Automate designer used by the Copilot Studio standard-harness lab, not the newer Workflows canvas. The crop shows the connected action sequence, not the trigger filters or the downstream Teams delivery.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-06T20:49:32.355Z&quot;,
+      &quot;sha256&quot;: &quot;cc0f7c6f05083fd8251b296116de891ebbe8999a1a83435b30e47375b4d5a0ba&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/academy-classic-resume-trigger.png&quot;,
+          &quot;label&quot;: &quot;Classic designer: convert email, create resume row, upload file, and call the agent&quot;,
+          &quot;source&quot;: &quot;https://github.com/microsoft/agent-academy/blob/main/docs/operative/04-automate-triggers/assets/03_saveTriggerFlow.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;b2b087292a9cf2dba96eca95cdd2633d884c7725&quot;,
+          &quot;sha256&quot;: &quot;cc0f7c6f05083fd8251b296116de891ebbe8999a1a83435b30e47375b4d5a0ba&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;Html to text&quot;,
+      &quot;Add a new Resume row&quot;,
+      &quot;Upload Resume File&quot;,
+      &quot;Sends a prompt to the specified copilot for processing&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;standard harness&quot;,
+      &quot;Power Automate&quot;,
+      &quot;event trigger&quot;,
+      &quot;Outlook&quot;,
+      &quot;Dataverse&quot;,
+      &quot;Hiring Agent&quot;,
+      &quot;Agent Academy Classic&quot;
+    ],
+    &quot;license&quot;: &quot;MIT&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-agent-academy-license.txt&quot;,
+    &quot;collection&quot;: &quot;december-06&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/academy-classic-resume-trigger.json&quot;
+    ]
+  }
+}</pre></div>
+<div class="tab-panel" id="academy-classic-resume-agent-trigger-comments-panel" role="tabpanel" aria-labelledby="academy-classic-resume-agent-trigger-comments-tab" hidden>
+<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="academy-classic-resume-agent-trigger-comment">Add a comment</label>
+<textarea id="academy-classic-resume-agent-trigger-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article></div></section>
 <section id="ignite-and-recent" aria-labelledby="release-title"><h2 class="batch-title" id="release-title">Ignite and recent Microsoft examples</h2><p class="batch-note">Video preview frames, official screenshots, lab runs, and sample designs are labeled separately. Use the timestamped source to see video detail.</p><div class="gallery"><article class="card" id="ignite-2026-helpdesk" data-origin="video" aria-labelledby="ignite-2026-helpdesk-title">
 <div class="bar"><span>IGNITE 2026 · BRK258</span><button type="button" aria-pressed="false" aria-controls="ignite-2026-helpdesk-front ignite-2026-helpdesk-back" aria-label="Flip Ignite help-desk email triage for schema and feedback">Flip card</button></div>
 <h2 id="ignite-2026-helpdesk-title">Ignite help-desk email triage</h2>

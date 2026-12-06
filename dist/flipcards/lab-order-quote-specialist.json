@@ -1,0 +1,93 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "lab-order-quote-specialist",
+  "title": "Order desk: reusable price quote agent",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Sales Operations",
+    "image": {
+      "url": "screenshots/lab-price-quote-designer.png",
+      "alt": "Build: mailbox trigger, classification, and the Quote Request branch"
+    }
+  },
+  "schema": {
+    "summary": "Send classified quote requests to a published specialist instead of adding quoting logic directly to the mailbox workflow.",
+    "steps": [
+      "Trigger on a matching Outlook email and classify the body.",
+      "Route Quote Request to the published Price Quote Agent.",
+      "Pass sender and body as dynamic inputs. The specialist uses catalog knowledge, Dataverse account data, and mail tools.",
+      "Check the Activity path, then verify the delivered quote in the test mailbox separately."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "See the core order workflow",
+          "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#lab-order-management"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/#extra-credit-call-a-price-quote-specialist-agent-from-a-workflow",
+    "evidenceType": "lab-designer",
+    "limitations": "The designer shows the Agent node; the lab documents which published agent is selected. The Activity crop shows routing, not mail delivery. The sample has no explicit approval gate on this branch; use a review step before enabling real customer sends.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-06T20:49:32.355Z",
+      "sha256": "6113b16f18dee7d17b9ad037e36a69383ae8b5e05774189fdaa9e7051b143377",
+      "images": [
+        {
+          "url": "screenshots/lab-price-quote-designer.png",
+          "label": "Build: mailbox trigger, classification, and the Quote Request branch",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/quote-request-workflow-published.png",
+          "sourceGitBlob": "f276d76d4cd357908242db7e69fdb9752f043815",
+          "sha256": "6113b16f18dee7d17b9ad037e36a69383ae8b5e05774189fdaa9e7051b143377"
+        },
+        {
+          "url": "screenshots/lab-price-quote-activity.png",
+          "label": "Activity: highlighted Quote Request path into the Agent node",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-workflows/images/quote-request-activity-path.png",
+          "sourceGitBlob": "fe9ad031f15078f531e4a84079b434dd31e11076",
+          "sha256": "779cafc9e5668bb9c8f98342585b22321b5c0832235dbf188903937051d746ba"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "When a new email arrives",
+      "Classify",
+      "Quote Request",
+      "Agent"
+    ],
+    "tags": [
+      "Microsoft Copilot harness",
+      "Outlook",
+      "Classify",
+      "published agent",
+      "SharePoint",
+      "Dataverse MCP",
+      "quote request"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt",
+    "collection": "december-06",
+    "ocrLayers": [
+      "ocr/lab-price-quote-designer.json",
+      "ocr/lab-price-quote-activity.json"
+    ]
+  }
+}

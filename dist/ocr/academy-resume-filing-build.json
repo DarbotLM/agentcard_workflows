@@ -1,0 +1,368 @@
+{
+  "width": 1553,
+  "height": 721,
+  "crop": {
+    "left": 358,
+    "top": 121,
+    "right": 1911,
+    "bottom": 842
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "originalSha256": "c0869ec7f8c4768bce67b60029543d90f5ae075d1b4b4e6371b185ec1dac338e",
+  "imageSha256": "b268a1d58c4acfe66952d0348fe3ac03013a57fab63ab35bafc863f74198239c",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "{x} Start the resume list\nSort the email\nWhen new\nApplication\nOutOfOffice\nJunk\nOther",
+    "lines": [
+      {
+        "text": "{x} Start the resume list",
+        "words": [
+          {
+            "text": "{x}",
+            "confidence": 0.9692,
+            "boundingBox": {
+              "topLeft": {
+                "x": 821.0,
+                "y": 79.0
+              },
+              "topRight": {
+                "x": 859.0,
+                "y": 79.0
+              },
+              "bottomRight": {
+                "x": 859.0,
+                "y": 110.0
+              },
+              "bottomLeft": {
+                "x": 821.0,
+                "y": 110.0
+              }
+            }
+          },
+          {
+            "text": "Start",
+            "confidence": 0.9588,
+            "boundingBox": {
+              "topLeft": {
+                "x": 890.0,
+                "y": 86.0
+              },
+              "topRight": {
+                "x": 941.0,
+                "y": 86.0
+              },
+              "bottomRight": {
+                "x": 941.0,
+                "y": 103.0
+              },
+              "bottomLeft": {
+                "x": 890.0,
+                "y": 103.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9588,
+            "boundingBox": {
+              "topLeft": {
+                "x": 948.0,
+                "y": 85.0
+              },
+              "topRight": {
+                "x": 983.0,
+                "y": 85.0
+              },
+              "bottomRight": {
+                "x": 983.0,
+                "y": 103.0
+              },
+              "bottomLeft": {
+                "x": 948.0,
+                "y": 103.0
+              }
+            }
+          },
+          {
+            "text": "resume",
+            "confidence": 0.9626,
+            "boundingBox": {
+              "topLeft": {
+                "x": 992.0,
+                "y": 91.0
+              },
+              "topRight": {
+                "x": 1070.0,
+                "y": 91.0
+              },
+              "bottomRight": {
+                "x": 1070.0,
+                "y": 103.0
+              },
+              "bottomLeft": {
+                "x": 992.0,
+                "y": 103.0
+              }
+            }
+          },
+          {
+            "text": "list",
+            "confidence": 0.9626,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1080.0,
+                "y": 85.0
+              },
+              "topRight": {
+                "x": 1109.0,
+                "y": 85.0
+              },
+              "bottomRight": {
+                "x": 1109.0,
+                "y": 103.0
+              },
+              "bottomLeft": {
+                "x": 1080.0,
+                "y": 103.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Sort the email",
+        "words": [
+          {
+            "text": "Sort",
+            "confidence": 0.9574,
+            "boundingBox": {
+              "topLeft": {
+                "x": 923.0,
+                "y": 275.0
+              },
+              "topRight": {
+                "x": 968.0,
+                "y": 275.0
+              },
+              "bottomRight": {
+                "x": 968.0,
+                "y": 292.0
+              },
+              "bottomLeft": {
+                "x": 923.0,
+                "y": 292.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9574,
+            "boundingBox": {
+              "topLeft": {
+                "x": 975.0,
+                "y": 274.0
+              },
+              "topRight": {
+                "x": 1010.0,
+                "y": 274.0
+              },
+              "bottomRight": {
+                "x": 1010.0,
+                "y": 292.0
+              },
+              "bottomLeft": {
+                "x": 975.0,
+                "y": 292.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9662,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1018.0,
+                "y": 274.0
+              },
+              "topRight": {
+                "x": 1075.0,
+                "y": 274.0
+              },
+              "bottomRight": {
+                "x": 1075.0,
+                "y": 292.0
+              },
+              "bottomLeft": {
+                "x": 1018.0,
+                "y": 292.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "When new",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.9584,
+            "boundingBox": {
+              "topLeft": {
+                "x": 161.0,
+                "y": 353.0
+              },
+              "topRight": {
+                "x": 224.0,
+                "y": 353.0
+              },
+              "bottomRight": {
+                "x": 224.0,
+                "y": 371.0
+              },
+              "bottomLeft": {
+                "x": 161.0,
+                "y": 371.0
+              }
+            }
+          },
+          {
+            "text": "new",
+            "confidence": 0.9655,
+            "boundingBox": {
+              "topLeft": {
+                "x": 253.0,
+                "y": 359.0
+              },
+              "topRight": {
+                "x": 296.0,
+                "y": 359.0
+              },
+              "bottomRight": {
+                "x": 296.0,
+                "y": 371.0
+              },
+              "bottomLeft": {
+                "x": 253.0,
+                "y": 371.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Application",
+        "words": [
+          {
+            "text": "Application",
+            "confidence": 0.9643,
+            "boundingBox": {
+              "topLeft": {
+                "x": 964.0,
+                "y": 378.0
+              },
+              "topRight": {
+                "x": 1086.0,
+                "y": 378.0
+              },
+              "bottomRight": {
+                "x": 1086.0,
+                "y": 402.0
+              },
+              "bottomLeft": {
+                "x": 964.0,
+                "y": 402.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "OutOfOffice",
+        "words": [
+          {
+            "text": "OutOfOffice",
+            "confidence": 0.8979,
+            "boundingBox": {
+              "topLeft": {
+                "x": 961.0,
+                "y": 460.0
+              },
+              "topRight": {
+                "x": 1091.0,
+                "y": 460.0
+              },
+              "bottomRight": {
+                "x": 1091.0,
+                "y": 478.0
+              },
+              "bottomLeft": {
+                "x": 961.0,
+                "y": 478.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Junk",
+        "words": [
+          {
+            "text": "Junk",
+            "confidence": 0.9097,
+            "boundingBox": {
+              "topLeft": {
+                "x": 1001.0,
+                "y": 542.0
+              },
+              "topRight": {
+                "x": 1050.0,
+                "y": 542.0
+              },
+              "bottomRight": {
+                "x": 1050.0,
+                "y": 560.0
+              },
+              "bottomLeft": {
+                "x": 1001.0,
+                "y": 560.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Other",
+        "words": [
+          {
+            "text": "Other",
+            "confidence": 0.9678,
+            "boundingBox": {
+              "topLeft": {
+                "x": 996.0,
+                "y": 622.0
+              },
+              "topRight": {
+                "x": 1057.0,
+                "y": 622.0
+              },
+              "bottomRight": {
+                "x": 1057.0,
+                "y": 640.0
+              },
+              "bottomLeft": {
+                "x": 996.0,
+                "y": 640.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

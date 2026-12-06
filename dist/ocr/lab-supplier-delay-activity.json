@@ -1,0 +1,557 @@
+{
+  "width": 1153,
+  "height": 795,
+  "crop": {
+    "left": 972,
+    "top": 169,
+    "right": 2125,
+    "bottom": 964
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 3362,
+    "height": 1754
+  },
+  "originalSha256": "1016c40d0a8169de64489f2631f7082a2f9ba4f6ecc61bb65201846318c4223b",
+  "imageSha256": "96bd400cbdde854750a7010cf4d65f8123349ec40ba4ddf1df5be253eaf8958a",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "Agent\nSkipped\nClassify\n45.57s\nInventory Task Agent\n27.99s\nQuote Request\nWe\nCopilot\nSkipped 0s\nCustomer Inquiry\nOther\nArchive email\nSkipped 0s",
+    "lines": [
+      {
+        "text": "Agent",
+        "words": [
+          {
+            "text": "Agent",
+            "confidence": 0.9598,
+            "boundingBox": {
+              "topLeft": {
+                "x": 721.0,
+                "y": 56.0
+              },
+              "topRight": {
+                "x": 789.0,
+                "y": 56.0
+              },
+              "bottomRight": {
+                "x": 789.0,
+                "y": 80.0
+              },
+              "bottomLeft": {
+                "x": 721.0,
+                "y": 80.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Skipped",
+        "words": [
+          {
+            "text": "Skipped",
+            "confidence": 0.9555,
+            "boundingBox": {
+              "topLeft": {
+                "x": 773.0,
+                "y": 100.0
+              },
+              "topRight": {
+                "x": 849.0,
+                "y": 100.0
+              },
+              "bottomRight": {
+                "x": 849.0,
+                "y": 121.0
+              },
+              "bottomLeft": {
+                "x": 773.0,
+                "y": 121.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Classify",
+        "words": [
+          {
+            "text": "Classify",
+            "confidence": 0.9691,
+            "boundingBox": {
+              "topLeft": {
+                "x": 160.0,
+                "y": 187.0
+              },
+              "topRight": {
+                "x": 244.0,
+                "y": 187.0
+              },
+              "bottomRight": {
+                "x": 244.0,
+                "y": 212.0
+              },
+              "bottomLeft": {
+                "x": 160.0,
+                "y": 212.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "45.57s",
+        "words": [
+          {
+            "text": "45.57s",
+            "confidence": 0.8459,
+            "boundingBox": {
+              "topLeft": {
+                "x": 211.0,
+                "y": 230.0
+              },
+              "topRight": {
+                "x": 272.0,
+                "y": 230.0
+              },
+              "bottomRight": {
+                "x": 272.0,
+                "y": 245.0
+              },
+              "bottomLeft": {
+                "x": 211.0,
+                "y": 245.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Inventory Task Agent",
+        "words": [
+          {
+            "text": "Inventory",
+            "confidence": 0.9664,
+            "boundingBox": {
+              "topLeft": {
+                "x": 723.0,
+                "y": 255.0
+              },
+              "topRight": {
+                "x": 829.0,
+                "y": 255.0
+              },
+              "bottomRight": {
+                "x": 829.0,
+                "y": 279.0
+              },
+              "bottomLeft": {
+                "x": 723.0,
+                "y": 279.0
+              }
+            }
+          },
+          {
+            "text": "Task",
+            "confidence": 0.9642,
+            "boundingBox": {
+              "topLeft": {
+                "x": 836.0,
+                "y": 254.0
+              },
+              "topRight": {
+                "x": 884.0,
+                "y": 254.0
+              },
+              "bottomRight": {
+                "x": 884.0,
+                "y": 273.0
+              },
+              "bottomLeft": {
+                "x": 836.0,
+                "y": 273.0
+              }
+            }
+          },
+          {
+            "text": "Agent",
+            "confidence": 0.9667,
+            "boundingBox": {
+              "topLeft": {
+                "x": 891.0,
+                "y": 255.0
+              },
+              "topRight": {
+                "x": 959.0,
+                "y": 255.0
+              },
+              "bottomRight": {
+                "x": 959.0,
+                "y": 279.0
+              },
+              "bottomLeft": {
+                "x": 891.0,
+                "y": 279.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "27.99s",
+        "words": [
+          {
+            "text": "27.99s",
+            "confidence": 0.8904,
+            "boundingBox": {
+              "topLeft": {
+                "x": 773.0,
+                "y": 299.0
+              },
+              "topRight": {
+                "x": 834.0,
+                "y": 299.0
+              },
+              "bottomRight": {
+                "x": 834.0,
+                "y": 315.0
+              },
+              "bottomLeft": {
+                "x": 773.0,
+                "y": 315.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Quote Request",
+        "words": [
+          {
+            "text": "Quote",
+            "confidence": 0.9695,
+            "boundingBox": {
+              "topLeft": {
+                "x": 183.0,
+                "y": 332.0
+              },
+              "topRight": {
+                "x": 251.0,
+                "y": 332.0
+              },
+              "bottomRight": {
+                "x": 251.0,
+                "y": 353.0
+              },
+              "bottomLeft": {
+                "x": 183.0,
+                "y": 353.0
+              }
+            }
+          },
+          {
+            "text": "Request",
+            "confidence": 0.9683,
+            "boundingBox": {
+              "topLeft": {
+                "x": 261.0,
+                "y": 332.0
+              },
+              "topRight": {
+                "x": 348.0,
+                "y": 332.0
+              },
+              "bottomRight": {
+                "x": 348.0,
+                "y": 356.0
+              },
+              "bottomLeft": {
+                "x": 261.0,
+                "y": 356.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "We",
+        "words": [
+          {
+            "text": "We",
+            "confidence": 0.7378,
+            "boundingBox": {
+              "topLeft": {
+                "x": 439.0,
+                "y": 286.0
+              },
+              "topRight": {
+                "x": 604.0,
+                "y": 286.0
+              },
+              "bottomRight": {
+                "x": 604.0,
+                "y": 433.0
+              },
+              "bottomLeft": {
+                "x": 439.0,
+                "y": 433.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Copilot",
+        "words": [
+          {
+            "text": "Copilot",
+            "confidence": 0.9216,
+            "boundingBox": {
+              "topLeft": {
+                "x": 722.0,
+                "y": 450.0
+              },
+              "topRight": {
+                "x": 803.0,
+                "y": 450.0
+              },
+              "bottomRight": {
+                "x": 803.0,
+                "y": 475.0
+              },
+              "bottomLeft": {
+                "x": 722.0,
+                "y": 475.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Skipped 0s",
+        "words": [
+          {
+            "text": "Skipped",
+            "confidence": 0.9683,
+            "boundingBox": {
+              "topLeft": {
+                "x": 773.0,
+                "y": 495.0
+              },
+              "topRight": {
+                "x": 849.0,
+                "y": 495.0
+              },
+              "bottomRight": {
+                "x": 849.0,
+                "y": 516.0
+              },
+              "bottomLeft": {
+                "x": 773.0,
+                "y": 516.0
+              }
+            }
+          },
+          {
+            "text": "0s",
+            "confidence": 0.7801,
+            "boundingBox": {
+              "topLeft": {
+                "x": 872.0,
+                "y": 496.0
+              },
+              "topRight": {
+                "x": 892.0,
+                "y": 496.0
+              },
+              "bottomRight": {
+                "x": 892.0,
+                "y": 511.0
+              },
+              "bottomLeft": {
+                "x": 872.0,
+                "y": 511.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Customer Inquiry",
+        "words": [
+          {
+            "text": "Customer",
+            "confidence": 0.9646,
+            "boundingBox": {
+              "topLeft": {
+                "x": 169.0,
+                "y": 502.0
+              },
+              "topRight": {
+                "x": 277.0,
+                "y": 502.0
+              },
+              "bottomRight": {
+                "x": 277.0,
+                "y": 520.0
+              },
+              "bottomLeft": {
+                "x": 169.0,
+                "y": 520.0
+              }
+            }
+          },
+          {
+            "text": "Inquiry",
+            "confidence": 0.9633,
+            "boundingBox": {
+              "topLeft": {
+                "x": 285.0,
+                "y": 502.0
+              },
+              "topRight": {
+                "x": 362.0,
+                "y": 502.0
+              },
+              "bottomRight": {
+                "x": 362.0,
+                "y": 526.0
+              },
+              "bottomLeft": {
+                "x": 285.0,
+                "y": 526.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Other",
+        "words": [
+          {
+            "text": "Other",
+            "confidence": 0.9676,
+            "boundingBox": {
+              "topLeft": {
+                "x": 234.0,
+                "y": 586.0
+              },
+              "topRight": {
+                "x": 297.0,
+                "y": 586.0
+              },
+              "bottomRight": {
+                "x": 297.0,
+                "y": 605.0
+              },
+              "bottomLeft": {
+                "x": 234.0,
+                "y": 605.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Archive email",
+        "words": [
+          {
+            "text": "Archive",
+            "confidence": 0.9665,
+            "boundingBox": {
+              "topLeft": {
+                "x": 721.0,
+                "y": 649.0
+              },
+              "topRight": {
+                "x": 805.0,
+                "y": 649.0
+              },
+              "bottomRight": {
+                "x": 805.0,
+                "y": 668.0
+              },
+              "bottomLeft": {
+                "x": 721.0,
+                "y": 668.0
+              }
+            }
+          },
+          {
+            "text": "email",
+            "confidence": 0.9683,
+            "boundingBox": {
+              "topLeft": {
+                "x": 813.0,
+                "y": 649.0
+              },
+              "topRight": {
+                "x": 871.0,
+                "y": 649.0
+              },
+              "bottomRight": {
+                "x": 871.0,
+                "y": 668.0
+              },
+              "bottomLeft": {
+                "x": 813.0,
+                "y": 668.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Skipped 0s",
+        "words": [
+          {
+            "text": "Skipped",
+            "confidence": 0.9328,
+            "boundingBox": {
+              "topLeft": {
+                "x": 773.0,
+                "y": 693.0
+              },
+              "topRight": {
+                "x": 849.0,
+                "y": 693.0
+              },
+              "bottomRight": {
+                "x": 849.0,
+                "y": 714.0
+              },
+              "bottomLeft": {
+                "x": 773.0,
+                "y": 714.0
+              }
+            }
+          },
+          {
+            "text": "0s",
+            "confidence": 0.8392,
+            "boundingBox": {
+              "topLeft": {
+                "x": 872.0,
+                "y": 694.0
+              },
+              "topRight": {
+                "x": 892.0,
+                "y": 694.0
+              },
+              "bottomRight": {
+                "x": 892.0,
+                "y": 709.0
+              },
+              "bottomLeft": {
+                "x": 872.0,
+                "y": 709.0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
