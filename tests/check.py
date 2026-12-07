@@ -27,12 +27,13 @@ page=Page()
 page.feed((root/"index.html").read_text())
 scope=json.loads(Path("gallery-scope.json").read_text())
 assert not scope.keys() & {c["id"] for c in cards}
-assert len(cards)==17+len(json.loads(Path("expansion.json").read_text()))-len(scope) and len(page.controls)==4*len(cards)
+assert len(cards)==17+len(json.loads(Path("expansion.json").read_text()))-len(scope) and len(page.controls)==5*len(cards)
 assert all(a[1:] in page.ids for a in page.anchors)
 assert all(id in page.ids for id in page.controls)
 assert all((root/p).is_file() for p in page.local)
 for card in cards:
     validator.validate(card)
+    assert card["metadata"]["feedback"]["downvote"]["repository"] == "DarbotLM/workflow_agentcards"
     assert card["id"] in page.ids
     assert card == json.loads((root/"flipcards"/(card["id"]+".json")).read_text())
     assert not card["metadata"]["executed"]

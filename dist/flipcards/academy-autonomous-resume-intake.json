@@ -67,6 +67,26 @@
       "ocr/academy-m09-9-2-4-branch-structure.json",
       "ocr/academy-m09-9-3-2-review-no-run-succeeded.json",
       "ocr/academy-m09-9-3-4-review-yes-run-succeeded.json"
-    ]
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "createGitHubIssue",
+        "repository": "DarbotLM/workflow_agentcards",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
   }
 }

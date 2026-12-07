@@ -53,7 +53,27 @@
       "executed": false,
       "ocrLayers": [
         "ocr/learn-original-designer.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -105,7 +125,27 @@
       },
       "ocrLayers": [
         "ocr/rfp-response-manager.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -156,7 +196,27 @@
       },
       "ocrLayers": [
         "ocr/sales-lead-qualifier.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -207,7 +267,27 @@
       },
       "ocrLayers": [
         "ocr/hr-new-hire-welcome-packet.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -258,7 +338,27 @@
       },
       "ocrLayers": [
         "ocr/inbound-request-triage.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -310,7 +410,27 @@
       },
       "ocrLayers": [
         "ocr/sharepoint-list-update-notifier.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -362,7 +482,27 @@
       },
       "ocrLayers": [
         "ocr/outlook-triggered-workflow-agent.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -414,7 +554,27 @@
       },
       "ocrLayers": [
         "ocr/ai-model-lifecycle-notify-agent-owners.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -466,7 +626,27 @@
       },
       "ocrLayers": [
         "ocr/blastbox-omega.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -520,7 +700,27 @@
       },
       "ocrLayers": [
         "ocr/invoice-processing-original.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -593,7 +793,27 @@
       },
       "ocrLayers": [
         "ocr/invoice-processing-revised.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -647,7 +867,27 @@
       },
       "ocrLayers": [
         "ocr/accountant-document-intake.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -702,7 +942,27 @@
       },
       "ocrLayers": [
         "ocr/meeting-coordinator.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -757,7 +1017,27 @@
       },
       "ocrLayers": [
         "ocr/agent-coe-decision.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -830,7 +1110,27 @@
       },
       "ocrLayers": [
         "ocr/agent-coe-inventory.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -884,7 +1184,27 @@
       },
       "ocrLayers": [
         "ocr/transcript-capture-hook.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -937,7 +1257,27 @@
       },
       "ocrLayers": [
         "ocr/hooks-lab-weather-pretool.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -995,7 +1335,27 @@
       "publicationDate": "2026-05-26",
       "ocrLayers": [
         "ocr/may-2026-invoice-classification.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1053,7 +1413,27 @@
       },
       "ocrLayers": [
         "ocr/lab-todo-time-block.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1119,7 +1499,27 @@
       "ocrLayers": [
         "ocr/lab-order-management.json",
         "ocr/lab-order-management-other.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1178,7 +1578,27 @@
       },
       "ocrLayers": [
         "ocr/lab-skill-rfp-draft.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1235,7 +1655,27 @@
       },
       "ocrLayers": [
         "ocr/learn-extract-document.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1294,7 +1734,27 @@
       "visibleNodes": 7,
       "ocrLayers": [
         "ocr/agent-dlp-security-guard.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1353,7 +1813,27 @@
       "visibleNodes": 7,
       "ocrLayers": [
         "ocr/executive-meeting-briefing-agent.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1412,7 +1892,27 @@
       "visibleNodes": 7,
       "ocrLayers": [
         "ocr/it-service-desk-assistant.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1471,7 +1971,27 @@
       "visibleNodes": 7,
       "ocrLayers": [
         "ocr/presentation-deck-generator.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1545,7 +2065,27 @@
       "ocrLayers": [
         "ocr/academy-07-confirm-the-device-request-workflow-is-published.json",
         "ocr/academy-07-configure-the-workflow-text-output.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1617,7 +2157,27 @@
         "ocr/academy-m09-9-2-4-branch-structure.json",
         "ocr/academy-m09-9-3-2-review-no-run-succeeded.json",
         "ocr/academy-m09-9-3-4-review-yes-run-succeeded.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1710,7 +2270,27 @@
       "ocrLayers": [
         "ocr/lab-price-quote-designer.json",
         "ocr/lab-price-quote-activity.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1793,7 +2373,27 @@
       "collection": "december-06",
       "ocrLayers": [
         "ocr/lab-supplier-delay-activity.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1888,7 +2488,27 @@
       "ocrLayers": [
         "ocr/academy-resume-filing-build.json",
         "ocr/academy-resume-filing-activity.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -1980,7 +2600,27 @@
       "ocrLayers": [
         "ocr/academy-recruiter-handoff-build.json",
         "ocr/academy-recruiter-handoff-activity.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -2065,7 +2705,27 @@
       "collection": "december-06-hooks",
       "ocrLayers": [
         "ocr/lab-hooks-prompt-redaction.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -2149,7 +2809,27 @@
       "collection": "december-06-hooks",
       "ocrLayers": [
         "ocr/lab-hooks-airline-allowlist.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -2235,7 +2915,27 @@
       "collection": "december-07-modern",
       "ocrLayers": [
         "ocr/modern-send-attachments.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   },
   {
@@ -2315,7 +3015,27 @@
       "collection": "december-07-modern",
       "ocrLayers": [
         "ocr/modern-simulated-flight.json"
-      ]
+      ],
+      "feedback": {
+        "version": 1,
+        "rating": {
+          "values": [
+            "up",
+            "down"
+          ],
+          "storage": "browser",
+          "clearable": true
+        },
+        "downvote": {
+          "onSelect": "showCommentForm",
+          "onSubmit": "createGitHubIssue",
+          "repository": "DarbotLM/workflow_agentcards",
+          "maxCommentLength": 2000
+        },
+        "notes": {
+          "storage": "browser"
+        }
+      }
     }
   }
 ]

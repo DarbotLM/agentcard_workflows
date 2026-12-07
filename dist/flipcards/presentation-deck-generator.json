@@ -54,6 +54,26 @@
     "visibleNodes": 7,
     "ocrLayers": [
       "ocr/presentation-deck-generator.json"
-    ]
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "createGitHubIssue",
+        "repository": "DarbotLM/workflow_agentcards",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
   }
 }

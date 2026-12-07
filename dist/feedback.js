@@ -8,7 +8,91 @@ document.querySelectorAll(".card").forEach(card => {
   const commentStatus = card.querySelector(".comment-status");
   const list = card.querySelector(".comments-list");
   const empty = card.querySelector(".comments-empty");
+  const issueForm = card.querySelector(".issue-form");
+  const issueText = issueForm.elements.namedItem("feedback");
+  const submitIssue = issueForm.querySelector("button");
+  const issueStatus = issueForm.querySelector("output");
+  const draftKey = "workflow-flipcard-issue:v1:" + card.id;
+  let draft = {};
+  try { draft = JSON.parse(sessionStorage.getItem(draftKey)) || {}; } catch {}
+  issueText.value = typeof draft.text === "string" ? draft.text : "";
+  let currentVote;
+  let sending = false;
   const getPanel = tab => document.getElementById(tab.getAttribute("aria-controls"));
+
+  function rememberDraft() {
+    try { sessionStorage.setItem(draftKey, JSON.stringify(draft)); } catch {}
+  }
+
+  function showReceipt(number) {
+    const link = document.createElement("a");
+    link.href = "https://github.com/DarbotLM/workflow_agentcards/issues/" + number;
+    link.textContent = "View issue #" + number;
+    issueStatus.replaceChildren("Feedback filed. ", link);
+  }
+  if (Number.isSafeInteger(draft.issue) && draft.issue > 0) showReceipt(draft.issue);
+  issueText.readOnly = Boolean(draft.locked);
+  if (draft.locked) submitIssue.textContent = "Check submission";
+
+  issueText.addEventListener("input", () => {
+    if (draft.locked) return;
+    draft = {text:issueText.value};
+    rememberDraft();
+    issueStatus.textContent = "";
+  });
+
+  issueForm.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (sending || issueForm.hidden) return;
+    const text = issueText.value.trim();
+    if (!text || text.length > 2000) {
+      issueStatus.textContent = "Enter a comment of 1–2,000 characters.";
+      issueText.focus();
+      return;
+    }
+    sending = true;
+    submitIssue.disabled = true;
+    issueText.readOnly = true;
+    draft = {text:issueText.value, id:draft.id || crypto.randomUUID(), locked:true};
+    rememberDraft();
+    issueStatus.textContent = "Contacting GitHub…";
+    try {
+      const response = await fetch("/api/feedback", {
+        method:"POST", headers:{"Content-Type":"application/json"}, credentials:"same-origin",
+        body:JSON.stringify({cardId:card.id, vote:"down", comment:text, requestId:draft.id})
+      });
+      const result = await response.json();
+      if (response.ok && Number.isSafeInteger(result.issue) && result.issue > 0) {
+        draft = {issue:result.issue};
+        issueText.value = "";
+        showReceipt(result.issue);
+      } else {
+        draft.locked = result.uncertain !== false;
+        issueStatus.textContent = result.message || "Couldn’t confirm submission. Check again.";
+        if (result.manual && !draft.locked) {
+          const url = new URL("https://github.com/DarbotLM/workflow_agentcards/issues/new");
+          url.searchParams.set("title", "[Flipcard feedback] " + card.querySelector("h2").textContent);
+          const quoted = text.split(/\r\n|\r|\n/).map(line => "    " + line).join("\n");
+          url.searchParams.set("body", "Card: https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#" + card.id +
+            "\nRating: 👎\n\n### Reviewer comment\n\n" + quoted);
+          const link = document.createElement("a");
+          link.href = url.href;
+          link.textContent = "Finish filing on GitHub";
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          issueStatus.append(" ", link);
+        }
+      }
+    } catch {
+      issueStatus.textContent = "Couldn’t confirm submission. Check again with this draft.";
+    } finally {
+      rememberDraft();
+      sending = false;
+      issueText.readOnly = Boolean(draft.locked);
+      submitIssue.disabled = false;
+      submitIssue.textContent = draft.locked ? "Check submission" : "Submit feedback";
+    }
+  });
 
   function activate(index, focus) {
     tabs.forEach((tab, i) => {
@@ -56,7 +140,12 @@ document.querySelectorAll(".card").forEach(card => {
 
   function render() {
     const state = load();
-    votes.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.vote === state.vote)));
+    const vote = currentVote === undefined ? state.vote : currentVote;
+    votes.forEach(button => {
+      button.setAttribute("aria-pressed", String(button.dataset.vote === vote));
+      if (button.dataset.vote === "down") button.setAttribute("aria-expanded", String(vote === "down"));
+    });
+    issueForm.hidden = vote !== "down";
     list.replaceChildren();
     empty.hidden = state.comments.length > 0;
     state.comments.forEach(note => {
@@ -82,8 +171,11 @@ document.querySelectorAll(".card").forEach(card => {
 
   votes.forEach(button => button.addEventListener("click", () => {
     const s = load();
-    s.vote = s.vote === button.dataset.vote ? null : button.dataset.vote;
-    if (save(s, voteStatus, s.vote ? "Rating saved." : "Rating cleared.")) render();
+    const previous = currentVote === undefined ? s.vote : currentVote;
+    s.vote = previous === button.dataset.vote ? null : button.dataset.vote;
+    currentVote = save(s, voteStatus, s.vote ? "Rating saved." : "Rating cleared.") ? undefined : s.vote;
+    render();
+    if (s.vote === "down") issueText.focus();
   }));
   form.addEventListener("submit", e => {
     e.preventDefault();

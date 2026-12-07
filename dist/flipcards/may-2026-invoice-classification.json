@@ -53,6 +53,26 @@
     "publicationDate": "2026-05-26",
     "ocrLayers": [
       "ocr/may-2026-invoice-classification.json"
-    ]
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "createGitHubIssue",
+        "repository": "DarbotLM/workflow_agentcards",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
   }
 }

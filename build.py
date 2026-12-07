@@ -6,6 +6,13 @@ P=Path("dist")
 F=P/"flipcards"
 F.mkdir(exist_ok=True)
 SCHEMA="https://microsoft.github.io/flipcard/schema/v0.1.json"
+FEEDBACK = {
+    "version": 1,
+    "rating": {"values": ["up", "down"], "storage": "browser", "clearable": True},
+    "downvote": {"onSelect": "showCommentForm", "onSubmit": "createGitHubIssue",
+                 "repository": "DarbotLM/workflow_agentcards", "maxCommentLength": 2000},
+    "notes": {"storage": "browser"}
+}
 PIC="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png"
 GALLERY="https://microsoft.github.io/copilot-studio-gallery/solutions/"
 DEMO="https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
@@ -58,9 +65,16 @@ def back_face(key,title,data,images):
 <div class="rating" role="group" aria-label="Rate {e(title)}">
 <span>Was this useful?</span>
 <button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
-<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false"><span aria-hidden="true">👎</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="{key}-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
+<form class="issue-form comment-form-layout" id="{key}-issue-form" hidden>
+<label for="{key}-issue-text">What should we improve?</label>
+<textarea id="{key}-issue-text" name="feedback" aria-describedby="{key}-issue-help" rows="3" maxlength="2000" required></textarea>
+<p class="note" id="{key}-issue-help">Submit your comment and this card’s link to DarbotLM/workflow_agentcards on GitHub.</p>
+<button type="submit">Submit feedback</button>
+<output aria-live="polite" class="issue-status"></output>
+</form>
 {ocr_view(key,images)}
 <div class="back-tabs" role="tablist" aria-label="{e(title)} card details">
 <button type="button" id="{key}-schema-tab" role="tab" aria-selected="true" aria-controls="{key}-schema-panel">Schema</button>
@@ -68,7 +82,7 @@ def back_face(key,title,data,images):
 </div>
 <div class="tab-panel" id="{key}-schema-panel" role="tabpanel" aria-labelledby="{key}-schema-tab" tabindex="0"><p><a href="{e(SCHEMA)}">FlipCard manifest schema v0.1</a> · <a href="flipcards/{key}.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for {e(title)}">{e(data)}</pre></div>
 <div class="tab-panel" id="{key}-comments-panel" role="tabpanel" aria-labelledby="{key}-comments-tab" hidden>
-<p class="note">Your feedback is saved in this browser. It is not shared or synced.</p>
+<p class="note">Comments in this tab are private to this browser.</p>
 <p class="comments-empty">No comments yet.</p>
 <ul class="comments-list" aria-label="Saved comments"></ul>
 <form class="comment-form">
@@ -112,6 +126,7 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
         "metadata":{"publisher":"Microsoft","source":source,"evidenceType":"official-screenshot" if featured else ("official-export-local-render" if alternate else "microsoft-gallery-preview-screenshot"),"limitations":limit,"executed":False,**({"sampleAuthor":capture["sampleAuthor"]} if capture and capture.get("sampleAuthor") else {}),**({"capture":proof} if capture else {})}
     }
     doc["metadata"]["ocrLayers"]=[layer_path(doc["design"]["image"]["url"])]
+    doc["metadata"]["feedback"] = FEEDBACK
     data=json.dumps(doc,ensure_ascii=False,indent=2)
     (F/(key+".json")).write_text(data+"\n")
     manifests.append(doc)
@@ -170,6 +185,7 @@ for r in new_cards:
                     **{k:r[k] for k in ("session","alternateSession","publicationDate","visibleNodes","tags","license","licenseFile","collection") if k in r}}
     }
     doc["metadata"]["ocrLayers"]=[layer_path(img["url"]) for img in assets]
+    doc["metadata"]["feedback"] = FEEDBACK
     data=json.dumps(doc,ensure_ascii=False,indent=2)
     (F/(key+".json")).write_text(data+"\n")
     manifests.append(doc)

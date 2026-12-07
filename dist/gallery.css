@@ -30,3 +30,9 @@
 .reader .ocr-capture{padding:clamp(.35rem,2vw,1rem)}
 .reader .ocr-choice{display:inline-flex;min-height:44px;margin-right:1rem}
 .shot:after{display:block;color:#b9e0ff;background:#061326;content:"Open full-screen screenshot";font:650 .9rem system-ui;padding:.5rem .7rem}
+.issue-form:not([hidden]) { display:grid; gap:.55rem; margin:0 0 1.25rem; padding:1rem; justify-items:start; border-left:3px solid var(--blue); background:#0b1727 }
+.issue-form label { font-weight:650 }
+.issue-form textarea { width:100%; min-height:5.5rem; resize:vertical; font:inherit; padding:.6rem; color:#fff; background:#061326; border:1px solid #4475a6; border-radius:6px }
+.issue-form textarea:focus-visible { outline:2px solid var(--green); outline-offset:2px }
+.issue-form .note { margin:0 }
+.issue-status { overflow-wrap:anywhere }

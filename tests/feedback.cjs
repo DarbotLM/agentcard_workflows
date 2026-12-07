@@ -9,12 +9,15 @@ class Node {
   getAttribute(n){return this.attrs[n]}
   focus(){this.focused=true}
   append(...children){this.children.push(...children)}
-  replaceChildren(){this.children=[]}
-  fire(n,event={}){this.events[n]({preventDefault(){},...event})}
+  replaceChildren(...children){this.children=children}
+  fire(n,event={}){return this.events[n]({preventDefault(){},...event})}
 }
 const map=new Map();
 let blocked=false;
 const localStorage={getItem:k=>map.get(k)??null,setItem(k,v){if(blocked)throw new Error("blocked");map.set(k,v)}};
+let requests=0;
+let reply=() => Response.json({issue:42},{status:201});
+const sessionMap=new Map();
 function setup(...ids){
   const panels={};
   const cards=ids.map(id=>{
@@ -25,9 +28,15 @@ function setup(...ids){
     const comment=new Node(), form=new Node();
     form.elements={namedItem:()=>comment};
     const bindings={".vote-status":new Node(),".comment-form":form,".comment-status":new Node(),".comments-list":new Node(),".comments-empty":new Node()};
-    return {id,tabs,votes,comment,form,bindings,querySelector:s=>bindings[s],querySelectorAll:s=>s==='[role="tab"]'?tabs:votes};
+    const issueForm=new Node(), issueText=new Node(), issueButton=new Node(), issueStatus=new Node();
+    issueForm.elements={namedItem:()=>issueText};
+    issueForm.querySelector=s=>s==="button"?issueButton:issueStatus;
+    bindings[".issue-form"]=issueForm;
+    return {id,tabs,votes,comment,form,bindings,issueForm,issueText,issueButton,issueStatus,querySelector:s=>bindings[s],querySelectorAll:s=>s==='[role="tab"]'?tabs:votes};
   });
-  vm.runInNewContext(script,{document:{querySelectorAll:()=>cards,getElementById:id=>panels[id],createElement:()=>new Node()},localStorage,addEventListener(){}});
+  vm.runInNewContext(script,{document:{querySelectorAll:()=>cards,getElementById:id=>panels[id],createElement:()=>new Node()},localStorage,
+    sessionStorage:{getItem:k=>sessionMap.get(k),setItem:(k,v)=>sessionMap.set(k,v)},crypto,
+    fetch:async(url,init)=>{assert.equal(url,"/api/feedback");requests++;return reply(JSON.parse(init.body))},addEventListener(){}});
   return {cards,panels};
 }
 let {cards:[a,b],panels}=setup("first","second");
@@ -47,3 +56,30 @@ a.bindings[".comments-list"].children[0].children[1].fire("click");assert.equal(
 blocked=true;a.comment.value="keep the draft";a.form.fire("submit");
 assert.equal(a.comment.value,"keep the draft");assert.match(a.bindings[".comment-status"].textContent,/Couldn’t save/);
 console.log("Feedback tabs, keyboard navigation, voting, comments, reload, isolation, and storage errors verified.");
+
+(async()=>{
+  blocked=false;
+  assert.equal(a.issueForm.hidden,true);
+  a.votes[1].fire("click");
+  assert.equal(a.issueForm.hidden,false);
+  assert.equal(a.votes[1].getAttribute("aria-expanded"),"true");
+  assert.equal(a.issueText.focused,true);
+  assert.equal(b.issueForm.hidden,true);
+  a.issueText.value="   ";await a.issueForm.fire("submit");
+  assert.equal(requests,0);
+  a.issueText.value="  The approval step is cropped.  ";a.issueText.fire("input");
+  let captured;
+  reply=d=>{captured=d;throw Error("network")};
+  await Promise.all([a.issueForm.fire("submit"),a.issueForm.fire("submit")]);
+  assert.equal(requests,1);assert.equal(captured.cardId,"first");assert.equal(captured.vote,"down");
+  assert.equal(a.issueButton.textContent,"Check submission");
+  ({cards:[a,b]}=setup("first","second"));
+  assert.equal(a.issueText.value.trim(),captured.comment);
+  assert.equal(a.issueText.readOnly,true);
+  reply=d=>{assert.equal(d.requestId,captured.requestId);return Response.json({issue:73})};
+  await a.issueForm.fire("submit");
+  assert.equal(a.issueText.value,"");
+  assert.equal(a.issueStatus.children[1].href,"https://github.com/DarbotLM/workflow_agentcards/issues/73");
+  assert.equal(requests,2);
+  console.log("Downvote form, focus, per-card drafts, duplicate clicks, retry and confirmed issue link verified.");
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -75,6 +75,26 @@
     "collection": "december-07-modern",
     "ocrLayers": [
       "ocr/modern-simulated-flight.json"
-    ]
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "createGitHubIssue",
+        "repository": "DarbotLM/workflow_agentcards",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
   }
 }
