@@ -23,3 +23,10 @@
 .ocr-choice{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center;font-size:.9rem}.ocr-choice select{color:inherit;background:#012456;border:1px solid #7896b9;border-radius:.4rem;padding:.4rem;max-width:100%}
 
 .ocr-scroll{width:100%;overflow:auto}.ocr-frame{width:var(--ocr-width,100%)}.ocr-zoom{margin-top:.45rem}
+
+.reader{max-width:none}.reader h1{font-size:clamp(1.65rem,5vw,2.8rem)}
+.reader .ocr-frame{width:var(--ocr-width,var(--ocr-native));max-width:none}
+.reader .ocr-scroll{max-height:68vh;overflow:auto;overscroll-behavior:contain;border:1px solid #325b88;background:#101820}
+.reader .ocr-capture{padding:clamp(.35rem,2vw,1rem)}
+.reader .ocr-choice{display:inline-flex;min-height:44px;margin-right:1rem}
+.shot:after{display:block;color:#b9e0ff;background:#061326;content:"Open full-screen screenshot";font:650 .9rem system-ui;padding:.5rem .7rem}

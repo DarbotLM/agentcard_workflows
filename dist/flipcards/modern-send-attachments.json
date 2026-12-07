@@ -1,0 +1,86 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "modern-send-attachments",
+  "title": "Support email: collect optional chat attachments",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Service",
+    "image": {
+      "url": "screenshots/modern-send-attachments.png",
+      "alt": "Native canvas close-up: initialize attachments and rejoin the optional-file branches"
+    }
+  },
+  "schema": {
+    "summary": "Build one Outlook support message from up to five optional files in a modern agent-called workflow.",
+    "steps": [
+      "Receive message fields and optional files from the agent.",
+      "Initialize an empty attachment array.",
+      "For each optional input, add the file only if it has a name, then join both branches.",
+      "Pass the full array to Outlook Send an email (V2), then respond to the agent."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://pnp.github.io/blog/post/sending-mail-with-attachments-from-copilot-studio-workflows/"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Inspect original image",
+          "url": "https://github.com/pnp/blog/blob/main/content/post/sending-mail-with-attachments-from-copilot-studio-workflows/images/if-else-joined.png"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Pia Langenkrans · Microsoft 365 PnP Community",
+    "source": "https://pnp.github.io/blog/post/sending-mail-with-attachments-from-copilot-studio-workflows/",
+    "evidenceType": "lab-designer",
+    "limitations": "The original close-up shows the trigger, array initialization and branch joins. The article documents the later Outlook action outside this close-up and reports author testing. This card has not been run in your tenant.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-07T01:37:37Z",
+      "sha256": "87ef1d09a5253f97e04ca9e5e9662ba242d13a13ff5e0192728da86840289ded",
+      "images": [
+        {
+          "url": "screenshots/modern-send-attachments.png",
+          "label": "Native canvas close-up: initialize attachments and rejoin the optional-file branches",
+          "source": "https://github.com/pnp/blog/blob/main/content/post/sending-mail-with-attachments-from-copilot-studio-workflows/images/if-else-joined.png",
+          "sourceGitBlob": "54a8d4a70825be795724b02374b90fab31d88984",
+          "sha256": "87ef1d09a5253f97e04ca9e5e9662ba242d13a13ff5e0192728da86840289ded"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Initialize variable",
+      "If/Else",
+      "attachment1",
+      "If/Else 2"
+    ],
+    "tags": [
+      "Microsoft Copilot harness",
+      "Outlook",
+      "optional file",
+      "array",
+      "If/Else",
+      "email escalation",
+      "PnP community"
+    ],
+    "license": "MIT",
+    "licenseFile": "pnp-community-license.txt",
+    "collection": "december-07-modern",
+    "ocrLayers": [
+      "ocr/modern-send-attachments.json"
+    ]
+  }
+}

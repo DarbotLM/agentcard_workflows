@@ -943,305 +943,6 @@
   {
     "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
     "version": "0.1",
-    "id": "ignite-2026-helpdesk",
-    "title": "Ignite help-desk email triage",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "Ignite 2026 · BRK258",
-      "image": {
-        "url": "screenshots/ignite-2026-helpdesk.png",
-        "alt": "29:20 · Workflow canvas and branches"
-      }
-    },
-    "schema": {
-      "summary": "Joe Fernandez demonstrates agent-assisted mailbox routing on the Copilot Studio canvas.",
-      "steps": [
-        "Start from incoming messages in the Ignite help-desk mailbox.",
-        "Classify the message to choose a branch and hand off to the relevant specialist.",
-        "Inspect document extraction and approval steps in the demo; use the session recording to examine the detailed paths.",
-        "Review costs and Activity separately from the canvas."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch source",
-            "url": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Session and chapter list",
-            "url": "https://tech.hub.ms/all/videos/agentic-automation-how-copilot-studio-blends-workflows-and-agents-brk258"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1683s",
-      "evidenceType": "video-preview",
-      "limitations": "Microsoft demo. The 320 × 180 preview shows the workflow canvas, not a complete export or an independently verified run.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "8b7a6ee99f1f010af2cbf9b3c111e0f048b520d47b128a871768616c0ea58918",
-        "images": [
-          {
-            "url": "screenshots/ignite-2026-helpdesk.png",
-            "label": "29:20 · Workflow canvas and branches",
-            "source": "https://www.youtube.com/watch?v=AHB2g2UFo1E&t=1760s",
-            "sha256": "8b7a6ee99f1f010af2cbf9b3c111e0f048b520d47b128a871768616c0ea58918"
-          }
-        ]
-      },
-      "session": "BRK258",
-      "ocrLayers": [
-        "ocr/ignite-2026-helpdesk.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "ignite-2026-financial-insights",
-    "title": "Financial Insights: Cowork to Copilot Studio",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "Ignite 2026 · BRK267",
-      "image": {
-        "url": "screenshots/ignite-2026-financial-insights.png",
-        "alt": "16:00 · Workflow canvas"
-      }
-    },
-    "schema": {
-      "summary": "The flagship session shows a natural-language Financial Insights build with a separate approval workflow.",
-      "steps": [
-        "Describe the financial insights agent in Cowork.",
-        "Review the generated agent and its financial data connection in Copilot Studio.",
-        "Open the separate approval workflow to review its branch structure."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch source",
-            "url": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=684s"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Official Ignite session",
-            "url": "https://ignite.microsoft.com/en-US/sessions/1787856613640001EPcc-1791587921531001Fi0n?source=sessions"
-          }
-        },
-        {
-          "id": "source-3",
-          "type": "openUrl",
-          "data": {
-            "label": "Related harness demo · BRK264",
-            "url": "https://www.youtube.com/watch?v=ICjBg7vcIBE&t=780s"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=684s",
-      "evidenceType": "video-preview",
-      "limitations": "Microsoft demo. The 320 × 180 preview shows the workflow canvas; fine node labels and downstream delivery are not verified.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "a6ddfb2ae7dfa72264d92c011e5137cce77c77186349317dbea3a39a4401f8e3",
-        "images": [
-          {
-            "url": "screenshots/ignite-2026-financial-insights.png",
-            "label": "16:00 · Workflow canvas",
-            "source": "https://www.youtube.com/watch?v=F1uiehsuwAU&t=960s",
-            "sha256": "a6ddfb2ae7dfa72264d92c011e5137cce77c77186349317dbea3a39a4401f8e3"
-          }
-        ]
-      },
-      "session": "BRK267",
-      "alternateSession": "BRK264",
-      "ocrLayers": [
-        "ocr/ignite-2026-financial-insights.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "ignite-brk265-people-desk",
-    "title": "People Desk: shared mailbox triage",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "HR",
-      "image": {
-        "url": "screenshots/ignite-brk265-people-desk-build.png",
-        "alt": "Build canvas with connected classification branches · 17:40"
-      }
-    },
-    "schema": {
-      "summary": "Classify incoming People Desk mail and route each category through a different branch.",
-      "steps": [
-        "Trigger on a new email in the shared People Desk mailbox.",
-        "Classify new-hire confirmations, benefits questions, sensitive matters, and vendor pitches.",
-        "On the new-hire branch, extract hiring details, call the onboarding agent, and update Excel tracking.",
-        "Use the Activity view to inspect the path taken by a demo run."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch source",
-            "url": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch Activity route · 20:20",
-            "url": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s"
-          }
-        },
-        {
-          "id": "source-3",
-          "type": "openUrl",
-          "data": {
-            "label": "Microsoft Ignite session",
-            "url": "https://ignite.microsoft.com/en-US/sessions/1787856613341001ExL3-1791588120437001CBBg"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
-      "evidenceType": "video-preview",
-      "limitations": "Original 320 × 180 storyboard frames from the Microsoft Events recording. Both show workflow paths; some node labels are too small to read at this size. Use the linked recording for detail. This is a demo, not a tenant test or an export.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T01:31:43Z",
-        "sha256": "adfc4479e61264d1c0f8dbb087fe7d2a2ed8ed14cdaa521ff8854f686b72c1aa",
-        "images": [
-          {
-            "url": "screenshots/ignite-brk265-people-desk-build.png",
-            "label": "Build canvas with connected classification branches · 17:40",
-            "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1060s",
-            "sha256": "adfc4479e61264d1c0f8dbb087fe7d2a2ed8ed14cdaa521ff8854f686b72c1aa"
-          },
-          {
-            "url": "screenshots/ignite-brk265-people-desk-activity.png",
-            "label": "Activity canvas with highlighted route · 20:20",
-            "source": "https://www.youtube.com/watch?v=EysVZqlGoUw&t=1220s",
-            "sha256": "e155fc7a307eaa06999b97ac7af51be237e681a984a82308192af333c1cc84f9"
-          }
-        ]
-      },
-      "session": "Ignite BRK265",
-      "ocrLayers": [
-        "ocr/ignite-brk265-people-desk-build.json",
-        "ocr/ignite-brk265-people-desk-activity.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "mechanics-supplier-bid-review",
-    "title": "Supplier bid review and approval",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "Microsoft Mechanics",
-      "image": {
-        "url": "screenshots/mechanics-supplier-bid-review.png",
-        "alt": "7:55 · Activity and workflow canvas"
-      }
-    },
-    "schema": {
-      "summary": "A supplier email starts a multi-agent review, with a shared procurement app for the final decision.",
-      "steps": [
-        "Trigger on a new Outlook message and classify whether it is a bid.",
-        "Get the attachment and evaluate the bid against tender requirements.",
-        "Route flagged cases to human review.",
-        "Use Researcher for additional context and a recommendation agent to assemble the decision.",
-        "Save the recommendation in Dataverse and show it in the procurement app."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch source",
-            "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Microsoft transcript",
-            "url": "https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/build-automated-agents-workflows-and-apps---new-in-copilot-studio/4562164"
-          }
-        },
-        {
-          "id": "source-3",
-          "type": "openUrl",
-          "data": {
-            "label": "Watch Activity chapter",
-            "url": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=462s"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s",
-      "evidenceType": "video-preview",
-      "limitations": "Microsoft demonstration, separate from the RFP draft-only lab and Gallery template. The 320 × 180 stills are UI previews, not a saved workflow export.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T00:52:32Z",
-        "sha256": "eb112b216671e2e7a21371267edcc69e758e6c997e70dafd769c290f439f0e7f",
-        "images": [
-          {
-            "url": "screenshots/mechanics-supplier-bid-review.png",
-            "label": "7:55 · Activity and workflow canvas",
-            "source": "https://www.youtube.com/watch?v=k4V44dn_TQo&t=475s",
-            "sha256": "eb112b216671e2e7a21371267edcc69e758e6c997e70dafd769c290f439f0e7f"
-          }
-        ]
-      },
-      "ocrLayers": [
-        "ocr/mechanics-supplier-bid-review.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
     "id": "may-2026-invoice-classification",
     "title": "Invoice classification: May announcement",
     "design": {
@@ -1922,79 +1623,6 @@
   {
     "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
     "version": "0.1",
-    "id": "learn-classic-teams-summary",
-    "title": "Send a task summary to Teams",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "Microsoft Learning · Classic Copilot Studio",
-      "image": {
-        "url": "screenshots/learn-classic-teams-summary.png",
-        "alt": "Classic workflow canvas · Teams post connected to agent response"
-      }
-    },
-    "schema": {
-      "summary": "An agent calls a flow to post its task-analysis summary in Teams and gets the message link back.",
-      "steps": [
-        "Accept the Task Summary text when the agent calls the flow.",
-        "Post the summary to a Teams channel as the Flow bot.",
-        "Return the Teams message link to the agent."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Open Microsoft source",
-            "url": "https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/standard-04-workflow-tools.html"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Original workflow screenshot",
-            "url": "https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/media/workflow-teams-action.png"
-          }
-        },
-        {
-          "id": "source-3",
-          "type": "openUrl",
-          "data": {
-            "label": "Microsoft Learning source license",
-            "url": "https://github.com/MicrosoftLearning/mslearn-copilotstudio/blob/main/LICENSE"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/Labs/standard-04-workflow-tools.html",
-      "evidenceType": "learn-ui",
-      "limitations": "Microsoft training screenshot from the classic designer. The crop shows the connected Teams and response actions; the lab documents the trigger and field mappings. No message was sent or workflow run for this library.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-04T15:23:08Z",
-        "sha256": "8fbac9ecba79ba0e56b03f4c3b2e42d7004b2e5c9bd6bb556f714577dd10ec3a",
-        "images": [
-          {
-            "url": "screenshots/learn-classic-teams-summary.png",
-            "label": "Classic workflow canvas · Teams post connected to agent response",
-            "source": "https://microsoftlearning.github.io/mslearn-copilotstudio/Instructions/media/workflow-teams-action.png",
-            "sha256": "8fbac9ecba79ba0e56b03f4c3b2e42d7004b2e5c9bd6bb556f714577dd10ec3a"
-          }
-        ]
-      },
-      "ocrLayers": [
-        "ocr/learn-classic-teams-summary.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
     "id": "lab-order-quote-specialist",
     "title": "Order desk: reusable price quote agent",
     "design": {
@@ -2358,91 +1986,6 @@
   {
     "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
     "version": "0.1",
-    "id": "academy-classic-resume-agent-trigger",
-    "title": "Classic resume intake: file, upload, invoke agent",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "HR",
-      "image": {
-        "url": "screenshots/academy-classic-resume-trigger.png",
-        "alt": "Classic designer: convert email, create resume row, upload file, and call the agent"
-      }
-    },
-    "schema": {
-      "summary": "Compare the standard-harness implementation: a Power Automate event flow prepares the resume and passes its record data to a Copilot Studio agent.",
-      "steps": [
-        "Trigger the cloud flow when an applicant email arrives and iterate attachments.",
-        "Convert the message body to text.",
-        "Create the Dataverse resume row and upload the resume file.",
-        "Send the resulting resume fields to the Hiring Agent for further processing."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Open Microsoft source",
-            "url": "https://microsoft.github.io/agent-academy/operative/04-automate-triggers/"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "Compare the newer Copilot Studio workflow",
-            "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/index.html#academy-resume-filing"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://microsoft.github.io/agent-academy/operative/04-automate-triggers/",
-      "evidenceType": "lab-designer",
-      "limitations": "This is the classic Power Automate designer used by the Copilot Studio standard-harness lab, not the newer Workflows canvas. The crop shows the connected action sequence, not the trigger filters or the downstream Teams delivery.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-06T20:49:32.355Z",
-        "sha256": "cc0f7c6f05083fd8251b296116de891ebbe8999a1a83435b30e47375b4d5a0ba",
-        "images": [
-          {
-            "url": "screenshots/academy-classic-resume-trigger.png",
-            "label": "Classic designer: convert email, create resume row, upload file, and call the agent",
-            "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative/04-automate-triggers/assets/03_saveTriggerFlow.png",
-            "sourceGitBlob": "b2b087292a9cf2dba96eca95cdd2633d884c7725",
-            "sha256": "cc0f7c6f05083fd8251b296116de891ebbe8999a1a83435b30e47375b4d5a0ba"
-          }
-        ]
-      },
-      "visibleNodes": [
-        "Html to text",
-        "Add a new Resume row",
-        "Upload Resume File",
-        "Sends a prompt to the specified copilot for processing"
-      ],
-      "tags": [
-        "standard harness",
-        "Power Automate",
-        "event trigger",
-        "Outlook",
-        "Dataverse",
-        "Hiring Agent",
-        "Agent Academy Classic"
-      ],
-      "license": "MIT",
-      "licenseFile": "microsoft-agent-academy-license.txt",
-      "collection": "december-06",
-      "ocrLayers": [
-        "ocr/academy-classic-resume-trigger.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
     "id": "lab-hooks-prompt-redaction",
     "title": "Travel policy: redact personal data before processing",
     "design": {
@@ -2612,24 +2155,23 @@
   {
     "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
     "version": "0.1",
-    "id": "lab-expense-approval-flow",
-    "title": "Expense claims: acknowledge, assess, and escalate",
+    "id": "modern-send-attachments",
+    "title": "Support email: collect optional chat attachments",
     "design": {
       "theme": "terminal-grid",
-      "category": "Finance",
+      "category": "Service",
       "image": {
-        "url": "screenshots/lab-expense-approval-flow.png",
-        "alt": "Designer: agent trigger through early response and multistage approval"
+        "url": "screenshots/modern-send-attachments.png",
+        "alt": "Native canvas close-up: initialize attachments and rejoin the optional-file branches"
       }
     },
     "schema": {
-      "summary": "An employee gets an early acknowledgment while the expense flow continues into policy assessment and, when needed, human review.",
+      "summary": "Build one Outlook support message from up to five optional files in a modern agent-called workflow.",
       "steps": [
-        "Accept a claim from the agent and read the uploaded receipt from SharePoint.",
-        "Parse receipt metadata and respond to the agent before waiting for approval.",
-        "Run the AI approval stage against the reimbursement policy.",
-        "If the AI stage approves and the amount exceeds EUR 300, route to manual review.",
-        "Use the separate follow-up agent step to notify the employee of the decision, as documented in the lab."
+        "Receive message fields and optional files from the agent.",
+        "Initialize an empty attachment array.",
+        "For each optional input, add the file only if it has a name, then join both branches.",
+        "Pass the full array to Outlook Send an email (V2), then respond to the agent."
       ]
     },
     "workflow": {
@@ -2640,84 +2182,81 @@
           "type": "openUrl",
           "data": {
             "label": "Open Microsoft source",
-            "url": "https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/"
+            "url": "https://pnp.github.io/blog/post/sending-mail-with-attachments-from-copilot-studio-workflows/"
+          }
+        },
+        {
+          "id": "source-2",
+          "type": "openUrl",
+          "data": {
+            "label": "Inspect original image",
+            "url": "https://github.com/pnp/blog/blob/main/content/post/sending-mail-with-attachments-from-copilot-studio-workflows/images/if-else-joined.png"
           }
         }
       ]
     },
     "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://microsoft.github.io/mcs-labs/labs/human-in-the-loop/",
+      "publisher": "Pia Langenkrans · Microsoft 365 PnP Community",
+      "source": "https://pnp.github.io/blog/post/sending-mail-with-attachments-from-copilot-studio-workflows/",
       "evidenceType": "lab-designer",
-      "limitations": "The screenshots show the designer and nested approval stages, not a completed decision. The initial response is not approval. The Outlook notification is documented in the lab and not visible in either crop.",
+      "limitations": "The original close-up shows the trigger, array initialization and branch joins. The article documents the later Outlook action outside this close-up and reports author testing. This card has not been run in your tenant.",
       "executed": false,
       "capture": {
-        "capturedAt": "2026-12-06T23:22:43Z",
-        "sha256": "15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7",
+        "capturedAt": "2026-12-07T01:37:37Z",
+        "sha256": "87ef1d09a5253f97e04ca9e5e9662ba242d13a13ff5e0192728da86840289ded",
         "images": [
           {
-            "url": "screenshots/lab-expense-approval-flow.png",
-            "label": "Designer: agent trigger through early response and multistage approval",
-            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/agent-flow-designer.png",
-            "sourceGitBlob": "2c7e62abe89e8348255a880fbd9eae8f805aa773",
-            "sha256": "15839ad4949226a439fefcadc4fa26c2460be493ba4d9cf18195cac5155d3aa7"
-          },
-          {
-            "url": "screenshots/lab-expense-manual-stage.png",
-            "label": "Nested approval: AI stage, amount greater than 300, manual stage",
-            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/human-in-the-loop/images/run-a-multistage-approval-manual-stage.png",
-            "sourceGitBlob": "b2895ae80cc283e1cdc2cf2e004ccd048d6c76e1",
-            "sha256": "5f043585253f7f4a3463e631b1238f04d36a242c9288d54b049e939f42c7b972"
+            "url": "screenshots/modern-send-attachments.png",
+            "label": "Native canvas close-up: initialize attachments and rejoin the optional-file branches",
+            "source": "https://github.com/pnp/blog/blob/main/content/post/sending-mail-with-attachments-from-copilot-studio-workflows/images/if-else-joined.png",
+            "sourceGitBlob": "54a8d4a70825be795724b02374b90fab31d88984",
+            "sha256": "87ef1d09a5253f97e04ca9e5e9662ba242d13a13ff5e0192728da86840289ded"
           }
         ]
       },
       "visibleNodes": [
         "When an agent calls the flow",
-        "Get file content",
-        "Parse JSON",
-        "Respond to the agent",
-        "Run a multistage approval",
-        "AI stage",
-        "Amount greater than 300",
-        "Manual stage"
+        "Initialize variable",
+        "If/Else",
+        "attachment1",
+        "If/Else 2"
       ],
       "tags": [
-        "expense reimbursement",
-        "SharePoint",
-        "Parse JSON",
-        "early response",
-        "multistage approval",
-        "human review",
-        "EUR 300"
+        "Microsoft Copilot harness",
+        "Outlook",
+        "optional file",
+        "array",
+        "If/Else",
+        "email escalation",
+        "PnP community"
       ],
       "license": "MIT",
-      "licenseFile": "microsoft-labs-license.txt",
-      "collection": "december-06-operations",
+      "licenseFile": "pnp-community-license.txt",
+      "collection": "december-07-modern",
       "ocrLayers": [
-        "ocr/lab-expense-approval-flow.json",
-        "ocr/lab-expense-manual-stage.json"
+        "ocr/modern-send-attachments.json"
       ]
     }
   },
   {
     "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
     "version": "0.1",
-    "id": "lab-contract-blob-alert",
-    "title": "Contract alerts: Azure Blob change to Teams",
+    "id": "modern-simulated-flight",
+    "title": "Travel: return a simulated booking response",
     "design": {
       "theme": "terminal-grid",
       "category": "Operations",
       "image": {
-        "url": "screenshots/lab-contract-blob-alert.png",
-        "alt": "Designer: blob event, contract extraction, prompt and Teams action"
+        "url": "screenshots/modern-simulated-flight.png",
+        "alt": "Native canvas: agent call connected to a simulated response"
       }
     },
     "schema": {
-      "summary": "Contract operations can receive a Teams alert when a document is added to or modified in Azure Blob Storage.",
+      "summary": "A stand-alone mock tool lets the Travel Policy Agent demonstrate the booking call without reservations or payments.",
       "steps": [
-        "Trigger on a new or modified blob and retrieve its content.",
-        "Extract contract information and pass it through the prompt node.",
-        "Post the notification to a Teams chat or channel."
+        "Accept airline, origin, destination and departure date from the agent.",
+        "Return a simulated booking response without contacting an airline.",
+        "Use this separately from the approved-airline hook to compare the allow and deny traces."
       ]
     },
     "workflow": {
@@ -2728,231 +2267,54 @@
           "type": "openUrl",
           "data": {
             "label": "Open Microsoft source",
-            "url": "https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://microsoft.github.io/mcs-labs/labs/contract-alerts-azure-ai/#use-case-1-event-driven-contract-notifications",
-      "evidenceType": "lab-designer",
-      "limitations": "This is a connector-triggered designer reference, not a verified Teams delivery. The canvas shows no deduplication step and the trigger also runs on edits. The training recipient pane is omitted.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-06T23:22:43Z",
-        "sha256": "d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54",
-        "images": [
-          {
-            "url": "screenshots/lab-contract-blob-alert.png",
-            "label": "Designer: blob event, contract extraction, prompt and Teams action",
-            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/contract-alerts-azure-ai/images/2a15.png",
-            "sourceGitBlob": "0358a68cb686f309b9cd221067bee492fdd95246",
-            "sha256": "d5296fc6dce2d036aa6bff3165303074835d0cf48b776a8b8a78e3be2e580a54"
-          }
-        ]
-      },
-      "visibleNodes": [
-        "When a blob is added or modified",
-        "Get blob content",
-        "Extract information from Contract",
-        "Run a prompt",
-        "Post message in a chat or channel"
-      ],
-      "tags": [
-        "Azure Blob Storage",
-        "storage event",
-        "contract extraction",
-        "Run a prompt",
-        "Microsoft Teams",
-        "notification"
-      ],
-      "license": "MIT",
-      "licenseFile": "microsoft-labs-license.txt",
-      "collection": "december-06-operations",
-      "ocrLayers": [
-        "ocr/lab-contract-blob-alert.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "academy-resume-summary-candidate",
-    "title": "Recruiting: summarize a resume and link a candidate",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "HR",
-      "image": {
-        "url": "screenshots/academy-resume-summary-candidate.png",
-        "alt": "Classic designer: summarize, look up, create only on zero matches, then update"
-      }
-    },
-    "schema": {
-      "summary": "A recruiter can summarize an uploaded resume and associate it with a new or existing Dataverse candidate.",
-      "steps": [
-        "Load the resume record and download its attachment from Dataverse.",
-        "Summarize the resume and extract candidate fields.",
-        "Look up a candidate using the extracted email. Create a candidate only when the lookup returns no rows.",
-        "Update the resume after either branch and respond to the calling agent."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Open Microsoft source",
-            "url": "https://microsoft.github.io/agent-academy/operative/07-multimodal-prompts/"
+            "url": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/#exercise-4"
           }
         },
         {
           "id": "source-2",
           "type": "openUrl",
           "data": {
-            "label": "See the classic intake design",
-            "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-classic-resume-agent-trigger"
-          }
-        },
-        {
-          "id": "source-3",
-          "type": "openUrl",
-          "data": {
-            "label": "See the interview document design",
-            "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-interview-doc-prep"
+            "label": "Inspect original image",
+            "url": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-tool-workflow.png"
           }
         }
       ]
     },
     "metadata": {
       "publisher": "Microsoft",
-      "source": "https://microsoft.github.io/agent-academy/operative/07-multimodal-prompts/",
+      "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/#exercise-4",
       "evidenceType": "lab-designer",
-      "limitations": "The classic Agent Flow canvas shows lookup-before-create, not protection against simultaneous runs. Dataverse uniqueness and execution in your tenant were not verified.",
+      "limitations": "The workflow-only crop shows the connector-free trigger and response. The lab describes the four typed inputs. This is a simulated tool, not the separate pre-tool hook or a production booking integration.",
       "executed": false,
       "capture": {
-        "capturedAt": "2026-12-06T23:22:43Z",
-        "sha256": "8c52e80df458103543e82d87e3eeef12629e643d4d777aa7b337465a29ef3f42",
+        "capturedAt": "2026-12-07T01:37:37Z",
+        "sha256": "7787356fd4301eeafef29e46a1d6e862aed0e53762ecc35453ff827b013266c9",
         "images": [
           {
-            "url": "screenshots/academy-resume-summary-candidate.png",
-            "label": "Classic designer: summarize, look up, create only on zero matches, then update",
-            "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative/07-multimodal-prompts/assets/7-summarize-resume-9.png",
-            "sourceGitBlob": "59700ce95897b7b700c61939f05015cc24107710",
-            "sha256": "8c52e80df458103543e82d87e3eeef12629e643d4d777aa7b337465a29ef3f42"
-          }
-        ]
-      },
-      "visibleNodes": [
-        "Get Resume Record",
-        "Download Resume",
-        "Summarize Resume",
-        "Get Existing Candidate",
-        "Condition",
-        "Add a New Candidate",
-        "Update Resume",
-        "Respond to the agent"
-      ],
-      "tags": [
-        "standard harness",
-        "Dataverse",
-        "multimodal prompt",
-        "resume summary",
-        "candidate lookup",
-        "lookup before create"
-      ],
-      "license": "MIT",
-      "licenseFile": "microsoft-agent-academy-license.txt",
-      "collection": "december-06-operations",
-      "ocrLayers": [
-        "ocr/academy-resume-summary-candidate.json"
-      ]
-    }
-  },
-  {
-    "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
-    "version": "0.1",
-    "id": "academy-interview-doc-prep",
-    "title": "Recruiting: return interview questions as a Word file",
-    "design": {
-      "theme": "terminal-grid",
-      "category": "HR",
-      "image": {
-        "url": "screenshots/academy-interview-doc-prep.png",
-        "alt": "Doc Prep designer: trigger, prompt, and typed InterviewFile response"
-      }
-    },
-    "schema": {
-      "summary": "The Doc Prep agent flow returns a draft interview question document for a specific application.",
-      "steps": [
-        "Pass an application number when the agent calls the flow.",
-        "Ground the prompt in the relevant candidate, resume, job and evaluation data in Dataverse.",
-        "Populate the Word template and respond with the binary InterviewFile output.",
-        "In the separate lab topic, attach that returned file for the recruiter."
-      ]
-    },
-    "workflow": {
-      "onFlip": "show-manifest",
-      "actions": [
-        {
-          "id": "source-1",
-          "type": "openUrl",
-          "data": {
-            "label": "Open Microsoft source",
-            "url": "https://microsoft.github.io/agent-academy/operative/09-document-generation/"
-          }
-        },
-        {
-          "id": "source-2",
-          "type": "openUrl",
-          "data": {
-            "label": "See the resume summary design",
-            "url": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#academy-resume-summary-candidate"
-          }
-        }
-      ]
-    },
-    "metadata": {
-      "publisher": "Microsoft",
-      "source": "https://microsoft.github.io/agent-academy/operative/09-document-generation/",
-      "evidenceType": "lab-designer",
-      "limitations": "The canvas shows the typed file response. Prompt grounding and template behavior are described in the lab, and the topic that attaches the file is not in the crop. This exercise was not run in your tenant.",
-      "executed": false,
-      "capture": {
-        "capturedAt": "2026-12-06T23:22:43Z",
-        "sha256": "a5c58a38dc973939fa0eb4d11107b003158bc04adc8507ce2bd651d0aee3cb3c",
-        "images": [
-          {
-            "url": "screenshots/academy-interview-doc-prep.png",
-            "label": "Doc Prep designer: trigger, prompt, and typed InterviewFile response",
-            "source": "https://github.com/microsoft/agent-academy/blob/main/docs/operative/09-document-generation/assets/PublishFlowBtn.png",
-            "sourceGitBlob": "ceee9571cee76f07b78a94bd5ecd8eabe2fa2a27",
-            "sha256": "a5c58a38dc973939fa0eb4d11107b003158bc04adc8507ce2bd651d0aee3cb3c"
+            "url": "screenshots/modern-simulated-flight.png",
+            "label": "Native canvas: agent call connected to a simulated response",
+            "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-tool-workflow.png",
+            "sourceGitBlob": "1533714af4b69d6a4c4b73fbf513f26553cbf89a",
+            "sha256": "7787356fd4301eeafef29e46a1d6e862aed0e53762ecc35453ff827b013266c9"
           }
         ]
       },
       "visibleNodes": [
         "When an agent calls the flow",
-        "Run a prompt",
-        "Respond to the agent",
-        "InterviewFile"
+        "Respond to the agent"
       ],
       "tags": [
-        "standard harness",
-        "Dataverse",
-        "ApplicationNumber",
-        "InterviewFile",
-        "Word template",
-        "binary file",
-        "recruiter"
+        "Microsoft Copilot harness",
+        "simulation",
+        "agent workflow tool",
+        "typed inputs",
+        "travel policy"
       ],
       "license": "MIT",
-      "licenseFile": "microsoft-agent-academy-license.txt",
-      "collection": "december-06-operations",
+      "licenseFile": "microsoft-labs-license.txt",
+      "collection": "december-07-modern",
       "ocrLayers": [
-        "ocr/academy-interview-doc-prep.json"
+        "ocr/modern-simulated-flight.json"
       ]
     }
   }

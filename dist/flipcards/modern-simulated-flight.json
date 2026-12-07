@@ -1,0 +1,80 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "modern-simulated-flight",
+  "title": "Travel: return a simulated booking response",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Operations",
+    "image": {
+      "url": "screenshots/modern-simulated-flight.png",
+      "alt": "Native canvas: agent call connected to a simulated response"
+    }
+  },
+  "schema": {
+    "summary": "A stand-alone mock tool lets the Travel Policy Agent demonstrate the booking call without reservations or payments.",
+    "steps": [
+      "Accept airline, origin, destination and departure date from the agent.",
+      "Return a simulated booking response without contacting an airline.",
+      "Use this separately from the approved-airline hook to compare the allow and deny traces."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/#exercise-4"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Inspect original image",
+          "url": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-tool-workflow.png"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft",
+    "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/#exercise-4",
+    "evidenceType": "lab-designer",
+    "limitations": "The workflow-only crop shows the connector-free trigger and response. The lab describes the four typed inputs. This is a simulated tool, not the separate pre-tool hook or a production booking integration.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-07T01:37:37Z",
+      "sha256": "7787356fd4301eeafef29e46a1d6e862aed0e53762ecc35453ff827b013266c9",
+      "images": [
+        {
+          "url": "screenshots/modern-simulated-flight.png",
+          "label": "Native canvas: agent call connected to a simulated response",
+          "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-tool-workflow.png",
+          "sourceGitBlob": "1533714af4b69d6a4c4b73fbf513f26553cbf89a",
+          "sha256": "7787356fd4301eeafef29e46a1d6e862aed0e53762ecc35453ff827b013266c9"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Respond to the agent"
+    ],
+    "tags": [
+      "Microsoft Copilot harness",
+      "simulation",
+      "agent workflow tool",
+      "typed inputs",
+      "travel policy"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt",
+    "collection": "december-07-modern",
+    "ocrLayers": [
+      "ocr/modern-simulated-flight.json"
+    ]
+  }
+}

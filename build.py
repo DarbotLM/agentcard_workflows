@@ -15,11 +15,20 @@ assert len(rows)==17 and len({r[0] for r in rows})==17
 def layer_path(url):
     return "ocr/"+Path(url).stem+".json"
 
-def ocr_view(key, images):
+readers=P/"read"
+readers.mkdir(exist_ok=True)
+scope=json.loads(Path("gallery-scope.json").read_text())
+def reader_href(url):
+    return "read/"+Path(url).stem+".html"
+
+def ocr_view(key, images, reader=False):
     panels=[]
     for i,img in enumerate(images):
         url=img["url"]
         label=img.get("label") or img["alt"]
+        prefix="../" if reader else ""
+        full=f'<a href="{e(prefix+url)}" download>Download original crop</a>' if reader else f'<a href="{e(reader_href(url))}">Open full-screen viewer</a>'
+        zoom_options='<option value="native">100% pixels</option><option value="fit">Fit width</option><option value="1.5">150%</option><option value="2">200%</option><option value="3">300%</option>' if reader else '<option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option>'
         layer=layer_path(url)
         data=json.loads((P/layer).read_text())
         o=data["ocr"]
@@ -34,13 +43,17 @@ def ocr_view(key, images):
             options.append(f'<option value="{n}">{e(w["text"])} · {round(w["confidence"]*100)}%</option>')
         selector=(f'<label class="ocr-choice">Highlight a tag <select><option value="">All detected words ({len(words)})</option>{"".join(options)}</select></label>' if words else "")
         overlay=(f'<svg class="ocr-overlay" viewBox="0 0 {ww} {hh}" aria-hidden="true">{"".join(shapes)}</svg>' if words else "")
-        toggle=('<input type="checkbox" class="ocr-toggle" checked aria-label="Show OCR boxes">' if words else "")
+        toggle=('<input type="checkbox" class="ocr-toggle" aria-label="Show OCR boxes">' if words else "")
         legend=('<span class="ocr-toggle-label" aria-hidden="true">Show OCR boxes</span>' if words else "")
-        figure=(f'<div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame"><img loading="lazy" src="{e(url)}" alt="{e(label)}" width="{ww}" height="{hh}">{overlay}</div></div>')
-        panels.append(f'<details class="ocr-capture"{" open" if i==0 else ""}><summary>{e(label)}</summary><div class="ocr-plot">{toggle}{legend}{figure}</div>{selector}<label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">{e(o["message"])}</p><nav aria-label="Workflow capture files"><a href="{e(url)}">Open crop full size</a><a href="{e(layer)}" download>Download OCR JSON</a></nav></details>')
+        figure=(f'<div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame" style="--ocr-native:{ww}px"><img loading="lazy" src="{e(prefix+url)}" alt="{e(label)}" width="{ww}" height="{hh}">{overlay}</div></div>')
+        panels.append(f'<details class="ocr-capture"{" open" if i==0 else ""}><summary>{e(label)}</summary><div class="ocr-plot">{toggle}{legend}{figure}</div>{selector}<label class="ocr-choice ocr-zoom{" reader-zoom" if reader else ""}">Zoom <select>{zoom_options}</select></label><p class="note">{e(o["message"])}</p><nav aria-label="Workflow capture files">{full}<a href="{e(prefix+layer)}" download>Download OCR JSON</a></nav></details>')
     return '<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3>'+"".join(panels)+'</section>'
 
 def back_face(key,title,data,images):
+    for img in images:
+        url=img["url"]
+        label=img.get("label") or img["alt"]
+        (P/reader_href(url)).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Workflow screenshot</title><link rel="stylesheet" href="../gallery.css"><script src="../workflow-ocr.js" defer></script><main class="reader"><nav><a class="source" href="../index.html#{e(key)}">Back to card</a></nav><h1>{e(title)}</h1><p class="lead">Start at original pixels. Scroll to follow the workflow, zoom for detail, or turn on OCR boxes.</p>{ocr_view(key,[img],reader=True)}</main></html>''')
     return f'''<div class="face back" id="{key}-back" hidden>
 <div class="rating" role="group" aria-label="Rate {e(title)}">
 <span>Was this useful?</span>
@@ -102,10 +115,10 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
     data=json.dumps(doc,ensure_ascii=False,indent=2)
     (F/(key+".json")).write_text(data+"\n")
     manifests.append(doc)
-    art=(f'<a class="shot" href="screenshots/learn-original-designer.png"><img src="screenshots/learn-original-designer.png" alt="Copilot Studio designer with a trigger and several connected actions"></a><small>Workflow crop from Microsoft’s original screenshot · open full size</small>' if featured else
+    art=(f'<a class="shot" href="read/learn-original-designer.html"><img src="screenshots/learn-original-designer.png" alt="Copilot Studio designer with a trigger and several connected actions"></a><small>Workflow crop from Microsoft’s original screenshot · open full size</small>' if featured else
          '<ol class="flow" aria-label="Workflow steps">'+''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(steps,1))+'</ol>')
     if capture:
-        art=(f'<a class="shot" href="{e(local_pic)}"><img loading="lazy" src="{e(local_pic)}" alt="{e(image_data["alt"])}"></a>'
+        art=(f'<a class="shot" href="{e(reader_href(local_pic))}"><img loading="lazy" src="{e(local_pic)}" alt="{e(image_data["alt"])}"></a>'
              f'<small>{e(capture_label)} · open full size</small>'+art)
     links=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for _,label,url in actions)
     extras='<a href="adaptive-card.json" download>Download Adaptive Card JSON</a>' if featured else ""
@@ -117,7 +130,15 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
 <div class="face front" id="{key}-front"><p>{e(summary)}</p>{art}<p class="note">{e(limit)}</p><nav aria-label="Sources for {e(title)}">{links}{extras}</nav></div>
 {back_face(key,title,data,[doc["design"]["image"]])}
 </article>''')
-new_cards=json.loads(Path("expansion.json").read_text())
+all_new_cards=json.loads(Path("expansion.json").read_text())
+assert scope.keys() <= {r["id"] for r in all_new_cards}
+new_cards=[r for r in all_new_cards if r["id"] not in scope]
+for r in all_new_cards:
+    if r["id"] not in scope: continue
+    (F/(r["id"]+".json")).unlink(missing_ok=True)
+    for image in r["images"]:
+        for asset in (image["url"],layer_path(image["url"]),reader_href(image["url"])):
+            (P/asset).unlink(missing_ok=True)
 labels={
     "video-preview":("video","Microsoft video preview frame"),
     "announcement-still":("video","Microsoft announcement GIF still"),
@@ -144,7 +165,7 @@ for r in new_cards:
         "design":{"theme":"terminal-grid","category":group,"image":{"url":assets[0]["url"],"alt":assets[0]["label"]}},
         "schema":{"summary":r["summary"],"steps":r["steps"]},
         "workflow":{"onFlip":"show-manifest","actions":[{"id":f"source-{i}","type":"openUrl","data":{"label":label,"url":url}} for i,(label,url) in enumerate(links,1)]},
-        "metadata":{"publisher":"Microsoft","source":r["source"],"evidenceType":r["evidenceType"],"limitations":r["limitations"],"executed":False,
+        "metadata":{"publisher":r.get("publisher","Microsoft"),"source":r["source"],"evidenceType":r["evidenceType"],"limitations":r["limitations"],"executed":False,
                     "capture":{"capturedAt":r["capturedAt"],"sha256":assets[0]["sha256"],"images":assets},
                     **{k:r[k] for k in ("session","alternateSession","publicationDate","visibleNodes","tags","license","licenseFile","collection") if k in r}}
     }
@@ -153,11 +174,11 @@ for r in new_cards:
     (F/(key+".json")).write_text(data+"\n")
     manifests.append(doc)
     one=assets[0]
-    figures=f'<a class="shot" href="{e(one["url"])}"><img loading="lazy" src="{e(one["url"])}" alt="{e(one["label"])}"></a><small>{e(badge)} · {e(one["label"])}</small>'
-    downloads=''.join(f'<li><a href="{e(i["url"])}">{e(i["label"])}</a> · <a href="{e(i["url"])}" download>Save PNG</a></li>' for i in assets)
+    figures=f'<a class="shot" href="{e(reader_href(one["url"]))}"><img loading="lazy" src="{e(one["url"])}" alt="{e(one["label"])}"></a><small>{e(badge)} · {e(one["label"])}</small>'
+    downloads=''.join(f'<li><a href="{e(reader_href(i["url"]))}">{e(i["label"])}</a> · <a href="{e(i["url"])}" download>Save PNG</a></li>' for i in assets)
     steps=''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(r["steps"],1))
     references=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for label,url in links)
-    bucket=december_cards if r.get("collection") in {"december-06","december-06-hooks","december-06-operations"} else release_cards
+    bucket=december_cards if r.get("collection") in {"december-06","december-06-hooks","december-06-operations","december-07-modern"} else release_cards
     tags=" · ".join(r.get("tags",[]))
     tagged=f'<p class="note"><strong>Tags:</strong> {e(tags)}</p>' if tags else ""
     bucket.append(f'''<article class="card" id="{key}" data-origin="{origin}" aria-labelledby="{key}-title">
@@ -189,7 +210,7 @@ with zipfile.ZipFile(P/"workflows-02.zip","w") as bundle:
 
 with zipfile.ZipFile(P/"workflow-library.zip","w",compression=zipfile.ZIP_DEFLATED) as bundle:
     bundle.writestr("README.txt","Copilot Studio Workflow Flipcard library. All manifests, workflow PNG crops and OCR JSON layers are included. See coverage.html for source coverage and verification limits. No tenant workflow was imported or run. Microsoft Labs, Microsoft Learning and Agent Academy attribution is in their respective license files. Video preview PNGs are cropped from small stills and do not include speculative OCR; their individual manifests link to the publisher’s recording at the source timestamp. FlipCard JSON is reference metadata, not a Copilot Studio import package.\n")
-    paths={"flipcards.json","coverage.html","microsoft-labs-license.txt","microsoft-agent-academy-license.txt","microsoft-learning-license.txt"}
+    paths={"flipcards.json","coverage.html","microsoft-labs-license.txt","microsoft-agent-academy-license.txt","microsoft-learning-license.txt","pnp-community-license.txt"}
     for doc in manifests:
         paths.add("flipcards/"+doc["id"]+".json")
         paths.add(doc["design"]["image"]["url"])

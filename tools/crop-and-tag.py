@@ -21,6 +21,11 @@ spec=json.loads((root/'tools/crops.json').read_text())
 # Exclude that small corner without inventing pixels or shifting the diagram.
 trim={name:([[0,0,427,233]] if name in {"invoice-processing-original.png","meeting-coordinator.png"} else [[0,0,215,117]]) for name in ("invoice-processing-original.png","meeting-coordinator.png","agent-dlp-security-guard.png","it-service-desk-assistant.png","presentation-deck-generator.png")}
 upscale={"agent-coe-decision.png","agent-coe-inventory.png","ai-model-lifecycle-notify-agent-owners.png","blastbox-omega.png","meeting-coordinator.png","learn-original-designer.png"}
+excluded=set(json.loads((root/"gallery-scope.json").read_text())) if (root/"gallery-scope.json").is_file() else set()
+if excluded:
+    for row in json.loads((root/"expansion.json").read_text()):
+        if row["id"] in excluded:
+            for shot in row["images"]: spec.pop(Path(shot["url"]).name,None)
 if set(spec)!={p.name for p in dest.glob('*.png')}:
     sys.exit('Crop plan must cover the exact set of published workflow screenshots.')
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()

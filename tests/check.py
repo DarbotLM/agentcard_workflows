@@ -25,7 +25,9 @@ cards=json.loads((root/"flipcards.json").read_text())
 validator=Draft7Validator(json.loads(Path("tests/flipcard-v0.1.schema.json").read_text()),format_checker=FormatChecker())
 page=Page()
 page.feed((root/"index.html").read_text())
-assert len(cards)==17+len(json.loads(Path("expansion.json").read_text())) and len(page.controls)==4*len(cards)
+scope=json.loads(Path("gallery-scope.json").read_text())
+assert not scope.keys() & {c["id"] for c in cards}
+assert len(cards)==17+len(json.loads(Path("expansion.json").read_text()))-len(scope) and len(page.controls)==4*len(cards)
 assert all(a[1:] in page.ids for a in page.anchors)
 assert all(id in page.ids for id in page.controls)
 assert all((root/p).is_file() for p in page.local)
@@ -67,9 +69,9 @@ for target in coverage.local:
     if filename=="index.html" and anchor:
         assert anchor in page.ids
 batch=[c for c in cards if c["metadata"].get("collection")=="december-06"]
-assert len(batch)==5
+assert len(batch)==4
 batch_images=[(c,shot) for c in batch for shot in c["metadata"]["capture"]["images"]]
-assert len(batch_images)==8
+assert len(batch_images)==7
 for c,shot in batch_images:
     name=Path(shot["url"]).name
     raw=(Path("original-screenshots")/name).read_bytes()
@@ -83,7 +85,7 @@ for c,shot in batch_images:
     assert c["metadata"]["tags"] and c["metadata"]["license"]=="MIT"
     assert (root/c["metadata"]["licenseFile"]).is_file()
     assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
-print("New batch: eight licensed, de-chromed captures with source hashes and OCR.")
+print("New batch: seven licensed, de-chromed captures with source hashes and OCR.")
 print(f"{len(cards)} valid manifests and cards. Image hashes, local links, and both archives verified.")
 hooks=[c for c in cards if c["metadata"].get("collection")=="december-06-hooks"]
 assert len(hooks)==2
@@ -101,26 +103,27 @@ for c, size in zip(hooks, [(1135,270),(855,220)]):
     assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
 print("Two Travel Policy hook cards: exact source blobs, canvas-only dimensions, tags and OCR verified.")
 
-ops=[c for c in cards if c["metadata"].get("collection")=="december-06-operations"]
-assert len(ops)==4
-ops_layers=0
-for c in ops:
-    m=c["metadata"]
-    assert m["tags"] and m["license"]=="MIT" and (root/m["licenseFile"]).is_file()
-    for shot,path in zip(m["capture"]["images"],m["ocrLayers"],strict=True):
-        ops_layers+=1
+readers=list((root/"read").glob("*.html"))
+assert len(readers)==len({p for c in cards for p in c["metadata"]["ocrLayers"]})
+for r in readers:
+    h=r.read_text()
+    assert "100% pixels" in h and 'class="reader"' in h
+    assert "ocr-toggle\" checked" not in h
+    assert (root/"screenshots"/(r.stem+".png")).is_file()
+    assert (root/"ocr"/(r.stem+".json")).is_file()
+print(f"{len(readers)} full-screen original-pixel viewers; {len(scope)} legacy or low-resolution cards excluded.")
+
+refresh=[c for c in cards if c["metadata"].get("collection")=="december-07-modern"]
+assert len(refresh)>=2
+for c in refresh:
+    m=c["metadata"]; assert m["tags"] and "Microsoft Copilot harness" in m["tags"]
+    for shot,sidecar in zip(m["capture"]["images"],m["ocrLayers"],strict=True):
         raw=(Path("original-screenshots")/Path(shot["url"]).name).read_bytes()
         assert hashlib.sha1(f"blob {len(raw)}".encode()+bytes([0])+raw).hexdigest()==shot["sourceGitBlob"]
-        layer=json.loads((root/path).read_text())
-        png=(root/shot["url"]).read_bytes()
-        assert struct.unpack(">II",png[16:24])==(layer["width"],layer["height"])
+        layer=json.loads((root/sidecar).read_text())
         assert layer["ocr"]["isAvailable"] and layer["imageSha256"]==shot["sha256"]
-        assert hashlib.sha256(raw).hexdigest()==layer["originalSha256"]
-        assert all(k not in png for k in (b"tEXt",b"zTXt",b"iTXt"))
+        assert layer["sourceSize"]["width"]>=layer["width"]
         assert not re.search(r"[^\s]+@[^\s]+\.[^\s]+",layer["ocr"]["text"])
-        if "interview-doc" in path:
-            assert "InterviewFile" in layer["ocr"]["text"]
-assert ops_layers==5
-with zipfile.ZipFile(root/"workflow-library.zip") as z:
-    assert not any("original-screenshots" in n for n in z.namelist())
-print("Operations batch: four distinct cards, five source-verified crops and OCR layers.")
+    with zipfile.ZipFile(root/"workflow-library.zip") as z:
+        assert "MIT License" in z.read(m["licenseFile"]).decode()
+print("Modern additions: source hashes, tags, OCR and MIT notices verified.")

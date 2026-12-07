@@ -1,0 +1,373 @@
+{
+  "width": 681,
+  "height": 501,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "right": 681,
+    "bottom": 501
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 681,
+    "height": 501
+  },
+  "originalSha256": "1da368e1c037aee11f660ff98851b36f5cebf4454f0401e66bfc8e755ad3bde4",
+  "imageSha256": "87ef1d09a5253f97e04ca9e5e9662ba242d13a13ff5e0192728da86840289ded",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "When an agent calls the flow\n{X} variable\nHasAtta...\nElse\n{x}\nIf/Else\nHasAtta...\nElse",
+    "lines": [
+      {
+        "text": "When an agent calls the flow",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.969,
+            "boundingBox": {
+              "topLeft": {
+                "x": 354.0,
+                "y": 33.0
+              },
+              "topRight": {
+                "x": 384.5,
+                "y": 33.0
+              },
+              "bottomRight": {
+                "x": 384.5,
+                "y": 42.0
+              },
+              "bottomLeft": {
+                "x": 354.0,
+                "y": 42.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9695,
+            "boundingBox": {
+              "topLeft": {
+                "x": 388.5,
+                "y": 36.0
+              },
+              "topRight": {
+                "x": 401.0,
+                "y": 36.0
+              },
+              "bottomRight": {
+                "x": 401.0,
+                "y": 42.0
+              },
+              "bottomLeft": {
+                "x": 388.5,
+                "y": 42.0
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9632,
+            "boundingBox": {
+              "topLeft": {
+                "x": 405.0,
+                "y": 34.0
+              },
+              "topRight": {
+                "x": 435.0,
+                "y": 34.0
+              },
+              "bottomRight": {
+                "x": 435.0,
+                "y": 45.0
+              },
+              "bottomLeft": {
+                "x": 405.0,
+                "y": 45.0
+              }
+            }
+          },
+          {
+            "text": "calls",
+            "confidence": 0.9696,
+            "boundingBox": {
+              "topLeft": {
+                "x": 438.5,
+                "y": 33.0
+              },
+              "topRight": {
+                "x": 461.0,
+                "y": 33.0
+              },
+              "bottomRight": {
+                "x": 461.0,
+                "y": 42.0
+              },
+              "bottomLeft": {
+                "x": 438.5,
+                "y": 42.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9693,
+            "boundingBox": {
+              "topLeft": {
+                "x": 464.5,
+                "y": 33.0
+              },
+              "topRight": {
+                "x": 481.5,
+                "y": 33.0
+              },
+              "bottomRight": {
+                "x": 481.5,
+                "y": 42.0
+              },
+              "bottomLeft": {
+                "x": 464.5,
+                "y": 42.0
+              }
+            }
+          },
+          {
+            "text": "flow",
+            "confidence": 0.9688,
+            "boundingBox": {
+              "topLeft": {
+                "x": 485.0,
+                "y": 33.0
+              },
+              "topRight": {
+                "x": 508.0,
+                "y": 33.0
+              },
+              "bottomRight": {
+                "x": 508.0,
+                "y": 42.0
+              },
+              "bottomLeft": {
+                "x": 485.0,
+                "y": 42.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "{X} variable",
+        "words": [
+          {
+            "text": "{X}",
+            "confidence": 0.8979,
+            "boundingBox": {
+              "topLeft": {
+                "x": 330.0,
+                "y": 112.0
+              },
+              "topRight": {
+                "x": 348.5,
+                "y": 112.0
+              },
+              "bottomRight": {
+                "x": 348.5,
+                "y": 127.0
+              },
+              "bottomLeft": {
+                "x": 330.0,
+                "y": 127.0
+              }
+            }
+          },
+          {
+            "text": "variable",
+            "confidence": 0.9668,
+            "boundingBox": {
+              "topLeft": {
+                "x": 410.5,
+                "y": 115.0
+              },
+              "topRight": {
+                "x": 452.0,
+                "y": 115.0
+              },
+              "bottomRight": {
+                "x": 452.0,
+                "y": 124.0
+              },
+              "bottomLeft": {
+                "x": 410.5,
+                "y": 124.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "HasAtta...",
+        "words": [
+          {
+            "text": "HasAtta...",
+            "confidence": 0.8924,
+            "boundingBox": {
+              "topLeft": {
+                "x": 340.0,
+                "y": 243.5
+              },
+              "topRight": {
+                "x": 390.0,
+                "y": 243.5
+              },
+              "bottomRight": {
+                "x": 390.0,
+                "y": 252.5
+              },
+              "bottomLeft": {
+                "x": 340.0,
+                "y": 252.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Else",
+        "words": [
+          {
+            "text": "Else",
+            "confidence": 0.9694,
+            "boundingBox": {
+              "topLeft": {
+                "x": 448.0,
+                "y": 243.0
+              },
+              "topRight": {
+                "x": 467.5,
+                "y": 243.0
+              },
+              "bottomRight": {
+                "x": 467.5,
+                "y": 252.5
+              },
+              "bottomLeft": {
+                "x": 448.0,
+                "y": 252.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "{x}",
+        "words": [
+          {
+            "text": "{x}",
+            "confidence": 0.7336,
+            "boundingBox": {
+              "topLeft": {
+                "x": 69.5,
+                "y": 320.5
+              },
+              "topRight": {
+                "x": 88.0,
+                "y": 320.5
+              },
+              "bottomRight": {
+                "x": 88.0,
+                "y": 336.0
+              },
+              "bottomLeft": {
+                "x": 69.5,
+                "y": 336.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "If/Else",
+        "words": [
+          {
+            "text": "If/Else",
+            "confidence": 0.9148,
+            "boundingBox": {
+              "topLeft": {
+                "x": 357.0,
+                "y": 394.0
+              },
+              "topRight": {
+                "x": 389.0,
+                "y": 394.0
+              },
+              "bottomRight": {
+                "x": 389.0,
+                "y": 404.5
+              },
+              "bottomLeft": {
+                "x": 357.0,
+                "y": 404.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "HasAtta...",
+        "words": [
+          {
+            "text": "HasAtta...",
+            "confidence": 0.9128,
+            "boundingBox": {
+              "topLeft": {
+                "x": 334.5,
+                "y": 445.5
+              },
+              "topRight": {
+                "x": 384.5,
+                "y": 445.5
+              },
+              "bottomRight": {
+                "x": 384.5,
+                "y": 454.5
+              },
+              "bottomLeft": {
+                "x": 334.5,
+                "y": 454.5
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "Else",
+        "words": [
+          {
+            "text": "Else",
+            "confidence": 0.9698,
+            "boundingBox": {
+              "topLeft": {
+                "x": 442.5,
+                "y": 445.0
+              },
+              "topRight": {
+                "x": 462.0,
+                "y": 445.0
+              },
+              "bottomRight": {
+                "x": 462.0,
+                "y": 454.5
+              },
+              "bottomLeft": {
+                "x": 442.5,
+                "y": 454.5
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1013,5 +1013,98 @@
     "licenseFile": "microsoft-agent-academy-license.txt",
     "capturedAt": "2026-12-06T23:22:43Z",
     "collection": "december-06-operations"
+  },
+  {
+    "id": "modern-send-attachments",
+    "title": "Support email: collect optional chat attachments",
+    "category": "Service",
+    "evidenceType": "lab-designer",
+    "summary": "Build one Outlook support message from up to five optional files in a modern agent-called workflow.",
+    "steps": [
+      "Receive message fields and optional files from the agent.",
+      "Initialize an empty attachment array.",
+      "For each optional input, add the file only if it has a name, then join both branches.",
+      "Pass the full array to Outlook Send an email (V2), then respond to the agent."
+    ],
+    "source": "https://pnp.github.io/blog/post/sending-mail-with-attachments-from-copilot-studio-workflows/",
+    "limitations": "The original close-up shows the trigger, array initialization and branch joins. The article documents the later Outlook action outside this close-up and reports author testing. This card has not been run in your tenant.",
+    "tags": [
+      "Microsoft Copilot harness",
+      "Outlook",
+      "optional file",
+      "array",
+      "If/Else",
+      "email escalation",
+      "PnP community"
+    ],
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Initialize variable",
+      "If/Else",
+      "attachment1",
+      "If/Else 2"
+    ],
+    "images": [
+      {
+        "url": "screenshots/modern-send-attachments.png",
+        "label": "Native canvas close-up: initialize attachments and rejoin the optional-file branches",
+        "source": "https://github.com/pnp/blog/blob/main/content/post/sending-mail-with-attachments-from-copilot-studio-workflows/images/if-else-joined.png",
+        "sourceGitBlob": "54a8d4a70825be795724b02374b90fab31d88984"
+      }
+    ],
+    "links": [
+      [
+        "Inspect original image",
+        "https://github.com/pnp/blog/blob/main/content/post/sending-mail-with-attachments-from-copilot-studio-workflows/images/if-else-joined.png"
+      ]
+    ],
+    "capturedAt": "2026-12-07T01:37:37Z",
+    "collection": "december-07-modern",
+    "license": "MIT",
+    "licenseFile": "pnp-community-license.txt",
+    "publisher": "Pia Langenkrans · Microsoft 365 PnP Community"
+  },
+  {
+    "id": "modern-simulated-flight",
+    "title": "Travel: return a simulated booking response",
+    "category": "Operations",
+    "evidenceType": "lab-designer",
+    "summary": "A stand-alone mock tool lets the Travel Policy Agent demonstrate the booking call without reservations or payments.",
+    "steps": [
+      "Accept airline, origin, destination and departure date from the agent.",
+      "Return a simulated booking response without contacting an airline.",
+      "Use this separately from the approved-airline hook to compare the allow and deny traces."
+    ],
+    "source": "https://microsoft.github.io/mcs-labs/labs/hooks-knowledge-travel-policy/#exercise-4",
+    "limitations": "The workflow-only crop shows the connector-free trigger and response. The lab describes the four typed inputs. This is a simulated tool, not the separate pre-tool hook or a production booking integration.",
+    "tags": [
+      "Microsoft Copilot harness",
+      "simulation",
+      "agent workflow tool",
+      "typed inputs",
+      "travel policy"
+    ],
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Respond to the agent"
+    ],
+    "images": [
+      {
+        "url": "screenshots/modern-simulated-flight.png",
+        "label": "Native canvas: agent call connected to a simulated response",
+        "source": "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-tool-workflow.png",
+        "sourceGitBlob": "1533714af4b69d6a4c4b73fbf513f26553cbf89a"
+      }
+    ],
+    "links": [
+      [
+        "Inspect original image",
+        "https://github.com/microsoft/mcs-labs/blob/main/labs/mcs-hooks/images/extra-tool-workflow.png"
+      ]
+    ],
+    "capturedAt": "2026-12-07T01:37:37Z",
+    "collection": "december-07-modern",
+    "license": "MIT",
+    "licenseFile": "microsoft-labs-license.txt"
   }
 ]

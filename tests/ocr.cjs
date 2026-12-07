@@ -6,6 +6,8 @@ const arr = JSON.parse(fs.readFileSync('dist/flipcards.json','utf8'));
 const html = fs.readFileSync('dist/index.html','utf8');
 const captures = new Set(arr.flatMap(c=>c.metadata.ocrLayers));
 const cropPlan=JSON.parse(fs.readFileSync('tools/crops.json','utf8'));
+const scope=JSON.parse(fs.readFileSync('gallery-scope.json','utf8'));
+for(const row of JSON.parse(fs.readFileSync('expansion.json','utf8'))) if(scope[row.id]) for(const shot of row.images) delete cropPlan[shot.url.split('/').at(-1)];
 assert.deepEqual([...captures].sort(),Object.keys(cropPlan).map(name=>'ocr/'+name.replace(/\.png$/,'.json')).sort());
 assert.equal((html.match(/class="ocr-review"/g)||[]).length,arr.length);
 assert.equal((html.match(/class="ocr-capture"/g)||[]).length,captures.size);
@@ -33,7 +35,7 @@ function buildCapture() {
 const a=buildCapture(),b=buildCapture();
 const style = {setProperty(key,value){this[key]=value;}};
 const zoom = {value:'1',closest:()=>({querySelector:()=>({style})}),addEventListener(name,fn){this[name]=fn;}};
-vm.runInNewContext(fs.readFileSync('dist/workflow-ocr.js','utf8'), {document:{querySelectorAll:s=>s==='.ocr-zoom select'?[zoom]:[a.select,b.select]}});
+vm.runInNewContext(fs.readFileSync('dist/workflow-ocr.js','utf8'), {document:{querySelectorAll:s=>s==='.ocr-zoom:not(.reader-zoom) select'?[zoom]:s==='.reader-zoom select'?[]:[a.select,b.select]}});
 zoom.value='3';zoom.change();assert.equal(style['--ocr-width'],'300%');
 zoom.value='42';zoom.change();assert.equal(style['--ocr-width'],'100%');
 a.select.value='1';a.select.change();

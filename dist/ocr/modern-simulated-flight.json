@@ -1,0 +1,233 @@
+{
+  "width": 658,
+  "height": 99,
+  "crop": {
+    "left": 470,
+    "top": 420,
+    "right": 1128,
+    "bottom": 519
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1600,
+    "height": 865
+  },
+  "originalSha256": "f3b95edadc361aa5dcd17b59bcdd2aa61ad5a5627fe5526e209c964c9df612e9",
+  "imageSha256": "7787356fd4301eeafef29e46a1d6e862aed0e53762ecc35453ff827b013266c9",
+  "ocr": {
+    "provider": "tesseract",
+    "isAvailable": true,
+    "message": "OCR tags are suggestions. Check the screenshot before relying on them.",
+    "text": "When an agent calls the flow\nto the agent",
+    "lines": [
+      {
+        "text": "When an agent calls the flow",
+        "words": [
+          {
+            "text": "When",
+            "confidence": 0.9511,
+            "boundingBox": {
+              "topLeft": {
+                "x": 82.5,
+                "y": 44.5
+              },
+              "topRight": {
+                "x": 121.0,
+                "y": 44.5
+              },
+              "bottomRight": {
+                "x": 121.0,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 82.5,
+                "y": 56.0
+              }
+            }
+          },
+          {
+            "text": "an",
+            "confidence": 0.9689,
+            "boundingBox": {
+              "topLeft": {
+                "x": 126.0,
+                "y": 48.0
+              },
+              "topRight": {
+                "x": 141.5,
+                "y": 48.0
+              },
+              "bottomRight": {
+                "x": 141.5,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 126.0,
+                "y": 56.0
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9663,
+            "boundingBox": {
+              "topLeft": {
+                "x": 146.5,
+                "y": 46.0
+              },
+              "topRight": {
+                "x": 184.5,
+                "y": 46.0
+              },
+              "bottomRight": {
+                "x": 184.5,
+                "y": 59.5
+              },
+              "bottomLeft": {
+                "x": 146.5,
+                "y": 59.5
+              }
+            }
+          },
+          {
+            "text": "calls",
+            "confidence": 0.9578,
+            "boundingBox": {
+              "topLeft": {
+                "x": 189.0,
+                "y": 44.5
+              },
+              "topRight": {
+                "x": 217.5,
+                "y": 44.5
+              },
+              "bottomRight": {
+                "x": 217.5,
+                "y": 56.5
+              },
+              "bottomLeft": {
+                "x": 189.0,
+                "y": 56.5
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9648,
+            "boundingBox": {
+              "topLeft": {
+                "x": 221.5,
+                "y": 44.5
+              },
+              "topRight": {
+                "x": 243.0,
+                "y": 44.5
+              },
+              "bottomRight": {
+                "x": 243.0,
+                "y": 56.5
+              },
+              "bottomLeft": {
+                "x": 221.5,
+                "y": 56.5
+              }
+            }
+          },
+          {
+            "text": "flow",
+            "confidence": 0.9012,
+            "boundingBox": {
+              "topLeft": {
+                "x": 247.5,
+                "y": 44.5
+              },
+              "topRight": {
+                "x": 276.5,
+                "y": 44.5
+              },
+              "bottomRight": {
+                "x": 276.5,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 247.5,
+                "y": 56.0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "text": "to the agent",
+        "words": [
+          {
+            "text": "to",
+            "confidence": 0.9654,
+            "boundingBox": {
+              "topLeft": {
+                "x": 515.0,
+                "y": 46.0
+              },
+              "topRight": {
+                "x": 529.0,
+                "y": 46.0
+              },
+              "bottomRight": {
+                "x": 529.0,
+                "y": 56.0
+              },
+              "bottomLeft": {
+                "x": 515.0,
+                "y": 56.0
+              }
+            }
+          },
+          {
+            "text": "the",
+            "confidence": 0.9701,
+            "boundingBox": {
+              "topLeft": {
+                "x": 533.5,
+                "y": 44.5
+              },
+              "topRight": {
+                "x": 555.0,
+                "y": 44.5
+              },
+              "bottomRight": {
+                "x": 555.0,
+                "y": 56.5
+              },
+              "bottomLeft": {
+                "x": 533.5,
+                "y": 56.5
+              }
+            }
+          },
+          {
+            "text": "agent",
+            "confidence": 0.9683,
+            "boundingBox": {
+              "topLeft": {
+                "x": 559.5,
+                "y": 46.0
+              },
+              "topRight": {
+                "x": 597.5,
+                "y": 46.0
+              },
+              "bottomRight": {
+                "x": 597.5,
+                "y": 59.5
+              },
+              "bottomLeft": {
+                "x": 559.5,
+                "y": 59.5
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
