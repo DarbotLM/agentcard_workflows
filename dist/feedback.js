@@ -1,13 +1,4 @@
-document.querySelectorAll(".card").forEach(card => {
-  const key = "workflow-flipcard-feedback:v1:" + card.id;
-  const tabs = Array.from(card.querySelectorAll('[role="tab"]'));
-  const votes = Array.from(card.querySelectorAll("[data-vote]"));
-  const voteStatus = card.querySelector(".vote-status");
-  const form = card.querySelector(".comment-form");
-  const comment = form.elements.namedItem("comment");
-  const commentStatus = card.querySelector(".comment-status");
-  const list = card.querySelector(".comments-list");
-  const empty = card.querySelector(".comments-empty");
+function bindIssueForm(card) {
   const issueForm = card.querySelector(".issue-form");
   const issueText = issueForm.elements.namedItem("feedback");
   const submitIssue = issueForm.querySelector("button");
@@ -16,9 +7,18 @@ document.querySelectorAll(".card").forEach(card => {
   let draft = {};
   try { draft = JSON.parse(sessionStorage.getItem(draftKey)) || {}; } catch {}
   issueText.value = typeof draft.text === "string" ? draft.text : "";
-  let currentVote;
   let sending = false;
-  const getPanel = tab => document.getElementById(tab.getAttribute("aria-controls"));
+  function composeUrl(text) {
+    const url = new URL("https://github.com/DarbotLM/workflow_agentcards/issues/new");
+    url.searchParams.set("title", "[Flipcard feedback] " + card.querySelector("h2").textContent);
+    const quoted = text.split(/\r\n|\r|\n/).map(line => "    " + line).join("\n");
+    const base = issueForm.dataset?.delivery === "github" ? "https://darbotlm.github.io/workflow_agentcards/" :
+      "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/";
+    url.searchParams.set("body", "Card: " + base + "#" + card.id +
+      "\nRating: 👎\n\n### Reviewer comment\n\n" + quoted);
+    return url.href;
+  }
+
 
   function rememberDraft() {
     try { sessionStorage.setItem(draftKey, JSON.stringify(draft)); } catch {}
@@ -50,6 +50,12 @@ document.querySelectorAll(".card").forEach(card => {
       issueText.focus();
       return;
     }
+    if (issueForm.dataset?.delivery === "github") {
+      draft = {text:issueText.value};
+      rememberDraft();
+      location.assign(composeUrl(text));
+      return;
+    }
     sending = true;
     submitIssue.disabled = true;
     issueText.readOnly = true;
@@ -70,13 +76,8 @@ document.querySelectorAll(".card").forEach(card => {
         draft.locked = result.uncertain !== false;
         issueStatus.textContent = result.message || "Couldn’t confirm submission. Check again.";
         if (result.manual && !draft.locked) {
-          const url = new URL("https://github.com/DarbotLM/workflow_agentcards/issues/new");
-          url.searchParams.set("title", "[Flipcard feedback] " + card.querySelector("h2").textContent);
-          const quoted = text.split(/\r\n|\r|\n/).map(line => "    " + line).join("\n");
-          url.searchParams.set("body", "Card: https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/#" + card.id +
-            "\nRating: 👎\n\n### Reviewer comment\n\n" + quoted);
           const link = document.createElement("a");
-          link.href = url.href;
+          link.href = composeUrl(text);
           link.textContent = "Finish filing on GitHub";
           link.target = "_blank";
           link.rel = "noopener noreferrer";
@@ -94,6 +95,22 @@ document.querySelectorAll(".card").forEach(card => {
     }
   });
 
+  return {issueForm, issueText};
+}
+
+document.querySelectorAll(".card").forEach(card => {
+  const key = "workflow-flipcard-feedback:v1:" + card.id;
+  const tabs = Array.from(card.querySelectorAll('[role="tab"]'));
+  const votes = Array.from(card.querySelectorAll("[data-vote]"));
+  const voteStatus = card.querySelector(".vote-status");
+  const form = card.querySelector(".comment-form");
+  const comment = form.elements.namedItem("comment");
+  const commentStatus = card.querySelector(".comment-status");
+  const list = card.querySelector(".comments-list");
+  const empty = card.querySelector(".comments-empty");
+  const {issueForm, issueText} = bindIssueForm(card);
+  let currentVote;
+  const getPanel = tab => document.getElementById(tab.getAttribute("aria-controls"));
   function activate(index, focus) {
     tabs.forEach((tab, i) => {
       const selected = i === index;
@@ -196,3 +213,14 @@ document.querySelectorAll(".card").forEach(card => {
   addEventListener("storage", e => { if (e.key === key || e.key === null) render(); });
   render();
 });
+
+
+const review = document.querySelector?.(".standalone-review");
+if (review) {
+  bindIssueForm(review);
+  if (window.parent !== window) {
+    fetch("../api/feedback/readiness", {credentials:"same-origin"}).then(r => r.json()).then(r => {
+      if (r.ready) window.parent.postMessage({type:"flipcard-review-ready", card:review.id}, "https://darbotlm.github.io");
+    }).catch(() => {});
+  }
+}

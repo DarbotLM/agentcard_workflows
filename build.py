@@ -2,7 +2,20 @@ import json, hashlib, zipfile
 from pathlib import Path
 from html import escape as e
 from urllib.parse import urlparse
-P=Path("dist")
+import argparse
+import shutil
+args = argparse.ArgumentParser()
+args.add_argument("--pages", action="store_true")
+pages = args.parse_args().pages
+P = Path("pages-output" if pages else "dist")
+if pages:
+    P.mkdir(exist_ok=True)
+    for name in ["screenshots", "ocr"]:
+        shutil.copytree(Path("dist")/name, P/name, dirs_exist_ok=True)
+    for name in ["adaptive-card.json", "gallery.css", "gallery.js", "feedback.js", "workflow-ocr.js", "coverage.html"]:
+        shutil.copy2(Path("dist")/name, P/name)
+    for license in Path("dist").glob("*-license.txt"):
+        shutil.copy2(license, P/license.name)
 F=P/"flipcards"
 F.mkdir(exist_ok=True)
 SCHEMA="https://microsoft.github.io/flipcard/schema/v0.1.json"
@@ -13,6 +26,10 @@ FEEDBACK = {
                  "repository": "DarbotLM/workflow_agentcards", "maxCommentLength": 2000},
     "notes": {"storage": "browser"}
 }
+if pages:
+    FEEDBACK["downvote"].update({"onSubmit":"openGitHubIssueComposer",
+        "authenticatedForm":"https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/review/{id}.html"})
+
 PIC="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png"
 GALLERY="https://microsoft.github.io/copilot-studio-gallery/solutions/"
 DEMO="https://www.youtube.com/watch?v=k4V44dn_TQo&t=359s"
@@ -56,7 +73,25 @@ def ocr_view(key, images, reader=False):
         panels.append(f'<details class="ocr-capture"{" open" if i==0 else ""}><summary>{e(label)}</summary><div class="ocr-plot">{toggle}{legend}{figure}</div>{selector}<label class="ocr-choice ocr-zoom{" reader-zoom" if reader else ""}">Zoom <select>{zoom_options}</select></label><p class="note">{e(o["message"])}</p><nav aria-label="Workflow capture files">{full}<a href="{e(prefix+layer)}" download>Download OCR JSON</a></nav></details>')
     return '<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3>'+"".join(panels)+'</section>'
 
+def issue_form(key, composer, collapsed):
+    delivery = "github" if composer else "api"
+    hidden = " hidden" if collapsed else ""
+    button = "Continue to GitHub" if composer else "Submit feedback"
+    help_text = ("Review the populated issue on GitHub and select Create to file it." if composer else
+                 "Submit your comment and this card’s link to DarbotLM/workflow_agentcards on GitHub.")
+    return f'''<form class="issue-form comment-form-layout" id="{key}-issue-form" data-delivery="{delivery}"{hidden}>
+<label for="{key}-issue-text">What should we improve?</label>
+<textarea id="{key}-issue-text" name="feedback" aria-describedby="{key}-issue-help" rows="3" maxlength="2000" required></textarea>
+<p class="note" id="{key}-issue-help">{help_text}</p>
+<button type="submit">{button}</button>
+<output aria-live="polite" class="issue-status"></output>
+</form>'''
+
 def back_face(key,title,data,images):
+    if not pages:
+        review = P/"review"
+        review.mkdir(exist_ok=True)
+        (review/(key+".html")).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feedback · {e(title)}</title><link rel="stylesheet" href="../gallery.css"><script defer src="../feedback.js"></script><main class="standalone-review back" id="{key}"><h2>{e(title)}</h2>{issue_form(key,False,False)}</main></html>''')
     for img in images:
         url=img["url"]
         label=img.get("label") or img["alt"]
@@ -68,13 +103,8 @@ def back_face(key,title,data,images):
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="{key}-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="{key}-issue-form" hidden>
-<label for="{key}-issue-text">What should we improve?</label>
-<textarea id="{key}-issue-text" name="feedback" aria-describedby="{key}-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="{key}-issue-help">Submit your comment and this card’s link to DarbotLM/workflow_agentcards on GitHub.</p>
-<button type="submit">Submit feedback</button>
-<output aria-live="polite" class="issue-status"></output>
-</form>
+{issue_form(key, pages, True)}
+
 {ocr_view(key,images)}
 <div class="back-tabs" role="tablist" aria-label="{e(title)} card details">
 <button type="button" id="{key}-schema-tab" role="tab" aria-selected="true" aria-controls="{key}-schema-panel">Schema</button>
@@ -204,7 +234,7 @@ for r in new_cards:
 {back_face(key,title,data,assets)}
 </article>''')
 (P/"flipcards.json").write_text(json.dumps(manifests,ensure_ascii=False,indent=2)+"\n")
-(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)).replace("<!-- DECEMBER CARDS -->","\n".join(december_cards)))
+(P/"index.html").write_text(Path("page.html").read_text().replace("</head>", '<script src="pages-review.js" defer></script></head>' if pages else "</head>").replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)).replace("<!-- DECEMBER CARDS -->","\n".join(december_cards)))
 
 batch=manifests[9:17]
 readme="""Copilot Studio Workflow Flipcards · Batch 02
@@ -234,3 +264,6 @@ with zipfile.ZipFile(P/"workflow-library.zip","w",compression=zipfile.ZIP_DEFLAT
         paths.update(doc["metadata"]["ocrLayers"])
     for filename in sorted(paths):
         bundle.write(P/filename,filename)
+
+if pages:
+    shutil.copy2("tools/pages-review.js", P/"pages-review.js")

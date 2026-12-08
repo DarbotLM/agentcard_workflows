@@ -36,3 +36,4 @@
 .issue-form textarea:focus-visible { outline:2px solid var(--green); outline-offset:2px }
 .issue-form .note { margin:0 }
 .issue-status { overflow-wrap:anywhere }
+.signed-review {width:100%;height:23rem;border:0;background:#0b1727}.standalone-review {max-width:42rem;margin:0;padding:1rem}.standalone-review h2 {margin:0 0 .75rem}

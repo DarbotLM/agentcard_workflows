@@ -20,7 +20,8 @@ class Page(HTMLParser):
             if name in a and not a[name].startswith("https://"):
                 (self.anchors if a[name].startswith("#") else self.local).add(a[name])
 
-root=Path("dist")
+import sys
+root=Path(sys.argv[1]) if len(sys.argv) > 1 else Path("dist")
 cards=json.loads((root/"flipcards.json").read_text())
 validator=Draft7Validator(json.loads(Path("tests/flipcard-v0.1.schema.json").read_text()),format_checker=FormatChecker())
 page=Page()

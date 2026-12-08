@@ -16,6 +16,7 @@ const map=new Map();
 let blocked=false;
 const localStorage={getItem:k=>map.get(k)??null,setItem(k,v){if(blocked)throw new Error("blocked");map.set(k,v)}};
 let requests=0;
+let destination;
 let reply=() => Response.json({issue:42},{status:201});
 const sessionMap=new Map();
 function setup(...ids){
@@ -28,6 +29,8 @@ function setup(...ids){
     const comment=new Node(), form=new Node();
     form.elements={namedItem:()=>comment};
     const bindings={".vote-status":new Node(),".comment-form":form,".comment-status":new Node(),".comments-list":new Node(),".comments-empty":new Node()};
+    bindings.h2=new Node();
+    bindings.h2.textContent="Approval & review";
     const issueForm=new Node(), issueText=new Node(), issueButton=new Node(), issueStatus=new Node();
     issueForm.elements={namedItem:()=>issueText};
     issueForm.querySelector=s=>s==="button"?issueButton:issueStatus;
@@ -35,7 +38,7 @@ function setup(...ids){
     return {id,tabs,votes,comment,form,bindings,issueForm,issueText,issueButton,issueStatus,querySelector:s=>bindings[s],querySelectorAll:s=>s==='[role="tab"]'?tabs:votes};
   });
   vm.runInNewContext(script,{document:{querySelectorAll:()=>cards,getElementById:id=>panels[id],createElement:()=>new Node()},localStorage,
-    sessionStorage:{getItem:k=>sessionMap.get(k),setItem:(k,v)=>sessionMap.set(k,v)},crypto,
+    sessionStorage:{getItem:k=>sessionMap.get(k),setItem:(k,v)=>sessionMap.set(k,v)},crypto,URL,location:{assign:url=>destination=new URL(url)},
     fetch:async(url,init)=>{assert.equal(url,"/api/feedback");requests++;return reply(JSON.parse(init.body))},addEventListener(){}});
   return {cards,panels};
 }
@@ -80,6 +83,16 @@ console.log("Feedback tabs, keyboard navigation, voting, comments, reload, isola
   await a.issueForm.fire("submit");
   assert.equal(a.issueText.value,"");
   assert.equal(a.issueStatus.children[1].href,"https://github.com/DarbotLM/workflow_agentcards/issues/73");
+  assert.equal(requests,2);
+  a.issueForm.dataset={delivery:"github"};
+  a.issueText.value="Check this & verify + details.";
+  a.issueText.fire("input");
+  await a.issueForm.fire("submit");
+  assert.equal(destination.origin,"https://github.com");
+  assert.equal(destination.pathname,"/DarbotLM/workflow_agentcards/issues/new");
+  assert.equal(destination.searchParams.get("title"),"[Flipcard feedback] Approval & review");
+  assert.match(destination.searchParams.get("body"), /workflow_agentcards\/#first/);
+  assert.ok(destination.searchParams.get("body").includes(a.issueText.value));
   assert.equal(requests,2);
   console.log("Downvote form, focus, per-card drafts, duplicate clicks, retry and confirmed issue link verified.");
 })().catch(e=>{console.error(e);process.exitCode=1});

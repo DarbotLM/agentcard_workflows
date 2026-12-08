@@ -1,5 +1,15 @@
 # Workflow flipcard feedback
 
+## GitHub Pages
+
+Pull requests build and check card manifests, screenshot hashes, OCR layers, archives and issue forms. A successful push to `main` deploys the Pages artifact. The final job fetches the release manifest from the project URL and verifies each published file by SHA-256.
+
+The public downvote form opens a populated issue on GitHub. Select **Create** there to file it. Reviewers with access to the signed-in gallery can use its embedded direct-submit form when its issue integration is configured. **Open signed-in feedback form** opens a separate tab when a browser blocks embedded sign-in.
+
+Enable Issues and select **Settings → Pages → Source → GitHub Actions**. Run the Pages workflow on `main` to publish to `https://darbotlm.github.io/workflow_agentcards/`.
+
+## Signed-in gallery
+
 Downvotes open a per-card form. Submitting sends the card ID and the reviewer's comment to the gallery Worker. The Worker looks up the card title and files an issue in `DarbotLM/workflow_agentcards`. The reviewer's name and email are omitted. The Comments tab keeps private notes in the browser.
 
 ## Enable issue filing
