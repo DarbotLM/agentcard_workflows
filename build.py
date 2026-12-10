@@ -88,11 +88,11 @@ def back_face(key,title,data,images):
     if not pages:
         review = P/"review"
         review.mkdir(exist_ok=True)
-        (review/(key+".html")).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feedback · {e(title)}</title><link rel="stylesheet" href="../gallery.css"><script defer src="../feedback.js"></script><main class="standalone-review back" id="{key}"><h2>{e(title)}</h2>{issue_form(key,True,False)}</main></html>''')
+        (review/(key+".html")).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feedback · {e(title)}</title><link rel="stylesheet" href="../gallery.css"><script defer src="../feedback.js"></script><main class="standalone-review back" id="{key}"><h2>{e(title)}</h2>{issue_form(key,True,False)}</main></html>''', encoding="utf-8", newline="\n")
     for img in images:
         url=img["url"]
         label=img.get("label") or img["alt"]
-        (P/reader_href(url)).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Workflow screenshot</title><link rel="stylesheet" href="../gallery.css"><script src="../workflow-ocr.js" defer></script><main class="reader"><nav><a class="source" href="../index.html#{e(key)}">Back to card</a></nav><h1>{e(title)}</h1><p class="lead">Start at original pixels. Scroll to follow the workflow, zoom for detail, or turn on OCR boxes.</p>{ocr_view(key,[img],reader=True)}</main></html>''')
+        (P/reader_href(url)).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} · Workflow screenshot</title><link rel="stylesheet" href="../gallery.css"><script src="../workflow-ocr.js" defer></script><main class="reader"><nav><a class="source" href="../index.html#{e(key)}">Back to card</a></nav><h1>{e(title)}</h1><p class="lead">Start at original pixels. Scroll to follow the workflow, zoom for detail, or turn on OCR boxes.</p>{ocr_view(key,[img],reader=True)}</main></html>''', encoding="utf-8", newline="\n")
     return f'''<div class="face back" id="{key}-back" hidden>
 <div class="rating" role="group" aria-label="Rate {e(title)}">
 <span>Was this useful?</span>
@@ -155,7 +155,7 @@ for i,(key,group,title,summary,steps,source,limit) in enumerate(rows):
     doc["metadata"]["ocrLayers"]=[layer_path(doc["design"]["image"]["url"])]
     doc["metadata"]["feedback"] = FEEDBACK
     data=json.dumps(doc,ensure_ascii=False,indent=2)
-    (F/(key+".json")).write_text(data+"\n")
+    (F/(key+".json")).write_text(data+"\n", encoding="utf-8", newline="\n")
     manifests.append(doc)
     art=(f'<a class="shot" href="read/learn-original-designer.html"><img src="screenshots/learn-original-designer.png" alt="Copilot Studio designer with a trigger and several connected actions"></a><small>Workflow crop from Microsoft’s original screenshot · open full size</small>' if featured else
          '<ol class="flow" aria-label="Workflow steps">'+''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(steps,1))+'</ol>')
@@ -215,7 +215,7 @@ for r in new_cards:
     doc["metadata"]["ocrLayers"]=[layer_path(img["url"]) for img in assets]
     doc["metadata"]["feedback"] = FEEDBACK
     data=json.dumps(doc,ensure_ascii=False,indent=2)
-    (F/(key+".json")).write_text(data+"\n")
+    (F/(key+".json")).write_text(data+"\n", encoding="utf-8", newline="\n")
     manifests.append(doc)
     one=assets[0]
     figures=f'<a class="shot" href="{e(reader_href(one["url"]))}"><img loading="lazy" src="{e(one["url"])}" alt="{e(one["label"])}"></a><small>{e(badge)} · {e(one["label"])}</small>'
@@ -231,8 +231,8 @@ for r in new_cards:
 <div class="face front" id="{key}-front"><p>{e(r["summary"])}</p>{figures}<details><summary>Open or save captures ({len(assets)})</summary><ul>{downloads}</ul></details><ol class="flow" aria-label="Workflow steps">{steps}</ol>{tagged}<p class="note">{e(r["limitations"])}</p><nav aria-label="Sources for {e(title)}">{references}</nav></div>
 {back_face(key,title,data,assets)}
 </article>''')
-(P/"flipcards.json").write_text(json.dumps(manifests,ensure_ascii=False,indent=2)+"\n")
-(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- DAILY SECTION -->", ('<section id="daily-additions" aria-labelledby="daily-title"><h2 class="batch-title" id="daily-title">Daily research additions</h2><p class="batch-note">New workflow references with source evidence, captures, and tags.</p><div class="gallery">' + "\n".join(reversed(daily_cards)) + "</div></section>") if daily_cards else "").replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)).replace("<!-- DECEMBER CARDS -->","\n".join(december_cards)))
+(P/"flipcards.json").write_text(json.dumps(manifests,ensure_ascii=False,indent=2)+"\n", encoding="utf-8", newline="\n")
+(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- DAILY SECTION -->", ('<section id="daily-additions" aria-labelledby="daily-title"><h2 class="batch-title" id="daily-title">Daily research additions</h2><p class="batch-note">New workflow references with source evidence, captures, and tags.</p><div class="gallery">' + "\n".join(reversed(daily_cards)) + "</div></section>") if daily_cards else "").replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)).replace("<!-- DECEMBER CARDS -->","\n".join(december_cards)), encoding="utf-8", newline="\n")
 
 batch=manifests[9:17]
 readme="""Copilot Studio Workflow Flipcards · Batch 02
@@ -274,4 +274,4 @@ manifest_bytes=(P/"flipcards.json").read_bytes()
     "chatgptSite":"https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/",
     "cards":len(manifests), "manifestSha256":hashlib.sha256(manifest_bytes).hexdigest(),
     "latestDailyBatch":max((c["metadata"].get("collection", "") for c in manifests if c["metadata"].get("collection", "").startswith("daily-")), default=None)
-},indent=2)+"\n")
+},indent=2)+"\n", encoding="utf-8", newline="\n")

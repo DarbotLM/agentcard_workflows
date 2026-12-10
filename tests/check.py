@@ -22,7 +22,12 @@ class Page(HTMLParser):
 
 import sys
 root=Path(sys.argv[1]) if len(sys.argv) > 1 else Path("dist")
+manifest_bytes=(root/"flipcards.json").read_bytes()
+assert b"\r\n" not in manifest_bytes, "Manifest bytes must use LF on every build platform"
+catalog=json.loads((root/"catalog.json").read_text())
+assert catalog["manifestSha256"]==hashlib.sha256(manifest_bytes).hexdigest()
 cards=json.loads((root/"flipcards.json").read_text())
+assert catalog["cards"]==len(cards)
 validator=Draft7Validator(json.loads(Path("tests/flipcard-v0.1.schema.json").read_text()),format_checker=FormatChecker())
 page=Page()
 page.feed((root/"index.html").read_text())
