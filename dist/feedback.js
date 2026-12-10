@@ -9,10 +9,10 @@ function bindIssueForm(card) {
   issueText.value = typeof draft.text === "string" ? draft.text : "";
   let sending = false;
   function composeUrl(text) {
-    const url = new URL("https://github.com/DarbotLM/workflow_agentcards/issues/new");
+    const url = new URL("https://github.com/DarbotLM/agentcard_workflows/issues/new");
     url.searchParams.set("title", "[Flipcard feedback] " + card.querySelector("h2").textContent);
     const quoted = text.split(/\r\n|\r|\n/).map(line => "    " + line).join("\n");
-    const base = issueForm.dataset?.delivery === "github" ? "https://darbotlm.github.io/workflow_agentcards/" :
+    const base = issueForm.dataset?.delivery === "github" ? "https://darbotlm.github.io/agentcard_workflows/" :
       "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/";
     url.searchParams.set("body", "Card: " + base + "#" + card.id +
       "\nRating: 👎\n\n### Reviewer comment\n\n" + quoted);
@@ -26,7 +26,7 @@ function bindIssueForm(card) {
 
   function showReceipt(number) {
     const link = document.createElement("a");
-    link.href = "https://github.com/DarbotLM/workflow_agentcards/issues/" + number;
+    link.href = "https://github.com/DarbotLM/agentcard_workflows/issues/" + number;
     link.textContent = "View issue #" + number;
     issueStatus.replaceChildren("Feedback filed. ", link);
   }

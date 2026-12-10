@@ -1,4 +1,4 @@
-const repo = "DarbotLM/workflow_agentcards";
+const repo = "DarbotLM/agentcard_workflows";
 const cardUrl = "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/";
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 const json = (status, data) => Response.json(data, {status, headers:{"Cache-Control":"no-store"}});

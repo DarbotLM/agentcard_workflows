@@ -34,7 +34,7 @@ assert all(id in page.ids for id in page.controls)
 assert all((root/p).is_file() for p in page.local)
 for card in cards:
     validator.validate(card)
-    assert card["metadata"]["feedback"]["downvote"]["repository"] == "DarbotLM/workflow_agentcards"
+    assert card["metadata"]["feedback"]["downvote"]["repository"] == "DarbotLM/agentcard_workflows"
     assert card["id"] in page.ids
     assert card == json.loads((root/"flipcards"/(card["id"]+".json")).read_text())
     assert not card["metadata"]["executed"]

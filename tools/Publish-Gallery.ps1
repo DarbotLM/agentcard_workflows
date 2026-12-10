@@ -2,7 +2,7 @@
 param()
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath (Split-Path $PSScriptRoot -Parent)
-$repo = 'DarbotLM/workflow_agentcards'
+$repo = 'DarbotLM/agentcard_workflows'
 $remote = "https://github.com/$repo.git"
 
 function Invoke-Checked([string]$Program, [string[]]$Arguments) {
@@ -21,7 +21,7 @@ $login = Invoke-Checked gh @('api','user','--jq','.login')
 Write-Host "Authenticated on GitHub as $login."
 if (!(Test-Path -LiteralPath '.git')) {
     Invoke-Checked git @('init','-b','main')
-    $source = @('.github','.gitignore','README.md','build.py','captures.json','db','dist','drizzle','expansion.json','gallery-scope.json','original-screenshots','page.html','tests','tools','worker','workflows.json')
+    $source = @('.github','.gitignore','README.md','requirements-dev.txt','build.py','captures.json','db','dist','drizzle','expansion.json','gallery-scope.json','original-screenshots','page.html','tests','tools','worker','workflows.json')
     Invoke-Checked git (@('add','--') + $source)
     Invoke-Checked git @('commit','-m','Build workflow AgentCards gallery and Pages pipeline')
 }
@@ -43,10 +43,11 @@ if (!$pages) {
 } elseif ($pages.build_type -ne 'workflow') {
     Invoke-Checked gh @('api','-X','PUT',"repos/$repo/pages",'-f','build_type=workflow','--silent')
 }
+Invoke-Checked gh @('variable','set','PUBLISH_GITHUB_PAGES','--repo',$repo,'--body','true')
 $sha = Invoke-Checked git @('rev-parse','HEAD')
 $runArgs = @('run','list','--repo',$repo,'--workflow','pages.yml','--branch','main','--commit',$sha,'--limit','10','--json','databaseId,status,conclusion')
 $runs = @( (Invoke-Checked gh $runArgs) | ConvertFrom-Json | ForEach-Object { $_ } )
-$run = $runs | Where-Object { $_.status -ne 'completed' -or $_.conclusion -eq 'success' } | Select-Object -First 1
+$run = $null
 if (!$run) {
     $prior = @($runs | ForEach-Object databaseId)
     Invoke-Checked gh @('workflow','run','pages.yml','--repo',$repo,'--ref','main')
@@ -61,5 +62,5 @@ if ($run.status -ne 'completed') {
     Invoke-Checked gh @('run','watch',[string]$run.databaseId,'--repo',$repo,'--exit-status')
 }
 $env:GITHUB_SHA = $sha
-Invoke-Checked node @('tools/release.mjs','verify','https://darbotlm.github.io/workflow_agentcards/')
-Write-Host "Published and verified https://darbotlm.github.io/workflow_agentcards/ at $sha."
+Invoke-Checked node @('tools/release.mjs','verify','https://darbotlm.github.io/agentcard_workflows/')
+Write-Host "Published and verified https://darbotlm.github.io/agentcard_workflows/ at $sha."

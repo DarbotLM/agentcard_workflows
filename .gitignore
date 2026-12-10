@@ -1,1 +1,8 @@
 dist/server/
+pages-output/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example

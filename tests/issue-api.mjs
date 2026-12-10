@@ -5,7 +5,7 @@ import {readFile} from "node:fs/promises";
 import {feedback} from "../worker/feedback.mjs";
 
 const origin = "https://gallery.example";
-const repo = "DarbotLM/workflow_agentcards";
+const repo = "DarbotLM/agentcard_workflows";
 const titles = {sample:"Example workflow"};
 const schema = await readFile(new URL("../drizzle/0000_feedback.sql", import.meta.url), "utf8");
 function fixture() {

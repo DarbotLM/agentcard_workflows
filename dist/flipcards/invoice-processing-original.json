@@ -63,7 +63,7 @@
       "downvote": {
         "onSelect": "showCommentForm",
         "onSubmit": "createGitHubIssue",
-        "repository": "DarbotLM/workflow_agentcards",
+        "repository": "DarbotLM/agentcard_workflows",
         "maxCommentLength": 2000
       },
       "notes": {

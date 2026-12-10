@@ -23,7 +23,7 @@ FEEDBACK = {
     "version": 1,
     "rating": {"values": ["up", "down"], "storage": "browser", "clearable": True},
     "downvote": {"onSelect": "showCommentForm", "onSubmit": "createGitHubIssue",
-                 "repository": "DarbotLM/workflow_agentcards", "maxCommentLength": 2000},
+                 "repository": "DarbotLM/agentcard_workflows", "maxCommentLength": 2000},
     "notes": {"storage": "browser"}
 }
 if pages:
@@ -78,7 +78,7 @@ def issue_form(key, composer, collapsed):
     hidden = " hidden" if collapsed else ""
     button = "Continue to GitHub" if composer else "Submit feedback"
     help_text = ("Review the populated issue on GitHub and select Create to file it." if composer else
-                 "Submit your comment and this card’s link to DarbotLM/workflow_agentcards on GitHub.")
+                 "Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.")
     return f'''<form class="issue-form comment-form-layout" id="{key}-issue-form" data-delivery="{delivery}"{hidden}>
 <label for="{key}-issue-text">What should we improve?</label>
 <textarea id="{key}-issue-text" name="feedback" aria-describedby="{key}-issue-help" rows="3" maxlength="2000" required></textarea>
