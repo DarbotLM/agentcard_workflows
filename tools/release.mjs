@@ -43,7 +43,7 @@ if (mode === "build") {
     if (i<11) await sleep(5000);
   }
   if (manifest?.commit !== sha) throw Error("The deployed release is not the requested commit");
-  for (const key of ["index.html","pages-review.js","feedback.js","flipcards.json","workflow-library.zip"]) {
+  for (const key of ["index.html","catalog.json","feedback.js","flipcards.json","workflow-library.zip"]) {
     if (!manifest.files[key]) throw Error("Missing from release: "+key);
   }
   const files=Object.entries(manifest.files);

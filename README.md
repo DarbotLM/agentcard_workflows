@@ -2,7 +2,7 @@
 
 Source for the [Copilot Studio Workflow · AgentCard gallery](https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/): workflow reference cards, screenshot crops, OCR layers, source evidence, and downloadable FlipCard JSON bundles.
 
-This repository was imported from the site's source history at `871dc42f76dde7e95046ddb55f9a36a770f41b0e`. Repository and feedback links now target [DarbotLM/agentcard_workflows](https://github.com/DarbotLM/agentcard_workflows). GitHub pushes do not update the existing ChatGPT Site; publishing it is a separate operation.
+This repository was imported from the site's source history at `871dc42f76dde7e95046ddb55f9a36a770f41b0e`. Repository and feedback links now target [DarbotLM/agentcard_workflows](https://github.com/DarbotLM/agentcard_workflows). GitHub `main` is the source of truth. GitHub Actions publishes the Pages build; the daily Codex automation publishes the same source commit through Sites. See [the publishing and research runbook](research/DAILY.md).
 
 The cards are design references. The JSON files are not Copilot Studio import packages, and the referenced workflows have not been imported into or executed in a tenant. See `dist/coverage.html` and each card's metadata for evidence and verification limits.
 
@@ -22,6 +22,8 @@ node tools/build-worker.mjs
 python -X utf8 tests/check.py
 python -X utf8 tests/check.py pages-output
 node --test tests/*.cjs tests/*.mjs
+python -X utf8 -m unittest discover -s tests -p "test_*.py"
+python -X utf8 tools/check-daily.py
 ```
 
 Preview the static gallery with `python -m http.server 8000 --bind 127.0.0.1 --directory pages-output`, then open `http://localhost:8000`. Its feedback form opens GitHub's issue composer. Direct issue submission requires the hosted Worker, authenticated site context, and configuration below.
@@ -41,25 +43,25 @@ Preview the static gallery with `python -m http.server 8000 --bind 127.0.0.1 --d
 
 Some files in `dist/`, including gallery JavaScript, CSS, screenshots, and OCR, are source inputs. Keep them in version control. `dist/server/` and `pages-output/` are generated and ignored. Screenshot preparation is documented in [tools/README.md](tools/README.md).
 
-## Continuous integration and optional GitHub Pages
+## Publishing to both sites
 
 Pull requests and pushes to `main` build both delivery modes and check manifests, screenshot hashes, OCR layers, archives, forms, and feedback behavior. Pages publication is disabled unless the repository variable `PUBLISH_GITHUB_PAGES` is set to `true`.
 
-To publish Pages, enable **Settings → Pages → Source → GitHub Actions**, set that repository variable, and run the workflow. The optional `tools/Publish-Gallery.ps1` helper performs this setup, pushes the committed `main` branch, and starts a publication run. Pages visibility is configured separately from repository visibility; confirm the intended audience before enabling it.
+GitHub Pages is configured to use **GitHub Actions**, with `PUBLISH_GITHUB_PAGES=true`. The gallery is published at [darbotlm.github.io/agentcard_workflows](https://darbotlm.github.io/agentcard_workflows/). Do not select the legacy `/docs` source: this repository builds `pages-output/` instead.
 
-The expected Pages address is `https://darbotlm.github.io/agentcard_workflows/`. The release job verifies published files against a SHA-256 manifest. No Pages deployment is enabled by this import.
+The [ChatGPT gallery](https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/) uses the same Git source and catalog. Its existing access policy is preserved. Site publication uses the authenticated Sites plugin and fresh short-lived source access; no Sites token belongs in GitHub secrets. Manual GitHub edits reach Pages on push and are reconciled to the ChatGPT Site by the next automation run.
 
-## Hosted feedback configuration
+Each build emits `catalog.json` with the card count, both site URLs, and a SHA-256 fingerprint of the manifest. The Pages release pipeline verifies all published files. ZIP output is deterministic so rebuilding the same catalog produces the same archive content.
 
-Downvotes in the signed-in gallery submit the card ID and review comment to the Worker, which files an issue in `DarbotLM/agentcard_workflows`. The reviewer's name and email are omitted. The Comments tab stores private notes in the browser.
+## Feedback
 
-1. Enable Issues in this repository.
-2. Create a fine-grained GitHub token scoped to this repository with **Issues → Read and write**, completing organization approval if required.
-3. Configure `GITHUB_ISSUES_TOKEN` as a secret in the existing site's environment. Do not commit it.
-4. Bind D1 as `DB` and apply the migration in `drizzle/` when provisioning a new environment.
-5. Build and publish through the Sites workflow, preserving the existing site's audience, then verify feedback from a signed-in session.
+Both galleries open a populated issue form in [this repository](https://github.com/DarbotLM/agentcard_workflows/issues). The reviewer confirms **Create** on GitHub. No GitHub token is needed in either site. Comments remain private to the reviewer's browser. The optional Worker API and its mocked tests remain available for a future authenticated direct-submit configuration; the current UI uses the issue composer.
 
-The D1 table stores receipts to prevent duplicate submissions. If GitHub's response is lost, retrying the original draft looks up its unique issue marker. The form retains the draft until issue creation is confirmed and offers GitHub's issue composer after a definitive access failure. The automated API tests mock GitHub and do not create real issues.
+## Daily research
+
+The Codex automation in the owning chat runs every 24 hours and targets **16 new, distinct modern Copilot Studio workflow cards** per run. It researches sources, inspects and captures readable workflow canvases, records provenance and license notices, adds topic tags and available OCR, validates both builds, then publishes both sites. A shortage of qualifying sources is recorded explicitly; duplicates and fabricated evidence do not fill a quota.
+
+Install capture dependencies with `python -m pip install -r requirements-research.txt`. See [research/DAILY.md](research/DAILY.md) for capture commands, the batch ledger format, and the publication sequence. `python -X utf8 tools/check-daily.py` validates batch counts, provenance, and deduplication. Local scheduled work requires the computer and Codex app to remain running.
 
 ## Attribution
 

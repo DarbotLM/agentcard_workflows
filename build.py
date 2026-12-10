@@ -22,13 +22,10 @@ SCHEMA="https://microsoft.github.io/flipcard/schema/v0.1.json"
 FEEDBACK = {
     "version": 1,
     "rating": {"values": ["up", "down"], "storage": "browser", "clearable": True},
-    "downvote": {"onSelect": "showCommentForm", "onSubmit": "createGitHubIssue",
+    "downvote": {"onSelect": "showCommentForm", "onSubmit": "openGitHubIssueComposer",
                  "repository": "DarbotLM/agentcard_workflows", "maxCommentLength": 2000},
     "notes": {"storage": "browser"}
 }
-if pages:
-    FEEDBACK["downvote"].update({"onSubmit":"openGitHubIssueComposer",
-        "authenticatedForm":"https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/review/{id}.html"})
 
 PIC="https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/media/flow-designer/workflow-designer.png"
 GALLERY="https://microsoft.github.io/copilot-studio-gallery/solutions/"
@@ -91,7 +88,7 @@ def back_face(key,title,data,images):
     if not pages:
         review = P/"review"
         review.mkdir(exist_ok=True)
-        (review/(key+".html")).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feedback · {e(title)}</title><link rel="stylesheet" href="../gallery.css"><script defer src="../feedback.js"></script><main class="standalone-review back" id="{key}"><h2>{e(title)}</h2>{issue_form(key,False,False)}</main></html>''')
+        (review/(key+".html")).write_text(f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feedback · {e(title)}</title><link rel="stylesheet" href="../gallery.css"><script defer src="../feedback.js"></script><main class="standalone-review back" id="{key}"><h2>{e(title)}</h2>{issue_form(key,True,False)}</main></html>''')
     for img in images:
         url=img["url"]
         label=img.get("label") or img["alt"]
@@ -103,7 +100,7 @@ def back_face(key,title,data,images):
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="{key}-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-{issue_form(key, pages, True)}
+{issue_form(key, True, True)}
 
 {ocr_view(key,images)}
 <div class="back-tabs" role="tablist" aria-label="{e(title)} card details">
@@ -195,6 +192,7 @@ labels={
 assert len({r["id"] for r in new_cards}|{r[0] for r in rows}) == len(rows)+len(new_cards)
 release_cards=[]
 december_cards=[]
+daily_cards=[]
 for r in new_cards:
     key=r["id"]; title=r["title"]; group=r["category"]
     origin,badge=labels[r["evidenceType"]]
@@ -224,7 +222,7 @@ for r in new_cards:
     downloads=''.join(f'<li><a href="{e(reader_href(i["url"]))}">{e(i["label"])}</a> · <a href="{e(i["url"])}" download>Save PNG</a></li>' for i in assets)
     steps=''.join(f'<li><span>{n:02}</span>{e(step)}</li>' for n,step in enumerate(r["steps"],1))
     references=''.join(f'<a class="source" href="{e(url)}">{e(label)}</a>' for label,url in links)
-    bucket=december_cards if r.get("collection") in {"december-06","december-06-hooks","december-06-operations","december-07-modern"} else release_cards
+    bucket=daily_cards if r.get("collection", "").startswith("daily-") else december_cards if r.get("collection") in {"december-06","december-06-hooks","december-06-operations","december-07-modern"} else release_cards
     tags=" · ".join(r.get("tags",[]))
     tagged=f'<p class="note"><strong>Tags:</strong> {e(tags)}</p>' if tags else ""
     bucket.append(f'''<article class="card" id="{key}" data-origin="{origin}" aria-labelledby="{key}-title">
@@ -234,7 +232,7 @@ for r in new_cards:
 {back_face(key,title,data,assets)}
 </article>''')
 (P/"flipcards.json").write_text(json.dumps(manifests,ensure_ascii=False,indent=2)+"\n")
-(P/"index.html").write_text(Path("page.html").read_text().replace("</head>", '<script src="pages-review.js" defer></script></head>' if pages else "</head>").replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)).replace("<!-- DECEMBER CARDS -->","\n".join(december_cards)))
+(P/"index.html").write_text(Path("page.html").read_text().replace("<!-- DAILY SECTION -->", ('<section id="daily-additions" aria-labelledby="daily-title"><h2 class="batch-title" id="daily-title">Daily research additions</h2><p class="batch-note">New workflow references with source evidence, captures, and tags.</p><div class="gallery">' + "\n".join(reversed(daily_cards)) + "</div></section>") if daily_cards else "").replace("<!-- TOTAL -->",str(len(manifests))).replace("<!-- ORIGINAL CARDS -->","\n".join(cards[:9])).replace("<!-- NEXT CARDS -->","\n".join(cards[9:])).replace("<!-- RELEASE CARDS -->","\n".join(release_cards)).replace("<!-- DECEMBER CARDS -->","\n".join(december_cards)))
 
 batch=manifests[9:17]
 readme="""Copilot Studio Workflow Flipcards · Batch 02
@@ -255,15 +253,25 @@ with zipfile.ZipFile(P/"workflows-02.zip","w") as bundle:
             put(file,(P/file).read_bytes())
 
 with zipfile.ZipFile(P/"workflow-library.zip","w",compression=zipfile.ZIP_DEFLATED) as bundle:
-    bundle.writestr("README.txt","Copilot Studio Workflow Flipcard library. All manifests, workflow PNG crops and OCR JSON layers are included. See coverage.html for source coverage and verification limits. No tenant workflow was imported or run. Microsoft Labs, Microsoft Learning and Agent Academy attribution is in their respective license files. Video preview PNGs are cropped from small stills and do not include speculative OCR; their individual manifests link to the publisher’s recording at the source timestamp. FlipCard JSON is reference metadata, not a Copilot Studio import package.\n")
+    bundle.writestr(zipfile.ZipInfo("README.txt", (1980,1,1,0,0,0)),"Copilot Studio Workflow Flipcard library. All manifests, workflow PNG crops and OCR JSON layers are included. See coverage.html for source coverage and verification limits. No tenant workflow was imported or run. Microsoft Labs, Microsoft Learning and Agent Academy attribution is in their respective license files. Video preview PNGs are cropped from small stills and do not include speculative OCR; their individual manifests link to the publisher’s recording at the source timestamp. FlipCard JSON is reference metadata, not a Copilot Studio import package.\n")
     paths={"flipcards.json","coverage.html","microsoft-labs-license.txt","microsoft-agent-academy-license.txt","microsoft-learning-license.txt","pnp-community-license.txt"}
     for doc in manifests:
         paths.add("flipcards/"+doc["id"]+".json")
         paths.add(doc["design"]["image"]["url"])
         paths.update(i["url"] for i in doc["metadata"].get("capture",{}).get("images",[]))
         paths.update(doc["metadata"]["ocrLayers"])
+    for doc in manifests:
+        if doc["metadata"].get("licenseFile"):
+            paths.add(doc["metadata"]["licenseFile"])
     for filename in sorted(paths):
-        bundle.write(P/filename,filename)
+        bundle.writestr(zipfile.ZipInfo(filename, (1980,1,1,0,0,0)), (P/filename).read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
 
-if pages:
-    shutil.copy2("tools/pages-review.js", P/"pages-review.js")
+(P/"pages-review.js").unlink(missing_ok=True)
+manifest_bytes=(P/"flipcards.json").read_bytes()
+(P/"catalog.json").write_text(json.dumps({
+    "repository":"https://github.com/DarbotLM/agentcard_workflows",
+    "githubPages":"https://darbotlm.github.io/agentcard_workflows/",
+    "chatgptSite":"https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/",
+    "cards":len(manifests), "manifestSha256":hashlib.sha256(manifest_bytes).hexdigest(),
+    "latestDailyBatch":max((c["metadata"].get("collection", "") for c in manifests if c["metadata"].get("collection", "").startswith("daily-")), default=None)
+},indent=2)+"\n")

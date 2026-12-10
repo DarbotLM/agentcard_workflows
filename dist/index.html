@@ -6,8 +6,9 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script><script src="workflow-ocr.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Browse the new Copilot Studio Workflows canvas. Open any image full-screen at its original pixel size; zoom or switch on OCR boxes as needed. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>36 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Browse the new Copilot Studio Workflows canvas. Open any image full-screen at its original pixel size; zoom or switch on OCR boxes as needed. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>36 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a><a href="https://github.com/DarbotLM/agentcard_workflows">GitHub repository</a><a href="https://darbotlm.github.io/agentcard_workflows/">GitHub Pages gallery</a><a href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/">ChatGPT gallery</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
+
 <section id="december-additions" aria-labelledby="december-title"><h2 class="batch-title" id="december-title">December 6 additions</h2><p class="batch-note">Follow specialist order-desk paths, modern Agent Academy labs, and Travel Policy hooks. Classic agent flows are not included.</p><div class="gallery"><article class="card" id="lab-order-quote-specialist" data-origin="lab" aria-labelledby="lab-order-quote-specialist-title">
 <div class="bar"><span>SALES OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="lab-order-quote-specialist-front lab-order-quote-specialist-back" aria-label="Flip Order desk: reusable price quote agent for schema and feedback">Flip card</button></div>
 <h2 id="lab-order-quote-specialist-title">Order desk: reusable price quote agent</h2>
@@ -19,11 +20,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="lab-order-quote-specialist-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="lab-order-quote-specialist-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="lab-order-quote-specialist-issue-form" data-delivery="github" hidden>
 <label for="lab-order-quote-specialist-issue-text">What should we improve?</label>
 <textarea id="lab-order-quote-specialist-issue-text" name="feedback" aria-describedby="lab-order-quote-specialist-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="lab-order-quote-specialist-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="lab-order-quote-specialist-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -135,7 +136,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -169,11 +170,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="lab-order-supplier-delay-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="lab-order-supplier-delay-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="lab-order-supplier-delay-issue-form" data-delivery="github" hidden>
 <label for="lab-order-supplier-delay-issue-text">What should we improve?</label>
 <textarea id="lab-order-supplier-delay-issue-text" name="feedback" aria-describedby="lab-order-supplier-delay-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="lab-order-supplier-delay-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="lab-order-supplier-delay-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -275,7 +276,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -309,11 +310,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="academy-resume-filing-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="academy-resume-filing-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="academy-resume-filing-issue-form" data-delivery="github" hidden>
 <label for="academy-resume-filing-issue-text">What should we improve?</label>
 <textarea id="academy-resume-filing-issue-text" name="feedback" aria-describedby="academy-resume-filing-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="academy-resume-filing-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="academy-resume-filing-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -427,7 +428,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -461,11 +462,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="academy-resume-recruiter-handoff-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="academy-resume-recruiter-handoff-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="academy-resume-recruiter-handoff-issue-form" data-delivery="github" hidden>
 <label for="academy-resume-recruiter-handoff-issue-text">What should we improve?</label>
 <textarea id="academy-resume-recruiter-handoff-issue-text" name="feedback" aria-describedby="academy-resume-recruiter-handoff-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="academy-resume-recruiter-handoff-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="academy-resume-recruiter-handoff-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -576,7 +577,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -610,11 +611,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="lab-hooks-prompt-redaction-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="lab-hooks-prompt-redaction-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="lab-hooks-prompt-redaction-issue-form" data-delivery="github" hidden>
 <label for="lab-hooks-prompt-redaction-issue-text">What should we improve?</label>
 <textarea id="lab-hooks-prompt-redaction-issue-text" name="feedback" aria-describedby="lab-hooks-prompt-redaction-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="lab-hooks-prompt-redaction-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="lab-hooks-prompt-redaction-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -718,7 +719,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -752,11 +753,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="lab-hooks-airline-allowlist-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="lab-hooks-airline-allowlist-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="lab-hooks-airline-allowlist-issue-form" data-delivery="github" hidden>
 <label for="lab-hooks-airline-allowlist-issue-text">What should we improve?</label>
 <textarea id="lab-hooks-airline-allowlist-issue-text" name="feedback" aria-describedby="lab-hooks-airline-allowlist-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="lab-hooks-airline-allowlist-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="lab-hooks-airline-allowlist-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -859,7 +860,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -893,11 +894,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="modern-send-attachments-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="modern-send-attachments-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="modern-send-attachments-issue-form" data-delivery="github" hidden>
 <label for="modern-send-attachments-issue-text">What should we improve?</label>
 <textarea id="modern-send-attachments-issue-text" name="feedback" aria-describedby="modern-send-attachments-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="modern-send-attachments-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="modern-send-attachments-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1002,7 +1003,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1036,11 +1037,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="modern-simulated-flight-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="modern-simulated-flight-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="modern-simulated-flight-issue-form" data-delivery="github" hidden>
 <label for="modern-simulated-flight-issue-text">What should we improve?</label>
 <textarea id="modern-simulated-flight-issue-text" name="feedback" aria-describedby="modern-simulated-flight-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="modern-simulated-flight-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="modern-simulated-flight-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1139,7 +1140,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1173,11 +1174,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="may-2026-invoice-classification-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="may-2026-invoice-classification-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="may-2026-invoice-classification-issue-form" data-delivery="github" hidden>
 <label for="may-2026-invoice-classification-issue-text">What should we improve?</label>
 <textarea id="may-2026-invoice-classification-issue-text" name="feedback" aria-describedby="may-2026-invoice-classification-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="may-2026-invoice-classification-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="may-2026-invoice-classification-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1254,7 +1255,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1288,11 +1289,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="lab-todo-time-block-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="lab-todo-time-block-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="lab-todo-time-block-issue-form" data-delivery="github" hidden>
 <label for="lab-todo-time-block-issue-text">What should we improve?</label>
 <textarea id="lab-todo-time-block-issue-text" name="feedback" aria-describedby="lab-todo-time-block-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="lab-todo-time-block-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="lab-todo-time-block-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1369,7 +1370,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1403,11 +1404,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="lab-order-management-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="lab-order-management-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="lab-order-management-issue-form" data-delivery="github" hidden>
 <label for="lab-order-management-issue-text">What should we improve?</label>
 <textarea id="lab-order-management-issue-text" name="feedback" aria-describedby="lab-order-management-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="lab-order-management-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="lab-order-management-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1492,7 +1493,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1526,11 +1527,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="lab-skill-rfp-draft-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="lab-skill-rfp-draft-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="lab-skill-rfp-draft-issue-form" data-delivery="github" hidden>
 <label for="lab-skill-rfp-draft-issue-text">What should we improve?</label>
 <textarea id="lab-skill-rfp-draft-issue-text" name="feedback" aria-describedby="lab-skill-rfp-draft-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="lab-skill-rfp-draft-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="lab-skill-rfp-draft-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1608,7 +1609,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1642,11 +1643,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="learn-extract-document-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="learn-extract-document-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="learn-extract-document-issue-form" data-delivery="github" hidden>
 <label for="learn-extract-document-issue-text">What should we improve?</label>
 <textarea id="learn-extract-document-issue-text" name="feedback" aria-describedby="learn-extract-document-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="learn-extract-document-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="learn-extract-document-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1722,7 +1723,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1756,11 +1757,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="agent-dlp-security-guard-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="agent-dlp-security-guard-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="agent-dlp-security-guard-issue-form" data-delivery="github" hidden>
 <label for="agent-dlp-security-guard-issue-text">What should we improve?</label>
 <textarea id="agent-dlp-security-guard-issue-text" name="feedback" aria-describedby="agent-dlp-security-guard-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="agent-dlp-security-guard-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="agent-dlp-security-guard-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1838,7 +1839,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1872,11 +1873,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="executive-meeting-briefing-agent-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="executive-meeting-briefing-agent-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="executive-meeting-briefing-agent-issue-form" data-delivery="github" hidden>
 <label for="executive-meeting-briefing-agent-issue-text">What should we improve?</label>
 <textarea id="executive-meeting-briefing-agent-issue-text" name="feedback" aria-describedby="executive-meeting-briefing-agent-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="executive-meeting-briefing-agent-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="executive-meeting-briefing-agent-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -1954,7 +1955,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -1988,11 +1989,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="it-service-desk-assistant-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="it-service-desk-assistant-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="it-service-desk-assistant-issue-form" data-delivery="github" hidden>
 <label for="it-service-desk-assistant-issue-text">What should we improve?</label>
 <textarea id="it-service-desk-assistant-issue-text" name="feedback" aria-describedby="it-service-desk-assistant-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="it-service-desk-assistant-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="it-service-desk-assistant-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2070,7 +2071,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2104,11 +2105,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="presentation-deck-generator-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="presentation-deck-generator-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="presentation-deck-generator-issue-form" data-delivery="github" hidden>
 <label for="presentation-deck-generator-issue-text">What should we improve?</label>
 <textarea id="presentation-deck-generator-issue-text" name="feedback" aria-describedby="presentation-deck-generator-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="presentation-deck-generator-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="presentation-deck-generator-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2186,7 +2187,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2220,11 +2221,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="ignite-prel36-device-request-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="ignite-prel36-device-request-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="ignite-prel36-device-request-issue-form" data-delivery="github" hidden>
 <label for="ignite-prel36-device-request-issue-text">What should we improve?</label>
 <textarea id="ignite-prel36-device-request-issue-text" name="feedback" aria-describedby="ignite-prel36-device-request-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="ignite-prel36-device-request-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="ignite-prel36-device-request-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2317,7 +2318,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2351,11 +2352,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="academy-autonomous-resume-intake-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="academy-autonomous-resume-intake-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="academy-autonomous-resume-intake-issue-form" data-delivery="github" hidden>
 <label for="academy-autonomous-resume-intake-issue-text">What should we improve?</label>
 <textarea id="academy-autonomous-resume-intake-issue-text" name="feedback" aria-describedby="academy-autonomous-resume-intake-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="academy-autonomous-resume-intake-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="academy-autonomous-resume-intake-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2446,7 +2447,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2480,11 +2481,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="invoice-processing-original-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="invoice-processing-original-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="invoice-processing-original-issue-form" data-delivery="github" hidden>
 <label for="invoice-processing-original-issue-text">What should we improve?</label>
 <textarea id="invoice-processing-original-issue-text" name="feedback" aria-describedby="invoice-processing-original-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="invoice-processing-original-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="invoice-processing-original-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2557,7 +2558,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2591,11 +2592,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="invoice-processing-revised-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="invoice-processing-revised-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="invoice-processing-revised-issue-form" data-delivery="github" hidden>
 <label for="invoice-processing-revised-issue-text">What should we improve?</label>
 <textarea id="invoice-processing-revised-issue-text" name="feedback" aria-describedby="invoice-processing-revised-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="invoice-processing-revised-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="invoice-processing-revised-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2687,7 +2688,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2721,11 +2722,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="accountant-document-intake-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="accountant-document-intake-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="accountant-document-intake-issue-form" data-delivery="github" hidden>
 <label for="accountant-document-intake-issue-text">What should we improve?</label>
 <textarea id="accountant-document-intake-issue-text" name="feedback" aria-describedby="accountant-document-intake-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="accountant-document-intake-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="accountant-document-intake-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2798,7 +2799,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2832,11 +2833,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="meeting-coordinator-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="meeting-coordinator-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="meeting-coordinator-issue-form" data-delivery="github" hidden>
 <label for="meeting-coordinator-issue-text">What should we improve?</label>
 <textarea id="meeting-coordinator-issue-text" name="feedback" aria-describedby="meeting-coordinator-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="meeting-coordinator-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="meeting-coordinator-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -2910,7 +2911,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -2944,11 +2945,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="agent-coe-decision-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="agent-coe-decision-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="agent-coe-decision-issue-form" data-delivery="github" hidden>
 <label for="agent-coe-decision-issue-text">What should we improve?</label>
 <textarea id="agent-coe-decision-issue-text" name="feedback" aria-describedby="agent-coe-decision-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="agent-coe-decision-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="agent-coe-decision-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3022,7 +3023,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3056,11 +3057,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="agent-coe-inventory-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="agent-coe-inventory-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="agent-coe-inventory-issue-form" data-delivery="github" hidden>
 <label for="agent-coe-inventory-issue-text">What should we improve?</label>
 <textarea id="agent-coe-inventory-issue-text" name="feedback" aria-describedby="agent-coe-inventory-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="agent-coe-inventory-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="agent-coe-inventory-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3152,7 +3153,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3186,11 +3187,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="transcript-capture-hook-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="transcript-capture-hook-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="transcript-capture-hook-issue-form" data-delivery="github" hidden>
 <label for="transcript-capture-hook-issue-text">What should we improve?</label>
 <textarea id="transcript-capture-hook-issue-text" name="feedback" aria-describedby="transcript-capture-hook-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="transcript-capture-hook-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="transcript-capture-hook-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3263,7 +3264,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3297,11 +3298,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="hooks-lab-weather-pretool-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="hooks-lab-weather-pretool-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="hooks-lab-weather-pretool-issue-form" data-delivery="github" hidden>
 <label for="hooks-lab-weather-pretool-issue-text">What should we improve?</label>
 <textarea id="hooks-lab-weather-pretool-issue-text" name="feedback" aria-describedby="hooks-lab-weather-pretool-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="hooks-lab-weather-pretool-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="hooks-lab-weather-pretool-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3373,7 +3374,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3407,11 +3408,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="designer-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="designer-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="designer-issue-form" data-delivery="github" hidden>
 <label for="designer-issue-text">What should we improve?</label>
 <textarea id="designer-issue-text" name="feedback" aria-describedby="designer-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="designer-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="designer-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3487,7 +3488,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3521,11 +3522,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="rfp-response-manager-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="rfp-response-manager-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="rfp-response-manager-issue-form" data-delivery="github" hidden>
 <label for="rfp-response-manager-issue-text">What should we improve?</label>
 <textarea id="rfp-response-manager-issue-text" name="feedback" aria-describedby="rfp-response-manager-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="rfp-response-manager-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="rfp-response-manager-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3596,7 +3597,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3630,11 +3631,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="sales-lead-qualifier-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="sales-lead-qualifier-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="sales-lead-qualifier-issue-form" data-delivery="github" hidden>
 <label for="sales-lead-qualifier-issue-text">What should we improve?</label>
 <textarea id="sales-lead-qualifier-issue-text" name="feedback" aria-describedby="sales-lead-qualifier-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="sales-lead-qualifier-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="sales-lead-qualifier-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3704,7 +3705,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3738,11 +3739,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="hr-new-hire-welcome-packet-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="hr-new-hire-welcome-packet-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="hr-new-hire-welcome-packet-issue-form" data-delivery="github" hidden>
 <label for="hr-new-hire-welcome-packet-issue-text">What should we improve?</label>
 <textarea id="hr-new-hire-welcome-packet-issue-text" name="feedback" aria-describedby="hr-new-hire-welcome-packet-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="hr-new-hire-welcome-packet-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="hr-new-hire-welcome-packet-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3812,7 +3813,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3846,11 +3847,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="inbound-request-triage-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="inbound-request-triage-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="inbound-request-triage-issue-form" data-delivery="github" hidden>
 <label for="inbound-request-triage-issue-text">What should we improve?</label>
 <textarea id="inbound-request-triage-issue-text" name="feedback" aria-describedby="inbound-request-triage-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="inbound-request-triage-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="inbound-request-triage-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -3920,7 +3921,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -3954,11 +3955,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="sharepoint-list-update-notifier-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="sharepoint-list-update-notifier-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="sharepoint-list-update-notifier-issue-form" data-delivery="github" hidden>
 <label for="sharepoint-list-update-notifier-issue-text">What should we improve?</label>
 <textarea id="sharepoint-list-update-notifier-issue-text" name="feedback" aria-describedby="sharepoint-list-update-notifier-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="sharepoint-list-update-notifier-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="sharepoint-list-update-notifier-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -4029,7 +4030,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -4063,11 +4064,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="outlook-triggered-workflow-agent-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="outlook-triggered-workflow-agent-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="outlook-triggered-workflow-agent-issue-form" data-delivery="github" hidden>
 <label for="outlook-triggered-workflow-agent-issue-text">What should we improve?</label>
 <textarea id="outlook-triggered-workflow-agent-issue-text" name="feedback" aria-describedby="outlook-triggered-workflow-agent-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="outlook-triggered-workflow-agent-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="outlook-triggered-workflow-agent-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -4138,7 +4139,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -4172,11 +4173,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="ai-model-lifecycle-notify-agent-owners-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="ai-model-lifecycle-notify-agent-owners-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="ai-model-lifecycle-notify-agent-owners-issue-form" data-delivery="github" hidden>
 <label for="ai-model-lifecycle-notify-agent-owners-issue-text">What should we improve?</label>
 <textarea id="ai-model-lifecycle-notify-agent-owners-issue-text" name="feedback" aria-describedby="ai-model-lifecycle-notify-agent-owners-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="ai-model-lifecycle-notify-agent-owners-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="ai-model-lifecycle-notify-agent-owners-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -4247,7 +4248,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },
@@ -4281,11 +4282,11 @@
 <button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="blastbox-post-sales-issue-form"><span aria-hidden="true">👎</span></button>
 <output class="vote-status" aria-live="polite"></output>
 </div>
-<form class="issue-form comment-form-layout" id="blastbox-post-sales-issue-form" data-delivery="api" hidden>
+<form class="issue-form comment-form-layout" id="blastbox-post-sales-issue-form" data-delivery="github" hidden>
 <label for="blastbox-post-sales-issue-text">What should we improve?</label>
 <textarea id="blastbox-post-sales-issue-text" name="feedback" aria-describedby="blastbox-post-sales-issue-help" rows="3" maxlength="2000" required></textarea>
-<p class="note" id="blastbox-post-sales-issue-help">Submit your comment and this card’s link to DarbotLM/agentcard_workflows on GitHub.</p>
-<button type="submit">Submit feedback</button>
+<p class="note" id="blastbox-post-sales-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
 <output aria-live="polite" class="issue-status"></output>
 </form>
 
@@ -4356,7 +4357,7 @@
       },
       &quot;downvote&quot;: {
         &quot;onSelect&quot;: &quot;showCommentForm&quot;,
-        &quot;onSubmit&quot;: &quot;createGitHubIssue&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
         &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
         &quot;maxCommentLength&quot;: 2000
       },

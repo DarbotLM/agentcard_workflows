@@ -1,4 +1,14 @@
-# Crop and tag workflow screenshots locally
+# Capture new research cards
+
+For daily research, use `capture-candidate.py` with Pillow from `requirements-research.txt`. It accepts an inspected local PNG, an explicit canvas crop, and the exact source URL; it saves the original, strips metadata from the crop, records SHA-256 hashes, and emits an OCR sidecar. `--ocr` uses Tesseract when installed; otherwise the sidecar explicitly records that no verified OCR is available. Curated topic tags belong in `expansion.json` and must not be presented as OCR.
+
+```sh
+python tools/capture-candidate.py /path/to/inspected-original.png --name unique-workflow-slug --source https://example.org/pinned/source.png --crop 0 0 1200 800 --ocr
+```
+
+Choose real crop coordinates after inspecting the image. The command refuses to overwrite existing captures. Read [the daily runbook](../research/DAILY.md) for the complete evidence and publication requirements.
+
+## Legacy Yumshot capture adapter
 
 Yumshot 0.2.0 is the installed portable component from DarbotLM/yumlog revision
 `285297ab4a9b1b358a0b02ff89dddfc317a75e36`. Its stock CLI captures windows; it
