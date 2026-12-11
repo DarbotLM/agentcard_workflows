@@ -1,0 +1,345 @@
+{
+  "workflow": {
+    "id": "{44d64f96-1130-9b19-8209-34093d4416a3}",
+    "name": "BlastBox Weekly Inventory Health",
+    "trigger": "Start",
+    "nodeCount": 16,
+    "edgeCount": 18,
+    "graph": {
+      "nodes": [
+        {
+          "id": "start-4b8f612e-9dcd-464b-996f-33cbbf8f4799",
+          "name": "Start",
+          "type": "start",
+          "position": {
+            "x": 322.90660787689546,
+            "y": 693.2877282753955
+          },
+          "details": {
+            "triggerType": "manual"
+          }
+        },
+        {
+          "id": "agent-2d813f06-95ff-4a50-903b-ff36ee884cdc",
+          "name": "Call Inventory & Fullfilment Agent",
+          "type": "agent",
+          "position": {
+            "x": 609.3606287968737,
+            "y": 693.0581376629697
+          },
+          "details": {
+            "botSchemaName": "Default_InventoryFullfilmentAgent_X-w2GP",
+            "mode": "invoke",
+            "instructions": "Extract the following information for all games and consoles products (BlastBox, MEGA and Galaxu SKUs), excluding accessories (no headsets, cables or others):\n- SKUName\n- State of SKU stock aging: Stale, fresh or other if unknown\n- State of inbound stock order: 'planned' if inbound entry is true, 'unplanned' if false or unknown, 'reorder' if a note to reorder inbound exists\n",
+            "inlineInstructions": ""
+          }
+        },
+        {
+          "id": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "name": "Loop over each gaming SKU",
+          "type": "loop",
+          "position": {
+            "x": 1283.0104430662,
+            "y": 377.64367872431205
+          },
+          "details": {},
+          "width": 1907,
+          "height": 697
+        },
+        {
+          "id": "ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8",
+          "name": "Stock Aging Condition",
+          "type": "ifElse",
+          "position": {
+            "x": 68.39399609619318,
+            "y": 172
+          },
+          "parentId": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "details": {}
+        },
+        {
+          "id": "connector-9dc5e271-f730-4189-8ec6-5dfd1d013fd9",
+          "name": "Human Review: Discount Range",
+          "type": "connector",
+          "position": {
+            "x": 731.7164948835252,
+            "y": 80
+          },
+          "parentId": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "details": {
+            "displayName": "Human review",
+            "apiName": "shared_advancedapprovals",
+            "operationName": "RequestForInformation",
+            "operationType": "OpenApiConnectionWebhook",
+            "parameters": {
+              "RequestForInformationInput/channel": "Outlook",
+              "RequestForInformationInput/title": "Action needed: SKU Pricing Adjustment",
+              "RequestForInformationInput/message": "Dear store manager,\n\nThe following item has been nominated for a promotion or clearance application based on weekly findings.\n\nSKU: @{items('Loop_over_each_gaming_SKU')?['SKUName']} \n\nWeekly Findings: \n@{body('agent-7d5d1903-f892-41df-a546-95aef444dbd9')?['structuredOutput/Findings']} \n\nIf promotion is chosen, store employees will receive the following guidance:\n\nPromo: \n@{body('agent-7d5d1903-f89",
+              "RequestForInformationInput/assignedTo": "@{string(variables('Email'))}"
+            }
+          }
+        },
+        {
+          "id": "variable-44f7b1d2-15a0-473c-a3a8-3e8b43eba5c1",
+          "name": "Initialize variables",
+          "type": "variable",
+          "position": {
+            "x": 971.4151738409117,
+            "y": 693.2740621997248
+          },
+          "details": {}
+        },
+        {
+          "id": "variable-c0edc099-3a8a-41fd-bf72-c4c0204c6a28",
+          "name": "Set SKU: Adjust price",
+          "type": "variable",
+          "position": {
+            "x": 1061.2449534573511,
+            "y": 80
+          },
+          "parentId": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "details": {}
+        },
+        {
+          "id": "variable-5fa3e06a-8244-4ef1-8fb0-7d10f773f2d4",
+          "name": "Set SKU: Keep price",
+          "type": "variable",
+          "position": {
+            "x": 396.2245207435917,
+            "y": 439
+          },
+          "parentId": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "details": {}
+        },
+        {
+          "id": "agent-7d5d1903-f892-41df-a546-95aef444dbd9",
+          "name": "Review Order History & Policy",
+          "type": "agent",
+          "position": {
+            "x": 393.3538031286964,
+            "y": 80
+          },
+          "parentId": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "details": {
+            "botSchemaName": "",
+            "mode": "inline",
+            "instructions": "",
+            "inlineInstructions": "Assess whether the SKU below is a good candidate for a price markdown, and if so propose the pricing scheme, for store‑manager review.\n\nSKU: {items('Loop_over_each_gaming_SKU')?['SKUName']}\n\nSteps:\n1. Review this SKU's recent order/sales history to gauge how well it has been selling. Orders are identified by references beginning with `ORD-`; work from the SKU's order history rather than expecting "
+          }
+        },
+        {
+          "id": "builtinFunction-d5757215-ceed-4d57-ad4e-f2b376e681f9",
+          "name": "Create HTML table",
+          "type": "builtinFunction",
+          "position": {
+            "x": 3800.7340981256048,
+            "y": 693.871891428273
+          },
+          "details": {
+            "category": "providers/Microsoft.ProcessSimple/operationGroups/DataOperation",
+            "description": "Create an HTML table from an array of objects."
+          }
+        },
+        {
+          "id": "connector-45078208-58d3-45f1-ba7d-b45d24a551e6",
+          "name": "Send an email",
+          "type": "connector",
+          "position": {
+            "x": 4072.191016156381,
+            "y": 692.7083139088028
+          },
+          "details": {
+            "displayName": "Office 365 Outlook",
+            "apiName": "shared_office365",
+            "operationName": "SendEmailV2",
+            "operationType": "OpenApiConnection",
+            "parameters": {
+              "emailMessage/Importance": "Normal",
+              "emailMessage/Body": "<div>Dear team,</div><div><br></div><div>Please notice and apply the following changes in our products in store, according to the latest review. Pay special attention to promotions, clearance, or high-visibility items to be reallocated:</div><div><br></div><div>@{body('builtinFunction-d5757215-ceed-4d57-ad4e-f2b376e681f9')}</div><div><br></div><div>Thank you,</div><div><i>Your BlastBox Team</i></d",
+              "emailMessage/Subject": "Store Pricing - Weekly Update",
+              "emailMessage/To": "@{variables('Email')}"
+            }
+          }
+        },
+        {
+          "id": "connector-444913ae-a97d-4bea-9bc8-6a44d3acb365",
+          "name": "Send email: Reorder inbound",
+          "type": "connector",
+          "position": {
+            "x": 395.7750977873575,
+            "y": 245.8781549651269
+          },
+          "parentId": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "details": {
+            "displayName": "Office 365 Outlook",
+            "apiName": "shared_office365",
+            "operationName": "SendEmailV2",
+            "operationType": "OpenApiConnection",
+            "parameters": {
+              "emailMessage/Importance": "Normal",
+              "emailMessage/Body": "<div>Dear team,</div><div><br></div><div>We require to reorder the last inbound pack of the following product, given demand increase:</div><div><b><br></b></div><div><b>SKU:&nbsp;</b>@{items('Loop_over_each_gaming_SKU')?['SKUName']}</div><div><b><br></b></div><div>Please provide us with an invoice and ETA within the next 2 business days.</div><div><br></div><div>Thank you</div>",
+              "emailMessage/To": "@{variables('Email')}",
+              "emailMessage/Subject": "@{items('Loop_over_each_gaming_SKU')?['SKUName']} - Stock reorder"
+            }
+          }
+        },
+        {
+          "id": "variable-9c9fd0c3-899e-4645-89ad-fb9d7f14ee9a",
+          "name": "Set SKU: Keep price, main shelf",
+          "type": "variable",
+          "position": {
+            "x": 732.7884644323713,
+            "y": 245.54526527681014
+          },
+          "parentId": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "details": {}
+        },
+        {
+          "id": "end-2c543046-775a-471f-ab3b-5cc5c32a18bf",
+          "name": "End",
+          "type": "end",
+          "position": {
+            "x": 4345.766787751189,
+            "y": 692.66203373034
+          },
+          "details": {
+            "runStatus": "Succeeded"
+          }
+        },
+        {
+          "id": "builtinFunction-eabfce44-ef3a-4e3d-8071-bfd5dc8ae5b7",
+          "name": "Select",
+          "type": "builtinFunction",
+          "position": {
+            "x": 3524.902500473087,
+            "y": 693.275753115011
+          },
+          "details": {
+            "category": "providers/Microsoft.ProcessSimple/operationGroups/DataOperation",
+            "description": "Transform items in an array by selecting and mapping properties."
+          }
+        },
+        {
+          "id": "variable-b12af406-787a-4e45-9412-1898b7250d97",
+          "name": "Variable",
+          "type": "variable",
+          "position": {
+            "x": 3238.1097013351814,
+            "y": 693.5747562767978
+          },
+          "details": {}
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-start-4b8f612e-9dcd-464b-996f-33cbbf8f4799-agent-2d813f06-95ff-4a50-903b-ff36ee884cdc",
+          "source": "start-4b8f612e-9dcd-464b-996f-33cbbf8f4799",
+          "target": "agent-2d813f06-95ff-4a50-903b-ff36ee884cdc"
+        },
+        {
+          "id": "edge-agent-2d813f06-95ff-4a50-903b-ff36ee884cdc-variable-44f7b1d2-15a0-473c-a3a8-3e8b43eba5c1",
+          "source": "agent-2d813f06-95ff-4a50-903b-ff36ee884cdc",
+          "target": "variable-44f7b1d2-15a0-473c-a3a8-3e8b43eba5c1"
+        },
+        {
+          "id": "edge-variable-44f7b1d2-15a0-473c-a3a8-3e8b43eba5c1-loop-a4fc4348-44fb-49ea-8236-2acf87569028-external-input",
+          "source": "variable-44f7b1d2-15a0-473c-a3a8-3e8b43eba5c1",
+          "target": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "targetHandle": "external-input"
+        },
+        {
+          "id": "edge-loop-a4fc4348-44fb-49ea-8236-2acf87569028-internal-source-ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8",
+          "source": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "target": "ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8",
+          "sourceHandle": "internal-source"
+        },
+        {
+          "id": "edge-ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8-condition:66b1bc7d-62cb-4e20-869a-5c2b0000b523-agent-7d5d1903-f892-41df-a546-95aef444dbd9",
+          "source": "ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8",
+          "target": "agent-7d5d1903-f892-41df-a546-95aef444dbd9",
+          "sourceHandle": "condition:66b1bc7d-62cb-4e20-869a-5c2b0000b523"
+        },
+        {
+          "id": "edge-agent-7d5d1903-f892-41df-a546-95aef444dbd9-connector-9dc5e271-f730-4189-8ec6-5dfd1d013fd9",
+          "source": "agent-7d5d1903-f892-41df-a546-95aef444dbd9",
+          "target": "connector-9dc5e271-f730-4189-8ec6-5dfd1d013fd9"
+        },
+        {
+          "id": "edge-ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8-else-variable-5fa3e06a-8244-4ef1-8fb0-7d10f773f2d4-input",
+          "source": "ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8",
+          "target": "variable-5fa3e06a-8244-4ef1-8fb0-7d10f773f2d4",
+          "sourceHandle": "else",
+          "targetHandle": "input"
+        },
+        {
+          "id": "edge-connector-9dc5e271-f730-4189-8ec6-5dfd1d013fd9-variable-c0edc099-3a8a-41fd-bf72-c4c0204c6a28-input",
+          "source": "connector-9dc5e271-f730-4189-8ec6-5dfd1d013fd9",
+          "target": "variable-c0edc099-3a8a-41fd-bf72-c4c0204c6a28",
+          "targetHandle": "input"
+        },
+        {
+          "id": "edge-builtinFunction-d5757215-ceed-4d57-ad4e-f2b376e681f9-connector-45078208-58d3-45f1-ba7d-b45d24a551e6",
+          "source": "builtinFunction-d5757215-ceed-4d57-ad4e-f2b376e681f9",
+          "target": "connector-45078208-58d3-45f1-ba7d-b45d24a551e6"
+        },
+        {
+          "id": "edge-variable-9c9fd0c3-899e-4645-89ad-fb9d7f14ee9a-loop-a4fc4348-44fb-49ea-8236-2acf87569028-internal-target",
+          "source": "variable-9c9fd0c3-899e-4645-89ad-fb9d7f14ee9a",
+          "target": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "targetHandle": "internal-target"
+        },
+        {
+          "id": "edge-connector-444913ae-a97d-4bea-9bc8-6a44d3acb365-variable-9c9fd0c3-899e-4645-89ad-fb9d7f14ee9a",
+          "source": "connector-444913ae-a97d-4bea-9bc8-6a44d3acb365",
+          "target": "variable-9c9fd0c3-899e-4645-89ad-fb9d7f14ee9a"
+        },
+        {
+          "id": "edge-variable-5fa3e06a-8244-4ef1-8fb0-7d10f773f2d4-output-loop-a4fc4348-44fb-49ea-8236-2acf87569028-internal-target",
+          "source": "variable-5fa3e06a-8244-4ef1-8fb0-7d10f773f2d4",
+          "target": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "sourceHandle": "output",
+          "targetHandle": "internal-target"
+        },
+        {
+          "id": "edge-variable-c0edc099-3a8a-41fd-bf72-c4c0204c6a28-output-loop-a4fc4348-44fb-49ea-8236-2acf87569028-internal-target",
+          "source": "variable-c0edc099-3a8a-41fd-bf72-c4c0204c6a28",
+          "target": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "sourceHandle": "output",
+          "targetHandle": "internal-target"
+        },
+        {
+          "id": "edge-connector-45078208-58d3-45f1-ba7d-b45d24a551e6-end-2c543046-775a-471f-ab3b-5cc5c32a18bf",
+          "source": "connector-45078208-58d3-45f1-ba7d-b45d24a551e6",
+          "target": "end-2c543046-775a-471f-ab3b-5cc5c32a18bf"
+        },
+        {
+          "id": "edge-ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8-condition:e8648f23-63f8-4da1-a773-1c5b66317e52-connector-444913ae-a97d-4bea-9bc8-6a44d3acb365-input",
+          "source": "ifElse-9777a477-05d5-449f-a1a0-3018afd17ef8",
+          "target": "connector-444913ae-a97d-4bea-9bc8-6a44d3acb365",
+          "sourceHandle": "condition:e8648f23-63f8-4da1-a773-1c5b66317e52",
+          "targetHandle": "input"
+        },
+        {
+          "id": "edge-builtinFunction-eabfce44-ef3a-4e3d-8071-bfd5dc8ae5b7-builtinFunction-d5757215-ceed-4d57-ad4e-f2b376e681f9",
+          "source": "builtinFunction-eabfce44-ef3a-4e3d-8071-bfd5dc8ae5b7",
+          "target": "builtinFunction-d5757215-ceed-4d57-ad4e-f2b376e681f9"
+        },
+        {
+          "id": "edge-loop-a4fc4348-44fb-49ea-8236-2acf87569028-external-output-variable-b12af406-787a-4e45-9412-1898b7250d97",
+          "source": "loop-a4fc4348-44fb-49ea-8236-2acf87569028",
+          "target": "variable-b12af406-787a-4e45-9412-1898b7250d97",
+          "sourceHandle": "external-output"
+        },
+        {
+          "id": "edge-variable-b12af406-787a-4e45-9412-1898b7250d97-builtinFunction-eabfce44-ef3a-4e3d-8071-bfd5dc8ae5b7",
+          "source": "variable-b12af406-787a-4e45-9412-1898b7250d97",
+          "target": "builtinFunction-eabfce44-ef3a-4e3d-8071-bfd5dc8ae5b7"
+        }
+      ]
+    }
+  },
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+  "workflowDefinition": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/blastbox-omega/solution/Workflows/BlastBoxWeeklyInventoryHealth-44D64F96-1130-9B19-8209-34093D4416A3.json",
+  "sourceGitBlob": "cce59765aa78564785b784f3d863fc11333b2224",
+  "workflowGitBlob": "82f3ca438b3b04f63051cc61fb5ccc1ac1688241"
+}

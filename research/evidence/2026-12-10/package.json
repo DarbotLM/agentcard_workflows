@@ -1,0 +1,1 @@
+{"private": true, "type": "module", "dependencies": {"@xyflow/react": "12.11.2", "react": "19.2.8", "react-dom": "19.2.8", "esbuild": "0.27.3"}}

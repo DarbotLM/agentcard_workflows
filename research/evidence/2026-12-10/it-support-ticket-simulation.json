@@ -1,0 +1,52 @@
+{
+  "workflow": {
+    "id": "{41128a30-f372-9b9c-5f2b-05a887f7cb55}",
+    "name": "IT Support - Log ticket",
+    "trigger": "When an agent calls the flow",
+    "nodeCount": 2,
+    "edgeCount": 1,
+    "graph": {
+      "nodes": [
+        {
+          "id": "start-4eca2f3f-5b6a-44da-a782-8d715d172acc",
+          "name": "When an agent calls the flow",
+          "type": "start",
+          "position": {
+            "x": 250,
+            "y": 538
+          },
+          "details": {
+            "triggerType": "connector",
+            "displayName": "When an agent calls the flow",
+            "apiName": "Skills",
+            "operationName": "When_an_agent_calls_the_flow"
+          }
+        },
+        {
+          "id": "builtinFunction-8be7d1da-1b11-4fa8-a9ed-e82e13a9268a",
+          "name": "Respond to the agent",
+          "type": "builtinFunction",
+          "position": {
+            "x": 650,
+            "y": 538
+          },
+          "details": {
+            "category": "request",
+            "description": "Return a simulated ticket receipt. No real ticket is created."
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-start-4eca2f3f-5b6a-44da-a782-8d715d172acc-builtinFunction-8be7d1da-1b11-4fa8-a9ed-e82e13a9268a",
+          "source": "start-4eca2f3f-5b6a-44da-a782-8d715d172acc",
+          "target": "builtinFunction-8be7d1da-1b11-4fa8-a9ed-e82e13a9268a"
+        }
+      ]
+    }
+  },
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+  "workflowDefinition": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/solution/Workflows/ITSupport-Logticket-41128A30-F372-9B9C-5F2B-05A887F7CB55.json",
+  "sourceGitBlob": "dac54b38ac571ff2a993634a3136fe7ee792ca48",
+  "workflowGitBlob": "6fdfda78ed691201d5c5bfe30d8e7703ecdf11d3"
+}

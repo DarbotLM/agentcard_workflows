@@ -1,0 +1,124 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "hooks-tool-failure",
+  "title": "Hooks Lab - Tool failure",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Agent lifecycle",
+    "image": {
+      "url": "screenshots/hooks-tool-failure.png",
+      "alt": "Hooks Lab - Tool failure · source export · 2 nodes"
+    }
+  },
+  "schema": {
+    "summary": "Explain a deliberately failed weather lookup without retrying it.",
+    "steps": [
+      "Receive an After tool failure hook request.",
+      "Check the demo marker in the tool parameters.",
+      "Return explanatory additionalContext for the intentional nonexistent-place example; do not retry or claim weather was retrieved."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Published solution",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "Pinned workflow definition",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Toolfailure-B0DF4F5C-D2CE-F111-A05D-0022480B1AF1.json"
+        }
+      },
+      {
+        "id": "source-4",
+        "type": "openUrl",
+        "data": {
+          "label": "Sample instructions",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md"
+        }
+      },
+      {
+        "id": "source-5",
+        "type": "openUrl",
+        "data": {
+          "label": "MIT license",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Hooks Lab Samples",
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+    "evidenceType": "gallery",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. This adds context to a failed call; it does not repair the call, supply weather, or turn failure into success.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-11T07:56:25.606338+00:00",
+      "sha256": "bac34feb4e15d87dacfbf61a3982f0669204f6ebbbbb4741a55985a0bffd600e",
+      "images": [
+        {
+          "url": "screenshots/hooks-tool-failure.png",
+          "label": "Hooks Lab - Tool failure · source export · 2 nodes",
+          "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+          "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899",
+          "sha256": "bac34feb4e15d87dacfbf61a3982f0669204f6ebbbbb4741a55985a0bffd600e"
+        }
+      ]
+    },
+    "publicationDate": "2026-10-23",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Explain_Controlled_Failure"
+    ],
+    "tags": [
+      "hooks",
+      "tool-failure",
+      "weather",
+      "failure-context"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10",
+    "ocrLayers": [
+      "ocr/hooks-tool-failure.json"
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "openGitHubIssueComposer",
+        "repository": "DarbotLM/agentcard_workflows",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
+  }
+}

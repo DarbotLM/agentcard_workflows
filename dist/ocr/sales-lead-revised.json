@@ -1,0 +1,30 @@
+{
+  "width": 3540,
+  "height": 225,
+  "crop": {
+    "left": 55,
+    "top": 470,
+    "right": 3595,
+    "bottom": 695
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 3648,
+    "height": 1116
+  },
+  "originalSha256": "057b013c5797862218e312516bc430978a88e288cd66a2d0a03c58cc5d438fdd",
+  "imageSha256": "20c5717fec563b59b4e67372da857b95974d8fab869817a80e3e6648b498e86d",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+  "capturedAt": "2026-12-11T07:56:24.807049+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/sales-lead-revised.jpg",
+  "originalBrowserScreenshotSha256": "2b8584d9609c0606afd490b90a048425194d24305cd9ab5c1c0c18fb93e59083",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

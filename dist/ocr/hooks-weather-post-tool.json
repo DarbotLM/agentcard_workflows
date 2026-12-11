@@ -1,0 +1,30 @@
+{
+  "width": 1155,
+  "height": 140,
+  "crop": {
+    "left": 55,
+    "top": 515,
+    "right": 1210,
+    "bottom": 655
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1265,
+    "height": 1116
+  },
+  "originalSha256": "059d572f5003ec581053065fe39955a6826b04a2d3e9c0cfb2d895b15e3ee02e",
+  "imageSha256": "70cf2d32d053ceba5e1d30451fa02cf16bc408e3e5a1d5c52636854cd2d639f4",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+  "capturedAt": "2026-12-11T07:56:25.818315+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/hooks-weather-post-tool.jpg",
+  "originalBrowserScreenshotSha256": "31a1dd98a2490afcf3a9d7d47eb603b5e8fe820e673d96aeb5868b8566bc4b88",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

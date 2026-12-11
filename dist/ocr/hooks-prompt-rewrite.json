@@ -1,0 +1,30 @@
+{
+  "width": 785,
+  "height": 150,
+  "crop": {
+    "left": 240,
+    "top": 510,
+    "right": 1025,
+    "bottom": 660
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1265,
+    "height": 1116
+  },
+  "originalSha256": "2ffd8edc73f45d94baa8628e80084896d767d7c04a1acdc2b4dcdd448d163062",
+  "imageSha256": "5e6511cfff9fec69538585e19c4d4c21290de3308ae1a150e5913dfd6a79de7e",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+  "capturedAt": "2026-12-11T07:56:25.013354+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/hooks-prompt-rewrite.jpg",
+  "originalBrowserScreenshotSha256": "4c19016db0b6c804b038267030398640b38d3fb5c25320f46415b52abd445c40",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

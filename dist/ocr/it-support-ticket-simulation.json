@@ -1,0 +1,30 @@
+{
+  "width": 785,
+  "height": 150,
+  "crop": {
+    "left": 240,
+    "top": 510,
+    "right": 1025,
+    "bottom": 660
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1265,
+    "height": 1116
+  },
+  "originalSha256": "e0401b2c25a3d2807dc9e0c7ce24134116b5985b0811de1de18551348cfba3be",
+  "imageSha256": "a0c756c5c011ab41441c6fd0afe1ebf6221049817946cc601f57d1a678335035",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+  "capturedAt": "2026-12-11T07:56:26.006988+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/it-support-ticket-simulation.jpg",
+  "originalBrowserScreenshotSha256": "4202a82c4c27e71a290141d126d7def1eb2f796fa8c7ea6841564c0d6d3d7004",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

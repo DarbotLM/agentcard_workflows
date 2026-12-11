@@ -1,0 +1,30 @@
+{
+  "width": 785,
+  "height": 150,
+  "crop": {
+    "left": 240,
+    "top": 510,
+    "right": 1025,
+    "bottom": 660
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1265,
+    "height": 1116
+  },
+  "originalSha256": "1381c72488dc4573a21f58da6a4efcf0a43b5c26e5ef5768d465c802e5a42288",
+  "imageSha256": "97c5b17f4a03864de3b2f7e603eb312dead84569329cda891dc68dc8f066a7a1",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+  "capturedAt": "2026-12-11T07:56:25.198896+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/hooks-sdk-error.jpg",
+  "originalBrowserScreenshotSha256": "4a0217cde7855cc2b1a0e061ebee915b492fabf3249e8471d2243d528db34dfe",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

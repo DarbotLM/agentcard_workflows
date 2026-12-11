@@ -1,0 +1,30 @@
+{
+  "width": 785,
+  "height": 150,
+  "crop": {
+    "left": 240,
+    "top": 510,
+    "right": 1025,
+    "bottom": 660
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1265,
+    "height": 1116
+  },
+  "originalSha256": "670e394076f4a568d1166d990c148b7e5c59c2ebf2275ca4c9b518d4a3aa381c",
+  "imageSha256": "37477b032037924a916271be5d2d8c59b88992368551752e108fb9b6f800bb40",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+  "capturedAt": "2026-12-11T07:56:25.397973+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/hooks-session-start.jpg",
+  "originalBrowserScreenshotSha256": "e3a1a0aa9fd9b12b513bee1d1f3547927e56f09454289096aa04563b93ea8c4b",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

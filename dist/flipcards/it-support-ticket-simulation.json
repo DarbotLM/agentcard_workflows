@@ -1,0 +1,125 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "it-support-ticket-simulation",
+  "title": "IT Support - Log ticket",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "IT support",
+    "image": {
+      "url": "screenshots/it-support-ticket-simulation.png",
+      "alt": "IT Support - Log ticket · source export · 2 nodes"
+    }
+  },
+  "schema": {
+    "summary": "Return a simulated ticket receipt after accepting a prepared support request.",
+    "steps": [
+      "Receive the agent tool request with title, description, and optional transcript and conversation ID.",
+      "Respond with a demo ticket ID, Simulated status, and whether transcript data was supplied.",
+      "Treat transcript presence as an input indicator, not proof of a complete conversation capture."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Published solution",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "Pinned workflow definition",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/solution/Workflows/ITSupport-Logticket-41128A30-F372-9B9C-5F2B-05A887F7CB55.json"
+        }
+      },
+      {
+        "id": "source-4",
+        "type": "openUrl",
+        "data": {
+          "label": "Sample instructions",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/README.md"
+        }
+      },
+      {
+        "id": "source-5",
+        "type": "openUrl",
+        "data": {
+          "label": "MIT license",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "msftcat",
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+    "evidenceType": "gallery",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. No real ticket is created. This response workflow is distinct from the already catalogued pre-tool transcript capture workflow. The enclosing sample supports Microsoft 365 Copilot, not Teams.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-11T07:56:26.006988+00:00",
+      "sha256": "a0c756c5c011ab41441c6fd0afe1ebf6221049817946cc601f57d1a678335035",
+      "images": [
+        {
+          "url": "screenshots/it-support-ticket-simulation.png",
+          "label": "IT Support - Log ticket · source export · 2 nodes",
+          "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+          "sourceGitBlob": "dac54b38ac571ff2a993634a3136fe7ee792ca48",
+          "sha256": "a0c756c5c011ab41441c6fd0afe1ebf6221049817946cc601f57d1a678335035"
+        }
+      ]
+    },
+    "publicationDate": "2026-11-13",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Respond to the agent"
+    ],
+    "tags": [
+      "it-support",
+      "simulation",
+      "agent-tool",
+      "transcript",
+      "handoff"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10",
+    "ocrLayers": [
+      "ocr/it-support-ticket-simulation.json"
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "openGitHubIssueComposer",
+        "repository": "DarbotLM/agentcard_workflows",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
+  }
+}

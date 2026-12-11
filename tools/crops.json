@@ -328,5 +328,53 @@
     330,
     2550,
     610
+  ],
+  "blastbox-inventory-health.png": [
+    150,
+    135,
+    4700,
+    1055
+  ],
+  "sales-lead-revised.png": [
+    55,
+    470,
+    3595,
+    695
+  ],
+  "hooks-prompt-rewrite.png": [
+    240,
+    510,
+    1025,
+    660
+  ],
+  "hooks-sdk-error.png": [
+    240,
+    510,
+    1025,
+    660
+  ],
+  "hooks-session-start.png": [
+    240,
+    510,
+    1025,
+    660
+  ],
+  "hooks-tool-failure.png": [
+    240,
+    510,
+    1025,
+    660
+  ],
+  "hooks-weather-post-tool.png": [
+    55,
+    515,
+    1210,
+    655
+  ],
+  "it-support-ticket-simulation.png": [
+    240,
+    510,
+    1025,
+    660
   ]
 }

@@ -1,0 +1,10 @@
+import React from "react";
+import {createRoot} from "react-dom/client";
+import GraphCanvas from "./src/components/graph/GraphCanvas";
+import {agentProfiles} from "./src/lib/inventory";
+import candidates from "./candidates.json";
+import "@xyflow/react/dist/style.css";
+const selected=Number(new URLSearchParams(location.search).get("candidate")||0);
+const c=candidates[selected];
+document.body.style.minWidth=selected===0?"4800px":selected===1?"3600px":"0";
+createRoot(document.getElementById("root")!).render(<><h1>{c.workflow.name}</h1><p>Microsoft Copilot Studio Gallery · source export · 96879de2 · not a tenant run</p><GraphCanvas graph={c.workflow.graph} label={c.workflow.name} agents={agentProfiles(c.solution)}/></>);

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "sales-lead-revised",
+  "title": "Sales Lead Qualifier - Revised",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Sales",
+    "image": {
+      "url": "screenshots/sales-lead-revised.png",
+      "alt": "Sales Lead Qualifier - Revised · source export · 9 nodes"
+    }
+  },
+  "schema": {
+    "summary": "Separate AI qualification from explicit Dataverse creation and notification gates.",
+    "steps": [
+      "Read a new shared-mailbox email and initialize configuration.",
+      "Classify the enquiry and stop the downstream path when its tier is Filtered.",
+      "Prepare structured lead fields, check ShouldLog, and create a Sales Lead V2 Dataverse row.",
+      "Check ShouldNotify before invoking the Notifier Agent for a Hot lead."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Published solution",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "Pinned workflow definition",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/sales-lead-qualifier/solution/Workflows/SalesLeadQualifier-Revised-45FAD15F-BC4A-4920-83C7-6BC935F22DFE.json"
+        }
+      },
+      {
+        "id": "source-4",
+        "type": "openUrl",
+        "data": {
+          "label": "Sample instructions",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/sales-lead-qualifier/README.md"
+        }
+      },
+      {
+        "id": "source-5",
+        "type": "openUrl",
+        "data": {
+          "label": "MIT license",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Isha Workflow Isolation",
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+    "evidenceType": "gallery",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. This materially differs from the catalogued Original workflow: explicit filtering, Dataverse creation, and a separate notification gate replace Excel logging. Repeated enquiries can create duplicate rows.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-11T07:56:24.807049+00:00",
+      "sha256": "20c5717fec563b59b4e67372da857b95974d8fab869817a80e3e6648b498e86d",
+      "images": [
+        {
+          "url": "screenshots/sales-lead-revised.png",
+          "label": "Sales Lead Qualifier - Revised · source export · 9 nodes",
+          "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+          "sourceGitBlob": "aa25c87b626db06408e0bf91e6ca70946fdfc812",
+          "sha256": "20c5717fec563b59b4e67372da857b95974d8fab869817a80e3e6648b498e86d"
+        }
+      ]
+    },
+    "publicationDate": "2026-10-09",
+    "visibleNodes": [
+      "When a new email arrives in a shared mailbox",
+      "Classifier Agent",
+      "Configuration",
+      "Lead Agent",
+      "If ShouldLog is True",
+      "Add a new row",
+      "Notifier Agent",
+      "If Tier is not Filtered",
+      "If ShouldNotify is True"
+    ],
+    "tags": [
+      "sales",
+      "bant",
+      "dataverse",
+      "outlook",
+      "conditional-routing",
+      "structured-output"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10",
+    "ocrLayers": [
+      "ocr/sales-lead-revised.json"
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "openGitHubIssueComposer",
+        "repository": "DarbotLM/agentcard_workflows",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
+  }
+}

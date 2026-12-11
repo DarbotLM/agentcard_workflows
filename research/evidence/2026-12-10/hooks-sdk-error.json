@@ -1,0 +1,51 @@
+{
+  "workflow": {
+    "id": "{eae04f5c-d2ce-f111-a05d-0022480b1af1}",
+    "name": "Hooks Lab - SDK error",
+    "trigger": "When an agent calls the flow",
+    "nodeCount": 2,
+    "edgeCount": 1,
+    "graph": {
+      "nodes": [
+        {
+          "id": "start",
+          "name": "When an agent calls the flow",
+          "type": "start",
+          "position": {
+            "x": 100,
+            "y": 200
+          },
+          "details": {
+            "triggerType": "connector",
+            "displayName": "When an agent calls the flow",
+            "apiName": "Skills",
+            "operationName": "SkillsButton"
+          }
+        },
+        {
+          "id": "builtinFunction-765538e7-5c79-41a2-9a13-cfcbd44965a5",
+          "name": "Choose_Bounded_Recovery",
+          "type": "builtinFunction",
+          "position": {
+            "x": 500,
+            "y": 200
+          },
+          "details": {
+            "category": "request"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-start-builtinFunction-765538e7-5c79-41a2-9a13-cfcbd44965a5",
+          "source": "start",
+          "target": "builtinFunction-765538e7-5c79-41a2-9a13-cfcbd44965a5"
+        }
+      ]
+    }
+  },
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+  "workflowDefinition": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-SDKerror-EAE04F5C-D2CE-F111-A05D-0022480B1AF1.json",
+  "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899",
+  "workflowGitBlob": "cb0e76ca62679c393a70190393cea4555f083dab"
+}

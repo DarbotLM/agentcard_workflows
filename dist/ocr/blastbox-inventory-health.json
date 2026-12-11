@@ -1,0 +1,30 @@
+{
+  "width": 4550,
+  "height": 920,
+  "crop": {
+    "left": 150,
+    "top": 135,
+    "right": 4700,
+    "bottom": 1055
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 4848,
+    "height": 1116
+  },
+  "originalSha256": "5f0a216f4deaa3c692847871a210c1b0f1ada60c5695093f34eef6aa80e18098",
+  "imageSha256": "5238250d4de34f38137c0f2ca7ec8abc4aca826c2dbf5e3d0d12b61ba55e2b51",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+  "capturedAt": "2026-12-11T07:56:24.533245+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/blastbox-inventory-health.jpg",
+  "originalBrowserScreenshotSha256": "1eda6f19206742514211f170a9545359c54113533cc4865b805090808696b702",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

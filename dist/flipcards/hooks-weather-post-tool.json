@@ -1,0 +1,126 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "hooks-weather-post-tool",
+  "title": "Hooks Lab - Weather post tool",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Agent lifecycle",
+    "image": {
+      "url": "screenshots/hooks-weather-post-tool.png",
+      "alt": "Hooks Lab - Weather post tool · source export · 3 nodes"
+    }
+  },
+  "schema": {
+    "summary": "Demonstrate replacing a weather result or adding context after the lookup.",
+    "steps": [
+      "Receive the tool name, parameters, and result after tool execution.",
+      "Initialize Select_Demo to select replacement, augmentation, or experimental suppression.",
+      "Return a clearly synthetic replacement result, keep the real result with an added note, or request suppression according to the selected demo."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Published solution",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "Pinned workflow definition",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Weatherposttool-BD31F083-D2CE-F111-A05D-0022480B1AF1.json"
+        }
+      },
+      {
+        "id": "source-4",
+        "type": "openUrl",
+        "data": {
+          "label": "Sample instructions",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md"
+        }
+      },
+      {
+        "id": "source-5",
+        "type": "openUrl",
+        "data": {
+          "label": "MIT license",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Hooks Lab Samples",
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+    "evidenceType": "gallery",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. Replacement weather is explicitly made up. Suppression is experimental and is not verified hiding or a privacy control.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-11T07:56:25.818315+00:00",
+      "sha256": "70cf2d32d053ceba5e1d30451fa02cf16bc408e3e5a1d5c52636854cd2d639f4",
+      "images": [
+        {
+          "url": "screenshots/hooks-weather-post-tool.png",
+          "label": "Hooks Lab - Weather post tool · source export · 3 nodes",
+          "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+          "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899",
+          "sha256": "70cf2d32d053ceba5e1d30451fa02cf16bc408e3e5a1d5c52636854cd2d639f4"
+        }
+      ]
+    },
+    "publicationDate": "2026-10-23",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Initialize Select_Demo",
+      "Apply_Weather_Output_Demo"
+    ],
+    "tags": [
+      "hooks",
+      "post-tool",
+      "weather",
+      "output-transformation",
+      "synthetic-demo"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10",
+    "ocrLayers": [
+      "ocr/hooks-weather-post-tool.json"
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "openGitHubIssueComposer",
+        "repository": "DarbotLM/agentcard_workflows",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
+  }
+}

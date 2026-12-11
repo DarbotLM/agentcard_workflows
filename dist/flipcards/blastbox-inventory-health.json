@@ -1,0 +1,141 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "blastbox-inventory-health",
+  "title": "BlastBox Weekly Inventory Health",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Retail",
+    "image": {
+      "url": "screenshots/blastbox-inventory-health.png",
+      "alt": "BlastBox Weekly Inventory Health · source export · 16 nodes"
+    }
+  },
+  "schema": {
+    "summary": "Review stock aging, request a manager-selected discount range, and send one staff pricing digest.",
+    "steps": [
+      "Start the exported workflow manually and call Inventory & Fullfilment Agent for gaming SKU state.",
+      "Initialize variables and loop through each SKU. Route stale stock to policy review and a human discount-range request.",
+      "Route reorder stock to an inbound-order email and keep its price; preserve the price on the remaining branch.",
+      "Collect SKU decisions, select the digest fields, create an HTML table, and email staff."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Published solution",
+          "url": "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "Pinned workflow definition",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/blastbox-omega/solution/Workflows/BlastBoxWeeklyInventoryHealth-44D64F96-1130-9B19-8209-34093D4416A3.json"
+        }
+      },
+      {
+        "id": "source-4",
+        "type": "openUrl",
+        "data": {
+          "label": "Sample instructions",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/blastbox-omega/README.md"
+        }
+      },
+      {
+        "id": "source-5",
+        "type": "openUrl",
+        "data": {
+          "label": "MIT license",
+          "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "CAT",
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+    "evidenceType": "gallery",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. The README describes a weekly review, but the exported trigger is manual. All store data is mock; connections need configuration.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-11T07:56:24.533245+00:00",
+      "sha256": "5238250d4de34f38137c0f2ca7ec8abc4aca826c2dbf5e3d0d12b61ba55e2b51",
+      "images": [
+        {
+          "url": "screenshots/blastbox-inventory-health.png",
+          "label": "BlastBox Weekly Inventory Health · source export · 16 nodes",
+          "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+          "sourceGitBlob": "cce59765aa78564785b784f3d863fc11333b2224",
+          "sha256": "5238250d4de34f38137c0f2ca7ec8abc4aca826c2dbf5e3d0d12b61ba55e2b51"
+        }
+      ]
+    },
+    "publicationDate": "2026-10-14",
+    "visibleNodes": [
+      "Start",
+      "Call Inventory & Fullfilment Agent",
+      "Loop over each gaming SKU",
+      "Stock Aging Condition",
+      "Human Review: Discount Range",
+      "Initialize variables",
+      "Set SKU: Adjust price",
+      "Set SKU: Keep price",
+      "Review Order History & Policy",
+      "Create HTML table",
+      "Send an email",
+      "Send email: Reorder inbound",
+      "Set SKU: Keep price, main shelf",
+      "End",
+      "Select",
+      "Variable"
+    ],
+    "tags": [
+      "inventory",
+      "retail",
+      "human-review",
+      "loops",
+      "outlook",
+      "multi-agent"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10",
+    "ocrLayers": [
+      "ocr/blastbox-inventory-health.json"
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "openGitHubIssueComposer",
+        "repository": "DarbotLM/agentcard_workflows",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
+  }
+}

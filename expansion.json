@@ -1106,5 +1106,483 @@
     "collection": "december-07-modern",
     "license": "MIT",
     "licenseFile": "microsoft-labs-license.txt"
+  },
+  {
+    "id": "blastbox-inventory-health",
+    "title": "BlastBox Weekly Inventory Health",
+    "evidenceType": "gallery",
+    "category": "Retail",
+    "summary": "Review stock aging, request a manager-selected discount range, and send one staff pricing digest.",
+    "steps": [
+      "Start the exported workflow manually and call Inventory & Fullfilment Agent for gaming SKU state.",
+      "Initialize variables and loop through each SKU. Route stale stock to policy review and a human discount-range request.",
+      "Route reorder stock to an inbound-order email and keep its price; preserve the price on the remaining branch.",
+      "Collect SKU decisions, select the digest fields, create an HTML table, and email staff."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. The README describes a weekly review, but the exported trigger is manual. All store data is mock; connections need configuration.",
+    "images": [
+      {
+        "url": "screenshots/blastbox-inventory-health.png",
+        "label": "BlastBox Weekly Inventory Health · source export · 16 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+        "sourceGitBlob": "cce59765aa78564785b784f3d863fc11333b2224"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/blastbox-omega"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/blastbox-omega/solution/Workflows/BlastBoxWeeklyInventoryHealth-44D64F96-1130-9B19-8209-34093D4416A3.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/blastbox-omega/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:24.533245+00:00",
+    "publicationDate": "2026-10-14",
+    "publisher": "CAT",
+    "visibleNodes": [
+      "Start",
+      "Call Inventory & Fullfilment Agent",
+      "Loop over each gaming SKU",
+      "Stock Aging Condition",
+      "Human Review: Discount Range",
+      "Initialize variables",
+      "Set SKU: Adjust price",
+      "Set SKU: Keep price",
+      "Review Order History & Policy",
+      "Create HTML table",
+      "Send an email",
+      "Send email: Reorder inbound",
+      "Set SKU: Keep price, main shelf",
+      "End",
+      "Select",
+      "Variable"
+    ],
+    "tags": [
+      "inventory",
+      "retail",
+      "human-review",
+      "loops",
+      "outlook",
+      "multi-agent"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "sales-lead-revised",
+    "title": "Sales Lead Qualifier - Revised",
+    "evidenceType": "gallery",
+    "category": "Sales",
+    "summary": "Separate AI qualification from explicit Dataverse creation and notification gates.",
+    "steps": [
+      "Read a new shared-mailbox email and initialize configuration.",
+      "Classify the enquiry and stop the downstream path when its tier is Filtered.",
+      "Prepare structured lead fields, check ShouldLog, and create a Sales Lead V2 Dataverse row.",
+      "Check ShouldNotify before invoking the Notifier Agent for a Hot lead."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. This materially differs from the catalogued Original workflow: explicit filtering, Dataverse creation, and a separate notification gate replace Excel logging. Repeated enquiries can create duplicate rows.",
+    "images": [
+      {
+        "url": "screenshots/sales-lead-revised.png",
+        "label": "Sales Lead Qualifier - Revised · source export · 9 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+        "sourceGitBlob": "aa25c87b626db06408e0bf91e6ca70946fdfc812"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/sales-lead-qualifier"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/sales-lead-qualifier/solution/Workflows/SalesLeadQualifier-Revised-45FAD15F-BC4A-4920-83C7-6BC935F22DFE.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/sales-lead-qualifier/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:24.807049+00:00",
+    "publicationDate": "2026-10-09",
+    "publisher": "Isha Workflow Isolation",
+    "visibleNodes": [
+      "When a new email arrives in a shared mailbox",
+      "Classifier Agent",
+      "Configuration",
+      "Lead Agent",
+      "If ShouldLog is True",
+      "Add a new row",
+      "Notifier Agent",
+      "If Tier is not Filtered",
+      "If ShouldNotify is True"
+    ],
+    "tags": [
+      "sales",
+      "bant",
+      "dataverse",
+      "outlook",
+      "conditional-routing",
+      "structured-output"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "hooks-prompt-rewrite",
+    "title": "Hooks Lab - Prompt rewrite",
+    "evidenceType": "gallery",
+    "category": "Agent lifecycle",
+    "summary": "Replace three explicit demo strings before the agent processes a prompt.",
+    "steps": [
+      "Receive a User prompt submitted hook request.",
+      "Rewrite exact lowercase demo-secret, demo-pin, and demo-password matches to [redacted].",
+      "Return modifiedPrompt and leave suppressOutput false."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. Case-sensitive literal replacement is a teaching demo, not a secret-protection control; original messages and history can retain the text.",
+    "images": [
+      {
+        "url": "screenshots/hooks-prompt-rewrite.png",
+        "label": "Hooks Lab - Prompt rewrite · source export · 2 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+        "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Promptrewrite-416CEE55-D2CE-F111-A05D-0022480B1AF1.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:25.013354+00:00",
+    "publicationDate": "2026-10-23",
+    "publisher": "Hooks Lab Samples",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Rewrite_Explicit_Demo"
+    ],
+    "tags": [
+      "hooks",
+      "prompt-rewrite",
+      "literal-replacement",
+      "teaching-sample"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "hooks-sdk-error",
+    "title": "Hooks Lab - SDK error",
+    "evidenceType": "gallery",
+    "category": "Agent lifecycle",
+    "summary": "Demonstrate a bounded error-response contract with retry, abort, and synthetic skip choices.",
+    "steps": [
+      "Receive the error, errorContext, and recoverable inputs.",
+      "Return skip for the synthetic skip marker; otherwise choose retry for recoverable errors or abort.",
+      "Return the bounded retry count and a user notification without raw error details."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. The source teaches synthetic error contracts; no SDK failure or successful recovery was induced or verified.",
+    "images": [
+      {
+        "url": "screenshots/hooks-sdk-error.png",
+        "label": "Hooks Lab - SDK error · source export · 2 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+        "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-SDKerror-EAE04F5C-D2CE-F111-A05D-0022480B1AF1.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:25.198896+00:00",
+    "publicationDate": "2026-10-23",
+    "publisher": "Hooks Lab Samples",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Choose_Bounded_Recovery"
+    ],
+    "tags": [
+      "hooks",
+      "error-handling",
+      "bounded-retry",
+      "synthetic-demo"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "hooks-session-start",
+    "title": "Hooks Lab - Session start",
+    "evidenceType": "gallery",
+    "category": "Agent lifecycle",
+    "summary": "Supply a fixed learning-context note when an agent session starts.",
+    "steps": [
+      "Receive the Start (pre-loop) lifecycle request.",
+      "Run Seed_Lab_Context.",
+      "Return the sample additionalContext note about learning hooks before the conversation proceeds."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. The context is a fixed sample note, not an inferred personal fact or a directory lookup.",
+    "images": [
+      {
+        "url": "screenshots/hooks-session-start.png",
+        "label": "Hooks Lab - Session start · source export · 2 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+        "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Sessionstart-AEACA24C-D2CE-F111-A05D-0022480B1AF1.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:25.397973+00:00",
+    "publicationDate": "2026-10-23",
+    "publisher": "Hooks Lab Samples",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Seed_Lab_Context"
+    ],
+    "tags": [
+      "hooks",
+      "session-start",
+      "context",
+      "teaching-sample"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "hooks-tool-failure",
+    "title": "Hooks Lab - Tool failure",
+    "evidenceType": "gallery",
+    "category": "Agent lifecycle",
+    "summary": "Explain a deliberately failed weather lookup without retrying it.",
+    "steps": [
+      "Receive an After tool failure hook request.",
+      "Check the demo marker in the tool parameters.",
+      "Return explanatory additionalContext for the intentional nonexistent-place example; do not retry or claim weather was retrieved."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. This adds context to a failed call; it does not repair the call, supply weather, or turn failure into success.",
+    "images": [
+      {
+        "url": "screenshots/hooks-tool-failure.png",
+        "label": "Hooks Lab - Tool failure · source export · 2 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+        "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Toolfailure-B0DF4F5C-D2CE-F111-A05D-0022480B1AF1.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:25.606338+00:00",
+    "publicationDate": "2026-10-23",
+    "publisher": "Hooks Lab Samples",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Explain_Controlled_Failure"
+    ],
+    "tags": [
+      "hooks",
+      "tool-failure",
+      "weather",
+      "failure-context"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "hooks-weather-post-tool",
+    "title": "Hooks Lab - Weather post tool",
+    "evidenceType": "gallery",
+    "category": "Agent lifecycle",
+    "summary": "Demonstrate replacing a weather result or adding context after the lookup.",
+    "steps": [
+      "Receive the tool name, parameters, and result after tool execution.",
+      "Initialize Select_Demo to select replacement, augmentation, or experimental suppression.",
+      "Return a clearly synthetic replacement result, keep the real result with an added note, or request suppression according to the selected demo."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. Replacement weather is explicitly made up. Suppression is experimental and is not verified hiding or a privacy control.",
+    "images": [
+      {
+        "url": "screenshots/hooks-weather-post-tool.png",
+        "label": "Hooks Lab - Weather post tool · source export · 3 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+        "sourceGitBlob": "f2cc6b020dce13530bcd05ec125d2fcfb3856899"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/hooks-lab"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Weatherposttool-BD31F083-D2CE-F111-A05D-0022480B1AF1.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:25.818315+00:00",
+    "publicationDate": "2026-10-23",
+    "publisher": "Hooks Lab Samples",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Initialize Select_Demo",
+      "Apply_Weather_Output_Demo"
+    ],
+    "tags": [
+      "hooks",
+      "post-tool",
+      "weather",
+      "output-transformation",
+      "synthetic-demo"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "it-support-ticket-simulation",
+    "title": "IT Support - Log ticket",
+    "evidenceType": "gallery",
+    "category": "IT support",
+    "summary": "Return a simulated ticket receipt after accepting a prepared support request.",
+    "steps": [
+      "Receive the agent tool request with title, description, and optional transcript and conversation ID.",
+      "Respond with a demo ticket ID, Simulated status, and whether transcript data was supplied.",
+      "Treat transcript presence as an input indicator, not proof of a complete conversation capture."
+    ],
+    "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+    "limitations": "Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. No real ticket is created. This response workflow is distinct from the already catalogued pre-tool transcript capture workflow. The enclosing sample supports Microsoft 365 Copilot, not Teams.",
+    "images": [
+      {
+        "url": "screenshots/it-support-ticket-simulation.png",
+        "label": "IT Support - Log ticket · source export · 2 nodes",
+        "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+        "sourceGitBlob": "dac54b38ac571ff2a993634a3136fe7ee792ca48"
+      }
+    ],
+    "links": [
+      [
+        "Published solution",
+        "https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook"
+      ],
+      [
+        "Pinned workflow definition",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/solution/Workflows/ITSupport-Logticket-41128A30-F372-9B9C-5F2B-05A887F7CB55.json"
+      ],
+      [
+        "Sample instructions",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/README.md"
+      ],
+      [
+        "MIT license",
+        "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE"
+      ]
+    ],
+    "capturedAt": "2026-12-11T07:56:26.006988+00:00",
+    "publicationDate": "2026-11-13",
+    "publisher": "msftcat",
+    "visibleNodes": [
+      "When an agent calls the flow",
+      "Respond to the agent"
+    ],
+    "tags": [
+      "it-support",
+      "simulation",
+      "agent-tool",
+      "transcript",
+      "handoff"
+    ],
+    "license": "MIT",
+    "licenseFile": "microsoft-gallery-license.txt",
+    "collection": "daily-2026-12-10"
   }
 ]

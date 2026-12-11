@@ -1,0 +1,30 @@
+{
+  "width": 785,
+  "height": 150,
+  "crop": {
+    "left": 240,
+    "top": 510,
+    "right": 1025,
+    "bottom": 660
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 1265,
+    "height": 1116
+  },
+  "originalSha256": "d87ceb03959533b8b43ebc22a2da424a320b5525c254c64b6aeea6ebe4489f5a",
+  "imageSha256": "bac34feb4e15d87dacfbf61a3982f0669204f6ebbbbb4741a55985a0bffd600e",
+  "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+  "capturedAt": "2026-12-11T07:56:25.606338+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  },
+  "captureMethod": "Supported browser screenshot of the unchanged Microsoft Gallery GraphCanvas renderer and pinned graph data, hosted locally; JPEG decoded losslessly to PNG before cropping.",
+  "originalBrowserScreenshot": "research/evidence/2026-12-10/hooks-tool-failure.jpg",
+  "originalBrowserScreenshotSha256": "a7f5a0d58081692c1c0b31ff7cb793138024cc0507425b65af520203ee6286ea",
+  "sourceCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+}

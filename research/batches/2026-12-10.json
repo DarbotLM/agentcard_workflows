@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-10",
+  "target": 16,
+  "cards": [
+    "blastbox-inventory-health",
+    "sales-lead-revised",
+    "hooks-prompt-rewrite",
+    "hooks-sdk-error",
+    "hooks-session-start",
+    "hooks-tool-failure",
+    "hooks-weather-post-tool",
+    "it-support-ticket-simulation"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+      "accessedAt": "2026-12-11T07:48:45.467256+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/copilot-studio-gallery/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+      "accessedAt": "2026-12-11T07:48:45.467256+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/blastbox-omega/solution/Workflows/BlastBoxWeeklyInventoryHealth-44D64F96-1130-9B19-8209-34093D4416A3.json",
+      "accessedAt": "2026-12-11T07:54:24.111265+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/blastbox-omega/README.md",
+      "accessedAt": "2026-12-11T07:54:23.813982+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+      "accessedAt": "2026-12-11T07:48:46.019257+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/copilot-studio-gallery/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+      "accessedAt": "2026-12-11T07:48:46.019257+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/sales-lead-qualifier/solution/Workflows/SalesLeadQualifier-Revised-45FAD15F-BC4A-4920-83C7-6BC935F22DFE.json",
+      "accessedAt": "2026-12-11T07:54:23.258110+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/sales-lead-qualifier/README.md",
+      "accessedAt": "2026-12-11T07:54:22.890571+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+      "accessedAt": "2026-12-11T07:48:45.679113+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/copilot-studio-gallery/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+      "accessedAt": "2026-12-11T07:48:45.679113+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Promptrewrite-416CEE55-D2CE-F111-A05D-0022480B1AF1.json",
+      "accessedAt": "2026-12-11T07:54:22.000108+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/README.md",
+      "accessedAt": "2026-12-11T07:54:21.891843+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-SDKerror-EAE04F5C-D2CE-F111-A05D-0022480B1AF1.json",
+      "accessedAt": "2026-12-11T07:54:22.142049+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Sessionstart-AEACA24C-D2CE-F111-A05D-0022480B1AF1.json",
+      "accessedAt": "2026-12-11T07:54:22.271789+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Toolfailure-B0DF4F5C-D2CE-F111-A05D-0022480B1AF1.json",
+      "accessedAt": "2026-12-11T07:54:22.483843+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/hooks-lab/solution/Workflows/HooksLab-Weatherposttool-BD31F083-D2CE-F111-A05D-0022480B1AF1.json",
+      "accessedAt": "2026-12-11T07:54:22.641860+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+      "accessedAt": "2026-12-11T07:48:46.107970+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/copilot-studio-gallery/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+      "accessedAt": "2026-12-11T07:48:46.107970+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/solution/Workflows/ITSupport-Logticket-41128A30-F372-9B9C-5F2B-05A887F7CB55.json",
+      "accessedAt": "2026-12-11T07:54:23.676189+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/README.md",
+      "accessedAt": "2026-12-11T07:54:23.391180+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE",
+      "accessedAt": "2026-12-11T07:52:04.926131+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/campaign-content-engine.json",
+      "accessedAt": "2026-12-11T07:48:45.441713+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/contract-review-assistant.json",
+      "accessedAt": "2026-12-11T07:48:45.592740+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/customer-support-triage.json",
+      "accessedAt": "2026-12-11T07:48:45.624621+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/employee-onboarding-guide.json",
+      "accessedAt": "2026-12-11T07:48:45.652767+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/field-service-dispatch.json",
+      "accessedAt": "2026-12-11T07:48:45.624621+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/incident-response-coordinator.json",
+      "accessedAt": "2026-12-11T07:48:45.721046+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-exception-handler.json",
+      "accessedAt": "2026-12-11T07:48:45.751131+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/project-status-narrator.json",
+      "accessedAt": "2026-12-11T07:48:45.880455+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-account-brief.json",
+      "accessedAt": "2026-12-11T07:48:45.956512+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/security-access-review.json",
+      "accessedAt": "2026-12-11T07:48:45.999651+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/scripts/seed-demo-submissions.ts",
+      "accessedAt": "2026-12-11T07:52:05.048092+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/mcs-labs/blob/4887524340bbc7f3c518b765023c2a74fa735d97/labs/mcs-hooks/README.md",
+      "accessedAt": "2026-12-11T07:48:31.061353+00:00"
+    },
+    {
+      "url": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows-latest/",
+      "accessedAt": "2026-12-11T07:48:31.107679+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/agent-academy/blob/9c29f943f9b9ec9d7b89587b1ca31fbdb72664dc/docs/recruit-nextgen/07-automate-with-workflows/index.md",
+      "accessedAt": "2026-12-11T07:48:31.014051+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/agent-academy/blob/9c29f943f9b9ec9d7b89587b1ca31fbdb72664dc/docs/operative-nextgen/10-work-iq-scheduling/index.md",
+      "accessedAt": "2026-12-11T07:48:31.014051+00:00"
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/campaign-content-engine.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/contract-review-assistant.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/customer-support-triage.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/employee-onboarding-guide.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/field-service-dispatch.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/incident-response-coordinator.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/invoice-exception-handler.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/project-status-narrator.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-account-brief.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/security-access-review.json",
+      "reason": "Generated gallery seed/demo record, identified in scripts/seed-demo-submissions.ts; not accepted as an additional verified published workflow. The campaign detail route also returned 404."
+    },
+    {
+      "url": "https://github.com/microsoft/mcs-labs/blob/4887524340bbc7f3c518b765023c2a74fa735d97/labs/mcs-hooks/README.md",
+      "reason": "Load traveler profile has a trigger/response starter image and separate editor/breadcrumb crops, but no inspected complete canvas showing the Get my profile step. Redaction and airline-check paths already exist in the catalog."
+    },
+    {
+      "url": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows-latest/",
+      "reason": "Time blocking, order classification, inventory/supplier delay and quote-agent paths already represented."
+    },
+    {
+      "url": "https://github.com/microsoft/agent-academy/blob/9c29f943f9b9ec9d7b89587b1ca31fbdb72664dc/docs/recruit-nextgen/07-automate-with-workflows/index.md",
+      "reason": "Device-request workflow already represented by ignite-prel36-device-request."
+    },
+    {
+      "url": "https://github.com/microsoft/agent-academy/blob/9c29f943f9b9ec9d7b89587b1ca31fbdb72664dc/docs/operative-nextgen/10-work-iq-scheduling/index.md",
+      "reason": "Work IQ scheduling instructions do not provide an additional workflow canvas."
+    }
+  ],
+  "shortfall": "8 of 16 qualified. The inspected Gallery sources supplied eight distinct alternate workflow definitions with complete rendered canvases. Ten additional records were generated gallery seed data; the travel-profile lab lacked a complete inspected canvas; the current Workflows and recruiting labs repeated existing examples; Work IQ scheduling lacked a workflow canvas. No duplicate, invented, low-resolution storyboard, or unlicensed evidence was added.",
+  "captureProvenance": [
+    {
+      "id": "blastbox-inventory-health",
+      "workflowId": "{44d64f96-1130-9b19-8209-34093d4416a3}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/blastbox-omega.json",
+      "browserScreenshotSha256": "1eda6f19206742514211f170a9545359c54113533cc4865b805090808696b702",
+      "crop": [
+        150,
+        135,
+        4700,
+        1055
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "id": "sales-lead-revised",
+      "workflowId": "{45fad15f-bc4a-4920-83c7-6bc935f22dfe}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/sales-lead-qualifier.json",
+      "browserScreenshotSha256": "2b8584d9609c0606afd490b90a048425194d24305cd9ab5c1c0c18fb93e59083",
+      "crop": [
+        55,
+        470,
+        3595,
+        695
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "id": "hooks-prompt-rewrite",
+      "workflowId": "{416cee55-d2ce-f111-a05d-0022480b1af1}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+      "browserScreenshotSha256": "4c19016db0b6c804b038267030398640b38d3fb5c25320f46415b52abd445c40",
+      "crop": [
+        240,
+        510,
+        1025,
+        660
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "id": "hooks-sdk-error",
+      "workflowId": "{eae04f5c-d2ce-f111-a05d-0022480b1af1}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+      "browserScreenshotSha256": "4a0217cde7855cc2b1a0e061ebee915b492fabf3249e8471d2243d528db34dfe",
+      "crop": [
+        240,
+        510,
+        1025,
+        660
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "id": "hooks-session-start",
+      "workflowId": "{aeaca24c-d2ce-f111-a05d-0022480b1af1}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+      "browserScreenshotSha256": "e3a1a0aa9fd9b12b513bee1d1f3547927e56f09454289096aa04563b93ea8c4b",
+      "crop": [
+        240,
+        510,
+        1025,
+        660
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "id": "hooks-tool-failure",
+      "workflowId": "{b0df4f5c-d2ce-f111-a05d-0022480b1af1}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+      "browserScreenshotSha256": "a7f5a0d58081692c1c0b31ff7cb793138024cc0507425b65af520203ee6286ea",
+      "crop": [
+        240,
+        510,
+        1025,
+        660
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "id": "hooks-weather-post-tool",
+      "workflowId": "{bd31f083-d2ce-f111-a05d-0022480b1af1}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/hooks-lab.json",
+      "browserScreenshotSha256": "31a1dd98a2490afcf3a9d7d47eb603b5e8fe820e673d96aeb5868b8566bc4b88",
+      "crop": [
+        55,
+        515,
+        1210,
+        655
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "id": "it-support-ticket-simulation",
+      "workflowId": "{41128a30-f372-9b9c-5f2b-05a887f7cb55}",
+      "source": "https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json",
+      "browserScreenshotSha256": "4202a82c4c27e71a290141d126d7def1eb2f796fa8c7ea6841564c0d6d3d7004",
+      "crop": [
+        240,
+        510,
+        1025,
+        660
+      ],
+      "rendererCommit": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    }
+  ]
+}
