@@ -6,9 +6,181 @@
 <link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script><script src="feedback.js" defer></script><script src="workflow-ocr.js" defer></script>
 </head>
 <body><main>
-<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Browse the new Copilot Studio Workflows canvas. Open any image full-screen at its original pixel size; zoom or switch on OCR boxes as needed. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>44 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a><a href="https://github.com/DarbotLM/agentcard_workflows">GitHub repository</a><a href="https://darbotlm.github.io/agentcard_workflows/">GitHub Pages gallery</a><a href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/">ChatGPT gallery</a></div></header>
+<header class="mast"><div class="badge">AGENTCARD LIBRARY / MICROSOFT COPILOT STUDIO</div><h1>Copilot Studio Workflows</h1><p class="lead">Browse the new Copilot Studio Workflows canvas. Open any image full-screen at its original pixel size; zoom or switch on OCR boxes as needed. Open the capture, trace the steps, or flip the card for its OCR tags, manifest, ratings, and comments.</p><div class="toolbar"><span>45 CARDS</span><a href="workflow-library.zip" download>Download full library</a><a href="flipcards.json" download>Download all manifests</a><a href="coverage.html">Sources and coverage</a><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard schema v0.1</a><a href="https://github.com/DarbotLM/agentcard_workflows">GitHub repository</a><a href="https://darbotlm.github.io/agentcard_workflows/">GitHub Pages gallery</a><a href="https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/">ChatGPT gallery</a></div></header>
 <form class="filters" id="filters" role="search" hidden><label for="find">Find a workflow<input id="find" type="search" placeholder="Try approvals, Outlook, or BRK258"></label><label for="origin">Evidence<select id="origin"><option value="">All sources</option><option value="video">Video and announcements</option><option value="lab">Microsoft Labs</option><option value="learn">Microsoft Learn</option><option value="gallery">Gallery and exports</option></select></label><output id="result-count" aria-live="polite"></output></form>
-<section id="daily-additions" aria-labelledby="daily-title"><h2 class="batch-title" id="daily-title">Daily research additions</h2><p class="batch-note">New workflow references with source evidence, captures, and tags.</p><div class="gallery"><article class="card" id="it-support-ticket-simulation" data-origin="gallery" aria-labelledby="it-support-ticket-simulation-title">
+<section id="daily-additions" aria-labelledby="daily-title"><h2 class="batch-title" id="daily-title">Daily research additions</h2><p class="batch-note">New workflow references with source evidence, captures, and tags.</p><div class="gallery"><article class="card" id="supplier-invoice-review" data-origin="lab" aria-labelledby="supplier-invoice-review-title">
+<div class="bar"><span>FINANCE OPERATIONS</span><button type="button" aria-pressed="false" aria-controls="supplier-invoice-review-front supplier-invoice-review-back" aria-label="Flip Supplier invoice review request for schema and feedback">Flip card</button></div>
+<h2 id="supplier-invoice-review-title">Supplier invoice review request</h2>
+<div class="face front" id="supplier-invoice-review-front"><p>Review a supplier invoice against existing SharePoint records and store the agent response on the review request.</p><a class="shot" href="read/supplier-invoice-review.html"><img loading="lazy" src="screenshots/supplier-invoice-review.png" alt="Supplier invoice review · Microsoft lab canvas · 3 readable node labels"></a><small>Microsoft training screenshot · Supplier invoice review · Microsoft lab canvas · 3 readable node labels</small><details><summary>Open or save captures (1)</summary><ul><li><a href="read/supplier-invoice-review.html">Supplier invoice review · Microsoft lab canvas · 3 readable node labels</a> · <a href="screenshots/supplier-invoice-review.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Start when a new item is created in the SharePoint Invoice Review Requests list.</li><li><span>02</span>Pass its Invoice ID and Request Notes to the published Supplier Assurance Agent; the agent retrieves existing records and reference knowledge.</li><li><span>03</span>Update the original request by its item ID, retain its input fields, write Agent.Result to Agent Response, and configure Status as Complete.</li><li><span>04</span>Have a human review the evidence and recommendation before any financial decision.</li></ol><p class="note"><strong>Tags:</strong> supplier-assurance · invoice-review · sharepoint · agent-skills · financial-review · human-decision</p><p class="note">Microsoft LAB665 documentation evidence; not executed by this gallery. The source Add panel covers the trigger icon and left border, but all three node labels and both connecting edges are readable. The source screenshot shows the draft configuration with Status still unselected; the written lab instructs Complete. A completed workflow is not financial approval. No attachment is compared, payment made, supplier changed, or PDF persisted by this workflow. The prepared lab environment and resources are required. Screenshot cropped without resizing; Microsoft / April Dunnam attribution and adapted card text are licensed CC BY-SA 4.0.</p><nav aria-label="Sources for Supplier invoice review request"><a class="source" href="https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md">Open Microsoft source</a><a class="source" href="https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md">Build instructions</a><a class="source" href="https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/07-Test-End-To-End.md">End-to-end verification</a><a class="source" href="https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/README.md">Lab prerequisites</a><a class="source" href="https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/LICENSE-DOCS">CC BY-SA 4.0 source license</a><a class="source" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 terms</a></nav></div>
+<div class="face back" id="supplier-invoice-review-back" hidden>
+<div class="rating" role="group" aria-label="Rate Supplier invoice review request">
+<span>Was this useful?</span>
+<button class="vote" type="button" data-vote="up" aria-label="Thumbs up" aria-pressed="false"><span aria-hidden="true">👍</span></button>
+<button class="vote" type="button" data-vote="down" aria-label="Thumbs down" aria-pressed="false" aria-expanded="false" aria-controls="supplier-invoice-review-issue-form"><span aria-hidden="true">👎</span></button>
+<output class="vote-status" aria-live="polite"></output>
+</div>
+<form class="issue-form comment-form-layout" id="supplier-invoice-review-issue-form" data-delivery="github" hidden>
+<label for="supplier-invoice-review-issue-text">What should we improve?</label>
+<textarea id="supplier-invoice-review-issue-text" name="feedback" aria-describedby="supplier-invoice-review-issue-help" rows="3" maxlength="2000" required></textarea>
+<p class="note" id="supplier-invoice-review-issue-help">Review the populated issue on GitHub and select Create to file it.</p>
+<button type="submit">Continue to GitHub</button>
+<output aria-live="polite" class="issue-status"></output>
+</form>
+
+<section class="ocr-review" aria-label="Workflow screenshots and OCR"><h3>Workflow screenshot · OCR</h3><details class="ocr-capture" open><summary>Supplier invoice review · Microsoft lab canvas · 3 readable node labels</summary><div class="ocr-plot"><div class="ocr-scroll" tabindex="0" aria-label="Scrollable workflow screenshot"><div class="ocr-frame" style="--ocr-native:1848px"><img loading="lazy" src="screenshots/supplier-invoice-review.png" alt="Supplier invoice review · Microsoft lab canvas · 3 readable node labels" width="1848" height="260"></div></div></div><label class="ocr-choice ocr-zoom">Zoom <select><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option></select></label><p class="note">No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.</p><nav aria-label="Workflow capture files"><a href="read/supplier-invoice-review.html">Open full-screen viewer</a><a href="ocr/supplier-invoice-review.json" download>Download OCR JSON</a></nav></details></section>
+<div class="back-tabs" role="tablist" aria-label="Supplier invoice review request card details">
+<button type="button" id="supplier-invoice-review-schema-tab" role="tab" aria-selected="true" aria-controls="supplier-invoice-review-schema-panel">Schema</button>
+<button type="button" id="supplier-invoice-review-comments-tab" role="tab" aria-selected="false" aria-controls="supplier-invoice-review-comments-panel" tabindex="-1">Comments</button>
+</div>
+<div class="tab-panel" id="supplier-invoice-review-schema-panel" role="tabpanel" aria-labelledby="supplier-invoice-review-schema-tab" tabindex="0"><p><a href="https://microsoft.github.io/flipcard/schema/v0.1.json">FlipCard manifest schema v0.1</a> · <a href="flipcards/supplier-invoice-review.json" download>Download manifest</a></p><pre tabindex="0" aria-label="Manifest for Supplier invoice review request">{
+  &quot;$schema&quot;: &quot;https://microsoft.github.io/flipcard/schema/v0.1.json&quot;,
+  &quot;version&quot;: &quot;0.1&quot;,
+  &quot;id&quot;: &quot;supplier-invoice-review&quot;,
+  &quot;title&quot;: &quot;Supplier invoice review request&quot;,
+  &quot;design&quot;: {
+    &quot;theme&quot;: &quot;terminal-grid&quot;,
+    &quot;category&quot;: &quot;Finance operations&quot;,
+    &quot;image&quot;: {
+      &quot;url&quot;: &quot;screenshots/supplier-invoice-review.png&quot;,
+      &quot;alt&quot;: &quot;Supplier invoice review · Microsoft lab canvas · 3 readable node labels&quot;
+    }
+  },
+  &quot;schema&quot;: {
+    &quot;summary&quot;: &quot;Review a supplier invoice against existing SharePoint records and store the agent response on the review request.&quot;,
+    &quot;steps&quot;: [
+      &quot;Start when a new item is created in the SharePoint Invoice Review Requests list.&quot;,
+      &quot;Pass its Invoice ID and Request Notes to the published Supplier Assurance Agent; the agent retrieves existing records and reference knowledge.&quot;,
+      &quot;Update the original request by its item ID, retain its input fields, write Agent.Result to Agent Response, and configure Status as Complete.&quot;,
+      &quot;Have a human review the evidence and recommendation before any financial decision.&quot;
+    ]
+  },
+  &quot;workflow&quot;: {
+    &quot;onFlip&quot;: &quot;show-manifest&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;id&quot;: &quot;source-1&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Open Microsoft source&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-2&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Build instructions&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-3&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;End-to-end verification&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/07-Test-End-To-End.md&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-4&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;Lab prerequisites&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/README.md&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-5&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;CC BY-SA 4.0 source license&quot;,
+          &quot;url&quot;: &quot;https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/LICENSE-DOCS&quot;
+        }
+      },
+      {
+        &quot;id&quot;: &quot;source-6&quot;,
+        &quot;type&quot;: &quot;openUrl&quot;,
+        &quot;data&quot;: {
+          &quot;label&quot;: &quot;CC BY-SA 4.0 terms&quot;,
+          &quot;url&quot;: &quot;https://creativecommons.org/licenses/by-sa/4.0/&quot;
+        }
+      }
+    ]
+  },
+  &quot;metadata&quot;: {
+    &quot;publisher&quot;: &quot;Microsoft · April Dunnam&quot;,
+    &quot;source&quot;: &quot;https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md&quot;,
+    &quot;evidenceType&quot;: &quot;lab-designer&quot;,
+    &quot;limitations&quot;: &quot;Microsoft LAB665 documentation evidence; not executed by this gallery. The source Add panel covers the trigger icon and left border, but all three node labels and both connecting edges are readable. The source screenshot shows the draft configuration with Status still unselected; the written lab instructs Complete. A completed workflow is not financial approval. No attachment is compared, payment made, supplier changed, or PDF persisted by this workflow. The prepared lab environment and resources are required. Screenshot cropped without resizing; Microsoft / April Dunnam attribution and adapted card text are licensed CC BY-SA 4.0.&quot;,
+    &quot;executed&quot;: false,
+    &quot;capture&quot;: {
+      &quot;capturedAt&quot;: &quot;2026-12-12T07:54:55.248692+00:00&quot;,
+      &quot;sha256&quot;: &quot;00ab71f0489ac6d02591fa2e461f66958dd9da94f0f7d360391ad2ca052761f8&quot;,
+      &quot;images&quot;: [
+        {
+          &quot;url&quot;: &quot;screenshots/supplier-invoice-review.png&quot;,
+          &quot;label&quot;: &quot;Supplier invoice review · Microsoft lab canvas · 3 readable node labels&quot;,
+          &quot;source&quot;: &quot;https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.18-publish.png&quot;,
+          &quot;sourceGitBlob&quot;: &quot;f951b65fb7b50723d6ed9fbb71450f08c5ea6ccd&quot;,
+          &quot;sha256&quot;: &quot;00ab71f0489ac6d02591fa2e461f66958dd9da94f0f7d360391ad2ca052761f8&quot;
+        }
+      ]
+    },
+    &quot;visibleNodes&quot;: [
+      &quot;When an item is created&quot;,
+      &quot;Agent&quot;,
+      &quot;Update item&quot;
+    ],
+    &quot;tags&quot;: [
+      &quot;supplier-assurance&quot;,
+      &quot;invoice-review&quot;,
+      &quot;sharepoint&quot;,
+      &quot;agent-skills&quot;,
+      &quot;financial-review&quot;,
+      &quot;human-decision&quot;
+    ],
+    &quot;license&quot;: &quot;CC-BY-SA-4.0&quot;,
+    &quot;licenseFile&quot;: &quot;microsoft-ignite-lab665-license.txt&quot;,
+    &quot;collection&quot;: &quot;daily-2026-12-11&quot;,
+    &quot;ocrLayers&quot;: [
+      &quot;ocr/supplier-invoice-review.json&quot;
+    ],
+    &quot;feedback&quot;: {
+      &quot;version&quot;: 1,
+      &quot;rating&quot;: {
+        &quot;values&quot;: [
+          &quot;up&quot;,
+          &quot;down&quot;
+        ],
+        &quot;storage&quot;: &quot;browser&quot;,
+        &quot;clearable&quot;: true
+      },
+      &quot;downvote&quot;: {
+        &quot;onSelect&quot;: &quot;showCommentForm&quot;,
+        &quot;onSubmit&quot;: &quot;openGitHubIssueComposer&quot;,
+        &quot;repository&quot;: &quot;DarbotLM/agentcard_workflows&quot;,
+        &quot;maxCommentLength&quot;: 2000
+      },
+      &quot;notes&quot;: {
+        &quot;storage&quot;: &quot;browser&quot;
+      }
+    }
+  }
+}</pre></div>
+<div class="tab-panel" id="supplier-invoice-review-comments-panel" role="tabpanel" aria-labelledby="supplier-invoice-review-comments-tab" hidden>
+<p class="note">Comments in this tab are private to this browser.</p>
+<p class="comments-empty">No comments yet.</p>
+<ul class="comments-list" aria-label="Saved comments"></ul>
+<form class="comment-form">
+<label for="supplier-invoice-review-comment">Add a comment</label>
+<textarea id="supplier-invoice-review-comment" name="comment" rows="3" maxlength="2000" required placeholder="What works well, or what is missing?"></textarea>
+<button type="submit">Save comment</button>
+</form>
+<output class="comment-status" aria-live="polite"></output>
+</div>
+</div>
+</article>
+<article class="card" id="it-support-ticket-simulation" data-origin="gallery" aria-labelledby="it-support-ticket-simulation-title">
 <div class="bar"><span>IT SUPPORT</span><button type="button" aria-pressed="false" aria-controls="it-support-ticket-simulation-front it-support-ticket-simulation-back" aria-label="Flip IT Support - Log ticket for schema and feedback">Flip card</button></div>
 <h2 id="it-support-ticket-simulation-title">IT Support - Log ticket</h2>
 <div class="face front" id="it-support-ticket-simulation-front"><p>Return a simulated ticket receipt after accepting a prepared support request.</p><a class="shot" href="read/it-support-ticket-simulation.html"><img loading="lazy" src="screenshots/it-support-ticket-simulation.png" alt="IT Support - Log ticket · source export · 2 nodes"></a><small>Microsoft Gallery preview capture · IT Support - Log ticket · source export · 2 nodes</small><details><summary>Open or save captures (1)</summary><ul><li><a href="read/it-support-ticket-simulation.html">IT Support - Log ticket · source export · 2 nodes</a> · <a href="screenshots/it-support-ticket-simulation.png" download>Save PNG</a></li></ul></details><ol class="flow" aria-label="Workflow steps"><li><span>01</span>Receive the agent tool request with title, description, and optional transcript and conversation ID.</li><li><span>02</span>Respond with a demo ticket ID, Simulated status, and whether transcript data was supplied.</li><li><span>03</span>Treat transcript presence as an input indicator, not proof of a complete conversation capture.</li></ol><p class="note"><strong>Tags:</strong> it-support · simulation · agent-tool · transcript · handoff</p><p class="note">Source export rendered with the pinned Microsoft Gallery renderer; not a live Copilot Studio tenant capture or an executed test. No real ticket is created. This response workflow is distinct from the already catalogued pre-tool transcript capture workflow. The enclosing sample supports Microsoft 365 Copilot, not Teams.</p><nav aria-label="Sources for IT Support - Log ticket"><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/src/content/solutions/transcript-capture-hook.json">Open Microsoft source</a><a class="source" href="https://microsoft.github.io/copilot-studio-gallery/solutions/transcript-capture-hook">Published solution</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/solution/Workflows/ITSupport-Logticket-41128A30-F372-9B9C-5F2B-05A887F7CB55.json">Pinned workflow definition</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/submissions/transcript-capture-hook/README.md">Sample instructions</a><a class="source" href="https://github.com/microsoft/copilot-studio-gallery/blob/96879de2f0e02269d7ede8909700e33f4f9c414e/LICENSE">MIT license</a></nav></div>

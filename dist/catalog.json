@@ -2,7 +2,7 @@
   "repository": "https://github.com/DarbotLM/agentcard_workflows",
   "githubPages": "https://darbotlm.github.io/agentcard_workflows/",
   "chatgptSite": "https://copilot-workflow-agentcard.cypherpunk.chatgpt.site/",
-  "cards": 44,
-  "manifestSha256": "696aa3468b7a57723ef3bf93a6869d72c480ae93970e89642c857a2fc660ea2c",
-  "latestDailyBatch": "daily-2026-12-10"
+  "cards": 45,
+  "manifestSha256": "00c514d147e0c3b1ccade2fdd496f2148b3c06dfb822a30980503ad80e46fe29",
+  "latestDailyBatch": "daily-2026-12-11"
 }

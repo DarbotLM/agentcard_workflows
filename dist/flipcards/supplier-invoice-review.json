@@ -1,0 +1,135 @@
+{
+  "$schema": "https://microsoft.github.io/flipcard/schema/v0.1.json",
+  "version": "0.1",
+  "id": "supplier-invoice-review",
+  "title": "Supplier invoice review request",
+  "design": {
+    "theme": "terminal-grid",
+    "category": "Finance operations",
+    "image": {
+      "url": "screenshots/supplier-invoice-review.png",
+      "alt": "Supplier invoice review · Microsoft lab canvas · 3 readable node labels"
+    }
+  },
+  "schema": {
+    "summary": "Review a supplier invoice against existing SharePoint records and store the agent response on the review request.",
+    "steps": [
+      "Start when a new item is created in the SharePoint Invoice Review Requests list.",
+      "Pass its Invoice ID and Request Notes to the published Supplier Assurance Agent; the agent retrieves existing records and reference knowledge.",
+      "Update the original request by its item ID, retain its input fields, write Agent.Result to Agent Response, and configure Status as Complete.",
+      "Have a human review the evidence and recommendation before any financial decision."
+    ]
+  },
+  "workflow": {
+    "onFlip": "show-manifest",
+    "actions": [
+      {
+        "id": "source-1",
+        "type": "openUrl",
+        "data": {
+          "label": "Open Microsoft source",
+          "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md"
+        }
+      },
+      {
+        "id": "source-2",
+        "type": "openUrl",
+        "data": {
+          "label": "Build instructions",
+          "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md"
+        }
+      },
+      {
+        "id": "source-3",
+        "type": "openUrl",
+        "data": {
+          "label": "End-to-end verification",
+          "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/07-Test-End-To-End.md"
+        }
+      },
+      {
+        "id": "source-4",
+        "type": "openUrl",
+        "data": {
+          "label": "Lab prerequisites",
+          "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/README.md"
+        }
+      },
+      {
+        "id": "source-5",
+        "type": "openUrl",
+        "data": {
+          "label": "CC BY-SA 4.0 source license",
+          "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/LICENSE-DOCS"
+        }
+      },
+      {
+        "id": "source-6",
+        "type": "openUrl",
+        "data": {
+          "label": "CC BY-SA 4.0 terms",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "publisher": "Microsoft · April Dunnam",
+    "source": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md",
+    "evidenceType": "lab-designer",
+    "limitations": "Microsoft LAB665 documentation evidence; not executed by this gallery. The source Add panel covers the trigger icon and left border, but all three node labels and both connecting edges are readable. The source screenshot shows the draft configuration with Status still unselected; the written lab instructs Complete. A completed workflow is not financial approval. No attachment is compared, payment made, supplier changed, or PDF persisted by this workflow. The prepared lab environment and resources are required. Screenshot cropped without resizing; Microsoft / April Dunnam attribution and adapted card text are licensed CC BY-SA 4.0.",
+    "executed": false,
+    "capture": {
+      "capturedAt": "2026-12-12T07:54:55.248692+00:00",
+      "sha256": "00ab71f0489ac6d02591fa2e461f66958dd9da94f0f7d360391ad2ca052761f8",
+      "images": [
+        {
+          "url": "screenshots/supplier-invoice-review.png",
+          "label": "Supplier invoice review · Microsoft lab canvas · 3 readable node labels",
+          "source": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.18-publish.png",
+          "sourceGitBlob": "f951b65fb7b50723d6ed9fbb71450f08c5ea6ccd",
+          "sha256": "00ab71f0489ac6d02591fa2e461f66958dd9da94f0f7d360391ad2ca052761f8"
+        }
+      ]
+    },
+    "visibleNodes": [
+      "When an item is created",
+      "Agent",
+      "Update item"
+    ],
+    "tags": [
+      "supplier-assurance",
+      "invoice-review",
+      "sharepoint",
+      "agent-skills",
+      "financial-review",
+      "human-decision"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "licenseFile": "microsoft-ignite-lab665-license.txt",
+    "collection": "daily-2026-12-11",
+    "ocrLayers": [
+      "ocr/supplier-invoice-review.json"
+    ],
+    "feedback": {
+      "version": 1,
+      "rating": {
+        "values": [
+          "up",
+          "down"
+        ],
+        "storage": "browser",
+        "clearable": true
+      },
+      "downvote": {
+        "onSelect": "showCommentForm",
+        "onSubmit": "openGitHubIssueComposer",
+        "repository": "DarbotLM/agentcard_workflows",
+        "maxCommentLength": 2000
+      },
+      "notes": {
+        "storage": "browser"
+      }
+    }
+  }
+}

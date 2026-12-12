@@ -1,0 +1,26 @@
+{
+  "width": 1848,
+  "height": 260,
+  "crop": {
+    "left": 632,
+    "top": 985,
+    "right": 2480,
+    "bottom": 1245
+  },
+  "excludedChromePixels": [],
+  "sourceSize": {
+    "width": 3452,
+    "height": 1896
+  },
+  "originalSha256": "d06eca3cfd23084ccb89e54cfa494ff8e8d974f8f929b050e9b32e67a1f056cb",
+  "imageSha256": "00ab71f0489ac6d02591fa2e461f66958dd9da94f0f7d360391ad2ca052761f8",
+  "source": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.18-publish.png",
+  "capturedAt": "2026-12-12T07:54:55.248692+00:00",
+  "ocr": {
+    "provider": "none",
+    "isAvailable": false,
+    "message": "No verified OCR text is available. Inspect the source screenshot; card topic tags are curated separately.",
+    "text": "",
+    "lines": []
+  }
+}

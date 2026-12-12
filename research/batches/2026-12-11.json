@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-11",
+  "target": 16,
+  "cards": [
+    "supplier-invoice-review"
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/README.md",
+      "accessedAt": "2026-12-12T07:51:32.737883+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/README.md",
+      "accessedAt": "2026-12-12T07:51:32.737883+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md",
+      "accessedAt": "2026-12-12T07:51:33.048726+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md",
+      "accessedAt": "2026-12-12T07:51:33.048726+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/07-Test-End-To-End.md",
+      "accessedAt": "2026-12-12T07:54:15.786257+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/07-Test-End-To-End.md",
+      "accessedAt": "2026-12-12T07:54:15.786257+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/LICENSE-DOCS",
+      "accessedAt": "2026-12-12T07:51:32.882794+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/LICENSE-DOCS",
+      "accessedAt": "2026-12-12T07:51:32.882794+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.18-publish.png",
+      "accessedAt": "2026-12-12T07:51:47.867925+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.18-publish.png",
+      "accessedAt": "2026-12-12T07:51:47.867925+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.17-review-update-item.png",
+      "accessedAt": "2026-12-12T07:54:43.141563+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.17-review-update-item.png",
+      "accessedAt": "2026-12-12T07:54:43.141563+00:00"
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/07.5-check-completion.png",
+      "accessedAt": "2026-12-12T07:54:15.942451+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/07.5-check-completion.png",
+      "accessedAt": "2026-12-12T07:54:15.942451+00:00"
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/copilot-studio-gallery/git/trees/main?recursive=1",
+      "accessedAt": "2026-12-12T07:50:57.381052+00:00",
+      "head": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/mcs-labs/git/trees/main?recursive=1",
+      "accessedAt": "2026-12-12T07:50:58.310896+00:00",
+      "head": "4887524340bbc7f3c518b765023c2a74fa735d97"
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/agent-academy/git/trees/main?recursive=1",
+      "accessedAt": "2026-12-12T07:51:00.344162+00:00",
+      "head": "9c29f943f9b9ec9d7b89587b1ca31fbdb72664dc"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=l8TvWSdJx_o",
+      "accessedAt": "2026-12-12T07:55:36.034402+00:00",
+      "accessTimeNote": "Recorded at research consolidation after inspection in this run."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/code-node-workflow",
+      "accessedAt": "2026-12-12T07:55:36.034402+00:00",
+      "accessTimeNote": "Recorded at research consolidation after inspection in this run."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer",
+      "accessedAt": "2026-12-12T07:55:36.034402+00:00",
+      "accessTimeNote": "Recorded at research consolidation after inspection in this run."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview",
+      "accessedAt": "2026-12-12T07:55:36.034402+00:00",
+      "accessTimeNote": "Recorded at research consolidation after inspection in this run."
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/README.md",
+      "accessedAt": "2026-12-12T07:55:36.034402+00:00",
+      "accessTimeNote": "Recorded at research consolidation after inspection in this run."
+    },
+    {
+      "url": "https://jlou.eu/testez-copilot-studio-en-creant-un-agent-workflow/",
+      "accessedAt": "2026-12-12T07:55:36.034402+00:00",
+      "accessTimeNote": "Recorded at research consolidation after inspection in this run."
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://api.github.com/repos/microsoft/copilot-studio-gallery/git/trees/main?recursive=1",
+      "reason": "Repository head unchanged since the 2026-12-10 batch. The previously inspected source pool yields no new distinct qualifying canvas; preserve existing catalog and exclusions."
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/mcs-labs/git/trees/main?recursive=1",
+      "reason": "Repository head unchanged since the 2026-12-10 batch. The previously inspected source pool yields no new distinct qualifying canvas; preserve existing catalog and exclusions."
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/agent-academy/git/trees/main?recursive=1",
+      "reason": "Repository head unchanged since the 2026-12-10 batch. The previously inspected source pool yields no new distinct qualifying canvas; preserve existing catalog and exclusions."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=l8TvWSdJx_o",
+      "reason": "Vendor Invoice Inbox demonstration published December 7, 2026. Expanded description inspected in browser: no reusable source export, sample repository, or explicit screenshot redistribution license was provided. Not captured or counted."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/code-node-workflow",
+      "reason": "Code node documentation inspected; no additional complete workflow canvas."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer",
+      "reason": "Designer documentation inspected; overview and controls do not establish a new distinct workflow beyond existing catalog examples."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview",
+      "reason": "Overview documentation inspected; not a distinct additional workflow canvas."
+    },
+    {
+      "url": "https://github.com/microsoft/ignite26-PREL36/blob/main/instructions/README.md",
+      "reason": "Device request lab already represented in the catalog."
+    },
+    {
+      "url": "https://jlou.eu/testez-copilot-studio-en-creant-un-agent-workflow/",
+      "reason": "Discovery article points to LAB665. Used original Microsoft evidence instead; not a second workflow."
+    }
+  ],
+  "shortfall": "1 of 16 qualified; shortfall 15. Gallery, MCS Labs and Agent Academy heads are unchanged from the prior inspected batch. LAB665 supplies one distinct licensed three-node supplier review path; build and activity screenshots are the same workflow, not separate examples. Recent Vendor Invoice Inbox video lacks verified redistribution permission or a linked source export. Additional Microsoft documentation describes nodes/designer controls, and PREL36 repeats an existing device-request example. No duplicate, legacy, illegible or unlicensed examples were counted."
+}

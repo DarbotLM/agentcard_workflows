@@ -1584,5 +1584,68 @@
     "license": "MIT",
     "licenseFile": "microsoft-gallery-license.txt",
     "collection": "daily-2026-12-10"
+  },
+  {
+    "id": "supplier-invoice-review",
+    "title": "Supplier invoice review request",
+    "evidenceType": "lab-designer",
+    "category": "Finance operations",
+    "summary": "Review a supplier invoice against existing SharePoint records and store the agent response on the review request.",
+    "steps": [
+      "Start when a new item is created in the SharePoint Invoice Review Requests list.",
+      "Pass its Invoice ID and Request Notes to the published Supplier Assurance Agent; the agent retrieves existing records and reference knowledge.",
+      "Update the original request by its item ID, retain its input fields, write Agent.Result to Agent Response, and configure Status as Complete.",
+      "Have a human review the evidence and recommendation before any financial decision."
+    ],
+    "source": "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md",
+    "limitations": "Microsoft LAB665 documentation evidence; not executed by this gallery. The source Add panel covers the trigger icon and left border, but all three node labels and both connecting edges are readable. The source screenshot shows the draft configuration with Status still unselected; the written lab instructs Complete. A completed workflow is not financial approval. No attachment is compared, payment made, supplier changed, or PDF persisted by this workflow. The prepared lab environment and resources are required. Screenshot cropped without resizing; Microsoft / April Dunnam attribution and adapted card text are licensed CC BY-SA 4.0.",
+    "images": [
+      {
+        "url": "screenshots/supplier-invoice-review.png",
+        "label": "Supplier invoice review · Microsoft lab canvas · 3 readable node labels",
+        "source": "https://raw.githubusercontent.com/microsoft/ignite26-LAB665/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/assets/06.18-publish.png",
+        "sourceGitBlob": "f951b65fb7b50723d6ed9fbb71450f08c5ea6ccd"
+      }
+    ],
+    "links": [
+      [
+        "Build instructions",
+        "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/06-Create-The-Workflow.md"
+      ],
+      [
+        "End-to-end verification",
+        "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/instructions/07-Test-End-To-End.md"
+      ],
+      [
+        "Lab prerequisites",
+        "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/README.md"
+      ],
+      [
+        "CC BY-SA 4.0 source license",
+        "https://github.com/microsoft/ignite26-LAB665/blob/e5fc4bf6d03ed073d8b1819cbaa65c3b919782db/LICENSE-DOCS"
+      ],
+      [
+        "CC BY-SA 4.0 terms",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    ],
+    "capturedAt": "2026-12-12T07:54:55.248692+00:00",
+    "publisher": "Microsoft · April Dunnam",
+    "visibleNodes": [
+      "When an item is created",
+      "Agent",
+      "Update item"
+    ],
+    "tags": [
+      "supplier-assurance",
+      "invoice-review",
+      "sharepoint",
+      "agent-skills",
+      "financial-review",
+      "human-decision"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "licenseFile": "microsoft-ignite-lab665-license.txt",
+    "collection": "daily-2026-12-11"
   }
 ]
