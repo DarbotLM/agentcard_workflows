@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-12",
+  "target": 16,
+  "cards": [],
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/microsoft/copilot-studio-gallery/git/trees/HEAD?recursive=1",
+      "accessedAt": "2026-12-13T07:46:31.342355+00:00",
+      "repository": "microsoft/copilot-studio-gallery",
+      "head": "96879de2f0e02269d7ede8909700e33f4f9c414e",
+      "file": "copilot-studio-gallery-tree.json",
+      "truncated": false
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/mcs-labs/git/trees/HEAD?recursive=1",
+      "accessedAt": "2026-12-13T07:46:31.849828+00:00",
+      "repository": "microsoft/mcs-labs",
+      "head": "4887524340bbc7f3c518b765023c2a74fa735d97",
+      "file": "mcs-labs-tree.json",
+      "truncated": false
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/agent-academy/git/trees/HEAD?recursive=1",
+      "accessedAt": "2026-12-13T07:46:31.322072+00:00",
+      "repository": "microsoft/agent-academy",
+      "head": "848e4c6e6ee4b58db37260e7f384735a0556a3b7",
+      "file": "agent-academy-tree.json",
+      "truncated": false
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/ignite26-LAB665/git/trees/HEAD?recursive=1",
+      "accessedAt": "2026-12-13T07:46:31.374468+00:00",
+      "repository": "microsoft/ignite26-LAB665",
+      "head": "e5fc4bf6d03ed073d8b1819cbaa65c3b919782db",
+      "file": "ignite26-LAB665-tree.json",
+      "truncated": false
+    },
+    {
+      "url": "https://api.github.com/repos/pnp/copilot-pro-dev-samples/git/trees/HEAD?recursive=1",
+      "accessedAt": "2026-12-13T07:46:31.479134+00:00",
+      "repository": "pnp/copilot-pro-dev-samples",
+      "head": "4a9649587374b93ac9c1b09ab4b83754fb6ee820",
+      "file": "copilot-pro-dev-samples-tree.json",
+      "truncated": false
+    },
+    {
+      "url": "https://api.github.com/repos/microsoftlearning/mslearn-copilotstudio/git/trees/HEAD?recursive=1",
+      "accessedAt": "2026-12-13T07:46:31.434910+00:00",
+      "repository": "microsoftlearning/mslearn-copilotstudio",
+      "head": "1689f5d48bee24247e47f307d195524e709b7e56",
+      "file": "mslearn-copilotstudio-tree.json",
+      "truncated": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-EduCoach/README.md",
+      "accessedAt": "2026-12-13T07:46:55.737832+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-MakerSupportAssistant/README.md",
+      "accessedAt": "2026-12-13T07:46:55.864293+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-finance-statement-agent/README.md",
+      "accessedAt": "2026-12-13T07:46:55.981122+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-EduCoach/src/EduCoach/workflows/NewcourseaddedinCourses-7a6992ce-3d5e-f111-a826-7c1e523d94de/workflow.json",
+      "accessedAt": "2026-12-13T07:47:13.868480+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-MakerSupportAssistant/src/Workflows/Logsupportrequest-B54EA14A-73BB-F111-AAAF-7C1E52FB2A87.json",
+      "accessedAt": "2026-12-13T07:47:14.014279+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-finance-statement-agent/src/copilot-studio-agent/workflows/DelayedPoll-8997e33f-5c86-55cd-708c-8818dff10d9e/workflow.json",
+      "accessedAt": "2026-12-13T07:47:14.139674+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-finance-statement-agent/src/copilot-studio-agent/workflows/FinanceStatementProcessor-36f9d59e-9497-c766-562f-9af016d046a9/workflow.json",
+      "accessedAt": "2026-12-13T07:47:14.260528+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-MakerSupportAssistant/assets/maker-support-assistant.png",
+      "accessedAt": "2026-12-13T07:47:14.397447+00:00"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/ai-powered-automation",
+      "accessedAt": "2026-12-13T07:47:35.612894+00:00"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/ltm-transforms-hr",
+      "accessedAt": "2026-12-13T07:47:35.724918+00:00"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/workflows-human-in-the-loop",
+      "accessedAt": "2026-12-13T07:47:35.969256+00:00"
+    },
+    {
+      "url": "https://pnp.github.io/blog/post/sending-mail-with-attachments-from-copilot-studio-workflows/",
+      "accessedAt": "2026-12-13T07:47:36.115575+00:00"
+    },
+    {
+      "url": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/?event=agent-in-a-day-v3",
+      "accessedAt": "2026-12-13T07:47:36.369981+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoftlearning/mslearn-copilotstudio/1689f5d48bee24247e47f307d195524e709b7e56/Instructions/Labs/standard-04-workflow-tools.md",
+      "accessedAt": "2026-12-13T07:47:36.511055+00:00"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/media/tech-deep-dive/workflows-agents-recursive.png",
+      "accessedAt": "2026-12-13T07:47:46.450459+00:00"
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://api.github.com/repos/microsoft/copilot-studio-gallery/git/trees/HEAD?recursive=1",
+      "reason": "Fresh recursive tree has the same commit as the previous batch. Existing workflows and exclusions remain unchanged.",
+      "head": "96879de2f0e02269d7ede8909700e33f4f9c414e"
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/mcs-labs/git/trees/HEAD?recursive=1",
+      "reason": "Fresh recursive tree has the same commit as the previous batch. Existing workflows and exclusions remain unchanged.",
+      "head": "4887524340bbc7f3c518b765023c2a74fa735d97"
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/agent-academy/git/trees/HEAD?recursive=1",
+      "reason": "Head changed, but the diff contains build/validation scripts, contributor docs and an MCP server project file; no new workflow lesson, export or canvas.",
+      "head": "848e4c6e6ee4b58db37260e7f384735a0556a3b7",
+      "previousHead": "9c29f943f9b9ec9d7b89587b1ca31fbdb72664dc",
+      "changedFiles": [
+        ".github/workflows/deploy-vitepress.yml",
+        ".github/workflows/validate-frontmatter.yml",
+        ".github/workflows/validate-markdown.yml",
+        "CONTRIBUTING-COWORK-COLLECTIVE.md",
+        "CONTRIBUTING-SPECIAL-OPS.md",
+        "docs/.vitepress/plugins/missions/index.ts",
+        "docs/special-ops/mcp-oauth/assets/hr-mcp-server-secured/hr-mcp-server-secured.csproj",
+        "scripts/copy-badges.mjs",
+        "scripts/copy-badges.test.mjs",
+        "scripts/safe-frontmatter.mjs",
+        "scripts/safe-frontmatter.test.mjs"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/microsoft/ignite26-LAB665/git/trees/HEAD?recursive=1",
+      "reason": "Fresh recursive tree has the same commit as the previous batch. Existing workflows and exclusions remain unchanged.",
+      "head": "e5fc4bf6d03ed073d8b1819cbaa65c3b919782db"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-EduCoach/README.md",
+      "reason": "Inspected README and workflow export. Classic generative-orchestration agent with a Power Automate SharePoint trigger, not a modern Copilot Studio workflow canvas."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-MakerSupportAssistant/README.md",
+      "reason": "Inspected README, exported Log support request flow and original screenshot. Image is the agent test activity and tool result, not the requested modern workflow canvas. No qualifying modern canvas supplied."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/pnp/copilot-pro-dev-samples/4a9649587374b93ac9c1b09ab4b83754fb6ee820/samples/mcs-finance-statement-agent/README.md",
+      "reason": "Inspected README and DelayedPoll/FinanceStatementProcessor exports. Source offers an architecture diagram and standard Skills agent flows; no modern workflow canvas."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/ai-powered-automation",
+      "reason": "Inspected employee-offboarding image: conceptual process illustration, not an actual Copilot Studio workflow canvas or reproducible export."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/ltm-transforms-hr",
+      "reason": "December case study describes conversational HR agents, Teams forms, analytics and Power Automate notifications. Does not provide a modern workflow canvas/export."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/workflows-human-in-the-loop",
+      "reason": "Design guidance and conceptual gate diagram, not a distinct captured workflow."
+    },
+    {
+      "url": "https://pnp.github.io/blog/post/sending-mail-with-attachments-from-copilot-studio-workflows/",
+      "reason": "Same optional-attachment workflow already catalogued as modern-send-attachments."
+    },
+    {
+      "url": "https://microsoft.github.io/mcs-labs/labs/mcs-workflows/?event=agent-in-a-day-v3",
+      "reason": "Time-blocking, order-management, inventory and quote paths already represented by existing cards."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoftlearning/mslearn-copilotstudio/1689f5d48bee24247e47f307d195524e709b7e56/Instructions/Labs/standard-04-workflow-tools.md",
+      "reason": "Lab explicitly requires Classic Copilot Studio and standard harness. Already excluded as learn-classic-teams-summary."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/media/tech-deep-dive/workflows-agents-recursive.png",
+      "reason": "Inspected employee-offboarding image: conceptual process illustration, not an actual Copilot Studio workflow canvas or reproducible export."
+    }
+  ],
+  "shortfall": "0 of 16 qualified; shortfall 16. Fresh trees show no changes in Gallery, MCS Labs or LAB665. Agent Academy changed only infrastructure/contributor/MCP files, not workflow evidence. Expanded research inspected three PnP agent samples and four workflow exports: classic/standard agent flows or agent-test screenshots, with no qualifying modern canvas. The new LTM HR case study lacks a workflow canvas; offboarding and human-review guidance supplies conceptual illustrations only. The attachment and current Workflows labs duplicate existing cards. No unsupported, duplicate or legacy example was added."
+}
